@@ -53,7 +53,7 @@ test('merge: firstSeen bevares, nye får dagens dato, forsvundne bliver cancelle
   assert.equal(p.g.firstSeen, '2027-01-08');
   assert.equal(p.f.status, 'cancelled');
   assert.equal(lineup.baseline, '2027-01-01');
-  assert.deepEqual(changes, { added: ['g'], cancelled: ['f'], returned: [] });
+  assert.deepEqual(changes, { added: ['g'], cancelled: ['f'], returned: [], scheduled: 0 });
 
   const again = mergeLineup(lineup, found('a', 'b', 'c', 'd', 'e', 'f', 'g'), { festival, today: '2027-01-15' });
   assert.deepEqual(again.changes.returned, ['f']);
@@ -129,4 +129,38 @@ test('manuel liste: kommentarer og tomme linjer ignoreres; link valgfrit; dublet
   assert.deepEqual(parseManual('Band', { url: 'https://fest.test/program' })[0].url, 'https://fest.test/program');
   assert.throws(() => parseManual('Band | javascript:alert(1)', source), /ugyldigt link/);
   assert.deepEqual(parseManual('# kun kommentarer\n', source), []);
+});
+
+test('programkort: navn fra overskrift; dag, scene og tid hvis de står der', async () => {
+  const { parseCard } = await import('../scripts/adapters/links.mjs');
+  assert.deepEqual(parseCard('<span>Ons</span> – <span>Helvíti</span><h3>AMON AMARTH</h3>'), { name: 'AMON AMARTH', day: 'Ons', stage: 'Helvíti' });
+  assert.deepEqual(parseCard('<p>Fri 17:30</p><p>Hades</p><h3>Clutch</h3>'), { name: 'Clutch', day: 'Fri', start: '17:30', stage: 'Hades' });
+  assert.deepEqual(parseCard('Ons AMON AMARTH'), { name: 'AMON AMARTH', day: 'Ons' });
+  assert.deepEqual(parseCard('<h3>Sun Kil Moon</h3>'), { name: 'Sun Kil Moon' });
+  assert.deepEqual(parseCard('Tor Miller'), { name: 'Tor Miller' });
+  assert.deepEqual(parseCard('<span>Lør</span><span>9.30</span><h3>Gwar</h3>'), { name: 'Gwar', day: 'Lør', start: '09:30' });
+});
+
+test('festivaldag: ugedag → dato kun hvis den findes præcis én gang i festivalens datoer', async () => {
+  const { festivalDay } = await import('../scripts/days.mjs');
+  const edition = { start: '2027-06-23', end: '2027-06-26' }; // ons–lør
+  assert.deepEqual(festivalDay(edition, 'Ons'), { key: 'ons', label: 'Onsdag', date: '2027-06-23' });
+  assert.deepEqual(festivalDay(edition, 'saturday'), { key: 'lor', label: 'Lørdag', date: '2027-06-26' });
+  assert.equal(festivalDay(edition, 'Man'), null);
+  assert.equal(festivalDay({ start: '2027-06-26', end: '2027-07-03' }, 'Lør'), null); // to lørdage → ukendt
+  assert.equal(festivalDay(edition, 'Helvíti'), null);
+});
+
+test('merge: dag og scene fra programmet; nye dage og scener tilføjes; tavs side sletter ikke kendt dag', () => {
+  const festival = { id: 'x', edition: { year: 2027, start: '2027-06-23', end: '2027-06-26' }, lineup: { url: 'https://x.test/program' } };
+  const a = (extra) => [{ slug: 'amon', name: 'AMON AMARTH', url: 'https://x.test/artist/amon/', ...extra }];
+  const first = mergeLineup(null, a({ day: 'Ons', stage: 'Helvíti' }), { festival, today: '2027-01-01' });
+  assert.deepEqual(first.lineup.days, [{ key: 'ons', label: 'Onsdag', date: '2027-06-23' }]);
+  assert.deepEqual(first.lineup.stages, [{ id: 'helviti', name: 'Helvíti', order: 1 }]);
+  assert.deepEqual(first.lineup.performances[0], { id: 'x-2027-amon', artistId: 'amon', status: 'announced', firstSeen: '2027-01-01', url: 'https://x.test/artist/amon/', day: 'ons', stageId: 'helviti' });
+  assert.equal(first.changes.scheduled, 1);
+  const silent = mergeLineup(first.lineup, a({}), { festival, today: '2027-01-08' }).lineup.performances[0];
+  assert.equal(silent.day, 'ons');
+  const timed = mergeLineup(first.lineup, a({ day: 'Ons', start: '21:00' }), { festival, today: '2027-01-08' }).lineup.performances[0];
+  assert.deepEqual([timed.day, timed.start, timed.status], ['ons', '21:00', 'scheduled']);
 });

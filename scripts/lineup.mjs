@@ -4,6 +4,8 @@
 // Usage: node scripts/lineup.mjs [--today YYYY-MM-DD] [--only <id>]
 // Exit code 1 if any festival failed; the others are still written.
 import { normalize } from '../app/js/search.js';
+import { festivalDay } from './days.mjs';
+import { slugify } from './convert_cached_lineup.mjs';
 import { writeFileSync, mkdirSync, existsSync } from 'node:fs';
 import { join } from 'node:path';
 import { pathToFileURL } from 'node:url';
@@ -34,7 +36,26 @@ export function mergeLineup(prev, found, { festival, today }) {
   const prefix = `${festival.id}-${festival.edition.year}-`;
   const artists = new Map((prev?.artists ?? []).map((a) => [a.id, a]));
   const performances = new Map(prevPerf);
-  const changes = { added: [], cancelled: [], returned: [] };
+  const changes = { added: [], cancelled: [], returned: [], scheduled: 0 };
+  const days = new Map((prev?.days ?? []).map((d) => [d.key, d]));
+  const stages = new Map((prev?.stages ?? []).map((s) => [s.id, s]));
+
+  // Day, stage and time from the program card – only what the page says; an earlier value is kept when it is silent.
+  const schedule = (a) => {
+    const out = {};
+    const day = a.day && festivalDay(festival.edition, a.day);
+    if (day) {
+      if (!days.has(day.key)) days.set(day.key, day);
+      out.day = day.key;
+    }
+    const stageId = a.stage && slugify(a.stage);
+    if (stageId) {
+      if (!stages.has(stageId)) stages.set(stageId, { id: stageId, name: a.stage, order: stages.size + 1 });
+      out.stageId = stageId;
+    }
+    if (a.start && out.day) out.start = a.start;
+    return out;
+  };
 
   for (const a of found) {
     // Keep what we know about the artist (AI text, genres, spelling from the source) – only the name can change,
@@ -43,13 +64,17 @@ export function mergeLineup(prev, found, { festival, today }) {
     const name = known && normalize(known.name) === normalize(a.name) ? known.name : a.name;
     artists.set(a.slug, { ...known, id: a.slug, name });
     const old = performances.get(a.slug);
+    const when = schedule(a);
+    if (when.day) changes.scheduled++;
     if (!old) {
-      performances.set(a.slug, { id: prefix + a.slug, artistId: a.slug, status: 'announced', firstSeen: today, url: a.url });
+      performances.set(a.slug, { id: prefix + a.slug, artistId: a.slug, status: when.start ? 'scheduled' : 'announced', firstSeen: today, url: a.url, ...when });
       changes.added.push(a.slug);
     } else {
       const status = old.status === 'cancelled' ? 'announced' : old.status;
       if (old.status === 'cancelled') changes.returned.push(a.slug);
-      performances.set(a.slug, { ...old, status, url: a.url });
+      const next = { ...old, status, url: a.url, ...when };
+      if (next.start && next.status === 'announced') next.status = 'scheduled';
+      performances.set(a.slug, next);
     }
   }
   for (const p of removed) {
@@ -64,6 +89,8 @@ export function mergeLineup(prev, found, { festival, today }) {
     year: festival.edition.year,
     source: festival.lineup.url,
     baseline: prev?.baseline ?? today,
+    ...(days.size ? { days: [...days.values()].sort((x, y) => (x.date ?? '').localeCompare(y.date ?? '')) } : {}),
+    ...(stages.size ? { stages: [...stages.values()] } : {}),
     artists: [...artists.values()].sort(byId),
     performances: [...performances.values()].sort(byId),
   };
@@ -102,7 +129,7 @@ async function main(args) {
       const path = lineupPath(festival);
       mkdirSync(join(path, '..'), { recursive: true });
       writeFileSync(path, JSON.stringify(lineup, null, 2) + '\n');
-      console.log(`${festival.id}: ${found.length} navne · nye ${changes.added.length} · aflyst ${changes.cancelled.length} · tilbage ${changes.returned.length}`);
+      console.log(`${festival.id}: ${found.length} navne · nye ${changes.added.length} · aflyst ${changes.cancelled.length} · tilbage ${changes.returned.length} · med dag ${changes.scheduled}`);
     } catch (err) {
       failed++;
       console.error(`::error::${festival.id}: ${err.message}`);
