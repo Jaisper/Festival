@@ -21,7 +21,8 @@
 - `site.json` – fælles indstillinger (fx tidspunkt for nyheder; ingen persondata); bygges til `app/data/site.json`
 - `schemas/` – JSON-schemas for config og genererede data
 - `scripts/build.mjs` – genererer data, manifester og festivalsider fra configs
-- `scripts/build_icons.py` – genererer PNG-ikoner (192/512/180) pr. festival og til appen
+- `scripts/build_icons.py` – genererer PNG-ikoner (192/512/180) pr. festival (monogram) og til appen (fra
+  `assets/app-icon.png`, ejerens ikon: kvadratisk, fuld flade – telefonen runder hjørnerne)
 - `scripts/convert_cached_lineup.mjs` – konverterer gamle apps' `CACHED_LINEUP` med `festivals/<id>/archive/<år>.json`
 - `scripts/lineup.mjs` + `scripts/adapters/` – henter lineup til `app/data/<id>/<år>/lineup.json` (bevarer `firstSeen`)
 - `scripts/news.mjs` – ugentlige nyheder i appen (specs/003): `app/data/news/<dato>.json` + `index.json`

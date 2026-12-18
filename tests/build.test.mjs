@@ -90,3 +90,10 @@ test('ingen festivalnavne hardcodet i app-koden (constitution I)', () => {
 test('genererede filer er ajour', () => {
   execFileSync(process.execPath, [join(ROOT, 'scripts', 'build.mjs'), '--check'], { stdio: 'pipe' });
 });
+
+test('app-ikonet er bygget fra ejerens ikon (assets/app-icon.png)', () => {
+  assert.ok(existsSync(join(ROOT, 'assets', 'app-icon.png')), 'assets/app-icon.png mangler');
+  for (const size of [180, 192, 512, 'maskable-512']) {
+    assert.ok(existsSync(join(ROOT, 'app', 'icons', `app-${size}.png`)), `app-${size}.png mangler – kør python3 scripts/build_icons.py`);
+  }
+});
