@@ -1,0 +1,83 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "lineup.schema.json",
+  "title": "Lineup for one festival edition (app/data/<id>/<year>/lineup.json)",
+  "type": "object",
+  "required": ["festival", "year", "source", "baseline", "artists", "performances"],
+  "additionalProperties": false,
+  "properties": {
+    "festival": { "type": "string", "pattern": "^[a-z0-9-]+$" },
+    "year": { "type": "integer", "minimum": 2026 },
+    "source": { "type": "string", "minLength": 1 },
+    "baseline": { "$ref": "#/$defs/date" },
+    "days": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["key", "label"],
+        "additionalProperties": false,
+        "properties": {
+          "key": { "type": "string", "pattern": "^[a-z0-9_]+$" },
+          "label": { "type": "string", "minLength": 1 },
+          "date": { "$ref": "#/$defs/date" }
+        }
+      }
+    },
+    "stages": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "name", "order"],
+        "additionalProperties": false,
+        "properties": {
+          "id": { "type": "string", "pattern": "^[a-z0-9-]+$" },
+          "name": { "type": "string", "minLength": 1 },
+          "order": { "type": "integer", "minimum": 1 },
+          "defaultDuration": { "type": "integer", "minimum": 15 },
+          "lat": { "type": "number" },
+          "lng": { "type": "number" }
+        }
+      }
+    },
+    "artists": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "name"],
+        "additionalProperties": false,
+        "properties": {
+          "id": { "type": "string", "pattern": "^[a-z0-9-]+$" },
+          "name": { "type": "string", "minLength": 1 },
+          "spotifyId": { "type": "string" },
+          "genres": { "type": "array", "items": { "type": "string" } },
+          "country": { "type": "string" },
+          "description": { "type": "string" },
+          "descriptionSource": { "type": "string" }
+        }
+      }
+    },
+    "performances": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "artistId", "status", "firstSeen", "url"],
+        "additionalProperties": false,
+        "properties": {
+          "id": { "type": "string", "pattern": "^[a-z0-9-]+$" },
+          "artistId": { "type": "string", "pattern": "^[a-z0-9-]+$" },
+          "stageId": { "type": "string", "pattern": "^[a-z0-9-]+$" },
+          "day": { "type": "string", "pattern": "^[a-z0-9_]+$" },
+          "start": { "$ref": "#/$defs/time" },
+          "end": { "$ref": "#/$defs/time" },
+          "status": { "type": "string", "pattern": "^(announced|scheduled|cancelled)$" },
+          "firstSeen": { "$ref": "#/$defs/date" },
+          "url": { "type": "string", "pattern": "^https://" }
+        }
+      }
+    }
+  },
+  "$defs": {
+    "date": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$" },
+    "time": { "type": "string", "pattern": "^([01]\\d|2[0-3]):[0-5]\\d$" }
+  }
+}

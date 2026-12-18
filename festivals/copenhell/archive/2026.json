@@ -1,0 +1,19 @@
+{
+  "year": 2026,
+  "source": "Jaisper/CopenHell index.html (CACHED_LINEUP, hentet fra copenhell.dk)",
+  "urlTemplate": "https://copenhell.dk/artist/{slug}/",
+  "stripSlugSuffix": "-2",
+  "urlOverrides": { "(0)": "https://copenhell.dk/en/program/" },
+  "days": [
+    { "key": "ons", "label": "Onsdag", "date": "2026-06-24" },
+    { "key": "tor", "label": "Torsdag", "date": "2026-06-25" },
+    { "key": "fre", "label": "Fredag", "date": "2026-06-26" },
+    { "key": "lor", "label": "Lørdag", "date": "2026-06-27" }
+  ],
+  "stages": [
+    { "name": "Helvíti", "defaultDuration": 90 },
+    { "name": "Hades", "defaultDuration": 60 },
+    { "name": "Pandæmonium", "defaultDuration": 60 },
+    { "name": "Gehenna", "defaultDuration": 60 }
+  ]
+}

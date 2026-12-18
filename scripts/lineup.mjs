@@ -53,6 +53,7 @@ export function mergeLineup(prev, found, { festival, today }) {
 
   const byId = (x, y) => (x.id < y.id ? -1 : x.id > y.id ? 1 : 0);
   const lineup = {
+    ...prev,
     festival: festival.id,
     year: festival.edition.year,
     source: festival.lineup.url,

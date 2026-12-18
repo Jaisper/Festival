@@ -1,0 +1,2126 @@
+{
+  "festival": "roskilde",
+  "year": 2026,
+  "source": "Jaisper/Roskilde index.html (CACHED_LINEUP, hentet fra roskilde-festival.dk)",
+  "baseline": "2026-12-18",
+  "days": [
+    {
+      "key": "fd_son",
+      "label": "Søndag (First Days)",
+      "date": "2026-06-28"
+    },
+    {
+      "key": "fd_man",
+      "label": "Mandag (First Days)",
+      "date": "2026-06-29"
+    },
+    {
+      "key": "fd_tir",
+      "label": "Tirsdag (First Days)",
+      "date": "2026-06-30"
+    },
+    {
+      "key": "first_days",
+      "label": "First Days (dag ikke annonceret)"
+    },
+    {
+      "key": "ons",
+      "label": "Onsdag",
+      "date": "2026-07-01"
+    },
+    {
+      "key": "tor",
+      "label": "Torsdag",
+      "date": "2026-07-02"
+    },
+    {
+      "key": "fre",
+      "label": "Fredag",
+      "date": "2026-07-03"
+    },
+    {
+      "key": "lor",
+      "label": "Lørdag",
+      "date": "2026-07-04"
+    }
+  ],
+  "stages": [
+    {
+      "id": "orange",
+      "name": "Orange",
+      "order": 1
+    },
+    {
+      "id": "arena",
+      "name": "Arena",
+      "order": 2
+    },
+    {
+      "id": "gloria",
+      "name": "Gloria",
+      "order": 3
+    },
+    {
+      "id": "eos",
+      "name": "Eos",
+      "order": 4
+    },
+    {
+      "id": "fauna",
+      "name": "Fauna",
+      "order": 5
+    },
+    {
+      "id": "lagune",
+      "name": "Lagune",
+      "order": 6
+    },
+    {
+      "id": "platform",
+      "name": "Platform",
+      "order": 7
+    }
+  ],
+  "artists": [
+    {
+      "id": "100wet",
+      "name": "100%Wet"
+    },
+    {
+      "id": "1111",
+      "name": "1111"
+    },
+    {
+      "id": "a-good-year",
+      "name": "A Good Year"
+    },
+    {
+      "id": "abdullah-miniawy-trio",
+      "name": "Abdullah Miniawy Trio"
+    },
+    {
+      "id": "addison-rae",
+      "name": "Addison Rae"
+    },
+    {
+      "id": "adrian-quesada",
+      "name": "Adrian Quesada"
+    },
+    {
+      "id": "alawari",
+      "name": "ALAWARI"
+    },
+    {
+      "id": "albertslund-terror-korps",
+      "name": "Albertslund Terror Korps"
+    },
+    {
+      "id": "alice-ai",
+      "name": "Alice Ai"
+    },
+    {
+      "id": "ana-juel",
+      "name": "Ana Juél"
+    },
+    {
+      "id": "angaaende-mig",
+      "name": "ANGÅENDE MIG"
+    },
+    {
+      "id": "annie-and-the-caldwells",
+      "name": "Annie & the Caldwells"
+    },
+    {
+      "id": "aphaca",
+      "name": "Aphaca"
+    },
+    {
+      "id": "ata-kak",
+      "name": "Ata Kak"
+    },
+    {
+      "id": "audrey-nuna",
+      "name": "Audrey Nuna"
+    },
+    {
+      "id": "augusta-schackinger",
+      "name": "Augusta Schackinger"
+    },
+    {
+      "id": "aysay",
+      "name": "AySay"
+    },
+    {
+      "id": "bad-gyal",
+      "name": "Bad Gyal"
+    },
+    {
+      "id": "bb-trickz",
+      "name": "BB Trickz"
+    },
+    {
+      "id": "berg",
+      "name": "Berg"
+    },
+    {
+      "id": "bia",
+      "name": "BIA"
+    },
+    {
+      "id": "blawan",
+      "name": "BLAWAN"
+    },
+    {
+      "id": "bruno-berle",
+      "name": "Bruno Berle"
+    },
+    {
+      "id": "brutalismus-3000",
+      "name": "Brutalismus 3000"
+    },
+    {
+      "id": "carlina-de-place",
+      "name": "Carlina de Place"
+    },
+    {
+      "id": "cat-clyde",
+      "name": "Cat Clyde"
+    },
+    {
+      "id": "chezile",
+      "name": "Chezile"
+    },
+    {
+      "id": "clipse",
+      "name": "Clipse"
+    },
+    {
+      "id": "club-live",
+      "name": "Club Live"
+    },
+    {
+      "id": "cobrah",
+      "name": "Cobrah"
+    },
+    {
+      "id": "cortisa-star",
+      "name": "Cortisa Star"
+    },
+    {
+      "id": "crrdr",
+      "name": "CRRDR"
+    },
+    {
+      "id": "cuirass",
+      "name": "CUIRASS"
+    },
+    {
+      "id": "david-byrne",
+      "name": "David Byrne"
+    },
+    {
+      "id": "dbn-gogo",
+      "name": "DBN Gogo"
+    },
+    {
+      "id": "dean-johnson",
+      "name": "Dean Johnson"
+    },
+    {
+      "id": "demersal",
+      "name": "Demersal"
+    },
+    {
+      "id": "diket",
+      "name": "Diket"
+    },
+    {
+      "id": "djrum",
+      "name": "Djrum"
+    },
+    {
+      "id": "doetre",
+      "name": "Døtre"
+    },
+    {
+      "id": "dork",
+      "name": "Dork"
+    },
+    {
+      "id": "dying-wish",
+      "name": "Dying Wish"
+    },
+    {
+      "id": "ecca-vandal",
+      "name": "Ecca Vandal"
+    },
+    {
+      "id": "eee-gee",
+      "name": "EEE GEE"
+    },
+    {
+      "id": "ela-lung",
+      "name": "Ela Lung"
+    },
+    {
+      "id": "eros-for-you",
+      "name": "Eros For You"
+    },
+    {
+      "id": "esdeekid",
+      "name": "EsDeeKid"
+    },
+    {
+      "id": "ethel-cain",
+      "name": "Ethel Cain"
+    },
+    {
+      "id": "fauna",
+      "name": "Fauna"
+    },
+    {
+      "id": "folk-bitch-trio",
+      "name": "Folk Bitch Trio"
+    },
+    {
+      "id": "frost-children",
+      "name": "Frost Children"
+    },
+    {
+      "id": "gb",
+      "name": "GB"
+    },
+    {
+      "id": "getdown-services",
+      "name": "Getdown Services"
+    },
+    {
+      "id": "glayden",
+      "name": "Glayden"
+    },
+    {
+      "id": "gorillaz",
+      "name": "Gorillaz"
+    },
+    {
+      "id": "grande-mahogany",
+      "name": "Grande Mahogany"
+    },
+    {
+      "id": "guldimund",
+      "name": "Guldimund"
+    },
+    {
+      "id": "gwenifer-raymond",
+      "name": "Gwenifer Raymond"
+    },
+    {
+      "id": "heinali-andriana-yaroslava-saienko",
+      "name": "HEINALI & ANDRIANA-YAROSLAVA SAIENKO"
+    },
+    {
+      "id": "hemlocke-springs",
+      "name": "Hemlocke Springs"
+    },
+    {
+      "id": "honningbarna",
+      "name": "Honningbarna"
+    },
+    {
+      "id": "hypnosis-therapy",
+      "name": "Hypnosis Therapy"
+    },
+    {
+      "id": "ida-duelund",
+      "name": "Ida Duelund"
+    },
+    {
+      "id": "iglooghost",
+      "name": "Iglooghost"
+    },
+    {
+      "id": "igorrr",
+      "name": "Igorrr"
+    },
+    {
+      "id": "indus",
+      "name": "Indus"
+    },
+    {
+      "id": "jade",
+      "name": "Jade"
+    },
+    {
+      "id": "jalen-ngonda",
+      "name": "JALEN NGONDA"
+    },
+    {
+      "id": "jane-remover",
+      "name": "Jane Remover"
+    },
+    {
+      "id": "jennie",
+      "name": "Jennie"
+    },
+    {
+      "id": "jim-legxacy",
+      "name": "Jim Legxacy"
+    },
+    {
+      "id": "jorjiana",
+      "name": "Jorjiana"
+    },
+    {
+      "id": "joshua-idehen",
+      "name": "Joshua Idehen"
+    },
+    {
+      "id": "k-c5-8dya",
+      "name": "Kōya"
+    },
+    {
+      "id": "karoline-mousing",
+      "name": "Karoline Mousing"
+    },
+    {
+      "id": "kayak",
+      "name": "Kayak"
+    },
+    {
+      "id": "ken-carson",
+      "name": "Ken Carson"
+    },
+    {
+      "id": "kettama",
+      "name": "Kettama"
+    },
+    {
+      "id": "khana-bierbood",
+      "name": "Khana Bierbood"
+    },
+    {
+      "id": "kin-gongolo-kiniata",
+      "name": "Kin'Gongolo Kiniata"
+    },
+    {
+      "id": "kneecap",
+      "name": "Kneecap"
+    },
+    {
+      "id": "kroeyer",
+      "name": "Krøyer"
+    },
+    {
+      "id": "kwn",
+      "name": "KWN"
+    },
+    {
+      "id": "lamisi",
+      "name": "Lamisi"
+    },
+    {
+      "id": "lechuga-zafiro-verraco",
+      "name": "LECHUGA ZAFIRO & VERRACO"
+    },
+    {
+      "id": "lily-allen",
+      "name": "Lily Allen"
+    },
+    {
+      "id": "liniker",
+      "name": "Liniker"
+    },
+    {
+      "id": "little-simz",
+      "name": "Little Simz"
+    },
+    {
+      "id": "lojay",
+      "name": "Lojay"
+    },
+    {
+      "id": "lord-snow",
+      "name": "Lord Snow"
+    },
+    {
+      "id": "los-mirlos",
+      "name": "Los Mirlos"
+    },
+    {
+      "id": "los-thuthanaka",
+      "name": "Los Thuthanaka"
+    },
+    {
+      "id": "luisa-almaguer",
+      "name": "Luisa Almaguer"
+    },
+    {
+      "id": "lykke-li",
+      "name": "Lykke Li"
+    },
+    {
+      "id": "madra-salach",
+      "name": "Madra Salach"
+    },
+    {
+      "id": "malk-de-koijn",
+      "name": "Malk De Koijn"
+    },
+    {
+      "id": "mami-umami",
+      "name": "Mami Umami"
+    },
+    {
+      "id": "mark-william-lewis",
+      "name": "Mark William Lewis"
+    },
+    {
+      "id": "maruja",
+      "name": "Maruja"
+    },
+    {
+      "id": "marwan-moussa",
+      "name": "Marwan Moussa"
+    },
+    {
+      "id": "mas",
+      "name": "MAS"
+    },
+    {
+      "id": "masiv",
+      "name": "Masiv"
+    },
+    {
+      "id": "miaw",
+      "name": "Miaw"
+    },
+    {
+      "id": "michael-williams",
+      "name": "Michael Williams"
+    },
+    {
+      "id": "milkweed",
+      "name": "Milkweed"
+    },
+    {
+      "id": "mille",
+      "name": "Mille"
+    },
+    {
+      "id": "morild",
+      "name": "Morild"
+    },
+    {
+      "id": "muskila-plus-simona-abdallah",
+      "name": "Muskila + Simona Abdallah"
+    },
+    {
+      "id": "naika",
+      "name": "Naïka"
+    },
+    {
+      "id": "napalm-death",
+      "name": "Napalm Death"
+    },
+    {
+      "id": "nick-leon",
+      "name": "Nick León"
+    },
+    {
+      "id": "no-joy",
+      "name": "No Joy"
+    },
+    {
+      "id": "nourished-by-time",
+      "name": "Nourished By Time"
+    },
+    {
+      "id": "oklou",
+      "name": "Oklou"
+    },
+    {
+      "id": "oskar-witt",
+      "name": "Oskar Witt"
+    },
+    {
+      "id": "ozzy",
+      "name": "Ozzy"
+    },
+    {
+      "id": "pa-salieu",
+      "name": "Pa Salieu"
+    },
+    {
+      "id": "panda-bear-sonic-boom",
+      "name": "PANDA BEAR & SONIC BOOM"
+    },
+    {
+      "id": "pil",
+      "name": "Pil"
+    },
+    {
+      "id": "pili-pili-girls",
+      "name": "PILI PILI GIRLS"
+    },
+    {
+      "id": "pistol-pistol-pistol",
+      "name": "Pistol Pistol Pistol"
+    },
+    {
+      "id": "poison-ruin",
+      "name": "POISON RUÏN"
+    },
+    {
+      "id": "ponny",
+      "name": "Ponny"
+    },
+    {
+      "id": "portal-pets",
+      "name": "Portal Pets"
+    },
+    {
+      "id": "primitive-man",
+      "name": "Primitive Man"
+    },
+    {
+      "id": "pumpegris",
+      "name": "Pumpegris"
+    },
+    {
+      "id": "rizwan-muazzam-qawwali",
+      "name": "Rizwan-Muazzam Qawwali"
+    },
+    {
+      "id": "rochelle-jordan",
+      "name": "Rochelle Jordan"
+    },
+    {
+      "id": "royel-otis",
+      "name": "Royel Otis"
+    },
+    {
+      "id": "sa-g",
+      "name": "Sa_G"
+    },
+    {
+      "id": "saad-tiouly",
+      "name": "Saad Tiouly"
+    },
+    {
+      "id": "salver",
+      "name": "Salver"
+    },
+    {
+      "id": "sama-abdulhadi",
+      "name": "Sama' Abdulhadi"
+    },
+    {
+      "id": "sammy-virji",
+      "name": "Sammy Virji"
+    },
+    {
+      "id": "sara-parkman",
+      "name": "Sara Parkman"
+    },
+    {
+      "id": "scam",
+      "name": "Scam"
+    },
+    {
+      "id": "sherelle",
+      "name": "Sherelle"
+    },
+    {
+      "id": "shovel-dance-collective",
+      "name": "Shovel Dance Collective"
+    },
+    {
+      "id": "sierra-ferrell",
+      "name": "Sierra Ferrell"
+    },
+    {
+      "id": "sirom",
+      "name": "ŠIROM"
+    },
+    {
+      "id": "smag-paa-dig-selv",
+      "name": "SMAG PÅ DIG SELV"
+    },
+    {
+      "id": "smertegraensens-toldere",
+      "name": "Smertegrænsens Toldere"
+    },
+    {
+      "id": "smerz",
+      "name": "Smerz"
+    },
+    {
+      "id": "smoegmaend",
+      "name": "Smøgmænd"
+    },
+    {
+      "id": "snuggle",
+      "name": "Snuggle"
+    },
+    {
+      "id": "soli-city-x-vertigo",
+      "name": "SOLI CITY x VERTIGO"
+    },
+    {
+      "id": "sorry",
+      "name": "Sorry"
+    },
+    {
+      "id": "spawner",
+      "name": "Spawner"
+    },
+    {
+      "id": "susobrino",
+      "name": "SUSOBRINO"
+    },
+    {
+      "id": "tarrak",
+      "name": "TARRAK"
+    },
+    {
+      "id": "tessa",
+      "name": "Tessa"
+    },
+    {
+      "id": "the-callous-daoboys",
+      "name": "The Callous Daoboys"
+    },
+    {
+      "id": "the-cure",
+      "name": "The Cure"
+    },
+    {
+      "id": "the-new-eves",
+      "name": "The New Eves"
+    },
+    {
+      "id": "the-savage-rose",
+      "name": "The Savage Rose"
+    },
+    {
+      "id": "the-sophs",
+      "name": "The Sophs"
+    },
+    {
+      "id": "the-zawose-queens",
+      "name": "The Zawose Queens"
+    },
+    {
+      "id": "tobias-rahim",
+      "name": "Tobias Rahim"
+    },
+    {
+      "id": "tonser",
+      "name": "Tonser"
+    },
+    {
+      "id": "truck-violence",
+      "name": "Truck Violence"
+    },
+    {
+      "id": "tuvaband",
+      "name": "Tuvaband"
+    },
+    {
+      "id": "tv-2",
+      "name": "TV-2"
+    },
+    {
+      "id": "uld",
+      "name": "Uld"
+    },
+    {
+      "id": "uncle-acid-the-deadbeats",
+      "name": "Uncle Acid & The Deadbeats"
+    },
+    {
+      "id": "vanessa-amara",
+      "name": "Vanessa Amara"
+    },
+    {
+      "id": "vgtblpl",
+      "name": "Vgtbl.pl"
+    },
+    {
+      "id": "vilde-tuv",
+      "name": "Vilde Tuv"
+    },
+    {
+      "id": "wicky",
+      "name": "Wicky"
+    },
+    {
+      "id": "will",
+      "name": "Will"
+    },
+    {
+      "id": "wolf-alice",
+      "name": "Wolf Alice"
+    },
+    {
+      "id": "yerai-cortes",
+      "name": "Yerai Cortés"
+    },
+    {
+      "id": "young-miko",
+      "name": "YOUNG MIKO"
+    },
+    {
+      "id": "yousuke-yukimatsu",
+      "name": "¥ØU$UK€ ¥UK1MAT$U"
+    },
+    {
+      "id": "yung-lean-bladee",
+      "name": "Yung Lean & Bladee"
+    },
+    {
+      "id": "zar-paulo",
+      "name": "Zar Paulo"
+    },
+    {
+      "id": "zara-larsson",
+      "name": "Zara Larsson"
+    },
+    {
+      "id": "zuloo",
+      "name": "Zuloo"
+    }
+  ],
+  "performances": [
+    {
+      "id": "roskilde-2026-100wet",
+      "artistId": "100wet",
+      "day": "first_days",
+      "status": "scheduled",
+      "firstSeen": "2026-12-18",
+      "url": "https://www.roskilde-festival.dk/program/musik/100wet"
+    },
+    {
+      "id": "roskilde-2026-1111",
+      "artistId": "1111",
+      "status": "announced",
+      "firstSeen": "2026-12-18",
+      "url": "https://www.roskilde-festival.dk/program/musik/1111"
+    },
+    {
+      "id": "roskilde-2026-a-good-year",
+      "artistId": "a-good-year",
+      "day": "first_days",
+      "status": "scheduled",
+      "firstSeen": "2026-12-18",
+      "url": "https://www.roskilde-festival.dk/program/musik/a-good-year"
+    },
+    {
+      "id": "roskilde-2026-abdullah-miniawy-trio",
+      "artistId": "abdullah-miniawy-trio",
+      "status": "announced",
+      "firstSeen": "2026-12-18",
+      "url": "https://www.roskilde-festival.dk/program/musik/abdullah-miniawy-trio"
+    },
+    {
+      "id": "roskilde-2026-addison-rae",
+      "artistId": "addison-rae",
+      "stageId": "orange",
+      "day": "fre",
+      "start": "19:00",
+      "status": "scheduled",
+      "firstSeen": "2026-12-18",
+      "url": "https://www.roskilde-festival.dk/program/musik/addison-rae"
+    },
+    {
+      "id": "roskilde-2026-adrian-quesada",
+      "artistId": "adrian-quesada",
+      "status": "announced",
+      "firstSeen": "2026-12-18",
+      "url": "https://www.roskilde-festival.dk/program/musik/adrian-quesada"
+    },
+    {
+      "id": "roskilde-2026-alawari",
+      "artistId": "alawari",
+      "day": "first_days",
+      "status": "scheduled",
+      "firstSeen": "2026-12-18",
+      "url": "https://www.roskilde-festival.dk/program/musik/alawari"
+    },
+    {
+      "id": "roskilde-2026-albertslund-terror-korps",
+      "artistId": "albertslund-terror-korps",
+      "status": "announced",
+      "firstSeen": "2026-12-18",
+      "url": "https://www.roskilde-festival.dk/program/musik/albertslund-terror-korps"
+    },
+    {
+      "id": "roskilde-2026-alice-ai",
+      "artistId": "alice-ai",
+      "day": "first_days",
+      "status": "scheduled",
+      "firstSeen": "2026-12-18",
+      "url": "https://www.roskilde-festival.dk/program/musik/alice-ai"
+    },
+    {
+      "id": "roskilde-2026-ana-juel",
+      "artistId": "ana-juel",
+      "stageId": "eos",
+      "day": "fd_son",
+      "start": "17:30",
+      "status": "scheduled",
+      "firstSeen": "2026-12-18",
+      "url": "https://www.roskilde-festival.dk/program/musik/ana-juel"
+    },
+    {
+      "id": "roskilde-2026-angaaende-mig",
+      "artistId": "angaaende-mig",
+      "status": "announced",
+      "firstSeen": "2026-12-18",
+      "url": "https://www.roskilde-festival.dk/program/musik/angaaende-mig"
+    },
+    {
+      "id": "roskilde-2026-annie-and-the-caldwells",
+      "artistId": "annie-and-the-caldwells",
+      "status": "announced",
+      "firstSeen": "2026-12-18",
+      "url": "https://www.roskilde-festival.dk/program/musik/annie-and-the-caldwells"
+    },
+    {
+      "id": "roskilde-2026-aphaca",
+      "artistId": "aphaca",
+      "stageId": "arena",
+      "day": "fre",
+      "start": "01:00",
+      "status": "scheduled",
+      "firstSeen": "2026-12-18",
+      "url": "https://www.roskilde-festival.dk/program/musik/aphaca"
+    },
+    {
+      "id": "roskilde-2026-ata-kak",
+      "artistId": "ata-kak",
+      "status": "announced",
+      "firstSeen": "2026-12-18",
+      "url": "https://www.roskilde-festival.dk/program/musik/ata-kak"
+    },
+    {
+      "id": "roskilde-2026-audrey-nuna",
+      "artistId": "audrey-nuna",
+      "status": "announced",
+      "firstSeen": "2026-12-18",
+      "url": "https://www.roskilde-festival.dk/program/musik/audrey-nuna"
+    },
+    {
+      "id": "roskilde-2026-augusta-schackinger",
+      "artistId": "augusta-schackinger",
+      "day": "first_days",
+      "status": "scheduled",
+      "firstSeen": "2026-12-18",
+      "url": "https://www.roskilde-festival.dk/program/musik/augusta-schackinger"
+    },
+    {
+      "id": "roskilde-2026-aysay",
+      "artistId": "aysay",
+      "status": "announced",
+      "firstSeen": "2026-12-18",
+      "url": "https://www.roskilde-festival.dk/program/musik/aysay"
+    },
+    {
+      "id": "roskilde-2026-bad-gyal",
+      "artistId": "bad-gyal",
+      "status": "announced",
+      "firstSeen": "2026-12-18",
+      "url": "https://www.roskilde-festival.dk/program/musik/bad-gyal"
+    },
+    {
+      "id": "roskilde-2026-bb-trickz",
+      "artistId": "bb-trickz",
+      "status": "announced",
+      "firstSeen": "2026-12-18",
+      "url": "https://www.roskilde-festival.dk/program/musik/bb-trickz"
+    },
+    {
+      "id": "roskilde-2026-berg",
+      "artistId": "berg",
+      "day": "first_days",
+      "status": "scheduled",
+      "firstSeen": "2026-12-18",
+      "url": "https://www.roskilde-festival.dk/program/musik/berg"
+    },
+    {
+      "id": "roskilde-2026-bia",
+      "artistId": "bia",
+      "status": "announced",
+      "firstSeen": "2026-12-18",
+      "url": "https://www.roskilde-festival.dk/program/musik/bia"
+    },
+    {
+      "id": "roskilde-2026-blawan",
+      "artistId": "blawan",
+      "status": "announced",
+      "firstSeen": "2026-12-18",
+      "url": "https://www.roskilde-festival.dk/program/musik/blawan"
+    },
+    {
+      "id": "roskilde-2026-bruno-berle",
+      "artistId": "bruno-berle",
+      "status": "announced",
+      "firstSeen": "2026-12-18",
+      "url": "https://www.roskilde-festival.dk/program/musik/bruno-berle"
+    },
+    {
+      "id": "roskilde-2026-brutalismus-3000",
+      "artistId": "brutalismus-3000",
+      "status": "announced",
+      "firstSeen": "2026-12-18",
+      "url": "https://www.roskilde-festival.dk/program/musik/brutalismus-3000"
+    },
+    {
+      "id": "roskilde-2026-carlina-de-place",
+      "artistId": "carlina-de-place",
+      "stageId": "eos",
+      "day": "fd_son",
+      "start": "15:45",
+      "status": "scheduled",
+      "firstSeen": "2026-12-18",
+      "url": "https://www.roskilde-festival.dk/program/musik/carlina-de-place"
+    },
+    {
+      "id": "roskilde-2026-cat-clyde",
+      "artistId": "cat-clyde",
+      "status": "announced",
+      "firstSeen": "2026-12-18",
+      "url": "https://www.roskilde-festival.dk/program/musik/cat-clyde"
+    },
+    {
+      "id": "roskilde-2026-chezile",
+      "artistId": "chezile",
+      "status": "announced",
+      "firstSeen": "2026-12-18",
+      "url": "https://www.roskilde-festival.dk/program/musik/chezile"
+    },
+    {
+      "id": "roskilde-2026-clipse",
+      "artistId": "clipse",
+      "status": "announced",
+      "firstSeen": "2026-12-18",
+      "url": "https://www.roskilde-festival.dk/program/musik/clipse"
+    },
+    {
+      "id": "roskilde-2026-club-live",
+      "artistId": "club-live",
+      "stageId": "lagune",
+      "day": "fd_son",
+      "start": "23:00",
+      "status": "scheduled",
+      "firstSeen": "2026-12-18",
+      "url": "https://www.roskilde-festival.dk/program/musik/club-live"
+    },
+    {
+      "id": "roskilde-2026-cobrah",
+      "artistId": "cobrah",
+      "status": "announced",
+      "firstSeen": "2026-12-18",
+      "url": "https://www.roskilde-festival.dk/program/musik/cobrah"
+    },
+    {
+      "id": "roskilde-2026-cortisa-star",
+      "artistId": "cortisa-star",
+      "status": "announced",
+      "firstSeen": "2026-12-18",
+      "url": "https://www.roskilde-festival.dk/program/musik/cortisa-star"
+    },
+    {
+      "id": "roskilde-2026-crrdr",
+      "artistId": "crrdr",
+      "status": "announced",
+      "firstSeen": "2026-12-18",
+      "url": "https://www.roskilde-festival.dk/program/musik/crrdr"
+    },
+    {
+      "id": "roskilde-2026-cuirass",
+      "artistId": "cuirass",
+      "status": "announced",
+      "firstSeen": "2026-12-18",
+      "url": "https://www.roskilde-festival.dk/program/musik/cuirass"
+    },
+    {
+      "id": "roskilde-2026-david-byrne",
+      "artistId": "david-byrne",
+      "status": "announced",
+      "firstSeen": "2026-12-18",
+      "url": "https://www.roskilde-festival.dk/program/musik/david-byrne"
+    },
+    {
+      "id": "roskilde-2026-dbn-gogo",
+      "artistId": "dbn-gogo",
+      "status": "announced",
+      "firstSeen": "2026-12-18",
+      "url": "https://www.roskilde-festival.dk/program/musik/dbn-gogo"
+    },
+    {
+      "id": "roskilde-2026-dean-johnson",
+      "artistId": "dean-johnson",
+      "status": "announced",
+      "firstSeen": "2026-12-18",
+      "url": "https://www.roskilde-festival.dk/program/musik/dean-johnson"
+    },
+    {
+      "id": "roskilde-2026-demersal",
+      "artistId": "demersal",
+      "day": "first_days",
+      "status": "scheduled",
+      "firstSeen": "2026-12-18",
+      "url": "https://www.roskilde-festival.dk/program/musik/demersal"
+    },
+    {
+      "id": "roskilde-2026-diket",
+      "artistId": "diket",
+      "day": "first_days",
+      "status": "scheduled",
+      "firstSeen": "2026-12-18",
+      "url": "https://www.roskilde-festival.dk/program/musik/diket"
+    },
+    {
+      "id": "roskilde-2026-djrum",
+      "artistId": "djrum",
+      "status": "announced",
+      "firstSeen": "2026-12-18",
+      "url": "https://www.roskilde-festival.dk/program/musik/djrum"
+    },
+    {
+      "id": "roskilde-2026-doetre",
+      "artistId": "doetre",
+      "day": "first_days",
+      "status": "scheduled",
+      "firstSeen": "2026-12-18",
+      "url": "https://www.roskilde-festival.dk/program/musik/doetre"
+    },
+    {
+      "id": "roskilde-2026-dork",
+      "artistId": "dork",
+      "day": "first_days",
+      "status": "scheduled",
+      "firstSeen": "2026-12-18",
+      "url": "https://www.roskilde-festival.dk/program/musik/dork"
+    },
+    {
+      "id": "roskilde-2026-dying-wish",
+      "artistId": "dying-wish",
+      "status": "announced",
+      "firstSeen": "2026-12-18",
+      "url": "https://www.roskilde-festival.dk/program/musik/dying-wish"
+    },
+    {
+      "id": "roskilde-2026-ecca-vandal",
+      "artistId": "ecca-vandal",
+      "status": "announced",
+      "firstSeen": "2026-12-18",
+      "url": "https://www.roskilde-festival.dk/program/musik/ecca-vandal"
+    },
+    {
+      "id": "roskilde-2026-eee-gee",
+      "artistId": "eee-gee",
+      "status": "announced",
+      "firstSeen": "2026-12-18",
+      "url": "https://www.roskilde-festival.dk/program/musik/eee-gee"
+    },
+    {
+      "id": "roskilde-2026-ela-lung",
+      "artistId": "ela-lung",
+      "status": "announced",
+      "firstSeen": "2026-12-18",
+      "url": "https://www.roskilde-festival.dk/program/musik/ela-lung"
+    },
+    {
+      "id": "roskilde-2026-eros-for-you",
+      "artistId": "eros-for-you",
+      "day": "first_days",
+      "status": "scheduled",
+      "firstSeen": "2026-12-18",
+      "url": "https://www.roskilde-festival.dk/program/musik/eros-for-you"
+    },
+    {
+      "id": "roskilde-2026-esdeekid",
+      "artistId": "esdeekid",
+      "status": "announced",
+      "firstSeen": "2026-12-18",
+      "url": "https://www.roskilde-festival.dk/program/musik/esdeekid"
+    },
+    {
+      "id": "roskilde-2026-ethel-cain",
+      "artistId": "ethel-cain",
+      "status": "announced",
+      "firstSeen": "2026-12-18",
+      "url": "https://www.roskilde-festival.dk/program/musik/ethel-cain"
+    },
+    {
+      "id": "roskilde-2026-fauna",
+      "artistId": "fauna",
+      "day": "first_days",
+      "status": "scheduled",
+      "firstSeen": "2026-12-18",
+      "url": "https://www.roskilde-festival.dk/program/musik/fauna"
+    },
+    {
+      "id": "roskilde-2026-folk-bitch-trio",
+      "artistId": "folk-bitch-trio",
+      "status": "announced",
+      "firstSeen": "2026-12-18",
+      "url": "https://www.roskilde-festival.dk/program/musik/folk-bitch-trio"
+    },
+    {
+      "id": "roskilde-2026-frost-children",
+      "artistId": "frost-children",
+      "status": "announced",
+      "firstSeen": "2026-12-18",
+      "url": "https://www.roskilde-festival.dk/program/musik/frost-children"
+    },
+    {
+      "id": "roskilde-2026-gb",
+      "artistId": "gb",
+      "day": "first_days",
+      "status": "scheduled",
+      "firstSeen": "2026-12-18",
+      "url": "https://www.roskilde-festival.dk/program/musik/gb"
+    },
+    {
+      "id": "roskilde-2026-getdown-services",
+      "artistId": "getdown-services",
+      "status": "announced",
+      "firstSeen": "2026-12-18",
+      "url": "https://www.roskilde-festival.dk/program/musik/getdown-services"
+    },
+    {
+      "id": "roskilde-2026-glayden",
+      "artistId": "glayden",
+      "day": "first_days",
+      "status": "scheduled",
+      "firstSeen": "2026-12-18",
+      "url": "https://www.roskilde-festival.dk/program/musik/glayden"
+    },
+    {
+      "id": "roskilde-2026-gorillaz",
+      "artistId": "gorillaz",
+      "stageId": "orange",
+      "day": "tor",
+      "start": "22:00",
+      "status": "scheduled",
+      "firstSeen": "2026-12-18",
+      "url": "https://www.roskilde-festival.dk/program/musik/gorillaz"
+    },
+    {
+      "id": "roskilde-2026-grande-mahogany",
+      "artistId": "grande-mahogany",
+      "stageId": "eos",
+      "day": "fd_son",
+      "start": "19:00",
+      "status": "scheduled",
+      "firstSeen": "2026-12-18",
+      "url": "https://www.roskilde-festival.dk/program/musik/grande-mahogany"
+    },
+    {
+      "id": "roskilde-2026-guldimund",
+      "artistId": "guldimund",
+      "status": "announced",
+      "firstSeen": "2026-12-18",
+      "url": "https://www.roskilde-festival.dk/program/musik/guldimund"
+    },
+    {
+      "id": "roskilde-2026-gwenifer-raymond",
+      "artistId": "gwenifer-raymond",
+      "status": "announced",
+      "firstSeen": "2026-12-18",
+      "url": "https://www.roskilde-festival.dk/program/musik/gwenifer-raymond"
+    },
+    {
+      "id": "roskilde-2026-heinali-andriana-yaroslava-saienko",
+      "artistId": "heinali-andriana-yaroslava-saienko",
+      "status": "announced",
+      "firstSeen": "2026-12-18",
+      "url": "https://www.roskilde-festival.dk/program/musik/heinali-andriana-yaroslava-saienko"
+    },
+    {
+      "id": "roskilde-2026-hemlocke-springs",
+      "artistId": "hemlocke-springs",
+      "status": "announced",
+      "firstSeen": "2026-12-18",
+      "url": "https://www.roskilde-festival.dk/program/musik/hemlocke-springs"
+    },
+    {
+      "id": "roskilde-2026-honningbarna",
+      "artistId": "honningbarna",
+      "status": "announced",
+      "firstSeen": "2026-12-18",
+      "url": "https://www.roskilde-festival.dk/program/musik/honningbarna"
+    },
+    {
+      "id": "roskilde-2026-hypnosis-therapy",
+      "artistId": "hypnosis-therapy",
+      "status": "announced",
+      "firstSeen": "2026-12-18",
+      "url": "https://www.roskilde-festival.dk/program/musik/hypnosis-therapy"
+    },
+    {
+      "id": "roskilde-2026-ida-duelund",
+      "artistId": "ida-duelund",
+      "day": "first_days",
+      "status": "scheduled",
+      "firstSeen": "2026-12-18",
+      "url": "https://www.roskilde-festival.dk/program/musik/ida-duelund"
+    },
+    {
+      "id": "roskilde-2026-iglooghost",
+      "artistId": "iglooghost",
+      "status": "announced",
+      "firstSeen": "2026-12-18",
+      "url": "https://www.roskilde-festival.dk/program/musik/iglooghost"
+    },
+    {
+      "id": "roskilde-2026-igorrr",
+      "artistId": "igorrr",
+      "status": "announced",
+      "firstSeen": "2026-12-18",
+      "url": "https://www.roskilde-festival.dk/program/musik/igorrr"
+    },
+    {
+      "id": "roskilde-2026-indus",
+      "artistId": "indus",
+      "status": "announced",
+      "firstSeen": "2026-12-18",
+      "url": "https://www.roskilde-festival.dk/program/musik/indus"
+    },
+    {
+      "id": "roskilde-2026-jade",
+      "artistId": "jade",
+      "status": "announced",
+      "firstSeen": "2026-12-18",
+      "url": "https://www.roskilde-festival.dk/program/musik/jade"
+    },
+    {
+      "id": "roskilde-2026-jalen-ngonda",
+      "artistId": "jalen-ngonda",
+      "status": "announced",
+      "firstSeen": "2026-12-18",
+      "url": "https://www.roskilde-festival.dk/program/musik/jalen-ngonda"
+    },
+    {
+      "id": "roskilde-2026-jane-remover",
+      "artistId": "jane-remover",
+      "status": "announced",
+      "firstSeen": "2026-12-18",
+      "url": "https://www.roskilde-festival.dk/program/musik/jane-remover"
+    },
+    {
+      "id": "roskilde-2026-jennie",
+      "artistId": "jennie",
+      "status": "announced",
+      "firstSeen": "2026-12-18",
+      "url": "https://www.roskilde-festival.dk/program/musik/jennie"
+    },
+    {
+      "id": "roskilde-2026-jim-legxacy",
+      "artistId": "jim-legxacy",
+      "status": "announced",
+      "firstSeen": "2026-12-18",
+      "url": "https://www.roskilde-festival.dk/program/musik/jim-legxacy"
+    },
+    {
+      "id": "roskilde-2026-jorjiana",
+      "artistId": "jorjiana",
+      "status": "announced",
+      "firstSeen": "2026-12-18",
+      "url": "https://www.roskilde-festival.dk/program/musik/jorjiana"
+    },
+    {
+      "id": "roskilde-2026-joshua-idehen",
+      "artistId": "joshua-idehen",
+      "status": "announced",
+      "firstSeen": "2026-12-18",
+      "url": "https://www.roskilde-festival.dk/program/musik/joshua-idehen"
+    },
+    {
+      "id": "roskilde-2026-k-c5-8dya",
+      "artistId": "k-c5-8dya",
+      "stageId": "eos",
+      "day": "fd_son",
+      "start": "20:30",
+      "status": "scheduled",
+      "firstSeen": "2026-12-18",
+      "url": "https://www.roskilde-festival.dk/program/musik/k%c5%8dya"
+    },
+    {
+      "id": "roskilde-2026-karoline-mousing",
+      "artistId": "karoline-mousing",
+      "day": "first_days",
+      "status": "scheduled",
+      "firstSeen": "2026-12-18",
+      "url": "https://www.roskilde-festival.dk/program/musik/karoline-mousing"
+    },
+    {
+      "id": "roskilde-2026-kayak",
+      "artistId": "kayak",
+      "day": "first_days",
+      "status": "scheduled",
+      "firstSeen": "2026-12-18",
+      "url": "https://www.roskilde-festival.dk/program/musik/kayak"
+    },
+    {
+      "id": "roskilde-2026-ken-carson",
+      "artistId": "ken-carson",
+      "status": "announced",
+      "firstSeen": "2026-12-18",
+      "url": "https://www.roskilde-festival.dk/program/musik/ken-carson"
+    },
+    {
+      "id": "roskilde-2026-kettama",
+      "artistId": "kettama",
+      "status": "announced",
+      "firstSeen": "2026-12-18",
+      "url": "https://www.roskilde-festival.dk/program/musik/kettama"
+    },
+    {
+      "id": "roskilde-2026-khana-bierbood",
+      "artistId": "khana-bierbood",
+      "status": "announced",
+      "firstSeen": "2026-12-18",
+      "url": "https://www.roskilde-festival.dk/program/musik/khana-bierbood"
+    },
+    {
+      "id": "roskilde-2026-kin-gongolo-kiniata",
+      "artistId": "kin-gongolo-kiniata",
+      "status": "announced",
+      "firstSeen": "2026-12-18",
+      "url": "https://www.roskilde-festival.dk/program/musik/kin-gongolo-kiniata"
+    },
+    {
+      "id": "roskilde-2026-kneecap",
+      "artistId": "kneecap",
+      "status": "announced",
+      "firstSeen": "2026-12-18",
+      "url": "https://www.roskilde-festival.dk/program/musik/kneecap"
+    },
+    {
+      "id": "roskilde-2026-kroeyer",
+      "artistId": "kroeyer",
+      "status": "announced",
+      "firstSeen": "2026-12-18",
+      "url": "https://www.roskilde-festival.dk/program/musik/kroeyer"
+    },
+    {
+      "id": "roskilde-2026-kwn",
+      "artistId": "kwn",
+      "status": "announced",
+      "firstSeen": "2026-12-18",
+      "url": "https://www.roskilde-festival.dk/program/musik/kwn"
+    },
+    {
+      "id": "roskilde-2026-lamisi",
+      "artistId": "lamisi",
+      "status": "announced",
+      "firstSeen": "2026-12-18",
+      "url": "https://www.roskilde-festival.dk/program/musik/lamisi"
+    },
+    {
+      "id": "roskilde-2026-lechuga-zafiro-verraco",
+      "artistId": "lechuga-zafiro-verraco",
+      "status": "announced",
+      "firstSeen": "2026-12-18",
+      "url": "https://www.roskilde-festival.dk/program/musik/lechuga-zafiro-verraco"
+    },
+    {
+      "id": "roskilde-2026-lily-allen",
+      "artistId": "lily-allen",
+      "status": "announced",
+      "firstSeen": "2026-12-18",
+      "url": "https://www.roskilde-festival.dk/program/musik/lily-allen"
+    },
+    {
+      "id": "roskilde-2026-liniker",
+      "artistId": "liniker",
+      "status": "announced",
+      "firstSeen": "2026-12-18",
+      "url": "https://www.roskilde-festival.dk/program/musik/liniker"
+    },
+    {
+      "id": "roskilde-2026-little-simz",
+      "artistId": "little-simz",
+      "status": "announced",
+      "firstSeen": "2026-12-18",
+      "url": "https://www.roskilde-festival.dk/program/musik/little-simz"
+    },
+    {
+      "id": "roskilde-2026-lojay",
+      "artistId": "lojay",
+      "status": "announced",
+      "firstSeen": "2026-12-18",
+      "url": "https://www.roskilde-festival.dk/program/musik/lojay"
+    },
+    {
+      "id": "roskilde-2026-lord-snow",
+      "artistId": "lord-snow",
+      "status": "announced",
+      "firstSeen": "2026-12-18",
+      "url": "https://www.roskilde-festival.dk/program/musik/lord-snow"
+    },
+    {
+      "id": "roskilde-2026-los-mirlos",
+      "artistId": "los-mirlos",
+      "status": "announced",
+      "firstSeen": "2026-12-18",
+      "url": "https://www.roskilde-festival.dk/program/musik/los-mirlos"
+    },
+    {
+      "id": "roskilde-2026-los-thuthanaka",
+      "artistId": "los-thuthanaka",
+      "status": "announced",
+      "firstSeen": "2026-12-18",
+      "url": "https://www.roskilde-festival.dk/program/musik/los-thuthanaka"
+    },
+    {
+      "id": "roskilde-2026-luisa-almaguer",
+      "artistId": "luisa-almaguer",
+      "stageId": "gloria",
+      "day": "fre",
+      "start": "18:30",
+      "status": "scheduled",
+      "firstSeen": "2026-12-18",
+      "url": "https://www.roskilde-festival.dk/program/musik/luisa-almaguer"
+    },
+    {
+      "id": "roskilde-2026-lykke-li",
+      "artistId": "lykke-li",
+      "status": "announced",
+      "firstSeen": "2026-12-18",
+      "url": "https://www.roskilde-festival.dk/program/musik/lykke-li"
+    },
+    {
+      "id": "roskilde-2026-madra-salach",
+      "artistId": "madra-salach",
+      "status": "announced",
+      "firstSeen": "2026-12-18",
+      "url": "https://www.roskilde-festival.dk/program/musik/madra-salach"
+    },
+    {
+      "id": "roskilde-2026-malk-de-koijn",
+      "artistId": "malk-de-koijn",
+      "status": "announced",
+      "firstSeen": "2026-12-18",
+      "url": "https://www.roskilde-festival.dk/program/musik/malk-de-koijn"
+    },
+    {
+      "id": "roskilde-2026-mami-umami",
+      "artistId": "mami-umami",
+      "day": "first_days",
+      "status": "scheduled",
+      "firstSeen": "2026-12-18",
+      "url": "https://www.roskilde-festival.dk/program/musik/mami-umami"
+    },
+    {
+      "id": "roskilde-2026-mark-william-lewis",
+      "artistId": "mark-william-lewis",
+      "status": "announced",
+      "firstSeen": "2026-12-18",
+      "url": "https://www.roskilde-festival.dk/program/musik/mark-william-lewis"
+    },
+    {
+      "id": "roskilde-2026-maruja",
+      "artistId": "maruja",
+      "status": "announced",
+      "firstSeen": "2026-12-18",
+      "url": "https://www.roskilde-festival.dk/program/musik/maruja"
+    },
+    {
+      "id": "roskilde-2026-marwan-moussa",
+      "artistId": "marwan-moussa",
+      "status": "announced",
+      "firstSeen": "2026-12-18",
+      "url": "https://www.roskilde-festival.dk/program/musik/marwan-moussa"
+    },
+    {
+      "id": "roskilde-2026-mas",
+      "artistId": "mas",
+      "status": "announced",
+      "firstSeen": "2026-12-18",
+      "url": "https://www.roskilde-festival.dk/program/musik/mas"
+    },
+    {
+      "id": "roskilde-2026-masiv",
+      "artistId": "masiv",
+      "day": "first_days",
+      "status": "scheduled",
+      "firstSeen": "2026-12-18",
+      "url": "https://www.roskilde-festival.dk/program/musik/masiv"
+    },
+    {
+      "id": "roskilde-2026-miaw",
+      "artistId": "miaw",
+      "stageId": "eos",
+      "day": "fd_son",
+      "start": "23:45",
+      "status": "scheduled",
+      "firstSeen": "2026-12-18",
+      "url": "https://www.roskilde-festival.dk/program/musik/miaw"
+    },
+    {
+      "id": "roskilde-2026-michael-williams",
+      "artistId": "michael-williams",
+      "day": "first_days",
+      "status": "scheduled",
+      "firstSeen": "2026-12-18",
+      "url": "https://www.roskilde-festival.dk/program/musik/michael-williams"
+    },
+    {
+      "id": "roskilde-2026-milkweed",
+      "artistId": "milkweed",
+      "status": "announced",
+      "firstSeen": "2026-12-18",
+      "url": "https://www.roskilde-festival.dk/program/musik/milkweed"
+    },
+    {
+      "id": "roskilde-2026-mille",
+      "artistId": "mille",
+      "status": "announced",
+      "firstSeen": "2026-12-18",
+      "url": "https://www.roskilde-festival.dk/program/musik/mille"
+    },
+    {
+      "id": "roskilde-2026-morild",
+      "artistId": "morild",
+      "day": "first_days",
+      "status": "scheduled",
+      "firstSeen": "2026-12-18",
+      "url": "https://www.roskilde-festival.dk/program/musik/morild"
+    },
+    {
+      "id": "roskilde-2026-muskila-plus-simona-abdallah",
+      "artistId": "muskila-plus-simona-abdallah",
+      "day": "first_days",
+      "status": "scheduled",
+      "firstSeen": "2026-12-18",
+      "url": "https://www.roskilde-festival.dk/program/musik/muskila-plus-simona-abdallah"
+    },
+    {
+      "id": "roskilde-2026-naika",
+      "artistId": "naika",
+      "status": "announced",
+      "firstSeen": "2026-12-18",
+      "url": "https://www.roskilde-festival.dk/program/musik/naika"
+    },
+    {
+      "id": "roskilde-2026-napalm-death",
+      "artistId": "napalm-death",
+      "status": "announced",
+      "firstSeen": "2026-12-18",
+      "url": "https://www.roskilde-festival.dk/program/musik/napalm-death"
+    },
+    {
+      "id": "roskilde-2026-nick-leon",
+      "artistId": "nick-leon",
+      "status": "announced",
+      "firstSeen": "2026-12-18",
+      "url": "https://www.roskilde-festival.dk/program/musik/nick-leon"
+    },
+    {
+      "id": "roskilde-2026-no-joy",
+      "artistId": "no-joy",
+      "status": "announced",
+      "firstSeen": "2026-12-18",
+      "url": "https://www.roskilde-festival.dk/program/musik/no-joy"
+    },
+    {
+      "id": "roskilde-2026-nourished-by-time",
+      "artistId": "nourished-by-time",
+      "status": "announced",
+      "firstSeen": "2026-12-18",
+      "url": "https://www.roskilde-festival.dk/program/musik/nourished-by-time"
+    },
+    {
+      "id": "roskilde-2026-oklou",
+      "artistId": "oklou",
+      "status": "announced",
+      "firstSeen": "2026-12-18",
+      "url": "https://www.roskilde-festival.dk/program/musik/oklou"
+    },
+    {
+      "id": "roskilde-2026-oskar-witt",
+      "artistId": "oskar-witt",
+      "stageId": "lagune",
+      "day": "fd_son",
+      "start": "18:15",
+      "status": "scheduled",
+      "firstSeen": "2026-12-18",
+      "url": "https://www.roskilde-festival.dk/program/musik/oskar-witt"
+    },
+    {
+      "id": "roskilde-2026-ozzy",
+      "artistId": "ozzy",
+      "stageId": "eos",
+      "day": "fd_son",
+      "start": "14:15",
+      "status": "scheduled",
+      "firstSeen": "2026-12-18",
+      "url": "https://www.roskilde-festival.dk/program/musik/ozzy"
+    },
+    {
+      "id": "roskilde-2026-pa-salieu",
+      "artistId": "pa-salieu",
+      "status": "announced",
+      "firstSeen": "2026-12-18",
+      "url": "https://www.roskilde-festival.dk/program/musik/pa-salieu"
+    },
+    {
+      "id": "roskilde-2026-panda-bear-sonic-boom",
+      "artistId": "panda-bear-sonic-boom",
+      "status": "announced",
+      "firstSeen": "2026-12-18",
+      "url": "https://www.roskilde-festival.dk/program/musik/panda-bear-sonic-boom"
+    },
+    {
+      "id": "roskilde-2026-pil",
+      "artistId": "pil",
+      "stageId": "orange",
+      "day": "ons",
+      "start": "17:30",
+      "status": "scheduled",
+      "firstSeen": "2026-12-18",
+      "url": "https://www.roskilde-festival.dk/program/musik/pil"
+    },
+    {
+      "id": "roskilde-2026-pili-pili-girls",
+      "artistId": "pili-pili-girls",
+      "status": "announced",
+      "firstSeen": "2026-12-18",
+      "url": "https://www.roskilde-festival.dk/program/musik/pili-pili-girls"
+    },
+    {
+      "id": "roskilde-2026-pistol-pistol-pistol",
+      "artistId": "pistol-pistol-pistol",
+      "day": "first_days",
+      "status": "scheduled",
+      "firstSeen": "2026-12-18",
+      "url": "https://www.roskilde-festival.dk/program/musik/pistol-pistol-pistol"
+    },
+    {
+      "id": "roskilde-2026-poison-ruin",
+      "artistId": "poison-ruin",
+      "status": "announced",
+      "firstSeen": "2026-12-18",
+      "url": "https://www.roskilde-festival.dk/program/musik/poison-ruin"
+    },
+    {
+      "id": "roskilde-2026-ponny",
+      "artistId": "ponny",
+      "stageId": "lagune",
+      "day": "fd_son",
+      "start": "15:00",
+      "status": "scheduled",
+      "firstSeen": "2026-12-18",
+      "url": "https://www.roskilde-festival.dk/program/musik/ponny"
+    },
+    {
+      "id": "roskilde-2026-portal-pets",
+      "artistId": "portal-pets",
+      "stageId": "lagune",
+      "day": "fd_son",
+      "start": "16:30",
+      "status": "scheduled",
+      "firstSeen": "2026-12-18",
+      "url": "https://www.roskilde-festival.dk/program/musik/portal-pets"
+    },
+    {
+      "id": "roskilde-2026-primitive-man",
+      "artistId": "primitive-man",
+      "status": "announced",
+      "firstSeen": "2026-12-18",
+      "url": "https://www.roskilde-festival.dk/program/musik/primitive-man"
+    },
+    {
+      "id": "roskilde-2026-pumpegris",
+      "artistId": "pumpegris",
+      "day": "first_days",
+      "status": "scheduled",
+      "firstSeen": "2026-12-18",
+      "url": "https://www.roskilde-festival.dk/program/musik/pumpegris"
+    },
+    {
+      "id": "roskilde-2026-rizwan-muazzam-qawwali",
+      "artistId": "rizwan-muazzam-qawwali",
+      "status": "announced",
+      "firstSeen": "2026-12-18",
+      "url": "https://www.roskilde-festival.dk/program/musik/rizwan-muazzam-qawwali"
+    },
+    {
+      "id": "roskilde-2026-rochelle-jordan",
+      "artistId": "rochelle-jordan",
+      "status": "announced",
+      "firstSeen": "2026-12-18",
+      "url": "https://www.roskilde-festival.dk/program/musik/rochelle-jordan"
+    },
+    {
+      "id": "roskilde-2026-royel-otis",
+      "artistId": "royel-otis",
+      "status": "announced",
+      "firstSeen": "2026-12-18",
+      "url": "https://www.roskilde-festival.dk/program/musik/royel-otis"
+    },
+    {
+      "id": "roskilde-2026-sa-g",
+      "artistId": "sa-g",
+      "day": "first_days",
+      "status": "scheduled",
+      "firstSeen": "2026-12-18",
+      "url": "https://www.roskilde-festival.dk/program/musik/sa_g"
+    },
+    {
+      "id": "roskilde-2026-saad-tiouly",
+      "artistId": "saad-tiouly",
+      "status": "announced",
+      "firstSeen": "2026-12-18",
+      "url": "https://www.roskilde-festival.dk/program/musik/saad-tiouly"
+    },
+    {
+      "id": "roskilde-2026-salver",
+      "artistId": "salver",
+      "day": "first_days",
+      "status": "scheduled",
+      "firstSeen": "2026-12-18",
+      "url": "https://www.roskilde-festival.dk/program/musik/salver"
+    },
+    {
+      "id": "roskilde-2026-sama-abdulhadi",
+      "artistId": "sama-abdulhadi",
+      "status": "announced",
+      "firstSeen": "2026-12-18",
+      "url": "https://www.roskilde-festival.dk/program/musik/sama-abdulhadi"
+    },
+    {
+      "id": "roskilde-2026-sammy-virji",
+      "artistId": "sammy-virji",
+      "status": "announced",
+      "firstSeen": "2026-12-18",
+      "url": "https://www.roskilde-festival.dk/program/musik/sammy-virji"
+    },
+    {
+      "id": "roskilde-2026-sara-parkman",
+      "artistId": "sara-parkman",
+      "status": "announced",
+      "firstSeen": "2026-12-18",
+      "url": "https://www.roskilde-festival.dk/program/musik/sara-parkman"
+    },
+    {
+      "id": "roskilde-2026-scam",
+      "artistId": "scam",
+      "stageId": "lagune",
+      "day": "fd_son",
+      "start": "21:15",
+      "status": "scheduled",
+      "firstSeen": "2026-12-18",
+      "url": "https://www.roskilde-festival.dk/program/musik/scam"
+    },
+    {
+      "id": "roskilde-2026-sherelle",
+      "artistId": "sherelle",
+      "status": "announced",
+      "firstSeen": "2026-12-18",
+      "url": "https://www.roskilde-festival.dk/program/musik/sherelle"
+    },
+    {
+      "id": "roskilde-2026-shovel-dance-collective",
+      "artistId": "shovel-dance-collective",
+      "status": "announced",
+      "firstSeen": "2026-12-18",
+      "url": "https://www.roskilde-festival.dk/program/musik/shovel-dance-collective"
+    },
+    {
+      "id": "roskilde-2026-sierra-ferrell",
+      "artistId": "sierra-ferrell",
+      "status": "announced",
+      "firstSeen": "2026-12-18",
+      "url": "https://www.roskilde-festival.dk/program/musik/sierra-ferrell"
+    },
+    {
+      "id": "roskilde-2026-sirom",
+      "artistId": "sirom",
+      "status": "announced",
+      "firstSeen": "2026-12-18",
+      "url": "https://www.roskilde-festival.dk/program/musik/sirom"
+    },
+    {
+      "id": "roskilde-2026-smag-paa-dig-selv",
+      "artistId": "smag-paa-dig-selv",
+      "status": "announced",
+      "firstSeen": "2026-12-18",
+      "url": "https://www.roskilde-festival.dk/program/musik/smag-paa-dig-selv"
+    },
+    {
+      "id": "roskilde-2026-smertegraensens-toldere",
+      "artistId": "smertegraensens-toldere",
+      "status": "announced",
+      "firstSeen": "2026-12-18",
+      "url": "https://www.roskilde-festival.dk/program/musik/smertegraensens-toldere"
+    },
+    {
+      "id": "roskilde-2026-smerz",
+      "artistId": "smerz",
+      "status": "announced",
+      "firstSeen": "2026-12-18",
+      "url": "https://www.roskilde-festival.dk/program/musik/smerz"
+    },
+    {
+      "id": "roskilde-2026-smoegmaend",
+      "artistId": "smoegmaend",
+      "stageId": "eos",
+      "day": "fd_son",
+      "start": "22:15",
+      "status": "scheduled",
+      "firstSeen": "2026-12-18",
+      "url": "https://www.roskilde-festival.dk/program/musik/smoegmaend"
+    },
+    {
+      "id": "roskilde-2026-snuggle",
+      "artistId": "snuggle",
+      "status": "announced",
+      "firstSeen": "2026-12-18",
+      "url": "https://www.roskilde-festival.dk/program/musik/snuggle"
+    },
+    {
+      "id": "roskilde-2026-soli-city-x-vertigo",
+      "artistId": "soli-city-x-vertigo",
+      "status": "announced",
+      "firstSeen": "2026-12-18",
+      "url": "https://www.roskilde-festival.dk/program/musik/soli-city-x-vertigo"
+    },
+    {
+      "id": "roskilde-2026-sorry",
+      "artistId": "sorry",
+      "status": "announced",
+      "firstSeen": "2026-12-18",
+      "url": "https://www.roskilde-festival.dk/program/musik/sorry"
+    },
+    {
+      "id": "roskilde-2026-spawner",
+      "artistId": "spawner",
+      "stageId": "lagune",
+      "day": "fd_son",
+      "start": "19:45",
+      "status": "scheduled",
+      "firstSeen": "2026-12-18",
+      "url": "https://www.roskilde-festival.dk/program/musik/spawner"
+    },
+    {
+      "id": "roskilde-2026-susobrino",
+      "artistId": "susobrino",
+      "status": "announced",
+      "firstSeen": "2026-12-18",
+      "url": "https://www.roskilde-festival.dk/program/musik/susobrino"
+    },
+    {
+      "id": "roskilde-2026-tarrak",
+      "artistId": "tarrak",
+      "status": "announced",
+      "firstSeen": "2026-12-18",
+      "url": "https://www.roskilde-festival.dk/program/musik/tarrak"
+    },
+    {
+      "id": "roskilde-2026-tessa",
+      "artistId": "tessa",
+      "stageId": "orange",
+      "day": "fre",
+      "start": "16:00",
+      "status": "scheduled",
+      "firstSeen": "2026-12-18",
+      "url": "https://www.roskilde-festival.dk/program/musik/tessa"
+    },
+    {
+      "id": "roskilde-2026-the-callous-daoboys",
+      "artistId": "the-callous-daoboys",
+      "status": "announced",
+      "firstSeen": "2026-12-18",
+      "url": "https://www.roskilde-festival.dk/program/musik/the-callous-daoboys"
+    },
+    {
+      "id": "roskilde-2026-the-cure",
+      "artistId": "the-cure",
+      "stageId": "orange",
+      "day": "ons",
+      "start": "22:00",
+      "status": "scheduled",
+      "firstSeen": "2026-12-18",
+      "url": "https://www.roskilde-festival.dk/program/musik/the-cure"
+    },
+    {
+      "id": "roskilde-2026-the-new-eves",
+      "artistId": "the-new-eves",
+      "status": "announced",
+      "firstSeen": "2026-12-18",
+      "url": "https://www.roskilde-festival.dk/program/musik/the-new-eves"
+    },
+    {
+      "id": "roskilde-2026-the-savage-rose",
+      "artistId": "the-savage-rose",
+      "stageId": "eos",
+      "day": "fre",
+      "start": "15:00",
+      "status": "scheduled",
+      "firstSeen": "2026-12-18",
+      "url": "https://www.roskilde-festival.dk/program/musik/the-savage-rose"
+    },
+    {
+      "id": "roskilde-2026-the-sophs",
+      "artistId": "the-sophs",
+      "status": "announced",
+      "firstSeen": "2026-12-18",
+      "url": "https://www.roskilde-festival.dk/program/musik/the-sophs"
+    },
+    {
+      "id": "roskilde-2026-the-zawose-queens",
+      "artistId": "the-zawose-queens",
+      "status": "announced",
+      "firstSeen": "2026-12-18",
+      "url": "https://www.roskilde-festival.dk/program/musik/the-zawose-queens"
+    },
+    {
+      "id": "roskilde-2026-tobias-rahim",
+      "artistId": "tobias-rahim",
+      "status": "announced",
+      "firstSeen": "2026-12-18",
+      "url": "https://www.roskilde-festival.dk/program/musik/tobias-rahim"
+    },
+    {
+      "id": "roskilde-2026-tonser",
+      "artistId": "tonser",
+      "status": "announced",
+      "firstSeen": "2026-12-18",
+      "url": "https://www.roskilde-festival.dk/program/musik/tonser"
+    },
+    {
+      "id": "roskilde-2026-truck-violence",
+      "artistId": "truck-violence",
+      "status": "announced",
+      "firstSeen": "2026-12-18",
+      "url": "https://www.roskilde-festival.dk/program/musik/truck-violence"
+    },
+    {
+      "id": "roskilde-2026-tuvaband",
+      "artistId": "tuvaband",
+      "status": "announced",
+      "firstSeen": "2026-12-18",
+      "url": "https://www.roskilde-festival.dk/program/musik/tuvaband"
+    },
+    {
+      "id": "roskilde-2026-tv-2",
+      "artistId": "tv-2",
+      "status": "announced",
+      "firstSeen": "2026-12-18",
+      "url": "https://www.roskilde-festival.dk/program/musik/tv-2"
+    },
+    {
+      "id": "roskilde-2026-uld",
+      "artistId": "uld",
+      "status": "announced",
+      "firstSeen": "2026-12-18",
+      "url": "https://www.roskilde-festival.dk/program/musik/uld"
+    },
+    {
+      "id": "roskilde-2026-uncle-acid-the-deadbeats",
+      "artistId": "uncle-acid-the-deadbeats",
+      "status": "announced",
+      "firstSeen": "2026-12-18",
+      "url": "https://www.roskilde-festival.dk/program/musik/uncle-acid-the-deadbeats"
+    },
+    {
+      "id": "roskilde-2026-vanessa-amara",
+      "artistId": "vanessa-amara",
+      "status": "announced",
+      "firstSeen": "2026-12-18",
+      "url": "https://www.roskilde-festival.dk/program/musik/vanessa-amara"
+    },
+    {
+      "id": "roskilde-2026-vgtblpl",
+      "artistId": "vgtblpl",
+      "status": "announced",
+      "firstSeen": "2026-12-18",
+      "url": "https://www.roskilde-festival.dk/program/musik/vgtblpl"
+    },
+    {
+      "id": "roskilde-2026-vilde-tuv",
+      "artistId": "vilde-tuv",
+      "status": "announced",
+      "firstSeen": "2026-12-18",
+      "url": "https://www.roskilde-festival.dk/program/musik/vilde-tuv"
+    },
+    {
+      "id": "roskilde-2026-wicky",
+      "artistId": "wicky",
+      "status": "announced",
+      "firstSeen": "2026-12-18",
+      "url": "https://www.roskilde-festival.dk/program/musik/wicky"
+    },
+    {
+      "id": "roskilde-2026-will",
+      "artistId": "will",
+      "day": "first_days",
+      "status": "scheduled",
+      "firstSeen": "2026-12-18",
+      "url": "https://www.roskilde-festival.dk/program/musik/will"
+    },
+    {
+      "id": "roskilde-2026-wolf-alice",
+      "artistId": "wolf-alice",
+      "status": "announced",
+      "firstSeen": "2026-12-18",
+      "url": "https://www.roskilde-festival.dk/program/musik/wolf-alice"
+    },
+    {
+      "id": "roskilde-2026-yerai-cortes",
+      "artistId": "yerai-cortes",
+      "status": "announced",
+      "firstSeen": "2026-12-18",
+      "url": "https://www.roskilde-festival.dk/program/musik/yerai-cortes"
+    },
+    {
+      "id": "roskilde-2026-young-miko",
+      "artistId": "young-miko",
+      "status": "announced",
+      "firstSeen": "2026-12-18",
+      "url": "https://www.roskilde-festival.dk/program/musik/young-miko"
+    },
+    {
+      "id": "roskilde-2026-yousuke-yukimatsu",
+      "artistId": "yousuke-yukimatsu",
+      "status": "announced",
+      "firstSeen": "2026-12-18",
+      "url": "https://www.roskilde-festival.dk/program/musik/yousuke-yukimatsu"
+    },
+    {
+      "id": "roskilde-2026-yung-lean-bladee",
+      "artistId": "yung-lean-bladee",
+      "status": "announced",
+      "firstSeen": "2026-12-18",
+      "url": "https://www.roskilde-festival.dk/program/musik/yung-lean-bladee"
+    },
+    {
+      "id": "roskilde-2026-zar-paulo",
+      "artistId": "zar-paulo",
+      "status": "announced",
+      "firstSeen": "2026-12-18",
+      "url": "https://www.roskilde-festival.dk/program/musik/zar-paulo"
+    },
+    {
+      "id": "roskilde-2026-zara-larsson",
+      "artistId": "zara-larsson",
+      "status": "announced",
+      "firstSeen": "2026-12-18",
+      "url": "https://www.roskilde-festival.dk/program/musik/zara-larsson"
+    },
+    {
+      "id": "roskilde-2026-zuloo",
+      "artistId": "zuloo",
+      "day": "first_days",
+      "status": "scheduled",
+      "firstSeen": "2026-12-18",
+      "url": "https://www.roskilde-festival.dk/program/musik/zuloo"
+    }
+  ]
+}
