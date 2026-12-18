@@ -3,6 +3,7 @@
 // more than 20 % of the known names (spec 002 FR-004).
 // Usage: node scripts/lineup.mjs [--today YYYY-MM-DD] [--only <id>]
 // Exit code 1 if any festival failed; the others are still written.
+import { normalize } from '../app/js/search.js';
 import { writeFileSync, mkdirSync, existsSync } from 'node:fs';
 import { join } from 'node:path';
 import { pathToFileURL } from 'node:url';
@@ -35,7 +36,11 @@ export function mergeLineup(prev, found, { festival, today }) {
   const changes = { added: [], cancelled: [], returned: [] };
 
   for (const a of found) {
-    artists.set(a.slug, { id: a.slug, name: a.name });
+    // Keep what we know about the artist (AI text, genres, spelling from the source) – only the name can change,
+    // and the spelling from the source wins as long as it is the same name.
+    const known = artists.get(a.slug);
+    const name = known && normalize(known.name) === normalize(a.name) ? known.name : a.name;
+    artists.set(a.slug, { ...known, id: a.slug, name });
     const old = performances.get(a.slug);
     if (!old) {
       performances.set(a.slug, { id: prefix + a.slug, artistId: a.slug, status: 'announced', firstSeen: today, url: a.url });
