@@ -6,6 +6,12 @@
   "city": "Roskilde (Dyrskuepladsen)",
   "website": "https://www.roskilde-festival.dk/",
   "programUrl": "https://www.roskilde-festival.dk/program",
+  "lineup": {
+    "adapter": "links",
+    "url": "https://www.roskilde-festival.dk/program",
+    "artistPath": "^https://www\\.roskilde-festival\\.dk/program/musik/([a-z0-9-]+)/?$",
+    "verify": true
+  },
   "edition": {
     "year": 2027,
     "start": "2027-06-26",

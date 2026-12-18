@@ -1,0 +1,19 @@
+{
+  "year": 2026,
+  "source": "Jaisper/Roskilde index.html (CACHED_LINEUP, hentet fra roskilde-festival.dk)",
+  "urlTemplate": "https://www.roskilde-festival.dk/program/musik/{slug}",
+  "days": [
+    { "key": "fd_son", "label": "Søndag (First Days)", "date": "2026-06-28" },
+    { "key": "fd_man", "label": "Mandag (First Days)", "date": "2026-06-29" },
+    { "key": "fd_tir", "label": "Tirsdag (First Days)", "date": "2026-06-30" },
+    { "key": "first_days", "label": "First Days (dag ikke annonceret)" },
+    { "key": "ons", "label": "Onsdag", "date": "2026-07-01" },
+    { "key": "tor", "label": "Torsdag", "date": "2026-07-02" },
+    { "key": "fre", "label": "Fredag", "date": "2026-07-03" },
+    { "key": "lor", "label": "Lørdag", "date": "2026-07-04" }
+  ],
+  "stages": [
+    { "name": "Orange" }, { "name": "Arena" }, { "name": "Gloria" }, { "name": "Eos" },
+    { "name": "Fauna" }, { "name": "Lagune" }, { "name": "Platform" }
+  ]
+}

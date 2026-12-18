@@ -2,14 +2,14 @@
 """Generate home-screen icons per festival (monogram in the festival's own colours) and the app icon.
 
 Writes app/icons/<id>-{180,192,512}.png and <id>-maskable-512.png for each festivals/<id>/config.json,
-plus the same set for 'app' (stripes in every festival's brand colour).
-Requires Pillow. Run after changing a festival's colours or monogram.
+plus the same set for 'app' from the owner's artwork in assets/app-icon.png (square, full-bleed; the phone rounds it).
+Requires Pillow. Run after changing a festival's colours or monogram, or the artwork.
 """
 import json
 import sys
 from pathlib import Path
 
-from PIL import Image, ImageDraw, ImageFont
+from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "app" / "icons"
@@ -53,21 +53,28 @@ def monogram(size: int, bg: str, fg: str, accent: str, text: str, safe: float) -
     return img
 
 
-def app_icon(size: int, festivals: list, safe: float) -> Image.Image:
-    """App icon: dark tile with one vertical stripe per festival in its brand colour."""
-    img = Image.new("RGB", (size, size), (17, 17, 17))
-    d = ImageDraw.Draw(img)
-    box = size * safe
-    n = len(festivals)
-    gap = box * 0.05
-    stripe_w = (box * 0.7 - gap * (n - 1)) / n
-    x0 = (size - box * 0.7) / 2
-    y0, y1 = (size - box * 0.62) / 2, (size + box * 0.62) / 2
-    for i, f in enumerate(festivals):
-        x = x0 + i * (stripe_w + gap)
-        colour = f["theme"]["accent"] if f["theme"]["brand"].lower() in ("#0a0a0a", "#000000", "#111111") else f["theme"]["brand"]
-        d.rounded_rectangle([x, y0, x + stripe_w, y1], radius=stripe_w * 0.25, fill=hex_rgb(colour))
-    return img
+APP_ART = ROOT / "assets" / "app-icon.png"
+
+
+def app_icon(size: int, safe: float) -> Image.Image:
+    """App icon from the artwork. Maskable: the artwork shrunk into the 80 % safe zone, framed by its own edge colours."""
+    art = Image.open(APP_ART).convert("RGB")
+    if safe >= 1.0:
+        return art.resize((size, size), Image.LANCZOS)
+    inner = round(size * 0.8)
+    pad = (size - inner) // 2
+    small = art.resize((inner, inner), Image.LANCZOS)
+    # frame: repeat the outermost pixels outwards, then soften, so the background continues without a seam
+    px = small.load()
+    frame = Image.new("RGB", (size, size))
+    fp = frame.load()
+    for y in range(size):
+        sy = min(max(y - pad, 0), inner - 1)
+        for x in range(size):
+            fp[x, y] = px[min(max(x - pad, 0), inner - 1), sy]
+    frame = frame.filter(ImageFilter.GaussianBlur(size * 0.02))
+    frame.paste(small, (pad, pad))
+    return frame
 
 
 def save_set(name: str, make) -> None:
@@ -86,7 +93,7 @@ def main() -> None:
         t = f["theme"]
         save_set(f["id"], lambda s, safe, t=t, m=f["monogram"]: monogram(s, t["brand"], t["onBrand"], t["accent"] if t["accent"] != t["brand"] else t["highlight"], m, safe))
         print(f"ikoner: {f['id']}")
-    save_set("app", lambda s, safe: app_icon(s, configs, safe))
+    save_set("app", app_icon)
     print("ikoner: app")
 
 

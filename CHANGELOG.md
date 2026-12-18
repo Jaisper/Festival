@@ -1,5 +1,21 @@
 # Changelog
 
+## Ikke udgivet
+- Nyt app-ikon fra ejeren (`assets/app-icon.png`) – hjemmeskærm, favicon og maskable til Android; festivalernes
+  egne monogram-ikoner er uændrede. Forside og arkiv i ikonets farver (natteblå og solnedgangsorange; AA testet),
+  også i manifest og statuslinje.
+- 003 revision 3: nyhederne får 2–3 sætninger og genrer om hvert nyt navn, AI-sammenfattet fra Last.fm (Groq) med kilde
+  og link – ingen tekst hellere end en forkert; arkiv med alle udgaver (`nyheder/`, eget link pr. udgave, mine/alle).
+- 009: søg kunstnere på tværs af alle festivaler (og festivaler på navn/by) fra forsiden; resultat → kunstnerens kort.
+- 003 revision 2: ugentlige nyheder direkte i appen i stedet for mail – følg festivaler lokalt, »Ugens nye navne« på
+  forsiden med tidligere uger, »Følg« på festivalsiden; udgives fredag kl. 17 dansk tid. Al mailkode fjernet.
+- 008: program og dagsplan efter Copenhell-appens model – dage, kolonne pr. scene, tidslinje, Min plan med deling;
+  Copenhell og Roskilde 2026 konverteret fra de gamle apps og vist, indtil 2027 er annonceret.
+- 001 T005–T007: `lineup.schema.json`, konvertering fra `CACHED_LINEUP`, tests.
+- 007: Tinderbox, NorthSide og Distortion tilføjet (constitution 1.1.0) – datoer og farver afventer bekræftelse.
+- Lineup-kilde i festival-config og adapter `links`; `lineup.json` med bevaret `firstSeen`, baseline og sikkerhedsnet.
+- Tests for adapter, merge og sikkerhedsnet.
+
 ## 0.1.0 – 2026-12-18
 - Repo oprettet spec-drevet (Spec Kit): constitution 1.0.0 og specs 001–006.
 - Festivalkonfiguration for Copenhell, Roskilde Festival og Smukfest med egne farver (kontrast testet).

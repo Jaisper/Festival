@@ -1,7 +1,7 @@
 // Generates app/data/festivals.json, app/manifest.webmanifest and app/f/<id>/ from festivals/*/config.json.
 // Usage: node scripts/build.mjs          (write files)
 //        node scripts/build.mjs --check  (exit 1 if generated files are out of date)
-import { writeFileSync, mkdirSync, readFileSync, existsSync } from 'node:fs';
+import { writeFileSync, mkdirSync, readFileSync, existsSync, readdirSync } from 'node:fs';
 import { join } from 'node:path';
 import { ROOT, loadFestivals, readJson, validate } from './lib.mjs';
 
@@ -26,9 +26,24 @@ const icons = (prefix, id) => [
 
 const files = new Map();
 
+// Site settings (site.json), e.g. when the weekly news comes out (spec 003). No personal data belongs here.
+const site = readJson(join(ROOT, 'site.json'));
+if (JSON.stringify(site).includes('@')) {
+  console.error('site.json: ingen e-mailadresser (constitution IV)');
+  process.exit(1);
+}
+files.set('data/site.json', json({ generated: 'scripts/build.mjs – rediger site.json', ...site }));
+
+// Years with a lineup in app/data/<id>/<year>/lineup.json (written by the pipeline or the 2026 conversion).
+const lineupYears = (id) => {
+  const dir = join(APP, 'data', id);
+  if (!existsSync(dir)) return [];
+  return readdirSync(dir).filter((y) => /^\d{4}$/.test(y) && existsSync(join(dir, y, 'lineup.json'))).map(Number).sort();
+};
+
 files.set('data/festivals.json', json({
   generated: 'scripts/build.mjs – rediger festivals/<id>/config.json, ikke denne fil',
-  festivals: festivals.map((f) => ({ ...f, path: `f/${f.id}/` })),
+  festivals: festivals.map((f) => ({ ...f, path: `f/${f.id}/`, lineupYears: lineupYears(f.id) })),
 }));
 
 files.set('manifest.webmanifest', json({
@@ -40,8 +55,8 @@ files.set('manifest.webmanifest', json({
   start_url: './',
   scope: './',
   display: 'standalone',
-  background_color: '#111111',
-  theme_color: '#111111',
+  background_color: '#0b0c36', // app colours from the app icon – same as :root in app/css/app.css
+  theme_color: '#0b0c36',
   icons: icons('', 'app'),
   shortcuts: festivals.map((f) => ({
     name: `${f.name} ${f.edition.year}`,

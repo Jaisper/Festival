@@ -7,8 +7,8 @@
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
-  "background_color": "#111111",
-  "theme_color": "#111111",
+  "background_color": "#0b0c36",
+  "theme_color": "#0b0c36",
   "icons": [
     {
       "src": "icons/app-192.png",
@@ -31,12 +31,48 @@
   ],
   "shortcuts": [
     {
+      "name": "Distortion 2027",
+      "short_name": "Distortion",
+      "url": "f/distortion/",
+      "icons": [
+        {
+          "src": "icons/distortion-192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    },
+    {
+      "name": "NorthSide 2027",
+      "short_name": "NorthSide",
+      "url": "f/northside/",
+      "icons": [
+        {
+          "src": "icons/northside-192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    },
+    {
       "name": "Copenhell 2027",
       "short_name": "Copenhell",
       "url": "f/copenhell/",
       "icons": [
         {
           "src": "icons/copenhell-192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    },
+    {
+      "name": "Tinderbox 2027",
+      "short_name": "Tinderbox",
+      "url": "f/tinderbox/",
+      "icons": [
+        {
+          "src": "icons/tinderbox-192.png",
           "sizes": "192x192",
           "type": "image/png"
         }

@@ -1,0 +1,1161 @@
+{
+  "festival": "copenhell",
+  "year": 2026,
+  "source": "Jaisper/CopenHell index.html (CACHED_LINEUP, hentet fra copenhell.dk)",
+  "baseline": "2026-12-18",
+  "days": [
+    {
+      "key": "ons",
+      "label": "Onsdag",
+      "date": "2026-06-24"
+    },
+    {
+      "key": "tor",
+      "label": "Torsdag",
+      "date": "2026-06-25"
+    },
+    {
+      "key": "fre",
+      "label": "Fredag",
+      "date": "2026-06-26"
+    },
+    {
+      "key": "lor",
+      "label": "Lørdag",
+      "date": "2026-06-27"
+    }
+  ],
+  "stages": [
+    {
+      "id": "helviti",
+      "name": "Helvíti",
+      "order": 1,
+      "defaultDuration": 90
+    },
+    {
+      "id": "hades",
+      "name": "Hades",
+      "order": 2,
+      "defaultDuration": 60
+    },
+    {
+      "id": "pandaemonium",
+      "name": "Pandæmonium",
+      "order": 3,
+      "defaultDuration": 60
+    },
+    {
+      "id": "gehenna",
+      "name": "Gehenna",
+      "order": 4,
+      "defaultDuration": 60
+    },
+    {
+      "id": "boneyard",
+      "name": "Boneyard",
+      "order": 5
+    }
+  ],
+  "artists": [
+    {
+      "id": "0-3",
+      "name": "(0)"
+    },
+    {
+      "id": "15-years-in-hell-all-star-show",
+      "name": "15 YEARS IN HELL – ALL STAR SHOW"
+    },
+    {
+      "id": "a-perfect-circle",
+      "name": "A PERFECT CIRCLE"
+    },
+    {
+      "id": "alestorm",
+      "name": "ALESTORM"
+    },
+    {
+      "id": "alice-cooper",
+      "name": "ALICE COOPER"
+    },
+    {
+      "id": "all-them-witches",
+      "name": "ALL THEM WITCHES"
+    },
+    {
+      "id": "anthrax",
+      "name": "ANTHRAX"
+    },
+    {
+      "id": "baby-metal",
+      "name": "BABYMETAL"
+    },
+    {
+      "id": "black-label-society",
+      "name": "BLACK LABEL SOCIETY"
+    },
+    {
+      "id": "black-oak-county",
+      "name": "BLACK OAK COUNTY"
+    },
+    {
+      "id": "blood-fire-death",
+      "name": "BLOOD FIRE DEATH"
+    },
+    {
+      "id": "braindead",
+      "name": "BRAINDEAD"
+    },
+    {
+      "id": "bring-me-the-horizon",
+      "name": "BRING ME THE HORIZON"
+    },
+    {
+      "id": "bury-tomorrow",
+      "name": "BURY TOMORROW"
+    },
+    {
+      "id": "calva-louise",
+      "name": "CALVA LOUISE"
+    },
+    {
+      "id": "chopper",
+      "name": "CHOPPER"
+    },
+    {
+      "id": "defecto",
+      "name": "DEFECTO"
+    },
+    {
+      "id": "die-spitz",
+      "name": "DIE SPITZ"
+    },
+    {
+      "id": "djerv",
+      "name": "DJERV"
+    },
+    {
+      "id": "dogma",
+      "name": "DOGMA"
+    },
+    {
+      "id": "end-it",
+      "name": "END IT"
+    },
+    {
+      "id": "eyehategod",
+      "name": "EYEHATEGOD"
+    },
+    {
+      "id": "faetooth",
+      "name": "FAETOOTH"
+    },
+    {
+      "id": "gaerea",
+      "name": "GAEREA"
+    },
+    {
+      "id": "going-for-the-one",
+      "name": "GOING FOR THE ONE"
+    },
+    {
+      "id": "gridiron",
+      "name": "GRIDIRON"
+    },
+    {
+      "id": "handgemeng",
+      "name": "HÅNDGEMENG"
+    },
+    {
+      "id": "henret",
+      "name": "HENRET"
+    },
+    {
+      "id": "ice-nine-kills",
+      "name": "ICE NINE KILLS"
+    },
+    {
+      "id": "imminence",
+      "name": "IMMINENCE"
+    },
+    {
+      "id": "inhuman-nature",
+      "name": "INHUMAN NATURE"
+    },
+    {
+      "id": "iotunn",
+      "name": "IOTUNN"
+    },
+    {
+      "id": "iron-maiden",
+      "name": "IRON MAIDEN"
+    },
+    {
+      "id": "jakob-stegelmann-aarhus-symfoniorkester",
+      "name": "JAKOB STEGELMANN AND AARHUS SYMFONIORKESTER"
+    },
+    {
+      "id": "katla",
+      "name": "KATLA"
+    },
+    {
+      "id": "konvent",
+      "name": "KONVENT"
+    },
+    {
+      "id": "kublai-khan-tx",
+      "name": "KUBLAI KHAN TX"
+    },
+    {
+      "id": "lightchapter",
+      "name": "LIGHTCHAPTER"
+    },
+    {
+      "id": "loathe",
+      "name": "LOATHE"
+    },
+    {
+      "id": "maceration",
+      "name": "MACERATION"
+    },
+    {
+      "id": "malevolence",
+      "name": "MALEVOLENCE"
+    },
+    {
+      "id": "mammoth",
+      "name": "MAMMOTH"
+    },
+    {
+      "id": "mastodon",
+      "name": "MASTODON"
+    },
+    {
+      "id": "mite",
+      "name": "MITE"
+    },
+    {
+      "id": "mor",
+      "name": "MOR"
+    },
+    {
+      "id": "morild",
+      "name": "MORILD"
+    },
+    {
+      "id": "neckbreakker",
+      "name": "NECKBREAKKER"
+    },
+    {
+      "id": "omsorg",
+      "name": "OMSORG"
+    },
+    {
+      "id": "p-o-d",
+      "name": "P.O.D."
+    },
+    {
+      "id": "paleface-swiss",
+      "name": "PALEFACE SWISS"
+    },
+    {
+      "id": "papa-roach",
+      "name": "PAPA ROACH"
+    },
+    {
+      "id": "permanoia",
+      "name": "PERMANOIA"
+    },
+    {
+      "id": "powerplant",
+      "name": "POWERPLANT"
+    },
+    {
+      "id": "president",
+      "name": "PRESIDENT"
+    },
+    {
+      "id": "president-fetch",
+      "name": "PRESIDENT FETCH"
+    },
+    {
+      "id": "psycho-mosher",
+      "name": "PSYCHOMOSHER"
+    },
+    {
+      "id": "pustulant-flesh",
+      "name": "PUSTULANT FLESH"
+    },
+    {
+      "id": "queensryche",
+      "name": "QUEENSRŸCHE"
+    },
+    {
+      "id": "rap-martin-rap",
+      "name": "RAP MARTIN RAP"
+    },
+    {
+      "id": "rival-sons",
+      "name": "RIVAL SONS"
+    },
+    {
+      "id": "s-t-a-b",
+      "name": "S.T.A.B."
+    },
+    {
+      "id": "saxon",
+      "name": "SAXON"
+    },
+    {
+      "id": "scimitar",
+      "name": "SCIMITAR"
+    },
+    {
+      "id": "sepultura",
+      "name": "SEPULTURA"
+    },
+    {
+      "id": "six-feet-under",
+      "name": "SIX FEET UNDER"
+    },
+    {
+      "id": "slay-squad",
+      "name": "SLAY SQUAD"
+    },
+    {
+      "id": "slytter",
+      "name": "SLYTTER"
+    },
+    {
+      "id": "social-distortion",
+      "name": "SOCIAL DISTORTION"
+    },
+    {
+      "id": "soilwork",
+      "name": "SOILWORK"
+    },
+    {
+      "id": "split",
+      "name": "SPLIT"
+    },
+    {
+      "id": "static-x",
+      "name": "STATIC-X"
+    },
+    {
+      "id": "suicidal-tendencies",
+      "name": "SUICIDAL TENDENCIES"
+    },
+    {
+      "id": "the-browning",
+      "name": "THE BROWNING"
+    },
+    {
+      "id": "the-rotten-leprechauns",
+      "name": "THE ROTTEN LEPRECHAUNS"
+    },
+    {
+      "id": "thrown",
+      "name": "THROWN"
+    },
+    {
+      "id": "tom-morello",
+      "name": "TOM MORELLO"
+    },
+    {
+      "id": "trivium",
+      "name": "TRIVIUM"
+    },
+    {
+      "id": "trollfest",
+      "name": "TROLLFEST"
+    },
+    {
+      "id": "twenty-one-children",
+      "name": "TWENTY ONE CHILDREN"
+    },
+    {
+      "id": "unpeople",
+      "name": "UNPEOPLE"
+    },
+    {
+      "id": "vexed",
+      "name": "VEXED"
+    },
+    {
+      "id": "violent-magic-orchestra",
+      "name": "VIOLENT MAGIC ORCHESTRA"
+    },
+    {
+      "id": "voice-of-baceprot",
+      "name": "VOICE OF BACEPROT"
+    },
+    {
+      "id": "volbeat",
+      "name": "VOLBEAT"
+    },
+    {
+      "id": "warkings",
+      "name": "WARKINGS"
+    }
+  ],
+  "performances": [
+    {
+      "id": "copenhell-2026-0-3",
+      "artistId": "0-3",
+      "stageId": "pandaemonium",
+      "day": "tor",
+      "start": "15:00",
+      "status": "scheduled",
+      "firstSeen": "2026-12-18",
+      "url": "https://copenhell.dk/en/program/"
+    },
+    {
+      "id": "copenhell-2026-15-years-in-hell-all-star-show",
+      "artistId": "15-years-in-hell-all-star-show",
+      "day": "fre",
+      "status": "scheduled",
+      "firstSeen": "2026-12-18",
+      "url": "https://copenhell.dk/artist/15-years-in-hell-all-star-show/"
+    },
+    {
+      "id": "copenhell-2026-a-perfect-circle",
+      "artistId": "a-perfect-circle",
+      "stageId": "helviti",
+      "day": "fre",
+      "status": "scheduled",
+      "firstSeen": "2026-12-18",
+      "url": "https://copenhell.dk/artist/a-perfect-circle/"
+    },
+    {
+      "id": "copenhell-2026-alestorm",
+      "artistId": "alestorm",
+      "stageId": "helviti",
+      "day": "lor",
+      "status": "scheduled",
+      "firstSeen": "2026-12-18",
+      "url": "https://copenhell.dk/artist/alestorm/"
+    },
+    {
+      "id": "copenhell-2026-alice-cooper",
+      "artistId": "alice-cooper",
+      "stageId": "helviti",
+      "day": "ons",
+      "status": "scheduled",
+      "firstSeen": "2026-12-18",
+      "url": "https://copenhell.dk/artist/alice-cooper/"
+    },
+    {
+      "id": "copenhell-2026-all-them-witches",
+      "artistId": "all-them-witches",
+      "stageId": "pandaemonium",
+      "day": "fre",
+      "status": "scheduled",
+      "firstSeen": "2026-12-18",
+      "url": "https://copenhell.dk/artist/all-them-witches/"
+    },
+    {
+      "id": "copenhell-2026-anthrax",
+      "artistId": "anthrax",
+      "stageId": "hades",
+      "day": "fre",
+      "status": "scheduled",
+      "firstSeen": "2026-12-18",
+      "url": "https://copenhell.dk/artist/anthrax/"
+    },
+    {
+      "id": "copenhell-2026-baby-metal",
+      "artistId": "baby-metal",
+      "stageId": "hades",
+      "day": "lor",
+      "status": "scheduled",
+      "firstSeen": "2026-12-18",
+      "url": "https://copenhell.dk/artist/baby-metal/"
+    },
+    {
+      "id": "copenhell-2026-black-label-society",
+      "artistId": "black-label-society",
+      "stageId": "helviti",
+      "day": "tor",
+      "status": "scheduled",
+      "firstSeen": "2026-12-18",
+      "url": "https://copenhell.dk/artist/black-label-society/"
+    },
+    {
+      "id": "copenhell-2026-black-oak-county",
+      "artistId": "black-oak-county",
+      "stageId": "hades",
+      "day": "lor",
+      "status": "scheduled",
+      "firstSeen": "2026-12-18",
+      "url": "https://copenhell.dk/artist/black-oak-county/"
+    },
+    {
+      "id": "copenhell-2026-blood-fire-death",
+      "artistId": "blood-fire-death",
+      "stageId": "pandaemonium",
+      "day": "lor",
+      "status": "scheduled",
+      "firstSeen": "2026-12-18",
+      "url": "https://copenhell.dk/artist/blood-fire-death/"
+    },
+    {
+      "id": "copenhell-2026-braindead",
+      "artistId": "braindead",
+      "stageId": "boneyard",
+      "status": "announced",
+      "firstSeen": "2026-12-18",
+      "url": "https://copenhell.dk/artist/braindead/"
+    },
+    {
+      "id": "copenhell-2026-bring-me-the-horizon",
+      "artistId": "bring-me-the-horizon",
+      "stageId": "helviti",
+      "day": "tor",
+      "status": "scheduled",
+      "firstSeen": "2026-12-18",
+      "url": "https://copenhell.dk/artist/bring-me-the-horizon/"
+    },
+    {
+      "id": "copenhell-2026-bury-tomorrow",
+      "artistId": "bury-tomorrow",
+      "stageId": "hades",
+      "day": "lor",
+      "status": "scheduled",
+      "firstSeen": "2026-12-18",
+      "url": "https://copenhell.dk/artist/bury-tomorrow/"
+    },
+    {
+      "id": "copenhell-2026-calva-louise",
+      "artistId": "calva-louise",
+      "stageId": "gehenna",
+      "day": "tor",
+      "status": "scheduled",
+      "firstSeen": "2026-12-18",
+      "url": "https://copenhell.dk/artist/calva-louise/"
+    },
+    {
+      "id": "copenhell-2026-chopper",
+      "artistId": "chopper",
+      "stageId": "gehenna",
+      "day": "lor",
+      "status": "scheduled",
+      "firstSeen": "2026-12-18",
+      "url": "https://copenhell.dk/artist/chopper/"
+    },
+    {
+      "id": "copenhell-2026-defecto",
+      "artistId": "defecto",
+      "stageId": "hades",
+      "day": "fre",
+      "status": "scheduled",
+      "firstSeen": "2026-12-18",
+      "url": "https://copenhell.dk/artist/defecto/"
+    },
+    {
+      "id": "copenhell-2026-die-spitz",
+      "artistId": "die-spitz",
+      "stageId": "gehenna",
+      "day": "tor",
+      "status": "scheduled",
+      "firstSeen": "2026-12-18",
+      "url": "https://copenhell.dk/artist/die-spitz/"
+    },
+    {
+      "id": "copenhell-2026-djerv",
+      "artistId": "djerv",
+      "stageId": "hades",
+      "day": "lor",
+      "status": "scheduled",
+      "firstSeen": "2026-12-18",
+      "url": "https://copenhell.dk/artist/djerv/"
+    },
+    {
+      "id": "copenhell-2026-dogma",
+      "artistId": "dogma",
+      "stageId": "pandaemonium",
+      "day": "ons",
+      "status": "scheduled",
+      "firstSeen": "2026-12-18",
+      "url": "https://copenhell.dk/artist/dogma/"
+    },
+    {
+      "id": "copenhell-2026-end-it",
+      "artistId": "end-it",
+      "stageId": "gehenna",
+      "day": "tor",
+      "status": "scheduled",
+      "firstSeen": "2026-12-18",
+      "url": "https://copenhell.dk/artist/end-it/"
+    },
+    {
+      "id": "copenhell-2026-eyehategod",
+      "artistId": "eyehategod",
+      "stageId": "gehenna",
+      "day": "lor",
+      "status": "scheduled",
+      "firstSeen": "2026-12-18",
+      "url": "https://copenhell.dk/artist/eyehategod/"
+    },
+    {
+      "id": "copenhell-2026-faetooth",
+      "artistId": "faetooth",
+      "stageId": "gehenna",
+      "day": "ons",
+      "status": "scheduled",
+      "firstSeen": "2026-12-18",
+      "url": "https://copenhell.dk/artist/faetooth/"
+    },
+    {
+      "id": "copenhell-2026-gaerea",
+      "artistId": "gaerea",
+      "stageId": "pandaemonium",
+      "day": "fre",
+      "status": "scheduled",
+      "firstSeen": "2026-12-18",
+      "url": "https://copenhell.dk/artist/gaerea/"
+    },
+    {
+      "id": "copenhell-2026-going-for-the-one",
+      "artistId": "going-for-the-one",
+      "stageId": "boneyard",
+      "status": "announced",
+      "firstSeen": "2026-12-18",
+      "url": "https://copenhell.dk/artist/going-for-the-one/"
+    },
+    {
+      "id": "copenhell-2026-gridiron",
+      "artistId": "gridiron",
+      "stageId": "gehenna",
+      "day": "tor",
+      "status": "scheduled",
+      "firstSeen": "2026-12-18",
+      "url": "https://copenhell.dk/artist/gridiron/"
+    },
+    {
+      "id": "copenhell-2026-handgemeng",
+      "artistId": "handgemeng",
+      "stageId": "pandaemonium",
+      "day": "fre",
+      "status": "scheduled",
+      "firstSeen": "2026-12-18",
+      "url": "https://copenhell.dk/artist/handgemeng/"
+    },
+    {
+      "id": "copenhell-2026-henret",
+      "artistId": "henret",
+      "stageId": "gehenna",
+      "day": "lor",
+      "status": "scheduled",
+      "firstSeen": "2026-12-18",
+      "url": "https://copenhell.dk/artist/henret/"
+    },
+    {
+      "id": "copenhell-2026-ice-nine-kills",
+      "artistId": "ice-nine-kills",
+      "stageId": "helviti",
+      "day": "tor",
+      "status": "scheduled",
+      "firstSeen": "2026-12-18",
+      "url": "https://copenhell.dk/artist/ice-nine-kills/"
+    },
+    {
+      "id": "copenhell-2026-imminence",
+      "artistId": "imminence",
+      "stageId": "hades",
+      "day": "fre",
+      "status": "scheduled",
+      "firstSeen": "2026-12-18",
+      "url": "https://copenhell.dk/artist/imminence/"
+    },
+    {
+      "id": "copenhell-2026-inhuman-nature",
+      "artistId": "inhuman-nature",
+      "stageId": "gehenna",
+      "day": "lor",
+      "status": "scheduled",
+      "firstSeen": "2026-12-18",
+      "url": "https://copenhell.dk/artist/inhuman-nature/"
+    },
+    {
+      "id": "copenhell-2026-iotunn",
+      "artistId": "iotunn",
+      "stageId": "pandaemonium",
+      "day": "tor",
+      "status": "scheduled",
+      "firstSeen": "2026-12-18",
+      "url": "https://copenhell.dk/artist/iotunn/"
+    },
+    {
+      "id": "copenhell-2026-iron-maiden",
+      "artistId": "iron-maiden",
+      "stageId": "helviti",
+      "day": "ons",
+      "status": "scheduled",
+      "firstSeen": "2026-12-18",
+      "url": "https://copenhell.dk/artist/iron-maiden/"
+    },
+    {
+      "id": "copenhell-2026-jakob-stegelmann-aarhus-symfoniorkester",
+      "artistId": "jakob-stegelmann-aarhus-symfoniorkester",
+      "stageId": "helviti",
+      "day": "fre",
+      "status": "scheduled",
+      "firstSeen": "2026-12-18",
+      "url": "https://copenhell.dk/artist/jakob-stegelmann-aarhus-symfoniorkester/"
+    },
+    {
+      "id": "copenhell-2026-katla",
+      "artistId": "katla",
+      "stageId": "pandaemonium",
+      "day": "lor",
+      "status": "scheduled",
+      "firstSeen": "2026-12-18",
+      "url": "https://copenhell.dk/artist/katla/"
+    },
+    {
+      "id": "copenhell-2026-konvent",
+      "artistId": "konvent",
+      "stageId": "pandaemonium",
+      "day": "ons",
+      "status": "scheduled",
+      "firstSeen": "2026-12-18",
+      "url": "https://copenhell.dk/artist/konvent/"
+    },
+    {
+      "id": "copenhell-2026-kublai-khan-tx",
+      "artistId": "kublai-khan-tx",
+      "stageId": "pandaemonium",
+      "day": "tor",
+      "status": "scheduled",
+      "firstSeen": "2026-12-18",
+      "url": "https://copenhell.dk/artist/kublai-khan-tx/"
+    },
+    {
+      "id": "copenhell-2026-lightchapter",
+      "artistId": "lightchapter",
+      "stageId": "hades",
+      "day": "tor",
+      "status": "scheduled",
+      "firstSeen": "2026-12-18",
+      "url": "https://copenhell.dk/artist/lightchapter/"
+    },
+    {
+      "id": "copenhell-2026-loathe",
+      "artistId": "loathe",
+      "stageId": "pandaemonium",
+      "day": "ons",
+      "status": "scheduled",
+      "firstSeen": "2026-12-18",
+      "url": "https://copenhell.dk/artist/loathe/"
+    },
+    {
+      "id": "copenhell-2026-maceration",
+      "artistId": "maceration",
+      "stageId": "pandaemonium",
+      "day": "lor",
+      "status": "scheduled",
+      "firstSeen": "2026-12-18",
+      "url": "https://copenhell.dk/artist/maceration/"
+    },
+    {
+      "id": "copenhell-2026-malevolence",
+      "artistId": "malevolence",
+      "stageId": "pandaemonium",
+      "day": "lor",
+      "status": "scheduled",
+      "firstSeen": "2026-12-18",
+      "url": "https://copenhell.dk/artist/malevolence/"
+    },
+    {
+      "id": "copenhell-2026-mammoth",
+      "artistId": "mammoth",
+      "stageId": "hades",
+      "day": "ons",
+      "status": "scheduled",
+      "firstSeen": "2026-12-18",
+      "url": "https://copenhell.dk/artist/mammoth/"
+    },
+    {
+      "id": "copenhell-2026-mastodon",
+      "artistId": "mastodon",
+      "stageId": "hades",
+      "day": "ons",
+      "status": "scheduled",
+      "firstSeen": "2026-12-18",
+      "url": "https://copenhell.dk/artist/mastodon/"
+    },
+    {
+      "id": "copenhell-2026-mite",
+      "artistId": "mite",
+      "stageId": "boneyard",
+      "status": "announced",
+      "firstSeen": "2026-12-18",
+      "url": "https://copenhell.dk/artist/mite/"
+    },
+    {
+      "id": "copenhell-2026-mor",
+      "artistId": "mor",
+      "stageId": "gehenna",
+      "day": "tor",
+      "status": "scheduled",
+      "firstSeen": "2026-12-18",
+      "url": "https://copenhell.dk/artist/mor/"
+    },
+    {
+      "id": "copenhell-2026-morild",
+      "artistId": "morild",
+      "stageId": "gehenna",
+      "day": "fre",
+      "status": "scheduled",
+      "firstSeen": "2026-12-18",
+      "url": "https://copenhell.dk/artist/morild/"
+    },
+    {
+      "id": "copenhell-2026-neckbreakker",
+      "artistId": "neckbreakker",
+      "stageId": "hades",
+      "day": "fre",
+      "status": "scheduled",
+      "firstSeen": "2026-12-18",
+      "url": "https://copenhell.dk/artist/neckbreakker/"
+    },
+    {
+      "id": "copenhell-2026-omsorg",
+      "artistId": "omsorg",
+      "stageId": "gehenna",
+      "day": "fre",
+      "status": "scheduled",
+      "firstSeen": "2026-12-18",
+      "url": "https://copenhell.dk/artist/omsorg/"
+    },
+    {
+      "id": "copenhell-2026-p-o-d",
+      "artistId": "p-o-d",
+      "stageId": "hades",
+      "day": "fre",
+      "status": "scheduled",
+      "firstSeen": "2026-12-18",
+      "url": "https://copenhell.dk/artist/p-o-d/"
+    },
+    {
+      "id": "copenhell-2026-paleface-swiss",
+      "artistId": "paleface-swiss",
+      "stageId": "pandaemonium",
+      "day": "fre",
+      "status": "scheduled",
+      "firstSeen": "2026-12-18",
+      "url": "https://copenhell.dk/artist/paleface-swiss/"
+    },
+    {
+      "id": "copenhell-2026-papa-roach",
+      "artistId": "papa-roach",
+      "stageId": "helviti",
+      "day": "tor",
+      "status": "scheduled",
+      "firstSeen": "2026-12-18",
+      "url": "https://copenhell.dk/artist/papa-roach/"
+    },
+    {
+      "id": "copenhell-2026-permanoia",
+      "artistId": "permanoia",
+      "stageId": "boneyard",
+      "status": "announced",
+      "firstSeen": "2026-12-18",
+      "url": "https://copenhell.dk/artist/permanoia/"
+    },
+    {
+      "id": "copenhell-2026-powerplant",
+      "artistId": "powerplant",
+      "stageId": "gehenna",
+      "day": "fre",
+      "status": "scheduled",
+      "firstSeen": "2026-12-18",
+      "url": "https://copenhell.dk/artist/powerplant/"
+    },
+    {
+      "id": "copenhell-2026-president",
+      "artistId": "president",
+      "stageId": "pandaemonium",
+      "day": "tor",
+      "status": "scheduled",
+      "firstSeen": "2026-12-18",
+      "url": "https://copenhell.dk/artist/president/"
+    },
+    {
+      "id": "copenhell-2026-president-fetch",
+      "artistId": "president-fetch",
+      "stageId": "boneyard",
+      "status": "announced",
+      "firstSeen": "2026-12-18",
+      "url": "https://copenhell.dk/artist/president-fetch/"
+    },
+    {
+      "id": "copenhell-2026-psycho-mosher",
+      "artistId": "psycho-mosher",
+      "stageId": "gehenna",
+      "day": "lor",
+      "status": "scheduled",
+      "firstSeen": "2026-12-18",
+      "url": "https://copenhell.dk/artist/psycho-mosher/"
+    },
+    {
+      "id": "copenhell-2026-pustulant-flesh",
+      "artistId": "pustulant-flesh",
+      "stageId": "gehenna",
+      "day": "fre",
+      "status": "scheduled",
+      "firstSeen": "2026-12-18",
+      "url": "https://copenhell.dk/artist/pustulant-flesh/"
+    },
+    {
+      "id": "copenhell-2026-queensryche",
+      "artistId": "queensryche",
+      "stageId": "hades",
+      "day": "tor",
+      "status": "scheduled",
+      "firstSeen": "2026-12-18",
+      "url": "https://copenhell.dk/artist/queensryche/"
+    },
+    {
+      "id": "copenhell-2026-rap-martin-rap",
+      "artistId": "rap-martin-rap",
+      "stageId": "gehenna",
+      "day": "tor",
+      "status": "scheduled",
+      "firstSeen": "2026-12-18",
+      "url": "https://copenhell.dk/artist/rap-martin-rap/"
+    },
+    {
+      "id": "copenhell-2026-rival-sons",
+      "artistId": "rival-sons",
+      "stageId": "hades",
+      "day": "tor",
+      "status": "scheduled",
+      "firstSeen": "2026-12-18",
+      "url": "https://copenhell.dk/artist/rival-sons/"
+    },
+    {
+      "id": "copenhell-2026-s-t-a-b",
+      "artistId": "s-t-a-b",
+      "stageId": "boneyard",
+      "status": "announced",
+      "firstSeen": "2026-12-18",
+      "url": "https://copenhell.dk/artist/s-t-a-b/"
+    },
+    {
+      "id": "copenhell-2026-saxon",
+      "artistId": "saxon",
+      "stageId": "hades",
+      "day": "lor",
+      "status": "scheduled",
+      "firstSeen": "2026-12-18",
+      "url": "https://copenhell.dk/artist/saxon/"
+    },
+    {
+      "id": "copenhell-2026-scimitar",
+      "artistId": "scimitar",
+      "stageId": "gehenna",
+      "day": "ons",
+      "status": "scheduled",
+      "firstSeen": "2026-12-18",
+      "url": "https://copenhell.dk/artist/scimitar/"
+    },
+    {
+      "id": "copenhell-2026-sepultura",
+      "artistId": "sepultura",
+      "stageId": "hades",
+      "day": "tor",
+      "status": "scheduled",
+      "firstSeen": "2026-12-18",
+      "url": "https://copenhell.dk/artist/sepultura/"
+    },
+    {
+      "id": "copenhell-2026-six-feet-under",
+      "artistId": "six-feet-under",
+      "stageId": "hades",
+      "day": "ons",
+      "status": "scheduled",
+      "firstSeen": "2026-12-18",
+      "url": "https://copenhell.dk/artist/six-feet-under/"
+    },
+    {
+      "id": "copenhell-2026-slay-squad",
+      "artistId": "slay-squad",
+      "stageId": "pandaemonium",
+      "day": "ons",
+      "status": "scheduled",
+      "firstSeen": "2026-12-18",
+      "url": "https://copenhell.dk/artist/slay-squad/"
+    },
+    {
+      "id": "copenhell-2026-slytter",
+      "artistId": "slytter",
+      "stageId": "boneyard",
+      "status": "announced",
+      "firstSeen": "2026-12-18",
+      "url": "https://copenhell.dk/artist/slytter/"
+    },
+    {
+      "id": "copenhell-2026-social-distortion",
+      "artistId": "social-distortion",
+      "stageId": "helviti",
+      "day": "lor",
+      "status": "scheduled",
+      "firstSeen": "2026-12-18",
+      "url": "https://copenhell.dk/artist/social-distortion/"
+    },
+    {
+      "id": "copenhell-2026-soilwork",
+      "artistId": "soilwork",
+      "stageId": "pandaemonium",
+      "day": "fre",
+      "status": "scheduled",
+      "firstSeen": "2026-12-18",
+      "url": "https://copenhell.dk/artist/soilwork/"
+    },
+    {
+      "id": "copenhell-2026-split",
+      "artistId": "split",
+      "stageId": "gehenna",
+      "day": "ons",
+      "status": "scheduled",
+      "firstSeen": "2026-12-18",
+      "url": "https://copenhell.dk/artist/split/"
+    },
+    {
+      "id": "copenhell-2026-static-x",
+      "artistId": "static-x",
+      "stageId": "hades",
+      "day": "tor",
+      "status": "scheduled",
+      "firstSeen": "2026-12-18",
+      "url": "https://copenhell.dk/artist/static-x/"
+    },
+    {
+      "id": "copenhell-2026-suicidal-tendencies",
+      "artistId": "suicidal-tendencies",
+      "stageId": "hades",
+      "day": "ons",
+      "status": "scheduled",
+      "firstSeen": "2026-12-18",
+      "url": "https://copenhell.dk/artist/suicidal-tendencies/"
+    },
+    {
+      "id": "copenhell-2026-the-browning",
+      "artistId": "the-browning",
+      "stageId": "gehenna",
+      "day": "ons",
+      "status": "scheduled",
+      "firstSeen": "2026-12-18",
+      "url": "https://copenhell.dk/artist/the-browning/"
+    },
+    {
+      "id": "copenhell-2026-the-rotten-leprechauns",
+      "artistId": "the-rotten-leprechauns",
+      "stageId": "boneyard",
+      "status": "announced",
+      "firstSeen": "2026-12-18",
+      "url": "https://copenhell.dk/artist/the-rotten-leprechauns/"
+    },
+    {
+      "id": "copenhell-2026-thrown",
+      "artistId": "thrown",
+      "stageId": "pandaemonium",
+      "day": "ons",
+      "status": "scheduled",
+      "firstSeen": "2026-12-18",
+      "url": "https://copenhell.dk/artist/thrown/"
+    },
+    {
+      "id": "copenhell-2026-tom-morello",
+      "artistId": "tom-morello",
+      "stageId": "helviti",
+      "day": "ons",
+      "status": "scheduled",
+      "firstSeen": "2026-12-18",
+      "url": "https://copenhell.dk/artist/tom-morello/"
+    },
+    {
+      "id": "copenhell-2026-trivium",
+      "artistId": "trivium",
+      "stageId": "helviti",
+      "day": "fre",
+      "status": "scheduled",
+      "firstSeen": "2026-12-18",
+      "url": "https://copenhell.dk/artist/trivium/"
+    },
+    {
+      "id": "copenhell-2026-trollfest",
+      "artistId": "trollfest",
+      "stageId": "pandaemonium",
+      "day": "lor",
+      "status": "scheduled",
+      "firstSeen": "2026-12-18",
+      "url": "https://copenhell.dk/artist/trollfest/"
+    },
+    {
+      "id": "copenhell-2026-twenty-one-children",
+      "artistId": "twenty-one-children",
+      "stageId": "gehenna",
+      "day": "ons",
+      "status": "scheduled",
+      "firstSeen": "2026-12-18",
+      "url": "https://copenhell.dk/artist/twenty-one-children/"
+    },
+    {
+      "id": "copenhell-2026-unpeople",
+      "artistId": "unpeople",
+      "stageId": "pandaemonium",
+      "day": "tor",
+      "status": "scheduled",
+      "firstSeen": "2026-12-18",
+      "url": "https://copenhell.dk/artist/unpeople/"
+    },
+    {
+      "id": "copenhell-2026-vexed",
+      "artistId": "vexed",
+      "stageId": "gehenna",
+      "day": "lor",
+      "status": "scheduled",
+      "firstSeen": "2026-12-18",
+      "url": "https://copenhell.dk/artist/vexed/"
+    },
+    {
+      "id": "copenhell-2026-violent-magic-orchestra",
+      "artistId": "violent-magic-orchestra",
+      "stageId": "gehenna",
+      "day": "fre",
+      "start": "00:00",
+      "status": "scheduled",
+      "firstSeen": "2026-12-18",
+      "url": "https://copenhell.dk/artist/violent-magic-orchestra/"
+    },
+    {
+      "id": "copenhell-2026-voice-of-baceprot",
+      "artistId": "voice-of-baceprot",
+      "stageId": "gehenna",
+      "day": "fre",
+      "status": "scheduled",
+      "firstSeen": "2026-12-18",
+      "url": "https://copenhell.dk/artist/voice-of-baceprot/"
+    },
+    {
+      "id": "copenhell-2026-volbeat",
+      "artistId": "volbeat",
+      "stageId": "helviti",
+      "day": "lor",
+      "status": "scheduled",
+      "firstSeen": "2026-12-18",
+      "url": "https://copenhell.dk/artist/volbeat/"
+    },
+    {
+      "id": "copenhell-2026-warkings",
+      "artistId": "warkings",
+      "stageId": "helviti",
+      "day": "lor",
+      "status": "scheduled",
+      "firstSeen": "2026-12-18",
+      "url": "https://copenhell.dk/artist/warkings/"
+    }
+  ]
+}

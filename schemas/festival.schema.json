@@ -69,7 +69,7 @@
         },
         "source": {
           "type": "string",
-          "pattern": "^https://"
+          "pattern": "^(https://\\S+|manuel: .+)$"
         },
         "verify": {
           "type": "boolean"
@@ -121,6 +121,33 @@
         },
         "source": {
           "type": "string"
+        },
+        "verify": {
+          "type": "boolean"
+        }
+      }
+    },
+    "lineup": {
+      "type": "object",
+      "required": [
+        "adapter",
+        "url",
+        "artistPath",
+        "verify"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "adapter": {
+          "type": "string",
+          "pattern": "^links$"
+        },
+        "url": {
+          "type": "string",
+          "pattern": "^https://"
+        },
+        "artistPath": {
+          "type": "string",
+          "minLength": 1
         },
         "verify": {
           "type": "boolean"

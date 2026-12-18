@@ -17,7 +17,9 @@ Erstatter de hardcodede `CACHED_LINEUP`-objekter i CopenHell- og Roskilde-repoer
 - **FR-004** Lineup-data følger `schemas/lineup.schema.json` (Artist, Performance – se data-model.md).
 - **FR-005** Kunstner-ID er en stabil slug; dublet-kunstnere samles via `spotifyId`.
 - **FR-006** `Performance.firstSeen` sættes første gang pipelinen ser en optræden og ændres aldrig (bruges af 003).
-- **FR-007** Natlige optrædener (00:00–05:59) får `effectiveDay` = dagen før.
+- **FR-007** Natlige optrædener (00:00–05:59) hører til festivaldagen før midnat og sorteres efter 23:59. Kilderne
+  angiver allerede festivaldagen (01:00 fredag = fredag nat), så `day` er festivaldagen; `effectiveDay` bruges kun,
+  hvis en kilde giver kalenderdatoer.
 
 ## Succeskriterier
 - Alle configs og genererede filer består schema-validering i CI.

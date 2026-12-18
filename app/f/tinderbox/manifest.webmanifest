@@ -1,0 +1,32 @@
+{
+  "id": "festival-tinderbox",
+  "name": "Tinderbox 2027",
+  "short_name": "Tinderbox",
+  "description": "Tinderbox 2027 – program, plan og nyheder",
+  "lang": "da",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#24123f",
+  "theme_color": "#24123f",
+  "icons": [
+    {
+      "src": "../../icons/tinderbox-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "../../icons/tinderbox-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "../../icons/tinderbox-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

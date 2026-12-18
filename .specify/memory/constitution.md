@@ -44,7 +44,8 @@ Konfigurationer valideres mod `schemas/`. Genererede filer (`app/data`, `app/f/*
 være ajour med konfigurationen. Adaptere testes mod gemte sider (fixtures).
 
 ## Rammer
-- Scope nu: Copenhell, Roskilde Festival og Smukfest. Flere festivaler kræver en ny feature-spec.
+- Scope nu: Roskilde Festival, Smukfest, Tinderbox, NorthSide, Copenhell og Distortion (specs/007).
+  Flere festivaler kræver en ny feature-spec.
 - Sprog: brugertekst på dansk; kode og identifikatorer på engelsk.
 - Frontend: vanilla JS i ES-moduler, ingen build-trin, ingen frameworks.
 - Pipeline og scripts: Node ≥ 20, færrest mulige afhængigheder. Ikoner genereres med Python/Pillow.
@@ -55,4 +56,6 @@ være ajour med konfigurationen. Adaptere testes mod gemte sider (fixtures).
 Constitution går forud for øvrige konventioner. Ændringer kræver begrundelse i PR og
 versionsbump nedenfor.
 
-**Version**: 1.0.0 | **Ratified**: 2026-12-18 | **Last Amended**: 2026-12-18
+**Version**: 1.1.0 | **Ratified**: 2026-12-18 | **Last Amended**: 2026-12-18
+
+- 1.1.0: scope udvidet fra tre til seks festivaler (specs/007).

@@ -1,0 +1,98 @@
+name: Ugentlige nyheder (nye navne)
+
+# Spec 003, revision 2: hent lineup → udgiv ugens nyheder i appen → byg → commit → deploy.
+# Ingen mail og ingen persondata – udgaven er statiske filer i app/data/news/.
+
+on:
+  schedule:
+    # Fredag kl. 17 dansk tid. Cron er UTC: 15:00 UTC = 17 sommertid, 16:00 UTC = 17 vintertid.
+    # Trinnet »Fredag kl. 17?« lader kun den rigtige kørsel udgive; news.mjs kører aldrig to gange samme dag.
+    - cron: '0 15 * * 5'
+    - cron: '0 16 * * 5'
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: 'Vis kun, hvad der ville blive udgivet – commit intet'
+        type: boolean
+        default: true
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: news
+  cancel-in-progress: false
+
+jobs:
+  news:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Fredag kl. 17 i Danmark?
+        id: when
+        run: |
+          hour=$(TZ=Europe/Copenhagen date +%H)
+          today=$(TZ=Europe/Copenhagen date +%F)
+          ran=$(sed -n 's/.*"lastRun": *"\([0-9-]*\)".*/\1/p' app/data/news/index.json 2>/dev/null || true)
+          if [ "${{ github.event_name }}" = "schedule" ] && { [ "$hour" != "17" ] && [ "$hour" != "18" ] || [ "$ran" = "$today" ]; }; then
+            echo "Kl. $hour i Danmark, sidst kørt ${ran:-aldrig} – denne kørsel udgiver ikke"
+            echo "go=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "go=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - uses: actions/setup-node@v4
+        if: steps.when.outputs.go == 'true'
+        with:
+          node-version: '22'
+      - run: npm test
+        if: steps.when.outputs.go == 'true'
+
+      - name: Hent lineup (én festival, der fejler, stopper ikke de andre)
+        id: lineup
+        if: steps.when.outputs.go == 'true'
+        continue-on-error: true
+        run: node scripts/lineup.mjs
+
+      - name: AI-tekst om nye navne (Last.fm + Groq; springes over uden secrets)
+        id: enrich
+        if: steps.when.outputs.go == 'true'
+        continue-on-error: true
+        env:
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          LASTFM_API_KEY: ${{ secrets.LASTFM_API_KEY }}
+        run: node scripts/enrich.mjs --today "$(date -u +%F)"
+
+      - name: Udgiv ugens nyheder
+        if: steps.when.outputs.go == 'true'
+        run: node scripts/news.mjs ${{ inputs.dry_run && '--dry-run' || '' }}
+
+      - name: Byg (lineup-år i app/data/festivals.json)
+        if: steps.when.outputs.go == 'true'
+        run: npm run build
+
+      - name: Commit og deploy
+        if: ${{ steps.when.outputs.go == 'true' && !inputs.dry_run }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git add app
+          if git diff --cached --quiet; then echo "Intet at committe"; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Ugentlige nyheder $(TZ=Europe/Copenhagen date +%F) (via Actions)"
+          git push
+          # Push med GITHUB_TOKEN starter ikke andre workflows – start deploy eksplicit
+          gh workflow run pages.yml --ref "${GITHUB_REF_NAME}"
+
+      - name: Fejl, hvis en festival ikke kunne hentes
+        if: ${{ steps.when.outputs.go == 'true' && steps.lineup.outcome == 'failure' }}
+        run: |
+          echo "::error::Mindst én festivals lineup kunne ikke hentes – se trinnet 'Hent lineup'"
+          exit 1
+
+      - name: Advarsel, hvis AI-teksten fejlede
+        if: ${{ steps.when.outputs.go == 'true' && steps.enrich.outcome == 'failure' }}
+        run: echo "::warning::AI-teksten kunne ikke laves – nyhederne er udgivet uden tekst; se trinnet 'AI-tekst'"
