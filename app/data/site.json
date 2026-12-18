@@ -1,7 +1,7 @@
 {
   "generated": "scripts/build.mjs – rediger site.json",
   "newsletter": {
-    "address": null,
+    "address": "hrxeno@gmail.com",
     "schedule": "fredag kl. 17"
   }
 }
