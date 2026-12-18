@@ -1,0 +1,23 @@
+name: Diagnose en kilde (fx HTTP 403)
+
+# Spørger én eller flere adresser fra GitHubs servere – som den ugentlige kørsel – og logger svaret og robots.txt.
+# Ændrer intet i repoet.
+on:
+  workflow_dispatch:
+    inputs:
+      urls:
+        description: 'Adresser, adskilt af mellemrum'
+        required: true
+
+permissions:
+  contents: read
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: '22'
+      - run: node scripts/probe.mjs ${{ inputs.urls }}
