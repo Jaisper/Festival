@@ -1,7 +1,8 @@
 /* Festival Platform – base styles. Colours come from CSS variables set per festival (config → build). */
 :root {
-  --brand: #111111; --on-brand: #ffffff; --bg: #111111; --surface: #1c1c1c;
-  --text: #f2f2f2; --muted: #a8a8a8; --accent: #f2f2f2; --on-accent: #111111; --highlight: #f2f2f2;
+  /* App colours (front page, archive) from the app icon: night blue and sunset orange. Festival pages override. */
+  --brand: #0b0c36; --on-brand: #ffffff; --bg: #0b0c36; --surface: #171a52;
+  --text: #f4f2ff; --muted: #b3b2d9; --accent: #ffa31a; --on-accent: #0b0c36; --highlight: #ffc54d;
   --radius: 14px; --gap: 16px;
   color-scheme: dark light;
 }

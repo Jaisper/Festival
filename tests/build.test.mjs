@@ -97,3 +97,17 @@ test('app-ikonet er bygget fra ejerens ikon (assets/app-icon.png)', () => {
     assert.ok(existsSync(join(ROOT, 'app', 'icons', `app-${size}.png`)), `app-${size}.png mangler – kør python3 scripts/build_icons.py`);
   }
 });
+
+test('appens egne farver (forside, arkiv) fra app-ikonet: WCAG AA og samme farve i manifest og theme-color', () => {
+  const css = readFileSync(join(ROOT, 'app', 'css', 'app.css'), 'utf8');
+  const root = Object.fromEntries([...css.match(/:root\s*{([^}]*)}/)[1].matchAll(/--([a-z-]+):\s*(#[0-9a-f]{6})/gi)].map((m) => [m[1], m[2]]));
+  for (const [fg, bg, min] of [['text', 'bg', 4.5], ['text', 'surface', 4.5], ['muted', 'bg', 4.5], ['muted', 'surface', 4.5], ['on-accent', 'accent', 4.5], ['highlight', 'surface', 3]]) {
+    assert.ok(contrast(root[fg], root[bg]) >= min, `${fg} på ${bg}: ${contrast(root[fg], root[bg]).toFixed(2)}`);
+  }
+  const manifest = JSON.parse(readFileSync(join(ROOT, 'app', 'manifest.webmanifest'), 'utf8'));
+  assert.equal(manifest.background_color, root.bg);
+  assert.equal(manifest.theme_color, root.brand);
+  for (const page of ['index.html', 'nyheder/index.html']) {
+    assert.match(readFileSync(join(ROOT, 'app', page), 'utf8'), new RegExp(`theme-color" content="${root.brand}"`));
+  }
+});

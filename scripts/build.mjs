@@ -55,8 +55,8 @@ files.set('manifest.webmanifest', json({
   start_url: './',
   scope: './',
   display: 'standalone',
-  background_color: '#111111',
-  theme_color: '#111111',
+  background_color: '#0b0c36', // app colours from the app icon – same as :root in app/css/app.css
+  theme_color: '#0b0c36',
   icons: icons('', 'app'),
   shortcuts: festivals.map((f) => ({
     name: `${f.name} ${f.edition.year}`,
