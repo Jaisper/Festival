@@ -73,7 +73,7 @@ export function renderProgram({ festival, lineup }) {
 
   function card(item, { showStage = false, style } = {}) {
     const node = el('div', {
-      class: 'band', 'data-id': item.id, style,
+      class: 'band', 'data-id': item.id, id: item.id, style,
       onclick: (e) => {
         if (!e.target.closest('a, button')) toggle(item);
       },

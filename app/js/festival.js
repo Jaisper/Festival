@@ -37,6 +37,16 @@ async function programSection(festival) {
   }
 }
 
+// Arriving from a search result (spec 009): scroll to the artist's card and mark it briefly.
+function focusFromHash() {
+  const id = decodeURIComponent(location.hash.slice(1));
+  const card = id && document.getElementById(id);
+  if (!card) return;
+  card.scrollIntoView({ block: 'center', inline: 'center' });
+  card.classList.add('found');
+  card.querySelector('.band-name')?.focus({ preventScroll: true });
+}
+
 async function main() {
   try {
     const festival = (await loadFestivals()).find((f) => f.id === id);
@@ -55,10 +65,11 @@ async function main() {
       await programSection(festival),
       el('section', { class: 'card', 'aria-labelledby': 'news-h' },
         el('h2', { id: 'news-h' }, 'Ugentlige nyheder'),
-        el('p', {}, `Få en mail hver uge med nye navne til ${festival.shortName}.`),
-        el('button', { class: 'btn', type: 'button', disabled: true }, 'Tilmeld (kommer snart)')),
+        el('p', {}, `Få en mail hver fredag kl. 17 med nye navne til ${festival.shortName} – og de andre festivaler, du vælger.`),
+        el('a', { class: 'btn', href: `${BASE}?tilmeld=${encodeURIComponent(festival.id)}#nyheder` }, 'Vælg festivaler og tilmeld')),
       installCard(festival));
     document.title = `${festival.name} ${edition.year}`;
+    focusFromHash();
   } catch (err) {
     app.replaceChildren(el('p', { class: 'error' }, err.message));
   }

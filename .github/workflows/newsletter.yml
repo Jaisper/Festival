@@ -5,8 +5,10 @@ name: Ugentligt nyhedsbrev (nye navne)
 
 on:
   schedule:
-    # Pladsholder (åbent punkt i specs/003/plan.md): fredag 07:00 UTC = 08:00 dansk vintertid / 09:00 sommertid
-    - cron: '0 7 * * 5'
+    # Fredag kl. 17 dansk tid. Cron er UTC: 15:00 UTC = 17 sommertid, 16:00 UTC = 17 vintertid.
+    # Trinnet »Fredag kl. 17?« lader kun den rigtige kørsel sende; newsletter.mjs sender aldrig to gange samme dag.
+    - cron: '0 15 * * 5'
+    - cron: '0 16 * * 5'
   workflow_dispatch:
     inputs:
       dry_run:
@@ -27,20 +29,39 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+
+      - name: Fredag kl. 17 i Danmark?
+        id: when
+        run: |
+          hour=$(TZ=Europe/Copenhagen date +%H)
+          today=$(TZ=Europe/Copenhagen date +%F)
+          sent=$(sed -n 's/.*"lastSent": *"\([0-9-]*\)".*/\1/p' newsletter/state.json 2>/dev/null || true)
+          if [ "${{ github.event_name }}" = "schedule" ] && { [ "$hour" != "17" ] && [ "$hour" != "18" ] || [ "$sent" = "$today" ]; }; then
+            echo "Kl. $hour i Danmark, sidst sendt ${sent:-aldrig} – denne kørsel sender ikke"
+            echo "go=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "go=true" >> "$GITHUB_OUTPUT"
+          fi
+
       - uses: actions/setup-node@v4
+        if: steps.when.outputs.go == 'true'
         with:
           node-version: '22'
       - run: npm test
+        if: steps.when.outputs.go == 'true'
 
       - name: Hent lineup (én festival, der fejler, stopper ikke de andre)
         id: lineup
+        if: steps.when.outputs.go == 'true'
         continue-on-error: true
         run: node scripts/lineup.mjs
 
       - name: Byg (lineup-år i app/data/festivals.json)
+        if: steps.when.outputs.go == 'true'
         run: npm run build
 
       - name: Send nyhedsbrev
+        if: steps.when.outputs.go == 'true'
         env:
           DRY_RUN: ${{ inputs.dry_run && '--dry-run' || '' }}
           NEWSLETTER_RECIPIENTS: ${{ secrets.NEWSLETTER_RECIPIENTS }}
@@ -53,7 +74,7 @@ jobs:
         run: node scripts/newsletter.mjs $DRY_RUN
 
       - name: Commit lineup og state
-        if: ${{ !inputs.dry_run }}
+        if: ${{ steps.when.outputs.go == 'true' && !inputs.dry_run }}
         run: |
           git add app newsletter
           if git diff --cached --quiet; then echo "Intet at committe"; exit 0; fi
@@ -67,7 +88,7 @@ jobs:
           GH_TOKEN: ${{ github.token }}
 
       - name: Fejl, hvis en festival ikke kunne hentes
-        if: ${{ steps.lineup.outcome == 'failure' }}
+        if: ${{ steps.when.outputs.go == 'true' && steps.lineup.outcome == 'failure' }}
         run: |
           echo "::error::Mindst én festivals lineup kunne ikke hentes – se trinnet 'Hent lineup'"
           exit 1

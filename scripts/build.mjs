@@ -26,6 +26,15 @@ const icons = (prefix, id) => [
 
 const files = new Map();
 
+// Site settings (site.json): the newsletter sign-up address stays null until the owner chooses it (spec 003).
+const site = readJson(join(ROOT, 'site.json'));
+const address = site.newsletter?.address;
+if (address != null && !/^[^\s@<>]+@[^\s@<>]+\.[^\s@<>]+$/.test(address)) {
+  console.error('site.json: newsletter.address skal være en e-mailadresse eller null');
+  process.exit(1);
+}
+files.set('data/site.json', json({ generated: 'scripts/build.mjs – rediger site.json', ...site }));
+
 // Years with a lineup in app/data/<id>/<year>/lineup.json (written by the pipeline or the 2026 conversion).
 const lineupYears = (id) => {
   const dir = join(APP, 'data', id);

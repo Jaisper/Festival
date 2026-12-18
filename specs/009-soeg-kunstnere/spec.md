@@ -1,6 +1,6 @@
 # Feature 009 – Søg kunstnere på tværs af festivaler
 
-**Status**: I gang · **Oprettet**: 2026-12-18 · **Constitution**: 1.1.0 (I, II, VIII)
+**Status**: Implementeret · **Oprettet**: 2026-12-18 · **Constitution**: 1.1.0 (I, II, VIII)
 
 ## Formål
 Brugeren skal kunne søge en kunstner og se, hvilke af de seks festivaler kunstneren spiller på.

@@ -36,7 +36,7 @@ npm run serve      # http://localhost:8080
   genveje til alle festivaler.
 
 ## Ugentligt nyhedsbrev (hurtig start, specs/003)
-`.github/workflows/newsletter.yml` kører hver uge: henter lineup fra festivalernes egne programsider, finder nye navne
+`.github/workflows/newsletter.yml` kører fredag kl. 17 (dansk tid): henter lineup fra festivalernes egne programsider, finder nye navne
 siden sidst og sender én mail pr. modtager med nye navne for de festivaler, modtageren følger.
 
 Secrets: `SMTP_HOST`, `SMTP_PORT`, `SMTP_USER`, `SMTP_PASSWORD`, `MAIL_FROM` og `NEWSLETTER_RECIPIENTS` – én linje pr.
@@ -51,3 +51,7 @@ node scripts/lineup.mjs
 NEWSLETTER_RECIPIENTS="dig@example.com copenhell" MAIL_FROM=dig@example.com node scripts/newsletter.mjs --dry-run
 ```
 Første kørsel er baseline: navnene derfra regnes ikke som nye.
+
+**Tilmelding:** brugerne vælger festivaler på forsiden (»Ugentlige nyheder«) og sender en udfyldt mail til adressen i
+`site.json` (`newsletter.address`). Mailen indeholder fx `festivaler: copenhell,roskilde` – tilføj afsenderen med den
+liste som en linje i `NEWSLETTER_RECIPIENTS`. Afmelding og skift kommer som svar på nyhedsmailene.

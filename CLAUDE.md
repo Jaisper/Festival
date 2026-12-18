@@ -18,6 +18,7 @@
 
 ## Struktur
 - `festivals/<id>/config.json` – én pr. festival (schema: `schemas/festival.schema.json`)
+- `site.json` – fælles indstillinger (adresse til nyhedstilmelding); bygges til `app/data/site.json`
 - `schemas/` – JSON-schemas for config og genererede data
 - `scripts/build.mjs` – genererer data, manifester og festivalsider fra configs
 - `scripts/build_icons.py` – genererer PNG-ikoner (192/512/180) pr. festival og til appen
@@ -29,6 +30,7 @@
   - `index.html` – festivalvælger; `f/<id>/index.html` – festivalside med eget manifest (eget hjemmeskærmsikon)
   - `js/core.js` (data og tema), `js/app.js` (vælger), `js/festival.js` (festivalside), `js/install.js` (genveje)
   - `js/schedule.js` (programlogik uden DOM, testes i Node), `js/program.js` (dagsplan, tidslinje, Min plan – specs/008)
+  - `js/search.js` (søgning på tværs, uden DOM – specs/009), `js/subscribe.js` (tilmeldingsmail – specs/003)
   - `sw.js` – offline-cache
 - `tests/` – `node --test`
 - `specs/` – én mappe pr. feature

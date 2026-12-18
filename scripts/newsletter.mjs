@@ -1,7 +1,7 @@
 // Weekly newsletter about new names (spec 003, quick start).
 // Recipients come from NEWSLETTER_RECIPIENTS (one per line: "email festival1,festival2"). Logs never show addresses
 // (constitution IV). A recipient whose festivals have nothing new gets no mail (FR-004).
-// Usage: node scripts/newsletter.mjs [--dry-run] [--today YYYY-MM-DD]
+// Usage: node scripts/newsletter.mjs [--dry-run] [--force] [--today YYYY-MM-DD]
 //   --dry-run writes the mails to out/newsletter/ and leaves newsletter/state.json untouched.
 import { writeFileSync, mkdirSync, existsSync } from 'node:fs';
 import { join } from 'node:path';
@@ -28,6 +28,11 @@ export function parseRecipients(text, festivalIds) {
     out.push({ email, festivals });
   });
   return out;
+}
+
+// Two scheduled runs per Friday (summer/winter time): never send twice on the same day.
+export function alreadySent(state, today, { dryRun = false, force = false } = {}) {
+  return !dryRun && !force && state.lastSent === today;
 }
 
 export function daysBefore(date, days) {
@@ -97,7 +102,7 @@ export function renderMail(digest, { appUrl, replyTo }) {
 ${sectionHtml}
 <p style="font-family:Arial,sans-serif;font-size:12px;color:#666;">
 Navnene er hentet fra festivalernes egne programsider. Klik på et navn for at læse mere hos festivalen.<br>
-Afmeld: svar på denne mail med »afmeld« (eller »afmeld ${esc(digest.sections[0].festival.shortName)}« for kun én festival).
+Skift festivaler eller afmeld: svar på denne mail med de festivaler, du vil følge, eller »afmeld«.
 </p>
 </div></body></html>
 `;
@@ -163,6 +168,10 @@ async function main(args) {
 
   const festivals = loadFestivals();
   const state = existsSync(STATE_PATH) ? readJson(STATE_PATH) : {};
+  if (alreadySent(state, today, { dryRun, force: args.includes('--force') })) {
+    console.log(`Allerede sendt ${today} – sender ikke igen (brug --force for at gennemtvinge)`);
+    return;
+  }
   const since = state.lastSent ?? daysBefore(today, 7);
   const news = Object.fromEntries(festivals.map((f) => [f.id, newNames(readLineup(f), since)]));
   for (const f of festivals) console.log(`${f.id}: ${news[f.id].length} nye navne siden ${since}`);
