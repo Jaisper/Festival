@@ -1,11 +1,11 @@
 # Changelog
 
 ## Ikke udgivet
-- Forside og arkiv i plakat-stil (ejerens ønske: »mere kant«): smal display-skrift (Anton, OFL, ligger selv i
-  `app/fonts/` – ingen tredjepart), solnedgangsglød og korn, skråt bånd med de nyeste navne (står stille ved reduceret
-  bevægelse), festivalkort som plakat-fliser med stor nedtælling, monogram-vandmærke og hårde skygger. Motiver fra
-  app-ikonet: solskive med året (hvor ikonet har kraniet), teltspidser med flag, lydsøjler, natteblå-til-lilla himmel og
-  solnedgangsgradient; »Næste«-vimpel på den førstkommende festival.
+- Forside og arkiv som serigraferet gig-plakat (ejerens ønske: »mere kant, mere artistic«): flade trykfarver på
+  natteblåt papir, ikonets sol som tofarvet raster i forskudt tryk, stempel »Uofficiel«, display-skrift (Anton, OFL,
+  ligger selv i `app/fonts/`) og mono til småtekst. Festivalerne står som linjer på plakaten (dato, navn, by,
+  nedtælling; festivalens egen farve fylder linjen ved tryk). Ugens nye navne sat som line-up-plakat – størrelsen følger
+  navnets længde og står som typografi, ikke rangorden.
 - Smukfest: navne fra programsiden via ny adapter `embedded`, der læser programdata inde i siden (felter og filter i
   config – kun »Musik 2027«); scene og tid, når Smukfest lægger dem ud. Dato fra kilden bliver festivaldag (to søndage
   skelnes på datoen); en optræden før kl. 6 hører til aftenen før. Diagnoseværktøjet viser nu ét helt objekt fra siden.
