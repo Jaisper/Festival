@@ -9,4 +9,4 @@
 - [X] T007 Tests: kontrast, manifester, ikoner, ajour, ingen festivalnavne i app-koden
 - [ ] T008 Deploy til GitHub Pages (`.github/workflows/pages.yml`) og test installation på iPhone og Android
 - [ ] T009 Smukfests egne farver og logo-farve bekræftet → `verify: false`
-- [ ] T010 Program-, tidslinje- og planvisning (når 002 leverer data)
+- [ ] T010 Program-, tidslinje- og planvisning → flyttet til specs/008-program-dagsplan
