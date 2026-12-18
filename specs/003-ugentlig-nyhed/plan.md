@@ -7,6 +7,18 @@ Hurtig start fra spec'en: et ugentligt GitHub Actions-job henter lineup for de t
 og sender én samlet mail pr. modtager – grupperet pr. festival. Modtagere står i et GitHub Secret. Bygger på ideen fra
 `copenhell_agent.py` (Jaisper/CopenHell), men generaliseret, så festivalerne er data og ikke kode.
 
+**Ændret 2026-12-18 (ejerens ønske):** man skal kunne vælge festivaler nu, og nyhedsbrevet sendes **fredag kl. 17**
+(dansk tid).
+
+- **Valg af festivaler nu, før Platform-API**: forsiden har »Ugentlige nyheder« med et flueben pr. festival.
+  »Tilmeld« åbner en udfyldt mail til nyhedsbrevets adresse (`app/data/site.json` ← `site.json`) med de valgte
+  festival-ID'er. At mailen kommer fra brugerens egen indbakke, bekræfter adressen (i stedet for dobbelt opt-in, indtil
+  T020). Ejeren tilføjer linjen i `NEWSLETTER_RECIPIENTS`. Skift og afmelding sker på samme måde (svar på mailen).
+  Festivalsidens »Tilmeld«-knap fører til forsiden med festivalen valgt.
+- **Fredag kl. 17**: GitHub-cron kører i UTC, så workflowet planlægges både 15:00 og 16:00 UTC om fredagen og sender
+  kun i den kørsel, hvor klokken er 17 i Europe/Copenhagen (sommer- og vintertid). `newsletter.mjs` sender aldrig to
+  gange samme dag (`lastSent`). GitHub kan forsinke planlagte kørsler med op til ca. en halv time.
+
 Med i denne omgang: FR-002, FR-003 (uden genre, dag og scene – kilden har dem ikke endnu), FR-004, FR-005
 (`List-Unsubscribe` som mailto), FR-006 (kun e-mail og festival-ID'er i secret'et).
 Udskudt til Platform-API: FR-001 (tilmelding i appen med dobbelt opt-in), afmelding med ét klik og FR-007 (web push).
@@ -44,7 +56,8 @@ Udskudt til Platform-API: FR-001 (tilmelding i appen med dobbelt opt-in), afmeld
   `newsletter/` til `main`.
 
 ## Åbne punkter (beslutninger hos ejeren)
-- **Ugedag og klokkeslæt**: pladsholder fredag kl. 07:00 UTC (08:00 dansk vintertid). Rettes i `newsletter.yml`.
+- ~~Ugedag og klokkeslæt~~: besluttet – fredag kl. 17 dansk tid.
+- **Adresse til tilmeldinger** (`site.json` → `newsletter.address`): mangler, indtil ejeren vælger den.
 - **Mailtjeneste og afsenderdomæne**: indtil videre SMTP via secrets (`SMTP_*`, `MAIL_FROM`). Ved skifte til
   transaktionel tjeneste med EU-data udskiftes kun `smtp.mjs`.
 - **Smukfest**: ingen kendt kilde til lineup (`lineup` mangler i config) → springes over med en logbesked.

@@ -26,6 +26,6 @@ Generalisér `copenhell_agent.py` fra CopenHell-repoet til Copenhell + Roskilde 
 og send til en manuelt vedligeholdt modtagerliste i GitHub Secrets. Modtagerne flyttes til Platform-API senere.
 
 ## Åbne punkter
-- [ ] Ugedag og klokkeslæt
+- [X] Ugedag og klokkeslæt: fredag kl. 17 (dansk tid)
 - [ ] Mailtjeneste (transaktionel, EU-data, SPF/DKIM på eget domæne)
 - [ ] Domæne til afsender
