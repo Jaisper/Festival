@@ -26,6 +26,9 @@
 - `scripts/convert_cached_lineup.mjs` – konverterer gamle apps' `CACHED_LINEUP` med `festivals/<id>/archive/<år>.json`
 - `scripts/lineup.mjs` + `scripts/adapters/` – henter lineup til `app/data/<id>/<år>/lineup.json` (bevarer `firstSeen`)
 - `scripts/news.mjs` – ugentlige nyheder i appen (specs/003): `app/data/news/<dato>.json` + `index.json`
+- `scripts/adapters/` – `links` (artistlinks på festivalens programside) og `manual` (håndholdt liste i
+  `festivals/<id>/lineup.txt` – Roskilde, hvis side står bag Cloudflare-captcha); `scripts/probe.mjs` + workflow
+  *Diagnose en kilde* finder årsagen, når en kilde afviser
 - `scripts/enrich.mjs` – AI-tekst om nye navne (specs/003 rev. 3): Groq, valideret; gemmes på kunstneren
 - `scripts/artist-sources.mjs` – gratis kilder uden nøgle: Wikidata → Wikipedia, MusicBrainz (genrer), festivalens kunstnerside
 - `.github/workflows/news.yml` – fredag kl. 17: lineup → AI-tekst → udgave → build → commit → deploy

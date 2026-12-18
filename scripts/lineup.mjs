@@ -9,8 +9,9 @@ import { join } from 'node:path';
 import { pathToFileURL } from 'node:url';
 import { ROOT, loadFestivals, readJson } from './lib.mjs';
 import * as links from './adapters/links.mjs';
+import * as manual from './adapters/manual.mjs';
 
-const ADAPTERS = { links };
+const ADAPTERS = { links, manual };
 export const MAX_REMOVED_SHARE = 0.2;
 
 export const lineupPath = (festival) => join(ROOT, 'app', 'data', festival.id, String(festival.edition.year), 'lineup.json');
@@ -92,7 +93,11 @@ async function main(args) {
       continue;
     }
     try {
-      const found = await ADAPTERS[festival.lineup.adapter].fetchLineup(festival.lineup);
+      const found = await ADAPTERS[festival.lineup.adapter].fetchLineup(festival.lineup, { festival });
+      if (!found.length && festival.lineup.adapter === 'manual') {
+        console.log(`${festival.id}: ingen navne i festivals/${festival.id}/${festival.lineup.file} endnu – springes over`);
+        continue;
+      }
       const { lineup, changes } = mergeLineup(readLineup(festival), found, { festival, today });
       const path = lineupPath(festival);
       mkdirSync(join(path, '..'), { recursive: true });

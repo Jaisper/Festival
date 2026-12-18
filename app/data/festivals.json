@@ -142,9 +142,10 @@
       "website": "https://www.roskilde-festival.dk/",
       "programUrl": "https://www.roskilde-festival.dk/program",
       "lineup": {
-        "adapter": "links",
+        "adapter": "manual",
         "url": "https://www.roskilde-festival.dk/program",
-        "artistPath": "^https://www\\.roskilde-festival\\.dk/program/musik/([a-z0-9-]+)/?$",
+        "file": "lineup.txt",
+        "artistUrl": "https://www.roskilde-festival.dk/program/musik/{slug}",
         "verify": true
       },
       "edition": {
