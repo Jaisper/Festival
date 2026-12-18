@@ -1,0 +1,91 @@
+import { test } from 'node:test';
+import assert from 'node:assert/strict';
+import { readFileSync, readdirSync } from 'node:fs';
+import { join } from 'node:path';
+import { ROOT, loadFestivals } from '../scripts/lib.mjs';
+import { extractArtists, decodeEntities } from '../scripts/adapters/links.mjs';
+import { mergeLineup, inWindow } from '../scripts/lineup.mjs';
+
+const source = { url: 'https://example.test/program/', artistPath: '^https://example\\.test/artist/([a-z0-9-]+)/?$' };
+const html = readFileSync(join(ROOT, 'tests', 'fixtures', 'synthetic', 'program.html'), 'utf8');
+const festival = { id: 'demo', edition: { year: 2027, end: '2027-06-26' }, lineup: { url: source.url } };
+
+test('links: finder kunstnerlinks, én pr. slug, i sideorden', () => {
+  assert.deepEqual(extractArtists(html, source), [
+    { slug: 'ghost', name: 'GHOST', url: 'https://example.test/artist/ghost/' },
+    { slug: 'motorhead-tribute', name: 'Motörhead & Friends', url: 'https://example.test/artist/motorhead-tribute/' },
+    { slug: 'sigur-ros', name: 'Sigur Rós', url: 'https://example.test/artist/sigur-ros/' },
+    { slug: 'kaizers-orchestra', name: 'Kaizers Orchestra', url: 'https://example.test/artist/Kaizers-Orchestra/' },
+  ]);
+});
+
+test('links: gætter aldrig et navn ud fra slug (constitution II)', () => {
+  assert.ok(!extractArtists(html, source).some((a) => a.slug === 'no-name'));
+});
+
+test('links: ignorerer scripts, kommentarer og andre stier', () => {
+  const slugs = extractArtists(html, source).map((a) => a.slug);
+  for (const s of ['not-real', 'commented', 'fake']) assert.ok(!slugs.includes(s), s);
+});
+
+test('decodeEntities', () => {
+  assert.equal(decodeEntities('R&oslash;yksopp &#38; &#x41;'), 'Røyksopp & A');
+  assert.equal(decodeEntities('&ukendt;'), '&ukendt;');
+});
+
+const found = (...slugs) => slugs.map((s) => ({ slug: s, name: s.toUpperCase(), url: `https://example.test/artist/${s}/` }));
+
+test('merge: første kørsel er baseline', () => {
+  const { lineup, changes } = mergeLineup(null, found('a', 'b'), { festival, today: '2027-01-01' });
+  assert.equal(lineup.baseline, '2027-01-01');
+  assert.deepEqual(changes.added, ['a', 'b']);
+  assert.deepEqual(lineup.performances[0], {
+    id: 'demo-2027-a', artistId: 'a', status: 'announced', firstSeen: '2027-01-01', url: 'https://example.test/artist/a/',
+  });
+});
+
+test('merge: firstSeen bevares, nye får dagens dato, forsvundne bliver cancelled', () => {
+  const first = mergeLineup(null, found('a', 'b', 'c', 'd', 'e', 'f'), { festival, today: '2027-01-01' }).lineup;
+  const { lineup, changes } = mergeLineup(first, found('a', 'b', 'c', 'd', 'e', 'g'), { festival, today: '2027-01-08' });
+  const p = Object.fromEntries(lineup.performances.map((x) => [x.artistId, x]));
+  assert.equal(p.a.firstSeen, '2027-01-01');
+  assert.equal(p.g.firstSeen, '2027-01-08');
+  assert.equal(p.f.status, 'cancelled');
+  assert.equal(lineup.baseline, '2027-01-01');
+  assert.deepEqual(changes, { added: ['g'], cancelled: ['f'], returned: [] });
+
+  const again = mergeLineup(lineup, found('a', 'b', 'c', 'd', 'e', 'f', 'g'), { festival, today: '2027-01-15' });
+  assert.deepEqual(again.changes.returned, ['f']);
+  assert.equal(again.lineup.performances.find((x) => x.artistId === 'f').firstSeen, '2027-01-01');
+});
+
+test('merge: sikkerhedsnet ved > 20 % forsvundne navne og ved tom side', () => {
+  const first = mergeLineup(null, found('a', 'b', 'c', 'd', 'e'), { festival, today: '2027-01-01' }).lineup;
+  assert.throws(() => mergeLineup(first, found('a', 'b', 'c'), { festival, today: '2027-01-08' }), /sikkerhedsnet/);
+  assert.doesNotThrow(() => mergeLineup(first, found('a', 'b', 'c', 'd'), { festival, today: '2027-01-08' }));
+  assert.throws(() => mergeLineup(first, [], { festival, today: '2027-01-08' }), /ingen kunstnere/);
+});
+
+test('festivalvindue: ingen hentning efter sidste festivaldag (constitution VII)', () => {
+  assert.ok(inWindow(festival, '2027-06-26'));
+  assert.ok(!inWindow(festival, '2027-06-27'));
+});
+
+test('lineup-kilder: artistPath er gyldig regex med en gruppe til slug', () => {
+  for (const f of loadFestivals().filter((x) => x.lineup)) {
+    const re = new RegExp(f.lineup.artistPath);
+    assert.ok(new RegExp(`${re.source}|`).exec('').length >= 2, `${f.id}: artistPath mangler gruppe`);
+    assert.ok(f.lineup.url.startsWith(new URL(f.website).origin), `${f.id}: kilden skal være festivalens egen side`);
+  }
+});
+
+test('ingen festival-ID\'er hardcodet i scripts/ (constitution I)', () => {
+  const dirs = [join(ROOT, 'scripts'), join(ROOT, 'scripts', 'adapters')];
+  const ids = loadFestivals().map((f) => f.id);
+  for (const dir of dirs) {
+    for (const file of readdirSync(dir).filter((n) => n.endsWith('.mjs'))) {
+      const src = readFileSync(join(dir, file), 'utf8').toLowerCase();
+      for (const id of ids) assert.ok(!src.includes(id), `${file} nævner ${id}`);
+    }
+  }
+});

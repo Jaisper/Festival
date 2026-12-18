@@ -6,6 +6,12 @@
   "city": "København (Refshaleøen)",
   "website": "https://copenhell.dk/",
   "programUrl": "https://copenhell.dk/program/",
+  "lineup": {
+    "adapter": "links",
+    "url": "https://copenhell.dk/program/",
+    "artistPath": "^https://copenhell\\.dk/artist/([a-z0-9-]+)/?$",
+    "verify": true
+  },
   "edition": {
     "year": 2027,
     "start": "2027-06-23",
