@@ -37,9 +37,10 @@ export async function lastfmInfo(name, { key, fetchImpl = fetch }) {
   const url = new URL('https://ws.audioscrobbler.com/2.0/');
   url.search = new URLSearchParams({ method: 'artist.getinfo', artist: name, api_key: key, format: 'json', autocorrect: '0', lang: 'en' });
   const res = await fetchImpl(url, { headers: { 'User-Agent': 'festival-platform-bot/0.3 (weekly news)' }, signal: AbortSignal.timeout(15000) });
-  if (res.status === 404 || res.status === 400) return null; // unknown artist
-  if (!res.ok) throw new Error(`Last.fm ${res.status}`);
-  return parseLastfm(await res.json(), name);
+  const json = await res.json().catch(() => null);
+  if (json?.error === 6) return null; // unknown artist
+  if (!res.ok || json?.error || !json) throw new Error(`Last.fm HTTP ${res.status}${json?.error ? ` (fejl ${json.error}: ${json.message})` : ''}`);
+  return parseLastfm(json, name);
 }
 
 export function prompt(name, source) {
@@ -70,6 +71,9 @@ export function validateText(text, source) {
   return t;
 }
 
+let lastGroqError = null;
+export const groqError = () => lastGroqError;
+
 export async function groqDescribe(name, source, { key, fetchImpl = fetch, models = MODELS }) {
   for (const model of models) {
     try {
@@ -86,11 +90,14 @@ export async function groqDescribe(name, source, { key, fetchImpl = fetch, model
         }),
         signal: AbortSignal.timeout(30000),
       });
-      if (!res.ok) continue; // rate limit or model unavailable → next model
+      if (!res.ok) {
+        lastGroqError = `Groq ${model}: HTTP ${res.status}`;
+        continue; // rate limit or model unavailable → next model
+      }
       const content = (await res.json()).choices?.[0]?.message?.content;
       return { text: validateText(JSON.parse(content).text, source), model };
-    } catch {
-      /* invalid JSON or network error → next model */
+    } catch (err) {
+      lastGroqError = `Groq ${model}: ${err.message}`; // invalid JSON or network error → next model
     }
   }
   return { text: '', model: null };
@@ -115,16 +122,30 @@ export async function enrichLineup(lineup, { since, today, limit, older = 10, ke
       changed++;
     }
   };
+  let failures = 0;
   for (const artist of todo) {
-    const source = await lastfmInfo(artist.name, { key: keys.lastfm, fetchImpl }).catch(() => undefined);
-    if (source === undefined) {
-      log(`${artist.name}: Last.fm svarede ikke – prøver igen næste uge`);
+    let source;
+    try {
+      source = await lastfmInfo(artist.name, { key: keys.lastfm, fetchImpl });
+      failures = 0;
+    } catch (err) {
+      log(`${artist.name}: ${err.message} – prøver igen næste uge`);
+      if (++failures >= 3) {
+        log('Last.fm fejlede tre gange i træk – stopper for i dag');
+        break;
+      }
       continue;
     }
     if (!source) {
       giveUp(artist);
       log(`${artist.name}: ingen Last.fm-side med samme navn – ingen tekst`);
       continue;
+    }
+    // Names written in capitals on the program page get the artist's own spelling from the source (same name).
+    if (artist.name === artist.name.toUpperCase() && source.name !== artist.name && /[a-z]/.test(source.name)) {
+      log(`${artist.name}: navn skrevet som på Last.fm: ${source.name}`);
+      artist.name = source.name;
+      changed++;
     }
     if (source.tags.length && !artist.genres?.length) {
       artist.genres = source.tags;
@@ -138,7 +159,7 @@ export async function enrichLineup(lineup, { since, today, limit, older = 10, ke
     const { text, model } = await groqDescribe(artist.name, source, { key: keys.groq, fetchImpl });
     if (!text) {
       if (model) giveUp(artist); // no model answered (rate limit, outage) → try again next week
-      log(`${artist.name}: svaret blev afvist eller var tomt – ingen tekst`);
+      log(`${artist.name}: ${model ? 'svaret blev afvist eller var tomt' : `ingen model svarede (${groqError()})`} – ingen tekst`);
       continue;
     }
     artist.description = text;

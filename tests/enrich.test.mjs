@@ -133,3 +133,19 @@ test('ældre navne: højst `older` pr. kørsel; uden tekst markeres de og prøve
   await enrichLineup(down, { since: '2027-01-08', today: '2027-01-15', limit: 40, keys, fetchImpl, pause: 0 });
   assert.equal(down.artists[0].descriptionChecked, undefined);
 });
+
+test('Last.fm-fejl logges med årsag og stopper efter tre i træk; navne med store bogstaver får kildens stavemåde', async () => {
+  const lines = [];
+  const l = lineup();
+  const down = async () => ({ ok: false, status: 403, json: async () => ({ error: 10, message: 'Invalid API key' }) });
+  await enrichLineup(l, { since: '2027-01-01', today: '2027-01-15', limit: 40, keys, fetchImpl: down, pause: 0, log: (m) => lines.push(m) });
+  assert.match(lines[0], /HTTP 403 \(fejl 10: Invalid API key\)/);
+  assert.equal(lines.filter((m) => /HTTP 403/.test(m)).length, 3);
+  assert.match(lines.at(-1), /tre gange i træk/);
+
+  const caps = lineup();
+  caps.artists[0].name = 'VOLBEAT';
+  const m = mockFetch({ lastfmFor: (n) => lastfm(n === 'VOLBEAT' ? 'Volbeat' : n) });
+  await enrichLineup(caps, { since: '2027-01-08', limit: 1, older: 0, keys, fetchImpl: m.fetchImpl, pause: 0 });
+  assert.equal(caps.artists[0].name, 'Volbeat');
+});

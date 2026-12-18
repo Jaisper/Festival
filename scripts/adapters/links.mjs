@@ -26,6 +26,19 @@ function attr(attrs, name) {
 
 const clean = (s) => decodeEntities(s.replace(/<[^>]*>/g, ' ')).replace(/\s+/g, ' ').trim();
 
+// Day, date and time labels that program pages put inside the artist link ("Ons", "Fredag", "24/6", "21:00").
+// Generic (Danish and English weekdays) – never a festival name.
+const LABEL = /^(?:(?:man|tir|ons|tor|fre|lør|søn)(?:dag)?|mon|tue|wed|thu|fri|sat|sun|monday|tuesday|wednesday|thursday|friday|saturday|sunday)\.?$|^\d{1,2}[./]\s?\d{1,2}\.?$|^\d{1,2}[:.]\d{2}$/i;
+// "Ons AMON AMARTH": a Danish weekday in front of a name in capitals (never "Sun Kil Moon").
+const LEADING_LABEL = /^(?:Man|Tir|Ons|Tor|Fre|Lør|Søn)(?:dag)?\.?\s+(?=[^a-zæøå]+$)/;
+
+// The artist name in a link: its text pieces without day/date/time labels.
+export function linkName(inner) {
+  const pieces = inner.split(/<[^>]*>/).map((p) => clean(p)).filter(Boolean);
+  const kept = pieces.filter((p) => !LABEL.test(p));
+  return (kept.length ? kept : pieces).join(' ').replace(LEADING_LABEL, '').trim();
+}
+
 // Returns [{ slug, name, url }] in page order, one per slug. Links without readable text are skipped:
 // a name is never guessed from the slug (constitution II).
 export function extractArtists(html, { url, artistPath }) {
@@ -46,7 +59,7 @@ export function extractArtists(html, { url, artistPath }) {
     const m = abs.href.match(pattern);
     if (!m?.[1]) continue;
     const slug = m[1].toLowerCase();
-    const name = clean(inner) || clean(attr(attrs, 'aria-label') ?? '') || clean(attr(attrs, 'title') ?? '');
+    const name = linkName(inner) || linkName(attr(attrs, 'aria-label') ?? '') || linkName(attr(attrs, 'title') ?? '');
     const known = bySlug.get(slug);
     if (!known) bySlug.set(slug, { slug, name, url: abs.href });
     else if (!known.name && name) known.name = name;
