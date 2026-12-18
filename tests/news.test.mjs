@@ -116,3 +116,10 @@ test('arkiv: nyeste først pr. måned; ?dato= vælger udgaven, ellers den nyeste
   assert.equal(pickIssue(index, null), '2027-01-22');
   assert.equal(pickIssue({ issues: [] }, null), null);
 });
+
+test('genkørsel samme dag: siden sidste udgave før i dag, så dagens udgave får de samme navne', () => {
+  const index = { issues: [{ date: '2027-01-22' }, { date: '2027-01-15' }] };
+  assert.equal(sinceFor(index, '2027-01-22'), '2027-01-15');
+  assert.equal(sinceFor(index, '2027-01-29'), '2027-01-22');
+  assert.equal(sinceFor({ issues: [{ date: '2027-01-22' }] }, '2027-01-22'), daysBefore('2027-01-22', 7));
+});

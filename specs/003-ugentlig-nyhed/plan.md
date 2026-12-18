@@ -43,7 +43,9 @@ udgivelse. iPhone kræver hjemmeskærmsapp (iOS 16.4+).
   band-klasse; flere = tvetydig) → Wikipedia-intro (dansk hvis lang nok, ellers engelsk) → ellers festivalens kunstnerside
   (afsnit, der nævner kunstneren). Genrer: Wikidata P136, ellers MusicBrainz.
 - `scripts/enrich.mjs`: kilde → Groq chat completions (JSON-svar) med
-  `openai/gpt-oss-120b` og fallback `llama-3.3-70b-versatile` (006 FR-006) → validering → gemmes på kunstneren.
+  `openai/gpt-oss-120b` og fallback `openai/gpt-oss-20b` (`llama-3.3-70b-versatile` er fjernet hos Groq); ved 429 ventes
+  som Groq beder om (højst 60 s) og prøves igen to gange → validering → gemmes på kunstneren. MusicBrainz-fejl giver
+  bare ingen genrer. `--force` i workflowen laver dagens udgave igen med samme navne.
   Uden `GROQ_API_KEY` springes trinnet over (nyhederne udkommer stadig).
 - Ældre navne (FR-010): efter ugens nye højst 10 ældre pr. kørsel. Får et navn ingen tekst (ingen side, tynd eller
   tvetydig kilde, afvist svar), markeres det `descriptionChecked: ÅÅÅÅ-MM-DD` og prøves ikke igen; ved nedbrud hos

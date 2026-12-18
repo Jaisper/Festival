@@ -164,10 +164,21 @@ test('ingen kilde: festivalen svarer 403 → kun navnet, markeret; fallback-mode
   assert.ok(!web.calls.some((c) => c.startsWith('model:')));
 
   l = lineup();
+  const waits = [];
+  const wait = async (ms) => waits.push(ms);
   web = fakeWeb({ entities: { Q1: band('Volbeat'), ...GENRES }, intros: { 'en:Volbeat': BIO }, groq: [429, '{"text":"Dansk rockband dannet i 2001."}'] });
-  await enrichLineup(l, { since: '2027-01-08', limit: 1, older: 0, keys, fetchImpl: web.fetchImpl, pause: 0 });
-  assert.deepEqual(web.calls.filter((c) => c.startsWith('model:')), ['model:openai/gpt-oss-120b', 'model:llama-3.3-70b-versatile']);
-  assert.match(l.artists[0].descriptionSource, /llama-3\.3-70b-versatile/);
+  await enrichLineup(l, { since: '2027-01-08', limit: 1, older: 0, keys, fetchImpl: web.fetchImpl, pause: 0, wait });
+  assert.deepEqual(web.calls.filter((c) => c.startsWith('model:')), ['model:openai/gpt-oss-120b', 'model:openai/gpt-oss-120b']);
+  assert.deepEqual(waits, [20000]);
+  assert.match(l.artists[0].descriptionSource, /gpt-oss-120b/);
+
+  // still limited after two waits → the smaller model; a model that is gone (404) → the next one
+  l = lineup();
+  waits.length = 0;
+  web = fakeWeb({ entities: { Q1: band('Volbeat'), ...GENRES }, intros: { 'en:Volbeat': BIO }, groq: [429, 429, 429, '{"text":"Dansk rockband dannet i 2001."}'] });
+  await enrichLineup(l, { since: '2027-01-08', limit: 1, older: 0, keys, fetchImpl: web.fetchImpl, pause: 0, wait });
+  assert.deepEqual(web.calls.filter((c) => c.startsWith('model:')), ['model:openai/gpt-oss-120b', 'model:openai/gpt-oss-120b', 'model:openai/gpt-oss-120b', 'model:openai/gpt-oss-20b']);
+  assert.match(l.artists[0].descriptionSource, /gpt-oss-20b/);
 
   l = lineup();
   web = fakeWeb({ entities: { Q1: band('Volbeat'), ...GENRES }, intros: { 'en:Volbeat': BIO }, groq: ['{"text":"Dansk rockband dannet i 1995."}'] });
@@ -194,4 +205,14 @@ test('ældre navne: højst `older` pr. kørsel og ikke igen; nedbrud markerer in
   assert.equal(down.artists[0].descriptionChecked, undefined);
   assert.equal(lines.filter((m) => /www\.wikidata\.org: HTTP 503/.test(m)).length, 3);
   assert.match(lines.at(-1), /tre gange i træk/);
+});
+
+test('MusicBrainz 503 stopper ikke kunstneren – den får bare ingen genrer derfra', async () => {
+  const web = fakeWeb({
+    entities: { Q9: { labels: { en: { value: 'Baest' } }, claims: { P434: [{ mainsnak: ext('mb-9') }] }, sitelinks: { enwiki: { title: 'Baest' } } } },
+    intros: { 'en:Baest': BIO.replace(/Volbeat/g, 'Baest') },
+    down: 'musicbrainz',
+  });
+  const s = await artistSource('Baest', { ...web, mbPause: 0 });
+  assert.deepEqual([s.label, s.tags], ['Wikipedia', []]);
 });

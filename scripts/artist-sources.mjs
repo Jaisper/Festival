@@ -57,7 +57,7 @@ async function genreLabels(ids, fetchImpl) {
   return ids.map((id) => entities[id]?.labels?.en?.value ?? entities[id]?.labels?.da?.value).filter(Boolean).map((g) => g.toLowerCase()).slice(0, 3);
 }
 
-export async function musicbrainzGenres(mbid, { fetchImpl = fetch, pause = 1100 } = {}) {
+export async function musicbrainzGenres(mbid, { fetchImpl = fetch, pause = 1500 } = {}) {
   if (pause) await wait(pause); // MusicBrainz: at most one request per second
   const json = await getJson(`https://musicbrainz.org/ws/2/artist/${encodeURIComponent(mbid)}?inc=genres&fmt=json`, fetchImpl);
   return (json?.genres ?? []).sort((a, b) => (b.count ?? 0) - (a.count ?? 0)).map((g) => g.name.toLowerCase()).slice(0, 3);
@@ -110,7 +110,8 @@ export async function artistSource(name, { pageUrl, fetchImpl = fetch, mbPause }
     canonical = entity.labels?.en?.value ?? entity.labels?.da?.value ?? null;
     tags = await genreLabels(claimValues(entity, 'P136'), fetchImpl);
     const mbid = claimValues(entity, 'P434')[0];
-    if (!tags.length && mbid) tags = await musicbrainzGenres(mbid, { fetchImpl, pause: mbPause });
+    // Genres are a bonus: MusicBrainz throttles with 503, and then the artist simply gets none from it.
+    if (!tags.length && mbid) tags = await musicbrainzGenres(mbid, { fetchImpl, pause: mbPause }).catch(() => []);
     for (const lang of ['da', 'en']) {
       const title = entity.sitelinks?.[`${lang}wiki`]?.title;
       if (!title) continue;

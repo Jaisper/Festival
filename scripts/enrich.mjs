@@ -12,7 +12,8 @@ import { readIndex, sinceFor } from './news.mjs';
 import { artistSource, MIN_BIO } from './artist-sources.mjs';
 import { normalize } from '../app/js/search.js';
 
-export const MODELS = ['openai/gpt-oss-120b', 'llama-3.3-70b-versatile']; // spec 006 FR-006
+// Fallback: the smaller model of the same family (llama-3.3-70b-versatile is gone from Groq – HTTP 404 on 2026-12-18).
+export const MODELS = ['openai/gpt-oss-120b', 'openai/gpt-oss-20b'];
 export const sourceLabel = (source) => `AI-sammenfattet fra ${source.label}`;
 const MAX_TEXT = 400;
 
@@ -47,39 +48,57 @@ export function validateText(text, source) {
 
 let lastGroqError = null;
 export const groqError = () => lastGroqError;
+const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
-export async function groqDescribe(name, source, { key, fetchImpl = fetch, models = MODELS }) {
+// Seconds to wait after a 429: Groq's retry-after header, at most a minute.
+export function retryAfter(res) {
+  const s = Number(res.headers?.get?.('retry-after'));
+  return Number.isFinite(s) && s > 0 ? Math.min(s, 60) : 20;
+}
+
+// Free-tier limits: on 429 wait as Groq asks and try the same model again (twice), then the next model.
+export async function groqDescribe(name, source, { key, fetchImpl = fetch, models = MODELS, wait = sleep }) {
+  const errors = [];
   for (const model of models) {
-    try {
-      const res = await fetchImpl('https://api.groq.com/openai/v1/chat/completions', {
-        method: 'POST',
-        headers: { Authorization: `Bearer ${key}`, 'Content-Type': 'application/json' },
-        body: JSON.stringify({
-          model,
-          messages: prompt(name, source),
-          temperature: 0.2,
-          max_completion_tokens: 600,
-          response_format: { type: 'json_object' },
-          ...(model.startsWith('openai/gpt-oss') ? { reasoning_effort: 'low' } : {}),
-        }),
-        signal: AbortSignal.timeout(30000),
-      });
-      if (!res.ok) {
-        lastGroqError = `Groq ${model}: HTTP ${res.status}`;
-        continue; // rate limit or model unavailable → next model
+    for (let attempt = 0; attempt < 3; attempt++) {
+      try {
+        const res = await fetchImpl('https://api.groq.com/openai/v1/chat/completions', {
+          method: 'POST',
+          headers: { Authorization: `Bearer ${key}`, 'Content-Type': 'application/json' },
+          body: JSON.stringify({
+            model,
+            messages: prompt(name, source),
+            temperature: 0.2,
+            max_completion_tokens: 600,
+            response_format: { type: 'json_object' },
+            ...(model.startsWith('openai/gpt-oss') ? { reasoning_effort: 'low' } : {}),
+          }),
+          signal: AbortSignal.timeout(30000),
+        });
+        if (res.status === 429 && attempt < 2) {
+          await wait(retryAfter(res) * 1000);
+          continue;
+        }
+        if (!res.ok) {
+          errors.push(`${model}: HTTP ${res.status}`);
+          break; // model unavailable or still limited → next model
+        }
+        const content = (await res.json()).choices?.[0]?.message?.content;
+        lastGroqError = null;
+        return { text: validateText(JSON.parse(content).text, source), model };
+      } catch (err) {
+        errors.push(`${model}: ${err.message}`); // invalid JSON or network error → next model
+        break;
       }
-      const content = (await res.json()).choices?.[0]?.message?.content;
-      return { text: validateText(JSON.parse(content).text, source), model };
-    } catch (err) {
-      lastGroqError = `Groq ${model}: ${err.message}`; // invalid JSON or network error → next model
     }
   }
+  lastGroqError = `Groq ${errors.join('; ')}`;
   return { text: '', model: null };
 }
 
 // Adds description/genres to this week's new artists (first seen after `since`, the baseline included), then to at
 // most `older` earlier artists (FR-010). An artist that got no text is marked `descriptionChecked` and not retried.
-export async function enrichLineup(lineup, { since, today, limit, older = 10, keys, fetchImpl = fetch, log = () => {}, pause = 1500 }) {
+export async function enrichLineup(lineup, { since, today, limit, older = 10, keys, fetchImpl = fetch, log = () => {}, pause = 1500, wait } = {}) {
   const after = since; // incl. the baseline in its own week, like news.mjs
   const active = lineup.performances.filter((p) => p.status !== 'cancelled');
   const fresh = new Set(active.filter((p) => p.firstSeen > after).map((p) => p.artistId));
@@ -101,7 +120,7 @@ export async function enrichLineup(lineup, { since, today, limit, older = 10, ke
   for (const artist of todo) {
     let source;
     try {
-      source = await artistSource(artist.name, { pageUrl: pageUrl.get(artist.id), fetchImpl, mbPause: pause ? 1100 : 0 });
+      source = await artistSource(artist.name, { pageUrl: pageUrl.get(artist.id), fetchImpl, mbPause: pause ? 1500 : 0 });
       failures = 0;
     } catch (err) {
       log(`${artist.name}: ${err.message} – prøver igen næste uge`);
@@ -127,7 +146,7 @@ export async function enrichLineup(lineup, { since, today, limit, older = 10, ke
       log(`${artist.name}: ${source.ambiguous ? 'flere kunstnere med samme navn og ingen festivaltekst' : 'ingen brugbar kilde'} – ingen tekst`);
       continue;
     }
-    const { text, model } = await groqDescribe(artist.name, source, { key: keys.groq, fetchImpl });
+    const { text, model } = await groqDescribe(artist.name, source, { key: keys.groq, fetchImpl, ...(wait ? { wait } : {}) });
     if (!text) {
       if (model) giveUp(artist); // no model answered (rate limit, outage) → try again next week
       log(`${artist.name}: ${model ? 'svaret blev afvist eller var tomt' : `ingen model svarede (${groqError()})`} – ingen tekst`);

@@ -73,8 +73,9 @@ export function alreadyRan(index, today, { force = false } = {}) {
   return !force && index.lastRun === today;
 }
 
+// Since the last issue before today – a forced rerun on the same day rebuilds that day's issue with the same names.
 export function sinceFor(index, today) {
-  return index.issues[0]?.date ?? daysBefore(today, 7);
+  return index.issues.find((i) => i.date < today)?.date ?? daysBefore(today, 7);
 }
 
 export function updateIndex(index, issue, today) {
