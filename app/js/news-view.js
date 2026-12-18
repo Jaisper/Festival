@@ -32,9 +32,11 @@ function item(f, year, it) {
     about(it));
 }
 
-export function issueSection({ festival: f, year, items }) {
+export function issueSection({ festival: f, year, first, items }) {
   return el('section', { class: 'news-festival', style: themeStyle(f.theme) },
-    el('h3', { class: 'news-band' }, `${f.name} · ${newsCount(items.length)}`),
+    el('h3', { class: 'news-band' }, first
+      ? `${f.name} ${year} · ${items.length === 1 ? '1 navn' : `${items.length} navne`} annonceret indtil nu`
+      : `${f.name} · ${newsCount(items.length)}`),
     el('ul', { class: 'news-items', role: 'list' }, items.map((it) => item(f, year, it))));
 }
 

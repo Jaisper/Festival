@@ -50,5 +50,5 @@ Last.fm-side, vist med kilde og link; er kilden tynd, tvetydig eller svaret mist
 (`scripts/enrich.mjs`). Kræver repo-secrets `GROQ_API_KEY` og `LASTFM_API_KEY`; uden dem udkommer nyhederne uden tekst.
 Alle udgaver ligger i arkivet `nyheder/` (eget link pr. udgave: `nyheder/?dato=ÅÅÅÅ-MM-DD`).
 
-Første kørsel er baseline: navnene derfra regnes ikke som nye. Push-besked, når nyhederne er klar, kræver Platform-API
+Første hentning af en udgave er baseline: dens navne vises én gang som »annonceret indtil nu«; derefter kun nye. Push-besked, når nyhederne er klar, kræver Platform-API
 (Cloudflare Worker) – se `specs/003-ugentlig-nyhed/plan.md`, del 2.

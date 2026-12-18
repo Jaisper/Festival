@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { ROOT, readJson } from '../scripts/lib.mjs';
-import { newItems, buildIssue, updateIndex, alreadyRan, sinceFor, daysBefore } from '../scripts/news.mjs';
+import { newItems, isFirst, buildIssue, updateIndex, alreadyRan, sinceFor, daysBefore } from '../scripts/news.mjs';
 import { readFollowed, toggleFollow, sectionsFor, countFor, unread, issueTitle, newsCount, byMonth, pickIssue } from '../app/js/news.js';
 
 const lineup = (perfs, extra = {}) => ({
@@ -17,7 +17,7 @@ const lineup = (perfs, extra = {}) => ({
 });
 const fest = (id, start) => ({ id, edition: { year: 2027, start } });
 
-test('nye navne: efter sidste udgave, ikke baseline, ikke aflyste; dag/tid/scene når kendt', () => {
+test('nye navne: efter sidste udgave, ikke aflyste; dag/tid/scene når kendt; baseline tæller i sin egen uge', () => {
   const l = lineup([
     ['base', 'Base', '2027-01-01'],
     ['old', 'Old', '2027-01-05'],
@@ -29,7 +29,9 @@ test('nye navne: efter sidste udgave, ikke baseline, ikke aflyste; dag/tid/scene
     { performanceId: 'x-new', name: 'Ny', url: 'https://x.test/new', day: 'Fredag', start: '21:00', stage: 'Main' },
     { performanceId: 'x-ae', name: 'Ærø Band', url: 'https://x.test/ae' },
   ]);
-  assert.deepEqual(newItems(l, '2026-12-01').map((i) => i.name), ['Ny', 'Old', 'Ærø Band']);
+  assert.deepEqual(newItems(l, '2026-12-01').map((i) => i.name), ['Base', 'Ny', 'Old', 'Ærø Band']);
+  assert.equal(isFirst(l, '2026-12-01'), true);
+  assert.equal(isFirst(l, '2027-01-08'), false);
   assert.deepEqual(newItems(null, '2027-01-01'), []);
 });
 
@@ -41,6 +43,8 @@ test('udgave: kun festivaler med nyt; ingen udgave uden nyt (FR-004)', () => {
   const issue = buildIssue({ festivals: [fest('a', '2027-06-01'), fest('b', '2027-07-01')], lineups, since: '2027-01-08', today: '2027-01-15' });
   assert.deepEqual(issue.festivals.map((s) => [s.festival, s.year, s.items.length]), [['a', 2027, 1]]);
   assert.equal(buildIssue({ festivals: [fest('b', '2027-07-01')], lineups, since: '2027-01-08', today: '2027-01-15' }), null);
+  const fresh = buildIssue({ festivals: [fest('b', '2027-07-01')], lineups, since: '2026-12-25', today: '2027-01-01' });
+  assert.deepEqual(fresh.festivals.map((s) => [s.festival, s.first, s.items.length]), [['b', true, 1]]);
 });
 
 test('indeks: nyeste først, lastRun opdateres også uden udgave; aldrig to kørsler samme dag', () => {

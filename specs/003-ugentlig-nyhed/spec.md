@@ -21,7 +21,8 @@ den manuelle tilmelding og al persondata fra løsningen (constitution IV).
 ## Krav
 - **FR-001** Følg/stop med at følge pr. festival i appen (forside og festivalside); gemt lokalt, ingen konto.
 - **FR-002** Ugentligt job fredag kl. 17 dansk tid samler `Performance` med `firstSeen` efter sidste udgave
-  (ellers de seneste 7 dage); første hentning er baseline og ikke nyt. Aldrig to udgaver samme dag.
+  (ellers de seneste 7 dage); første hentning af en udgave (baseline) vises i sin egen uge som »annonceret indtil nu« (ændret 2026-12-18: ejeren
+  vil se navnene, festivalen allerede har annonceret). Aldrig to udgaver samme dag.
 - **FR-003** En udgave viser pr. navn: kunstner, dag/tid/scene (hvis kendt), Spotify-link og link til kortet i appen.
 - **FR-004** Uger uden nye navne: ingen udgave.
 - **FR-005** Udgaver er statiske filer (`app/data/news/`), så de virker offline, når de er hentet (VIII).

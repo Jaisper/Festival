@@ -1,7 +1,7 @@
 // AI text about this week's new artists (spec 003, revision 3). The text is written by a language model (Groq)
 // ONLY from a named source – the artist's Last.fm page (bio and tags) – and stored with that source (constitution II).
 // No source, a thin or ambiguous source, a name mismatch or an answer that fails validation → no text.
-// Usage: node scripts/enrich.mjs [--today YYYY-MM-DD] [--limit 40]  (at most 10 of them older names)
+// Usage: node scripts/enrich.mjs [--today YYYY-MM-DD] [--limit 80]  (at most 10 of them older names)
 // Needs GROQ_API_KEY and LASTFM_API_KEY; without them the step is skipped and the news still comes out.
 import { writeFileSync } from 'node:fs';
 import { pathToFileURL } from 'node:url';
@@ -103,10 +103,10 @@ export async function groqDescribe(name, source, { key, fetchImpl = fetch, model
   return { text: '', model: null };
 }
 
-// Adds description/genres to this week's new artists (first seen after `since` and after the baseline), then to at
+// Adds description/genres to this week's new artists (first seen after `since`, the baseline included), then to at
 // most `older` earlier artists (FR-010). An artist that got no text is marked `descriptionChecked` and not retried.
-export async function enrichLineup(lineup, { since, today, limit, older = 10, keys, fetchImpl = fetch, log = () => {}, pause = 300 }) {
-  const after = lineup.baseline > since ? lineup.baseline : since;
+export async function enrichLineup(lineup, { since, today, limit, older = 10, keys, fetchImpl = fetch, log = () => {}, pause = 1500 }) {
+  const after = since; // incl. the baseline in its own week, like news.mjs
   const active = lineup.performances.filter((p) => p.status !== 'cancelled');
   const fresh = new Set(active.filter((p) => p.firstSeen > after).map((p) => p.artistId));
   const playing = new Set(active.map((p) => p.artistId));
@@ -181,7 +181,7 @@ async function main(args) {
   }
   const opt = (n) => (args.includes(n) ? args[args.indexOf(n) + 1] : undefined);
   const today = opt('--today') ?? new Date().toISOString().slice(0, 10);
-  const limit = Number(opt('--limit') ?? 40);
+  const limit = Number(opt('--limit') ?? 80);
   const since = sinceFor(readIndex(), today);
   for (const festival of loadFestivals()) {
     const lineup = readLineup(festival);
