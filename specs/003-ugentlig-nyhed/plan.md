@@ -32,19 +32,22 @@ udgivelse. iPhone kræver hjemmeskærmsapp (iOS 16.4+).
 ### Constitution Check (tillæg)
 | Princip | Opfyldt ved |
 |---|---|
-| II Ingen opdigtede fakta | Modellen får kun Last.fm-bio og -tags og skal svare tomt, hvis kilden er utilstrækkelig. Navnetjek, afvisning af flertydige sider, årstalstjek og længdegrænse før noget gemmes. Kilde og link vises altid |
+| II Ingen opdigtede fakta | Modellen får kun Wikipedia-intro eller festivalens kunstnertekst og genrer og skal svare tomt, hvis kilden er utilstrækkelig. Navnetjek, afvisning af flertydige sider, årstalstjek og længdegrænse før noget gemmes. Kilde og link vises altid |
 | III Statisk først | Teksten laves i Actions og gemmes i `lineup.json`/udgaven – appen kalder ingen AI |
-| IV Dataminimering | Kun kunstnernavne sendes til Last.fm og Groq; ingen brugerdata |
-| VII Hensynsfuld indsamling | Ét Last.fm-opslag pr. ny kunstner; tekster genbruges; højst 40 opslag pr. kørsel |
-| IX Testdisciplin | Last.fm og Groq testes med falske svar (fetch injiceres); validering og fallback-model testes |
+| IV Dataminimering | Kun kunstnernavne sendes til Wikidata/Wikipedia/MusicBrainz og Groq; ingen brugerdata |
+| VII Hensynsfuld indsamling | Få opslag pr. ny kunstner (Wikidata, Wikipedia, evt. MusicBrainz højst 1/s, evt. festivalens side); tekster genbruges; højst 80 kunstnere pr. kørsel; 403 fra festivalen respekteres |
+| IX Testdisciplin | Kilderne og Groq testes med falske svar (fetch injiceres); validering og fallback-model testes |
 
 ### Tekniske valg
-- `scripts/enrich.mjs`: Last.fm `artist.getinfo` (autocorrect fra) → tjek → Groq chat completions (JSON-svar) med
+- `scripts/artist-sources.mjs`: Wikidata-søgning → præcis én musiker med navnet (MusicBrainz/Spotify/Discogs-ID eller
+  band-klasse; flere = tvetydig) → Wikipedia-intro (dansk hvis lang nok, ellers engelsk) → ellers festivalens kunstnerside
+  (afsnit, der nævner kunstneren). Genrer: Wikidata P136, ellers MusicBrainz.
+- `scripts/enrich.mjs`: kilde → Groq chat completions (JSON-svar) med
   `openai/gpt-oss-120b` og fallback `llama-3.3-70b-versatile` (006 FR-006) → validering → gemmes på kunstneren.
-  Uden `GROQ_API_KEY` eller `LASTFM_API_KEY` springes trinnet over (nyhederne udkommer stadig).
+  Uden `GROQ_API_KEY` springes trinnet over (nyhederne udkommer stadig).
 - Ældre navne (FR-010): efter ugens nye højst 10 ældre pr. kørsel. Får et navn ingen tekst (ingen side, tynd eller
   tvetydig kilde, afvist svar), markeres det `descriptionChecked: ÅÅÅÅ-MM-DD` og prøves ikke igen; ved nedbrud hos
-  Last.fm eller Groq markeres intet, så det prøves næste uge.
+  kilderne eller Groq markeres intet, så det prøves næste uge.
 - `news.mjs` lægger `about`, `genres`, `aboutSource`, `aboutUrl` på hvert navn i udgaven, så arkivet bevarer teksten,
   som den var den uge.
 - Arkiv: `app/nyheder/index.html` + `app/js/archive.js` (genbruger visningen fra forsiden, flyttet til `news-view.js`).

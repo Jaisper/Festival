@@ -26,7 +26,8 @@
 - `scripts/convert_cached_lineup.mjs` – konverterer gamle apps' `CACHED_LINEUP` med `festivals/<id>/archive/<år>.json`
 - `scripts/lineup.mjs` + `scripts/adapters/` – henter lineup til `app/data/<id>/<år>/lineup.json` (bevarer `firstSeen`)
 - `scripts/news.mjs` – ugentlige nyheder i appen (specs/003): `app/data/news/<dato>.json` + `index.json`
-- `scripts/enrich.mjs` – AI-tekst om nye navne (specs/003 rev. 3): kun fra Last.fm, Groq, valideret; gemmes på kunstneren
+- `scripts/enrich.mjs` – AI-tekst om nye navne (specs/003 rev. 3): Groq, valideret; gemmes på kunstneren
+- `scripts/artist-sources.mjs` – gratis kilder uden nøgle: Wikidata → Wikipedia, MusicBrainz (genrer), festivalens kunstnerside
 - `.github/workflows/news.yml` – fredag kl. 17: lineup → AI-tekst → udgave → build → commit → deploy
 - `app/` – statisk PWA, udgives på GitHub Pages
   - `index.html` – festivalvælger; `f/<id>/index.html` – festivalside med eget manifest (eget hjemmeskærmsikon)

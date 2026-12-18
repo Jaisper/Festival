@@ -17,10 +17,14 @@ export function daysBefore(date, days) {
   return d.toISOString().slice(0, 10);
 }
 
-// New = first seen after both the last issue and the first run (the baseline is not news). Cancelled are left out.
+// New = first seen after the last issue. The first fetch of an edition (the baseline) counts too: the names a
+// festival has announced so far are news to the users (shown as »annonceret indtil nu«). Cancelled are left out.
+// Only the coming edition's lineup is read, so earlier years never come back as news.
+export const isFirst = (lineup, since) => Boolean(lineup?.baseline && lineup.baseline > since);
+
 export function newItems(lineup, since) {
   if (!lineup) return [];
-  const after = lineup.baseline > since ? lineup.baseline : since;
+  const after = since;
   const artists = new Map(lineup.artists.map((a) => [a.id, a]));
   const stages = new Map((lineup.stages ?? []).map((s) => [s.id, s.name]));
   const days = new Map((lineup.days ?? []).map((d) => [d.key, d.label]));
@@ -54,7 +58,7 @@ export function buildIssue({ festivals, lineups, since, today }) {
   const sections = festivals
     .map((f) => {
       const lineup = lineups.get(f.id);
-      return { festival: f.id, year: lineup?.year ?? f.edition.year, items: newItems(lineup, since) };
+      return { festival: f.id, year: lineup?.year ?? f.edition.year, ...(isFirst(lineup, since) ? { first: true } : {}), items: newItems(lineup, since) };
     })
     .filter((s) => s.items.length);
   return sections.length ? { date: today, since, festivals: sections } : null;

@@ -89,3 +89,13 @@ test('ingen festival-ID\'er hardcodet i scripts/ (constitution I)', () => {
     }
   }
 });
+
+test('adapter: dag, dato og tid i linket er ikke en del af navnet', async () => {
+  const { linkName } = await import('../scripts/adapters/links.mjs');
+  assert.equal(linkName('Ons AMON AMARTH'), 'AMON AMARTH');
+  assert.equal(linkName('<span>Fredag</span><h3>Clutch</h3><time>21:00</time>'), 'Clutch');
+  assert.equal(linkName('<span class="d">Lør</span> <span>24/6</span> Babe Haven'), 'Babe Haven');
+  assert.equal(linkName('Sun Kil Moon'), 'Sun Kil Moon');
+  assert.equal(linkName('Tor Miller'), 'Tor Miller');
+  assert.equal(linkName('<b>Fri</b>'), 'Fri');
+});

@@ -73,3 +73,10 @@ export function pickIssue(index, date) {
   const dates = (index?.issues ?? []).map((e) => e.date);
   return dates.includes(date) ? date : dates[0] ?? null;
 }
+
+// "AI-sammenfattet fra Wikipedia (model)" → "AI-sammenfattet fra " + link "Wikipedia".
+export function sourceParts(aboutSource) {
+  const label = String(aboutSource ?? '').replace(/\s*\([^)]*\)\s*$/, '');
+  const m = label.match(/^(.*?\bfra )(.+)$/);
+  return m ? { lead: m[1], name: m[2] } : { lead: '', name: label || 'kilden' };
+}
