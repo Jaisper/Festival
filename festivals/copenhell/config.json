@@ -1,0 +1,28 @@
+{
+  "id": "copenhell",
+  "name": "Copenhell",
+  "shortName": "Copenhell",
+  "monogram": "CH",
+  "city": "København (Refshaleøen)",
+  "website": "https://copenhell.dk/",
+  "programUrl": "https://copenhell.dk/program/",
+  "edition": {
+    "year": 2027,
+    "start": "2027-06-23",
+    "end": "2027-06-26",
+    "source": "https://www.jambase.com/festivals/dk",
+    "verify": true
+  },
+  "theme": {
+    "brand": "#0a0a0a",
+    "onBrand": "#f0ebe4",
+    "bg": "#0a0a0a",
+    "surface": "#161616",
+    "text": "#f0ebe4",
+    "muted": "#a39e97",
+    "accent": "#c23c2c",
+    "onAccent": "#ffffff",
+    "highlight": "#d4a843",
+    "source": "Jaisper/CopenHell index.html"
+  }
+}

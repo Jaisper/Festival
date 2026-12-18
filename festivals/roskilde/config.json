@@ -1,0 +1,28 @@
+{
+  "id": "roskilde",
+  "name": "Roskilde Festival",
+  "shortName": "Roskilde",
+  "monogram": "RF",
+  "city": "Roskilde (Dyrskuepladsen)",
+  "website": "https://www.roskilde-festival.dk/",
+  "programUrl": "https://www.roskilde-festival.dk/program",
+  "edition": {
+    "year": 2027,
+    "start": "2027-06-26",
+    "end": "2027-07-03",
+    "source": "https://www.roskilde-festival.dk/en/press/press-kit",
+    "verify": false
+  },
+  "theme": {
+    "brand": "#e8621e",
+    "onBrand": "#ffffff",
+    "bg": "#e8621e",
+    "surface": "#fff4ec",
+    "text": "#1a1a1a",
+    "muted": "#2e2016",
+    "accent": "#1a1a1a",
+    "onAccent": "#ffffff",
+    "highlight": "#ffffff",
+    "source": "Jaisper/Roskilde index.html"
+  }
+}

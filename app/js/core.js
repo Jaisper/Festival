@@ -1,0 +1,62 @@
+// Shared core: data loading, theming, dates, service worker.
+
+export const BASE = document.body.dataset.base ?? './';
+
+export async function loadFestivals() {
+  const res = await fetch(`${BASE}data/festivals.json`, { cache: 'no-cache' });
+  if (!res.ok) throw new Error(`Kunne ikke hente festivaldata (${res.status})`);
+  return (await res.json()).festivals;
+}
+
+const THEME_KEYS = { brand: 'brand', onBrand: 'on-brand', bg: 'bg', surface: 'surface', text: 'text', muted: 'muted', accent: 'accent', onAccent: 'on-accent', highlight: 'highlight' };
+
+export function themeStyle(theme) {
+  return Object.entries(THEME_KEYS).map(([k, css]) => `--${css}:${theme[k]}`).join(';');
+}
+
+export function applyTheme(theme) {
+  for (const [k, css] of Object.entries(THEME_KEYS)) document.documentElement.style.setProperty(`--${css}`, theme[k]);
+  document.querySelector('meta[name="theme-color"]')?.setAttribute('content', theme.brand);
+}
+
+const dayMonth = new Intl.DateTimeFormat('da-DK', { day: 'numeric', month: 'long' });
+const parse = (iso) => new Date(`${iso}T12:00:00`);
+
+export function dateRange({ start, end }) {
+  const s = parse(start), e = parse(end);
+  return s.getMonth() === e.getMonth()
+    ? `${s.getDate()}.–${dayMonth.format(e)} ${e.getFullYear()}`
+    : `${dayMonth.format(s)} – ${dayMonth.format(e)} ${e.getFullYear()}`;
+}
+
+export function daysUntil(iso, now = new Date()) {
+  const today = new Date(now.getFullYear(), now.getMonth(), now.getDate());
+  return Math.round((parse(iso) - today) / 864e5);
+}
+
+export function countdown(edition, now = new Date()) {
+  const toStart = daysUntil(edition.start, now);
+  const toEnd = daysUntil(edition.end, now);
+  if (toStart > 1) return `${toStart} dage til`;
+  if (toStart === 1) return 'I morgen';
+  if (toEnd >= 0) return 'I gang nu';
+  return 'Slut for i år';
+}
+
+export function el(tag, attrs = {}, ...children) {
+  const node = document.createElement(tag);
+  for (const [k, v] of Object.entries(attrs)) {
+    if (v == null || v === false) continue;
+    if (k === 'style' && typeof v === 'string') node.setAttribute('style', v);
+    else if (k.startsWith('on')) node.addEventListener(k.slice(2), v);
+    else node.setAttribute(k, v === true ? '' : v);
+  }
+  for (const c of children.flat()) if (c != null && c !== false) node.append(c instanceof Node ? c : document.createTextNode(c));
+  return node;
+}
+
+export function registerServiceWorker() {
+  if ('serviceWorker' in navigator && location.protocol !== 'file:') {
+    navigator.serviceWorker.register(`${BASE}sw.js`, { scope: BASE }).catch(() => {});
+  }
+}

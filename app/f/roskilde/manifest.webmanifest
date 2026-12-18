@@ -1,0 +1,32 @@
+{
+  "id": "festival-roskilde",
+  "name": "Roskilde Festival 2027",
+  "short_name": "Roskilde",
+  "description": "Roskilde Festival 2027 – program, plan og nyheder",
+  "lang": "da",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#e8621e",
+  "theme_color": "#e8621e",
+  "icons": [
+    {
+      "src": "../../icons/roskilde-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "../../icons/roskilde-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "../../icons/roskilde-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

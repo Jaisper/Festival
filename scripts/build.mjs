@@ -1,0 +1,116 @@
+// Generates app/data/festivals.json, app/manifest.webmanifest and app/f/<id>/ from festivals/*/config.json.
+// Usage: node scripts/build.mjs          (write files)
+//        node scripts/build.mjs --check  (exit 1 if generated files are out of date)
+import { writeFileSync, mkdirSync, readFileSync, existsSync } from 'node:fs';
+import { join } from 'node:path';
+import { ROOT, loadFestivals, readJson, validate } from './lib.mjs';
+
+const APP = join(ROOT, 'app');
+const APP_NAME = 'Festivalsommer';
+const schema = readJson(join(ROOT, 'schemas', 'festival.schema.json'));
+
+const festivals = loadFestivals();
+const errors = festivals.flatMap((f) => validate(schema, f).map((e) => `${f.id ?? '?'}: ${e}`));
+if (errors.length) {
+  console.error(errors.join('\n'));
+  process.exit(1);
+}
+
+const json = (o) => JSON.stringify(o, null, 2) + '\n';
+const esc = (s) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/"/g, '&quot;');
+const icons = (prefix, id) => [
+  { src: `${prefix}icons/${id}-192.png`, sizes: '192x192', type: 'image/png', purpose: 'any' },
+  { src: `${prefix}icons/${id}-512.png`, sizes: '512x512', type: 'image/png', purpose: 'any' },
+  { src: `${prefix}icons/${id}-maskable-512.png`, sizes: '512x512', type: 'image/png', purpose: 'maskable' },
+];
+
+const files = new Map();
+
+files.set('data/festivals.json', json({
+  generated: 'scripts/build.mjs – rediger festivals/<id>/config.json, ikke denne fil',
+  festivals: festivals.map((f) => ({ ...f, path: `f/${f.id}/` })),
+}));
+
+files.set('manifest.webmanifest', json({
+  id: 'festivalsommer',
+  name: APP_NAME,
+  short_name: APP_NAME,
+  description: 'Program, plan og nyheder for de store danske musikfestivaler',
+  lang: 'da',
+  start_url: './',
+  scope: './',
+  display: 'standalone',
+  background_color: '#111111',
+  theme_color: '#111111',
+  icons: icons('', 'app'),
+  shortcuts: festivals.map((f) => ({
+    name: `${f.name} ${f.edition.year}`,
+    short_name: f.shortName,
+    url: `f/${f.id}/`,
+    icons: [{ src: `icons/${f.id}-192.png`, sizes: '192x192', type: 'image/png' }],
+  })),
+}));
+
+for (const f of festivals) {
+  const t = f.theme;
+  files.set(`f/${f.id}/manifest.webmanifest`, json({
+    id: `festival-${f.id}`,
+    name: `${f.name} ${f.edition.year}`,
+    short_name: f.shortName,
+    description: `${f.name} ${f.edition.year} – program, plan og nyheder`,
+    lang: 'da',
+    start_url: './',
+    scope: './',
+    display: 'standalone',
+    background_color: t.bg,
+    theme_color: t.brand,
+    icons: icons('../../', f.id),
+  }));
+
+  const vars = Object.entries({ brand: t.brand, 'on-brand': t.onBrand, bg: t.bg, surface: t.surface, text: t.text, muted: t.muted, accent: t.accent, 'on-accent': t.onAccent, highlight: t.highlight })
+    .map(([k, v]) => `--${k}:${v}`).join(';');
+  files.set(`f/${f.id}/index.html`, `<!doctype html>
+<!-- Genereret af scripts/build.mjs – rediger festivals/${f.id}/config.json -->
+<html lang="da">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>${esc(f.name)} ${f.edition.year}</title>
+<meta name="description" content="${esc(f.name)} ${f.edition.year} – program, plan og nyheder">
+<meta name="theme-color" content="${t.brand}">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="${esc(f.shortName)}">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../icons/${f.id}-180.png">
+<link rel="icon" href="../../icons/${f.id}-192.png">
+<link rel="stylesheet" href="../../css/app.css">
+<style>:root{${vars}}</style>
+</head>
+<body data-festival="${f.id}" data-base="../../">
+<main id="app" aria-live="polite"></main>
+<script type="module" src="../../js/festival.js"></script>
+</body>
+</html>
+`);
+}
+
+const check = process.argv.includes('--check');
+const stale = [];
+for (const [rel, content] of files) {
+  const path = join(APP, rel);
+  const current = existsSync(path) ? readFileSync(path, 'utf8') : null;
+  if (current === content) continue;
+  if (check) stale.push(rel);
+  else {
+    mkdirSync(join(path, '..'), { recursive: true });
+    writeFileSync(path, content);
+    console.log(`skrev app/${rel}`);
+  }
+}
+if (check && stale.length) {
+  console.error(`Ikke ajour – kør npm run build:\n${stale.map((s) => `  app/${s}`).join('\n')}`);
+  process.exit(1);
+}
+if (!check) console.log(`${festivals.length} festivaler: ${festivals.map((f) => f.id).join(', ')}`);

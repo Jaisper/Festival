@@ -1,0 +1,28 @@
+# CLAUDE.md
+
+## Arbejdsgang (spec-driven)
+1. Læs `.specify/memory/constitution.md` – den går forud for alt andet.
+2. Ny feature: opret `specs/NNN-kort-navn/` med `spec.md` → `plan.md` (inkl. Constitution Check) → `tasks.md`,
+   før der skrives kode. Brug `/speckit.*`-kommandoerne hvis Spec Kit er installeret (`specify init --here --ai claude`).
+3. Implementér task for task, og markér `[X]` i `tasks.md`.
+
+## Regler
+- Festivalspecifikke data (navn, datoer, farver, ikon, kilder) ligger kun i `festivals/<id>/config.json`.
+- Efter ændring i en config: kør `npm run build` – `app/data/festivals.json`, `app/manifest.webmanifest` og
+  `app/f/<id>/` genereres. `npm test` fejler, hvis de ikke er ajour.
+- Nye eller ændrede farver: `npm test` tjekker kontrast (WCAG AA). Ikoner: `python3 scripts/build_icons.py`.
+- Brugertekst på dansk, kode på engelsk.
+- Kør `npm test` før commit. Hellere flere små commits pr. spec end én stor.
+- Release: hæv versionen i `package.json`, tilføj en sektion øverst i `CHANGELOG.md`, tag `vX.Y.Z` på `main`.
+
+## Struktur
+- `festivals/<id>/config.json` – én pr. festival (schema: `schemas/festival.schema.json`)
+- `schemas/` – JSON-schemas for config og genererede data
+- `scripts/build.mjs` – genererer data, manifester og festivalsider fra configs
+- `scripts/build_icons.py` – genererer PNG-ikoner (192/512/180) pr. festival og til appen
+- `app/` – statisk PWA, udgives på GitHub Pages
+  - `index.html` – festivalvælger; `f/<id>/index.html` – festivalside med eget manifest (eget hjemmeskærmsikon)
+  - `js/core.js` (data og tema), `js/app.js` (vælger), `js/festival.js` (festivalside), `js/install.js` (genveje)
+  - `sw.js` – offline-cache
+- `tests/` – `node --test`
+- `specs/` – én mappe pr. feature

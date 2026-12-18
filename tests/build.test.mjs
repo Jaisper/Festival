@@ -1,0 +1,81 @@
+import { test } from 'node:test';
+import assert from 'node:assert/strict';
+import { execFileSync } from 'node:child_process';
+import { existsSync, readFileSync } from 'node:fs';
+import { join } from 'node:path';
+import { ROOT, loadFestivals, readJson, validate, contrast } from '../scripts/lib.mjs';
+
+const festivals = loadFestivals();
+const schema = readJson(join(ROOT, 'schemas', 'festival.schema.json'));
+
+test('scope: Copenhell, Roskilde og Smukfest', () => {
+  assert.deepEqual(festivals.map((f) => f.id).sort(), ['copenhell', 'roskilde', 'smukfest']);
+});
+
+for (const f of festivals) {
+  test(`${f.id}: config overholder schema`, () => {
+    assert.deepEqual(validate(schema, f), []);
+  });
+
+  test(`${f.id}: mappenavn = id`, () => {
+    assert.ok(existsSync(join(ROOT, 'festivals', f.id, 'config.json')));
+  });
+
+  test(`${f.id}: edition start ≤ slut`, () => {
+    assert.ok(f.edition.start <= f.edition.end);
+  });
+
+  test(`${f.id}: kontrast (WCAG AA)`, () => {
+    const t = f.theme;
+    const checks = [
+      ['text på bg', t.text, t.bg, 4.5],
+      ['text på surface', t.text, t.surface, 4.5],
+      ['text på brand', t.text, t.brand, 4.5],
+      ['muted på bg', t.muted, t.bg, 4.5],
+      ['onBrand på brand (stor tekst)', t.onBrand, t.brand, 3],
+      ['onAccent på accent (knap)', t.onAccent, t.accent, 4.5],
+    ];
+    for (const [name, fg, bg, min] of checks) {
+      const ratio = contrast(fg, bg);
+      assert.ok(ratio >= min, `${name}: ${ratio.toFixed(2)} < ${min}`);
+    }
+  });
+
+  test(`${f.id}: ikoner findes`, () => {
+    for (const size of ['180', '192', '512', 'maskable-512']) {
+      assert.ok(existsSync(join(ROOT, 'app', 'icons', `${f.id}-${size}.png`)), `${f.id}-${size}.png mangler – kør python3 scripts/build_icons.py`);
+    }
+  });
+
+  test(`${f.id}: egen festivalside med eget manifest (hjemmeskærmsikon)`, () => {
+    const html = readFileSync(join(ROOT, 'app', 'f', f.id, 'index.html'), 'utf8');
+    const manifest = readJson(join(ROOT, 'app', 'f', f.id, 'manifest.webmanifest'));
+    assert.match(html, /<link rel="manifest" href="manifest.webmanifest">/);
+    assert.match(html, new RegExp(`apple-touch-icon" href="../../icons/${f.id}-180.png"`));
+    assert.equal(manifest.id, `festival-${f.id}`);
+    assert.equal(manifest.theme_color, f.theme.brand);
+    assert.equal(manifest.start_url, './');
+    assert.equal(manifest.scope, './');
+  });
+}
+
+test('monogrammer er unikke', () => {
+  const m = festivals.map((f) => f.monogram);
+  assert.equal(new Set(m).size, m.length);
+});
+
+test('app-manifest har en genvej pr. festival', () => {
+  const manifest = readJson(join(ROOT, 'app', 'manifest.webmanifest'));
+  assert.deepEqual(manifest.shortcuts.map((s) => s.url).sort(), festivals.map((f) => `f/${f.id}/`).sort());
+});
+
+test('ingen festivalnavne hardcodet i app-koden (constitution I)', () => {
+  for (const file of ['js/core.js', 'js/app.js', 'js/festival.js', 'js/install.js', 'sw.js', 'css/app.css']) {
+    const src = readFileSync(join(ROOT, 'app', file), 'utf8').toLowerCase();
+    for (const f of festivals) assert.ok(!src.includes(f.id), `${file} nævner ${f.id}`);
+  }
+});
+
+test('genererede filer er ajour', () => {
+  execFileSync(process.execPath, [join(ROOT, 'scripts', 'build.mjs'), '--check'], { stdio: 'pipe' });
+});

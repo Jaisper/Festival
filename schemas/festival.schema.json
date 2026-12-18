@@ -1,0 +1,137 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "festival.schema.json",
+  "title": "Festival config",
+  "type": "object",
+  "required": [
+    "id",
+    "name",
+    "shortName",
+    "monogram",
+    "city",
+    "website",
+    "programUrl",
+    "edition",
+    "theme"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9-]+$"
+    },
+    "name": {
+      "type": "string",
+      "minLength": 1
+    },
+    "shortName": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 12
+    },
+    "monogram": {
+      "type": "string",
+      "pattern": "^[A-ZÆØÅ0-9]{1,3}$"
+    },
+    "city": {
+      "type": "string"
+    },
+    "website": {
+      "type": "string",
+      "pattern": "^https://"
+    },
+    "programUrl": {
+      "type": "string",
+      "pattern": "^https://"
+    },
+    "edition": {
+      "type": "object",
+      "required": [
+        "year",
+        "start",
+        "end",
+        "source",
+        "verify"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "year": {
+          "type": "integer",
+          "minimum": 2026
+        },
+        "start": {
+          "type": "string",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+        },
+        "end": {
+          "type": "string",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+        },
+        "source": {
+          "type": "string",
+          "pattern": "^https://"
+        },
+        "verify": {
+          "type": "boolean"
+        }
+      }
+    },
+    "theme": {
+      "type": "object",
+      "required": [
+        "brand",
+        "onBrand",
+        "bg",
+        "surface",
+        "text",
+        "muted",
+        "accent",
+        "onAccent",
+        "highlight",
+        "source"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "brand": {
+          "$ref": "#/$defs/hex"
+        },
+        "onBrand": {
+          "$ref": "#/$defs/hex"
+        },
+        "bg": {
+          "$ref": "#/$defs/hex"
+        },
+        "surface": {
+          "$ref": "#/$defs/hex"
+        },
+        "text": {
+          "$ref": "#/$defs/hex"
+        },
+        "muted": {
+          "$ref": "#/$defs/hex"
+        },
+        "accent": {
+          "$ref": "#/$defs/hex"
+        },
+        "onAccent": {
+          "$ref": "#/$defs/hex"
+        },
+        "highlight": {
+          "$ref": "#/$defs/hex"
+        },
+        "source": {
+          "type": "string"
+        },
+        "verify": {
+          "type": "boolean"
+        }
+      }
+    }
+  },
+  "$defs": {
+    "hex": {
+      "type": "string",
+      "pattern": "^#[0-9a-fA-F]{6}$"
+    }
+  }
+}

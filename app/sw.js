@@ -1,0 +1,41 @@
+// Offline cache – knows no festival by name (constitution I).
+// Shell: pre-cached. Everything else same-origin (festival pages, icons): stale-while-revalidate.
+// Data (data/*.json): network-first with cache fallback. Bump VERSION when shell files change.
+const VERSION = 'v1';
+const SHELL = `shell-${VERSION}`;
+const RUNTIME = 'runtime';
+const SHELL_URLS = [
+  './', 'index.html', 'manifest.webmanifest', 'css/app.css',
+  'js/core.js', 'js/app.js', 'js/festival.js', 'js/install.js',
+  'data/festivals.json', 'icons/app-192.png',
+];
+
+self.addEventListener('install', (event) => {
+  event.waitUntil(caches.open(SHELL).then((c) => c.addAll(SHELL_URLS)).then(() => self.skipWaiting()));
+});
+
+self.addEventListener('activate', (event) => {
+  event.waitUntil(
+    caches.keys()
+      .then((keys) => Promise.all(keys.filter((k) => k.startsWith('shell-') && k !== SHELL).map((k) => caches.delete(k))))
+      .then(() => self.clients.claim()));
+});
+
+const put = (req, res) => {
+  if (res.ok) { const copy = res.clone(); caches.open(RUNTIME).then((c) => c.put(req, copy)); }
+  return res;
+};
+
+self.addEventListener('fetch', (event) => {
+  const req = event.request;
+  const url = new URL(req.url);
+  if (req.method !== 'GET' || url.origin !== location.origin) return;
+  if (url.pathname.includes('/data/')) {
+    event.respondWith(fetch(req).then((res) => put(req, res)).catch(() => caches.match(req)));
+    return;
+  }
+  event.respondWith(caches.match(req).then((hit) => {
+    const network = fetch(req).then((res) => put(req, res)).catch(() => hit);
+    return hit || network;
+  }));
+});

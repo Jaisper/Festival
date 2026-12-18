@@ -1,0 +1,93 @@
+{
+  "generated": "scripts/build.mjs – rediger festivals/<id>/config.json, ikke denne fil",
+  "festivals": [
+    {
+      "id": "copenhell",
+      "name": "Copenhell",
+      "shortName": "Copenhell",
+      "monogram": "CH",
+      "city": "København (Refshaleøen)",
+      "website": "https://copenhell.dk/",
+      "programUrl": "https://copenhell.dk/program/",
+      "edition": {
+        "year": 2027,
+        "start": "2027-06-23",
+        "end": "2027-06-26",
+        "source": "https://www.jambase.com/festivals/dk",
+        "verify": true
+      },
+      "theme": {
+        "brand": "#0a0a0a",
+        "onBrand": "#f0ebe4",
+        "bg": "#0a0a0a",
+        "surface": "#161616",
+        "text": "#f0ebe4",
+        "muted": "#a39e97",
+        "accent": "#c23c2c",
+        "onAccent": "#ffffff",
+        "highlight": "#d4a843",
+        "source": "Jaisper/CopenHell index.html"
+      },
+      "path": "f/copenhell/"
+    },
+    {
+      "id": "roskilde",
+      "name": "Roskilde Festival",
+      "shortName": "Roskilde",
+      "monogram": "RF",
+      "city": "Roskilde (Dyrskuepladsen)",
+      "website": "https://www.roskilde-festival.dk/",
+      "programUrl": "https://www.roskilde-festival.dk/program",
+      "edition": {
+        "year": 2027,
+        "start": "2027-06-26",
+        "end": "2027-07-03",
+        "source": "https://www.roskilde-festival.dk/en/press/press-kit",
+        "verify": false
+      },
+      "theme": {
+        "brand": "#e8621e",
+        "onBrand": "#ffffff",
+        "bg": "#e8621e",
+        "surface": "#fff4ec",
+        "text": "#1a1a1a",
+        "muted": "#2e2016",
+        "accent": "#1a1a1a",
+        "onAccent": "#ffffff",
+        "highlight": "#ffffff",
+        "source": "Jaisper/Roskilde index.html"
+      },
+      "path": "f/roskilde/"
+    },
+    {
+      "id": "smukfest",
+      "name": "Smukfest",
+      "shortName": "Smukfest",
+      "monogram": "SF",
+      "city": "Skanderborg (Bøgeskoven)",
+      "website": "https://www.smukfest.dk/",
+      "programUrl": "https://www.smukfest.dk/",
+      "edition": {
+        "year": 2027,
+        "start": "2027-08-01",
+        "end": "2027-08-08",
+        "source": "https://festivaly.eu/smukfest-2027",
+        "verify": true
+      },
+      "theme": {
+        "brand": "#0f3d2e",
+        "onBrand": "#f3efe6",
+        "bg": "#0f3d2e",
+        "surface": "#16503d",
+        "text": "#f3efe6",
+        "muted": "#b9c7bd",
+        "accent": "#f2c94c",
+        "onAccent": "#0f3d2e",
+        "highlight": "#f2c94c",
+        "source": "Pladsholder (skovgrøn) – afventer Smukfests egne farver",
+        "verify": true
+      },
+      "path": "f/smukfest/"
+    }
+  ]
+}
