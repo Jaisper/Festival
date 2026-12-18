@@ -77,7 +77,7 @@ export function embeddedData(html) {
 }
 
 // The smallest JSON object around the first occurrence of needle, so we can see how one entry is built.
-export function objectAround(text, needle, max = 2500) {
+export function objectAround(text, needle, max = 8000) {
   const at = text.indexOf(needle);
   if (at < 0) return null;
   let depth = 0;
@@ -150,6 +150,10 @@ async function main(urls) {
             console.log(`      ${objectAround(data.text, needle) ?? '(ikke fundet)'}`);
             const seen = data.text.split(needle).length - 1;
             console.log(`    ${needle} forekommer ${seen} gange`);
+            for (const n of ['"name":"Musik 2027"', '"name":"Musik 2026"', '"name":"Musik"']) {
+              const at = data.text.indexOf(n);
+              console.log(`    ${n} ×${data.text.split(n).length - 1}: ${at < 0 ? '-' : data.text.slice(Math.max(0, at - 600), at + 300)}`);
+            }
           }
         }
       } catch (err) {
