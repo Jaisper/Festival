@@ -99,3 +99,15 @@ test('adapter: dag, dato og tid i linket er ikke en del af navnet', async () => 
   assert.equal(linkName('Tor Miller'), 'Tor Miller');
   assert.equal(linkName('<b>Fri</b>'), 'Fri');
 });
+
+test('merge: AI-tekst, genrer og kildens stavemåde bevares ved næste hentning', () => {
+  const festival = { id: 'x', edition: { year: 2027 }, lineup: { url: 'https://x.test/program' } };
+  const scraped = (name) => [{ slug: 'amon', name, url: 'https://x.test/artist/amon/' }];
+  const prev = mergeLineup(null, scraped('AMON AMARTH'), { festival, today: '2027-01-01' }).lineup;
+  Object.assign(prev.artists[0], { name: 'Amon Amarth', genres: ['melodic death metal'], description: 'Svensk band.', descriptionSource: 'AI-sammenfattet fra Wikipedia (m)', descriptionUrl: 'https://da.wikipedia.org/wiki/Amon_Amarth' });
+  const next = mergeLineup(prev, scraped('AMON AMARTH'), { festival, today: '2027-01-08' }).lineup.artists[0];
+  assert.deepEqual(next, prev.artists[0]);
+  const renamed = mergeLineup(prev, scraped('Amon Amarth (SE)'), { festival, today: '2027-01-08' }).lineup.artists[0];
+  assert.equal(renamed.name, 'Amon Amarth (SE)');
+  assert.equal(renamed.description, 'Svensk band.');
+});
