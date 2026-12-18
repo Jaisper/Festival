@@ -1,6 +1,9 @@
 # Changelog
 
 ## Ikke udgivet
+- 008: program og dagsplan efter Copenhell-appens model – dage, kolonne pr. scene, tidslinje, Min plan med deling;
+  Copenhell og Roskilde 2026 konverteret fra de gamle apps og vist, indtil 2027 er annonceret.
+- 001 T005–T007: `lineup.schema.json`, konvertering fra `CACHED_LINEUP`, tests.
 - 007: Tinderbox, NorthSide og Distortion tilføjet (constitution 1.1.0) – datoer og farver afventer bekræftelse.
 - 003 hurtig start: ugentligt nyhedsbrev om nye navne pr. festival i GitHub Actions (modtagere i secret).
 - Lineup-kilde i festival-config og adapter `links`; `lineup.json` med bevaret `firstSeen`, baseline og sikkerhedsnet.

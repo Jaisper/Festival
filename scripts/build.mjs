@@ -1,7 +1,7 @@
 // Generates app/data/festivals.json, app/manifest.webmanifest and app/f/<id>/ from festivals/*/config.json.
 // Usage: node scripts/build.mjs          (write files)
 //        node scripts/build.mjs --check  (exit 1 if generated files are out of date)
-import { writeFileSync, mkdirSync, readFileSync, existsSync } from 'node:fs';
+import { writeFileSync, mkdirSync, readFileSync, existsSync, readdirSync } from 'node:fs';
 import { join } from 'node:path';
 import { ROOT, loadFestivals, readJson, validate } from './lib.mjs';
 
@@ -26,9 +26,16 @@ const icons = (prefix, id) => [
 
 const files = new Map();
 
+// Years with a lineup in app/data/<id>/<year>/lineup.json (written by the pipeline or the 2026 conversion).
+const lineupYears = (id) => {
+  const dir = join(APP, 'data', id);
+  if (!existsSync(dir)) return [];
+  return readdirSync(dir).filter((y) => /^\d{4}$/.test(y) && existsSync(join(dir, y, 'lineup.json'))).map(Number).sort();
+};
+
 files.set('data/festivals.json', json({
   generated: 'scripts/build.mjs – rediger festivals/<id>/config.json, ikke denne fil',
-  festivals: festivals.map((f) => ({ ...f, path: `f/${f.id}/` })),
+  festivals: festivals.map((f) => ({ ...f, path: `f/${f.id}/`, lineupYears: lineupYears(f.id) })),
 }));
 
 files.set('manifest.webmanifest', json({

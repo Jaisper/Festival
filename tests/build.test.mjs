@@ -6,6 +6,9 @@ import { join } from 'node:path';
 import { ROOT, loadFestivals, readJson, validate, contrast } from '../scripts/lib.mjs';
 
 const festivals = loadFestivals();
+
+// CSS color-mix(in srgb, a (1-w), b w) – as used for .band.planned in app.css
+const mix = (a, b, w) => '#' + [1, 3, 5].map((i) => Math.round(parseInt(a.slice(i, i + 2), 16) * (1 - w) + parseInt(b.slice(i, i + 2), 16) * w).toString(16).padStart(2, '0')).join('');
 const schema = readJson(join(ROOT, 'schemas', 'festival.schema.json'));
 
 test('scope: de seks store festivaler (constitution 1.1.0)', () => {
@@ -38,6 +41,10 @@ for (const f of festivals) {
       ['muted på bg', t.muted, t.bg, 4.5],
       ['onBrand på brand (stor tekst)', t.onBrand, t.brand, 3],
       ['onAccent på accent (knap)', t.onAccent, t.accent, 4.5],
+      // Program cards (spec 008): text and times on cards, also when the card is in the plan
+      ['muted på surface (spilletid, scene)', t.muted, t.surface, 4.5],
+      ['text på kort i plan', t.text, mix(t.surface, t.accent, 0.08), 4.5],
+      ['muted på kort i plan', t.muted, mix(t.surface, t.accent, 0.08), 4.5],
     ];
     for (const [name, fg, bg, min] of checks) {
       const ratio = contrast(fg, bg);
@@ -74,7 +81,7 @@ test('app-manifest har en genvej pr. festival', () => {
 });
 
 test('ingen festivalnavne hardcodet i app-koden (constitution I)', () => {
-  for (const file of ['js/core.js', 'js/app.js', 'js/festival.js', 'js/install.js', 'sw.js', 'css/app.css']) {
+  for (const file of ['js/core.js', 'js/app.js', 'js/festival.js', 'js/install.js', 'js/program.js', 'js/schedule.js', 'sw.js', 'css/app.css']) {
     const src = readFileSync(join(ROOT, 'app', file), 'utf8').toLowerCase();
     for (const f of festivals) assert.ok(!src.includes(f.id), `${file} nævner ${f.id}`);
   }

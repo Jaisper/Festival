@@ -37,6 +37,9 @@ jobs:
         continue-on-error: true
         run: node scripts/lineup.mjs
 
+      - name: Byg (lineup-år i app/data/festivals.json)
+        run: npm run build
+
       - name: Send nyhedsbrev
         env:
           DRY_RUN: ${{ inputs.dry_run && '--dry-run' || '' }}
@@ -52,7 +55,7 @@ jobs:
       - name: Commit lineup og state
         if: ${{ !inputs.dry_run }}
         run: |
-          git add app/data newsletter
+          git add app newsletter
           if git diff --cached --quiet; then echo "Intet at committe"; exit 0; fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"

@@ -1,6 +1,6 @@
 # Feature 008 – Program og dagsplan (efter Copenhell-appens model)
 
-**Status**: Planlagt · **Oprettet**: 2026-12-18 · **Constitution**: 1.1.0 (I, II, VI, VIII)
+**Status**: Implementeret (T001–T006) – afventer test på telefon (T007) · **Oprettet**: 2026-12-18 · **Constitution**: 1.1.0 (I, II, VI, VIII)
 **Erstatter**: 004 T010
 
 ## Formål
@@ -23,7 +23,9 @@ festivaler – generisk, i hver festivals egne farver, uden festivalspecifik kod
 
 ## Krav
 - **FR-001** Data fra `app/data/<id>/<år>/lineup.json` (001/002). Ingen hardcodet lineup.
-- **FR-002** Dage (nøgle, navn, dato) og scener (id, navn, rækkefølge, standardvarighed) i festival-config.
+- **FR-002** Dage (nøgle, navn, dato) og scener (id, navn, rækkefølge, standardvarighed) i `lineup.json` pr. år
+  (de skifter fra år til år). Uden tid: standardlængde 60 min, medmindre scenen angiver andet.
+- **FR-008** Findes årets program ikke endnu, vises seneste år med en tydelig besked (`?year=` vælger år).
 - **FR-003** Planen gemmes kun lokalt (`localStorage`, nøgle pr. festival og år) – ingen konti (constitution IV).
 - **FR-004** Virker offline, når data er hentet (constitution VIII).
 - **FR-005** Mobil først: på smalle skærme vises scenerne som vandrette faner eller kan scrolles sidelæns; tidslinjen

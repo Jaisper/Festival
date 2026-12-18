@@ -29,7 +29,8 @@
         "source": "Pladsholder – afventer festivalens egne farver",
         "verify": true
       },
-      "path": "f/distortion/"
+      "path": "f/distortion/",
+      "lineupYears": []
     },
     {
       "id": "northside",
@@ -59,7 +60,8 @@
         "source": "Pladsholder – afventer festivalens egne farver",
         "verify": true
       },
-      "path": "f/northside/"
+      "path": "f/northside/",
+      "lineupYears": []
     },
     {
       "id": "copenhell",
@@ -94,7 +96,10 @@
         "highlight": "#d4a843",
         "source": "Jaisper/CopenHell index.html"
       },
-      "path": "f/copenhell/"
+      "path": "f/copenhell/",
+      "lineupYears": [
+        2026
+      ]
     },
     {
       "id": "tinderbox",
@@ -124,7 +129,8 @@
         "source": "Pladsholder – afventer festivalens egne farver",
         "verify": true
       },
-      "path": "f/tinderbox/"
+      "path": "f/tinderbox/",
+      "lineupYears": []
     },
     {
       "id": "roskilde",
@@ -159,7 +165,10 @@
         "highlight": "#ffffff",
         "source": "Jaisper/Roskilde index.html"
       },
-      "path": "f/roskilde/"
+      "path": "f/roskilde/",
+      "lineupYears": [
+        2026
+      ]
     },
     {
       "id": "smukfest",
@@ -189,7 +198,8 @@
         "source": "Pladsholder (skovgrøn) – afventer Smukfests egne farver",
         "verify": true
       },
-      "path": "f/smukfest/"
+      "path": "f/smukfest/",
+      "lineupYears": []
     }
   ]
 }

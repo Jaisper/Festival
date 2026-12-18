@@ -21,12 +21,14 @@
 - `schemas/` – JSON-schemas for config og genererede data
 - `scripts/build.mjs` – genererer data, manifester og festivalsider fra configs
 - `scripts/build_icons.py` – genererer PNG-ikoner (192/512/180) pr. festival og til appen
+- `scripts/convert_cached_lineup.mjs` – konverterer gamle apps' `CACHED_LINEUP` med `festivals/<id>/archive/<år>.json`
 - `scripts/lineup.mjs` + `scripts/adapters/` – henter lineup til `app/data/<id>/<år>/lineup.json` (bevarer `firstSeen`)
 - `scripts/newsletter.mjs` + `scripts/smtp.mjs` – ugentligt nyhedsbrev (specs/003); `newsletter/state.json` = sidst sendt
 - `.github/workflows/newsletter.yml` – ugentligt job: lineup → mails → commit. Modtagere i secret `NEWSLETTER_RECIPIENTS`
 - `app/` – statisk PWA, udgives på GitHub Pages
   - `index.html` – festivalvælger; `f/<id>/index.html` – festivalside med eget manifest (eget hjemmeskærmsikon)
   - `js/core.js` (data og tema), `js/app.js` (vælger), `js/festival.js` (festivalside), `js/install.js` (genveje)
+  - `js/schedule.js` (programlogik uden DOM, testes i Node), `js/program.js` (dagsplan, tidslinje, Min plan – specs/008)
   - `sw.js` – offline-cache
 - `tests/` – `node --test`
 - `specs/` – én mappe pr. feature
