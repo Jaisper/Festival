@@ -1,0 +1,70 @@
+name: Ugentligt nyhedsbrev (nye navne)
+
+# Spec 003, hurtig start: hent lineup → send mails → commit lineup og state.
+# Committes først efter afsendelse, så en fejlet afsendelse finder de samme navne igen næste gang.
+
+on:
+  schedule:
+    # Pladsholder (åbent punkt i specs/003/plan.md): fredag 07:00 UTC = 08:00 dansk vintertid / 09:00 sommertid
+    - cron: '0 7 * * 5'
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: 'Send ingen mails (skriv dem kun i loggen som antal) og commit intet'
+        type: boolean
+        default: true
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: newsletter
+  cancel-in-progress: false
+
+jobs:
+  newsletter:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm test
+
+      - name: Hent lineup (én festival, der fejler, stopper ikke de andre)
+        id: lineup
+        continue-on-error: true
+        run: node scripts/lineup.mjs
+
+      - name: Send nyhedsbrev
+        env:
+          DRY_RUN: ${{ inputs.dry_run && '--dry-run' || '' }}
+          NEWSLETTER_RECIPIENTS: ${{ secrets.NEWSLETTER_RECIPIENTS }}
+          MAIL_FROM: ${{ secrets.MAIL_FROM }}
+          SMTP_HOST: ${{ secrets.SMTP_HOST }}
+          SMTP_PORT: ${{ secrets.SMTP_PORT }}
+          SMTP_USER: ${{ secrets.SMTP_USER }}
+          SMTP_PASSWORD: ${{ secrets.SMTP_PASSWORD }}
+          APP_URL: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}/
+        run: node scripts/newsletter.mjs $DRY_RUN
+
+      - name: Commit lineup og state
+        if: ${{ !inputs.dry_run }}
+        run: |
+          git add app/data newsletter
+          if git diff --cached --quiet; then echo "Intet at committe"; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Nyhedsbrev: lineup og state $(date -u +%F) (via Actions)"
+          git push
+          # Push med GITHUB_TOKEN starter ikke andre workflows – start deploy eksplicit
+          gh workflow run pages.yml --ref "${GITHUB_REF_NAME}"
+        env:
+          GH_TOKEN: ${{ github.token }}
+
+      - name: Fejl, hvis en festival ikke kunne hentes
+        if: ${{ steps.lineup.outcome == 'failure' }}
+        run: |
+          echo "::error::Mindst én festivals lineup kunne ikke hentes – se trinnet 'Hent lineup'"
+          exit 1

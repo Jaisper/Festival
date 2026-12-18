@@ -12,6 +12,7 @@
   `app/f/<id>/` genereres. `npm test` fejler, hvis de ikke er ajour.
 - Nye eller ændrede farver: `npm test` tjekker kontrast (WCAG AA). Ikoner: `python3 scripts/build_icons.py`.
 - Brugertekst på dansk, kode på engelsk.
+- Lineup-kilder står i config (`lineup.url`, `lineup.artistPath`) – aldrig i `scripts/`. Ingen e-mailadresser i repo eller logs.
 - Kør `npm test` før commit. Hellere flere små commits pr. spec end én stor.
 - Release: hæv versionen i `package.json`, tilføj en sektion øverst i `CHANGELOG.md`, tag `vX.Y.Z` på `main`.
 
@@ -20,6 +21,9 @@
 - `schemas/` – JSON-schemas for config og genererede data
 - `scripts/build.mjs` – genererer data, manifester og festivalsider fra configs
 - `scripts/build_icons.py` – genererer PNG-ikoner (192/512/180) pr. festival og til appen
+- `scripts/lineup.mjs` + `scripts/adapters/` – henter lineup til `app/data/<id>/<år>/lineup.json` (bevarer `firstSeen`)
+- `scripts/newsletter.mjs` + `scripts/smtp.mjs` – ugentligt nyhedsbrev (specs/003); `newsletter/state.json` = sidst sendt
+- `.github/workflows/newsletter.yml` – ugentligt job: lineup → mails → commit. Modtagere i secret `NEWSLETTER_RECIPIENTS`
 - `app/` – statisk PWA, udgives på GitHub Pages
   - `index.html` – festivalvælger; `f/<id>/index.html` – festivalside med eget manifest (eget hjemmeskærmsikon)
   - `js/core.js` (data og tema), `js/app.js` (vælger), `js/festival.js` (festivalside), `js/install.js` (genveje)

@@ -1,6 +1,6 @@
 # Feature 003 – Ugentligt nyhedsbrev om nye kunstnere
 
-**Status**: Planlagt (prioritet: høj – Copenhell og Roskilde annoncerer 2027-navne nu) · **Oprettet**: 2026-12-18
+**Status**: Hurtig start implementeret – se plan.md/tasks.md (prioritet: høj – Copenhell og Roskilde annoncerer 2027-navne nu) · **Oprettet**: 2026-12-18
 **Constitution**: 1.0.0 (II, III, IV)
 
 ## Formål

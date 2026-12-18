@@ -1,15 +1,15 @@
 # Tasks – feature 003
 
 ## Hurtig start (Actions + modtagerliste i secret)
-- [ ] T001 `lineup` i festival-schema (url, artistPath, verify) + kilder for Copenhell og Roskilde
-- [ ] T002 Adapter `links` (`scripts/adapters/links.mjs`) + tests mod HTML-fixtures
-- [ ] T003 Lineup-merge med bevaret `firstSeen`, baseline, `cancelled` og sikkerhedsnet (`scripts/lineup.mjs`) + tests
-- [ ] T004 Nyhedsbrev: udvælgelse af nye navne, gruppering pr. modtager, HTML + tekst, escaping, ingen tom mail
+- [X] T001 `lineup` i festival-schema (url, artistPath, verify) + kilder for Copenhell og Roskilde
+- [X] T002 Adapter `links` (`scripts/adapters/links.mjs`) + tests mod HTML-fixtures
+- [X] T003 Lineup-merge med bevaret `firstSeen`, baseline, `cancelled` og sikkerhedsnet (`scripts/lineup.mjs`) + tests
+- [X] T004 Nyhedsbrev: udvælgelse af nye navne, gruppering pr. modtager, HTML + tekst, escaping, ingen tom mail
       (`scripts/newsletter.mjs`) + tests
-- [ ] T005 SMTP-klient uden afhængigheder (`scripts/smtp.mjs`) + test mod lokal SMTP-server
-- [ ] T006 Workflow `.github/workflows/newsletter.yml` (ugentligt, `dry_run`, commit efter afsendelse)
-- [ ] T007 Test: ingen festival-ID'er i `scripts/` (constitution I)
-- [ ] T008 Dokumentation: README, CLAUDE.md, CHANGELOG
+- [X] T005 SMTP-klient uden afhængigheder (`scripts/smtp.mjs`) + test mod lokal SMTP-server
+- [X] T006 Workflow `.github/workflows/newsletter.yml` (ugentligt, `dry_run`, commit efter afsendelse)
+- [X] T007 Test: ingen festival-ID'er i `scripts/` (constitution I)
+- [X] T008 Dokumentation: README, CLAUDE.md, CHANGELOG
 - [ ] T009 Gem rigtige sider som fixtures (`tests/fixtures/<id>/`) fra første kørsel, bekræft kilder → `verify: false`
 - [ ] T010 Find kilde til Smukfests lineup → `lineup` i config
 - [ ] T011 Beslut ugedag/klokkeslæt, mailtjeneste og afsenderdomæne (åbne punkter i plan.md)
