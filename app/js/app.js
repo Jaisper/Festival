@@ -185,13 +185,11 @@ async function main() {
     const grid = el('ul', { class: 'festival-grid', role: 'list' }, festivals.map(festivalCard));
     app.replaceChildren(
       el('header', { class: 'hero' },
-        el('span', { class: 'halftone-sun', 'aria-hidden': 'true' }),
-        el('p', { class: 'stamp' }, 'Uofficiel', el('br'), `${festivals.length} festivaler`),
+        el('img', { class: 'hero-icon', src: 'icons/app-192.png', alt: '', width: 192, height: 192 }),
         el('h1', { class: 'hero-title', 'aria-label': 'Festivalsommer 2027' },
           el('span', { class: 'ht-1', 'aria-hidden': 'true' }, 'Festival'),
-          el('span', { class: 'ht-2', 'aria-hidden': 'true' }, 'sommer'),
-          el('span', { class: 'ht-3', 'aria-hidden': 'true' }, '2027')),
-        el('p', { class: 'hero-lead' }, 'Program · din plan · nye navne hver fredag. Læg den på hjemmeskærmen.')),
+          el('span', { class: 'ht-2', 'aria-hidden': 'true' }, 'sommer')),
+        el('p', { class: 'hero-lead' }, `2027 · ${festivals.length} festivaler · program · din plan · nye navne hver fredag`)),
       searchBox(festivals, grid),
       grid,
       await lineupPoster(),

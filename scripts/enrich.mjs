@@ -2,7 +2,7 @@
 // ONLY from a named, free source – the artist's Wikipedia article (found via Wikidata) or the festival's own artist
 // page (scripts/artist-sources.mjs) – and stored with that source (constitution II).
 // No source, a thin or ambiguous source, or an answer that fails validation → no text.
-// Usage: node scripts/enrich.mjs [--today YYYY-MM-DD] [--limit 80]  (at most 10 of them older names)
+// Usage: node scripts/enrich.mjs [--today YYYY-MM-DD] [--limit 80] [--minutes 12]  (at most 10 of them older names)
 // Needs GROQ_API_KEY; without it the step is skipped and the news still comes out.
 import { writeFileSync } from 'node:fs';
 import { pathToFileURL } from 'node:url';
@@ -98,7 +98,10 @@ export async function groqDescribe(name, source, { key, fetchImpl = fetch, model
 
 // Adds description/genres to this week's new artists (first seen after `since`, the baseline included), then to at
 // most `older` earlier artists (FR-010). An artist that got no text is marked `descriptionChecked` and not retried.
-export async function enrichLineup(lineup, { since, today, limit, older = 10, keys, fetchImpl = fetch, log = () => {}, pause = 1500, wait } = {}) {
+// Brakes so a run never drags on (Groq's free tier can answer 429 for a long time): stop when no model answered
+// for two artists in a row, or when the deadline (ms timestamp) has passed. Those artists stay open → next week.
+export const GROQ_DOWN_LIMIT = 2;
+export async function enrichLineup(lineup, { since, today, limit, older = 10, keys, fetchImpl = fetch, log = () => {}, pause = 1500, wait, deadline = Infinity, now = Date.now } = {}) {
   const after = since; // incl. the baseline in its own week, like news.mjs
   const active = lineup.performances.filter((p) => p.status !== 'cancelled');
   const fresh = new Set(active.filter((p) => p.firstSeen > after).map((p) => p.artistId));
@@ -117,7 +120,13 @@ export async function enrichLineup(lineup, { since, today, limit, older = 10, ke
   };
   const pageUrl = new Map(lineup.performances.map((p) => [p.artistId, p.url]));
   let failures = 0;
+  let groqDown = 0;
+  let stopped = null;
   for (const artist of todo) {
+    if (now() > deadline) {
+      stopped = 'tidsloftet for AI-tekst er nået – resten får tekst næste uge';
+      break;
+    }
     let source;
     try {
       source = await artistSource(artist.name, { pageUrl: pageUrl.get(artist.id), fetchImpl, mbPause: pause ? 1500 : 0 });
@@ -150,8 +159,13 @@ export async function enrichLineup(lineup, { since, today, limit, older = 10, ke
     if (!text) {
       if (model) giveUp(artist); // no model answered (rate limit, outage) → try again next week
       log(`${artist.name}: ${model ? 'svaret blev afvist eller var tomt' : `ingen model svarede (${groqError()})`} – ingen tekst`);
+      if (!model && ++groqDown >= GROQ_DOWN_LIMIT) {
+        stopped = 'Groq svarede ikke to gange i træk – resten får tekst næste uge';
+        break;
+      }
       continue;
     }
+    groqDown = 0;
     artist.description = text;
     artist.descriptionSource = `${sourceLabel(source)} (${model})`;
     delete artist.descriptionChecked;
@@ -160,7 +174,8 @@ export async function enrichLineup(lineup, { since, today, limit, older = 10, ke
     log(`${artist.name}: tekst skrevet`);
     if (pause) await new Promise((r) => setTimeout(r, pause));
   }
-  return { checked: todo.length, changed };
+  if (stopped) log(stopped);
+  return { checked: todo.length, changed, stopped };
 }
 
 async function main(args) {
@@ -173,12 +188,14 @@ async function main(args) {
   const today = opt('--today') ?? new Date().toISOString().slice(0, 10);
   const limit = Number(opt('--limit') ?? 80);
   const since = sinceFor(readIndex(), today);
+  const deadline = Date.now() + Number(opt('--minutes') ?? 12) * 60000; // shared by all festivals
   for (const festival of loadFestivals()) {
     const lineup = readLineup(festival);
     if (!lineup) continue;
-    const { checked, changed } = await enrichLineup(lineup, { since, today, limit, keys, log: (m) => console.log(`${festival.id}: ${m}`) });
+    const { checked, changed, stopped } = await enrichLineup(lineup, { since, today, limit, keys, deadline, log: (m) => console.log(`${festival.id}: ${m}`) });
     if (changed) writeFileSync(lineupPath(festival), JSON.stringify(lineup, null, 2) + '\n');
     console.log(`${festival.id}: ${checked} nye kunstnere tjekket, ${changed} ændret`);
+    if (stopped) break; // Groq or the clock is the limit for every festival
   }
 }
 

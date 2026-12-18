@@ -19,8 +19,8 @@ export function pickYear(festival, requested) {
 async function programSection(festival) {
   const officialLink = el('a', { class: 'link', href: festival.programUrl, rel: 'noopener', target: '_blank' }, `Se det officielle program hos ${festival.shortName} ↗`);
   const year = pickYear(festival, Number(new URLSearchParams(location.search).get('year')));
-  const intro = (text) => el('section', { class: 'card', 'aria-labelledby': 'program-h' },
-    el('h2', { id: 'program-h' }, 'Program'), el('p', {}, text), officialLink);
+  const intro = (text) => el('section', { class: 'program-section', 'aria-labelledby': 'program-h' },
+    el('h2', { id: 'program-h', class: 'section-label' }, 'Program'), el('p', { class: 'program-note' }, text), officialLink);
   if (!year) return intro('Programmet annonceres løbende. Nye navne kommer her, så snart de er offentliggjort.');
   try {
     const res = await fetch(`${BASE}data/${festival.id}/${year}/lineup.json`);
@@ -28,9 +28,9 @@ async function programSection(festival) {
     const lineup = await res.json();
     const older = year !== festival.edition.year;
     return el('section', { class: 'program-section', 'aria-labelledby': 'program-h' },
-      el('div', { class: 'card' },
-        el('h2', { id: 'program-h' }, `Program ${year}`),
-        older ? el('p', {}, `Programmet for ${festival.edition.year} er ikke annonceret endnu. Her er programmet fra ${year}.`) : null,
+      el('div', { class: 'program-intro' },
+        el('h2', { id: 'program-h', class: 'section-label' }, `Program ${year}`),
+        older ? el('p', { class: 'program-note' }, `Programmet for ${festival.edition.year} er ikke annonceret endnu. Her er programmet fra ${year}.`) : null,
         officialLink),
       renderProgram({ festival, lineup }));
   } catch {
@@ -70,17 +70,17 @@ async function main() {
     app.replaceChildren(
       el('nav', { class: 'topbar' },
         el('a', { href: BASE, class: 'back' }, '← Alle festivaler')),
-      el('header', { class: 'festival-hero' },
-        el('p', { class: 'kicker' }, countdown(edition)),
-        el('h1', {}, festival.name, ' ', el('span', { class: 'year' }, String(edition.year))),
-        el('p', { class: 'meta' }, `${dateRange(edition)} · ${festival.city}`),
-        edition.verify ? el('p', { class: 'small meta' }, 'Datoer afventer bekræftelse fra festivalen.') : null),
+      el('header', { class: 'fest-head' },
+        el('h1', { class: 'fest-logo' }, festival.name),
+        el('p', { class: 'fest-sub' }, `${dateRange(edition)} · ${festival.city}`),
+        el('p', { class: 'fest-badges' },
+          el('span', { class: 'year-badge' }, String(edition.year)),
+          el('span', { class: 'fest-count' }, countdown(edition))),
+        edition.verify ? el('p', { class: 'fest-verify' }, 'Datoer afventer bekræftelse fra festivalen.') : null,
+        el('div', { class: 'fest-actions' },
+          followButton(festival),
+          el('a', { class: 'link small', href: `${BASE}#nyheder` }, 'Ugens nye navne på forsiden →'))),
       await programSection(festival),
-      el('section', { class: 'card', 'aria-labelledby': 'news-h' },
-        el('h2', { id: 'news-h' }, 'Ugens nye navne'),
-        el('p', {}, `Hver fredag kl. 17 samler forsiden ugens nye navne fra de festivaler, du følger.`),
-        followButton(festival),
-        el('a', { class: 'link small', href: `${BASE}#nyheder` }, 'Se nyhederne på forsiden')),
       installCard(festival));
     document.title = `${festival.name} ${edition.year}`;
     focusFromHash();

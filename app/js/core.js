@@ -1,4 +1,5 @@
 // Shared core: data loading, theming, dates, service worker.
+import { inks } from './colors.js';
 
 export const BASE = document.body.dataset.base ?? './';
 
@@ -11,11 +12,15 @@ export async function loadFestivals() {
 const THEME_KEYS = { brand: 'brand', onBrand: 'on-brand', bg: 'bg', surface: 'surface', text: 'text', muted: 'muted', accent: 'accent', onAccent: 'on-accent', highlight: 'highlight' };
 
 export function themeStyle(theme) {
-  return Object.entries(THEME_KEYS).map(([k, css]) => `--${css}:${theme[k]}`).join(';');
+  const { time, pop } = inks(theme);
+  return [...Object.entries(THEME_KEYS).map(([k, css]) => `--${css}:${theme[k]}`), `--time:${time}`, `--pop:${pop}`].join(';');
 }
 
 export function applyTheme(theme) {
   for (const [k, css] of Object.entries(THEME_KEYS)) document.documentElement.style.setProperty(`--${css}`, theme[k]);
+  const { time, pop } = inks(theme);
+  document.documentElement.style.setProperty('--time', time);
+  document.documentElement.style.setProperty('--pop', pop);
   document.querySelector('meta[name="theme-color"]')?.setAttribute('content', theme.brand);
 }
 
