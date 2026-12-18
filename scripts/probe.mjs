@@ -24,6 +24,36 @@ export function summarize(status, headers, body) {
   return { status, head, title, hints, bytes: body.length };
 }
 
+// Links on the page grouped by path pattern (first two path segments), so an adapter's artistPath can be chosen:
+// [{ pattern, count, examples: [{ href, text }] }], most frequent first. Same-site links only.
+export function linkPatterns(html, base) {
+  const origin = new URL(base).origin;
+  const groups = new Map();
+  for (const [, attrs, inner] of html.matchAll(/<a\b([^>]*)>([\s\S]*?)<\/a>/gi)) {
+    const href = attrs.match(/\bhref\s*=\s*["']([^"']+)["']/i)?.[1];
+    if (!href) continue;
+    let u;
+    try {
+      u = new URL(href, base);
+    } catch {
+      continue;
+    }
+    if (u.origin !== origin) continue;
+    const segs = u.pathname.split('/').filter(Boolean);
+    if (segs.length < 2) continue;
+    const pattern = `/${segs[0]}/${segs.length > 2 ? `${segs[1]}/…` : '…'}`;
+    const text = inner.replace(/<[^>]*>/g, ' ').replace(/\s+/g, ' ').trim().slice(0, 60);
+    const g = groups.get(pattern) ?? { pattern, count: 0, examples: [], seen: new Set() };
+    if (!g.seen.has(u.pathname)) {
+      g.seen.add(u.pathname);
+      g.count++;
+      if (g.examples.length < 4) g.examples.push({ href: u.pathname, text });
+    }
+    groups.set(pattern, g);
+  }
+  return [...groups.values()].sort((a, b) => b.count - a.count).map(({ seen, ...g }) => g);
+}
+
 export function robotsFor(text, agent = 'festival-platform-bot') {
   // Groups that apply to us or to everyone, with their rules (as written – we only report, never decide here).
   const lines = text.split(/\r?\n/).map((l) => l.replace(/#.*/, '').trim()).filter(Boolean);
@@ -50,10 +80,18 @@ async function main(urls) {
     console.log(`\n=== ${url}`);
     for (const [name, headers] of Object.entries(VARIANTS)) {
       try {
-        const res = await fetch(url, { headers, redirect: 'manual', signal: AbortSignal.timeout(20000) });
-        const s = summarize(res.status, res.headers, await res.text());
+        const res = await fetch(url, { headers, redirect: 'follow', signal: AbortSignal.timeout(20000) });
+        const body = await res.text();
+        const s = summarize(res.status, res.headers, body);
         console.log(`--- ${name}: HTTP ${s.status} · ${s.bytes} bytes · titel: ${s.title || '(ingen)'}${s.hints.length ? ` · ord: ${s.hints.join(', ')}` : ''}`);
         for (const h of s.head) console.log(`    ${h}`);
+        if (res.ok && name === 'som nu') {
+          const scripts = (body.match(/<script\b/gi) ?? []).length;
+          console.log(`    links pr. mønster (${scripts} <script>; få links + mange scripts = siden bygges i browseren):`);
+          for (const g of linkPatterns(body, url).slice(0, 12)) {
+            console.log(`    ${String(g.count).padStart(4)}  ${g.pattern}   fx ${g.examples.map((e) => `${e.href} »${e.text}«`).join(' · ')}`);
+          }
+        }
       } catch (err) {
         console.log(`--- ${name}: fejl: ${err.message}`);
       }

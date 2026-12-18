@@ -14,3 +14,13 @@ test('probe: robots.txt – regler for alle og for vores bot', () => {
   const txt = 'User-agent: Googlebot\nDisallow: /g\n\nUser-agent: *\nDisallow: /admin # nej\nAllow: /program\nCrawl-delay: 5\n';
   assert.deepEqual(robotsFor(txt), ['Disallow: /admin', 'Allow: /program', 'Crawl-delay: 5']);
 });
+
+test('probe: links grupperet efter mønster, kun samme site, flest først', async () => {
+  const { linkPatterns } = await import('../scripts/probe.mjs');
+  const html = '<a href="/program/musik/a-band">A Band</a><a href="/program/musik/b">B</a><a href="/program/musik/b">B igen</a>'
+    + '<a href="/info/faq">FAQ</a><a href="https://other.test/x/y">ude</a><a href="/">forside</a>';
+  assert.deepEqual(linkPatterns(html, 'https://fest.test/program'), [
+    { pattern: '/program/musik/…', count: 2, examples: [{ href: '/program/musik/a-band', text: 'A Band' }, { href: '/program/musik/b', text: 'B' }] },
+    { pattern: '/info/…', count: 1, examples: [{ href: '/info/faq', text: 'FAQ' }] },
+  ]);
+});
