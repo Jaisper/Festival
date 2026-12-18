@@ -1,0 +1,868 @@
+{
+  "festival": "copenhell",
+  "year": 2027,
+  "source": "https://copenhell.dk/program/",
+  "baseline": "2026-12-18",
+  "artists": [
+    {
+      "id": "amon-amarth-2",
+      "name": "Amon Amarth",
+      "genres": [
+        "melodic death metal"
+      ],
+      "description": "Amon Amarth er et svensk melodic death metal-band fra Tumba, der blev dannet i 1988 under navnet Scum og spillede grindcore. I 1992 skiftede de navn til Amon Amarth, et navn fra J.R.R. Tolkiens Midgård, og fokuserer på vikingetemaer.",
+      "descriptionSource": "AI-sammenfattet fra Wikipedia (openai/gpt-oss-120b)",
+      "descriptionUrl": "https://da.wikipedia.org/wiki/Amon_Amarth"
+    },
+    {
+      "id": "angel-dust-2",
+      "name": "Angel Dust",
+      "genres": [
+        "power metal",
+        "heavy metal music",
+        "speed metal"
+      ],
+      "description": "Angel Dust er et tysk heavy metal-band fra Dortmund. Bandet var oprindeligt aktiv fra 1984 til 1990 som speed- og thrashmetal, og de skiftede til en power/progressiv metal-lyd, da de genopstod i 1998.",
+      "descriptionSource": "AI-sammenfattet fra Wikipedia (openai/gpt-oss-120b)",
+      "descriptionUrl": "https://en.wikipedia.org/wiki/Angel_Dust_(German_band)"
+    },
+    {
+      "id": "ashes-of-billy-2",
+      "name": "ASHES OF BILLY",
+      "description": "ASHES OF BILLY er et rockband fra Roskilde med Daniel Aabenhus Herman (guitar/vokal), Anton Stampe (bas) og Johan Borgaa (trommer). Deres lyd beskrives som grungy, punket heavyrock med påvirkning fra 90’ernes Seattle. Bandet har spillet koncerter i Danmark, på Summer of ’99 Festival i USA og Sweden Rock samt på COPENHELLs Gehenna-scene.",
+      "descriptionSource": "AI-sammenfattet fra festivalens side (openai/gpt-oss-120b)",
+      "descriptionUrl": "https://copenhell.dk/artist/ashes-of-billy-2/"
+    },
+    {
+      "id": "babe-haven-2",
+      "name": "Babe Haven",
+      "description": "Babe Haven er et band fra North Carolina, der kombinerer 90'ernes feministiske punk med tunge riffs. Deres musik blander riot grrrl, nu‑metal, thrash og hardcore og teksterne omhandler sexisme, LGBT+-spørgsmål og kvinders rolle i rock. De har delt scene med Mannequin Pussy, Otoboke Beaver og Soft Play.",
+      "descriptionSource": "AI-sammenfattet fra festivalens side (openai/gpt-oss-120b)",
+      "descriptionUrl": "https://copenhell.dk/artist/babe-haven-2/"
+    },
+    {
+      "id": "bad-breeding-2",
+      "name": "BAD BREEDING",
+      "description": "BAD BREEDING er et britisk hardcore-band fra Stevenage, der beskrives som industrielt anarkopunk med rå intensitet. Deres tekster fokuserer på nedskæringspolitik, afindustrialisering og udfordringer i den britiske arbejderklasse.",
+      "descriptionSource": "AI-sammenfattet fra festivalens side (openai/gpt-oss-120b)",
+      "descriptionUrl": "https://copenhell.dk/artist/bad-breeding-2/"
+    },
+    {
+      "id": "baest-2",
+      "name": "Baest",
+      "genres": [
+        "death metal"
+      ],
+      "description": "BAEST er et dansk dødsmetalband fra Aarhus. De har spillet på festivaler som Copenhell, Roskilde Festival og Royal Metal Fest. Bandet har vundet Gaffa-prisen for \"Årets Danske Hardrock/Metal udgivelse\" flere gange.",
+      "descriptionSource": "AI-sammenfattet fra Wikipedia (openai/gpt-oss-120b)",
+      "descriptionUrl": "https://da.wikipedia.org/wiki/Baest"
+    },
+    {
+      "id": "big-ass-truck-i-e",
+      "name": "BIG ASS TRUCK I.E.",
+      "description": "BIG ASS TRUCK I.E. kommer fra San Bernardino i Inland Empire øst for Los Angeles. De spiller tung beatdown hardcore med tunge riffs og breakdowns. Bandet har udgivet en demo, flere singler og har spillet på amerikanske festivaler som Louder Than Life, Riot Fest og Furnace Fest.",
+      "descriptionSource": "AI-sammenfattet fra festivalens side (openai/gpt-oss-120b)",
+      "descriptionUrl": "https://copenhell.dk/artist/big-ass-truck-i-e/"
+    },
+    {
+      "id": "bloodstain-2",
+      "name": "Bloodstain",
+      "genres": [
+        "thrash metal"
+      ],
+      "description": "Bloodstain er et fire‑personers thrash‑metalband fra Sverige, dannet i slutningen af 2023 med inspiration fra tidlig Bay Area‑thrash og klassisk heavy metal. De udgav debut‑EP’en I Am Death og har spillet på festivaler som Sweden Rock, Storsjöyran og Malmöfestivalen, og i 2026 udgav de deres debutalbum.",
+      "descriptionSource": "AI-sammenfattet fra festivalens side (openai/gpt-oss-120b)",
+      "descriptionUrl": "https://copenhell.dk/artist/bloodstain-2/"
+    },
+    {
+      "id": "brutus-2",
+      "name": "BRUTUS",
+      "description": "BRUTUS er et belgisk trio fra Leuven, bestående af Stefanie Mannaerts (trommer og vokal), Stijn Vanhoegaerden (guitar) og Peter Mulders (bas). Deres lyd kombinerer post‑hardcore, post‑metal og post‑rock med langsomt opbyggende sange. De har turneret med Chelsea Wolfe, Russian Circles og Thrice og har spillet på festivaler som Roadburn, Rock am Ring, Download, Pinkpop og COPENHELL.",
+      "descriptionSource": "AI-sammenfattet fra festivalens side (openai/gpt-oss-120b)",
+      "descriptionUrl": "https://copenhell.dk/artist/brutus-2/"
+    },
+    {
+      "id": "clutch-2",
+      "name": "Clutch",
+      "genres": [
+        "hard rock",
+        "stoner rock",
+        "blues rock"
+      ],
+      "description": "Clutch er et amerikansk rockband fra Germantown, Maryland. Bandet spiller hard rock, stoner rock og blues rock og har udgivet flere studie- og livealbums. De er kendt som en af pionererne inden for stoner rock.",
+      "descriptionSource": "AI-sammenfattet fra Wikipedia (openai/gpt-oss-120b)",
+      "descriptionUrl": "https://en.wikipedia.org/wiki/Clutch_(band)"
+    },
+    {
+      "id": "coilguns-2",
+      "name": "COILGUNS"
+    },
+    {
+      "id": "cold-culture-2",
+      "name": "COLD CULTURE"
+    },
+    {
+      "id": "crocell-2",
+      "name": "CROCELL",
+      "description": "CROCELL er et dansk ekstremmetalband, der spiller sort, melodisk dødsmetal. I foråret 2026 udgav de albummet Swarm of Insects, deres første album med guitarist Mads Bertram Gath, som de indspillede selv.",
+      "descriptionSource": "AI-sammenfattet fra festivalens side (openai/gpt-oss-120b)",
+      "descriptionUrl": "https://copenhell.dk/artist/crocell-2/"
+    },
+    {
+      "id": "cryptopsy",
+      "name": "Cryptopsy",
+      "genres": [
+        "technical death metal",
+        "brutal death metal"
+      ]
+    },
+    {
+      "id": "d-a-d-2",
+      "name": "D-A-D",
+      "genres": [
+        "hard rock"
+      ]
+    },
+    {
+      "id": "dread-witch-2",
+      "name": "DREAD WITCH"
+    },
+    {
+      "id": "faith-no-more-2",
+      "name": "Faith No More",
+      "genres": [
+        "alternative rock",
+        "alternative metal"
+      ]
+    },
+    {
+      "id": "feral-nature-2",
+      "name": "FERAL NATURE"
+    },
+    {
+      "id": "feuerschwanz",
+      "name": "Feuerschwanz",
+      "genres": [
+        "medieval metal",
+        "folk metal",
+        "power metal"
+      ]
+    },
+    {
+      "id": "fu-manchu-2",
+      "name": "Fu Manchu",
+      "genres": [
+        "stoner rock"
+      ],
+      "description": "Fu Manchu er et amerikansk stoner rock-band fra Orange County, Californien. Bandet består af Scott Hill (leadvokal og guitar), Brad Davis (bas), Bob Balch (leadguitar) og Scott Reeder (trommer).",
+      "descriptionSource": "AI-sammenfattet fra Wikipedia (openai/gpt-oss-120b)",
+      "descriptionUrl": "https://en.wikipedia.org/wiki/Fu_Manchu_(band)"
+    },
+    {
+      "id": "guttural-disgorge-2",
+      "name": "GUTTURAL DISGORGE"
+    },
+    {
+      "id": "gwar-2",
+      "name": "Gwar",
+      "genres": [
+        "thrash metal",
+        "shock rock",
+        "crossover thrash"
+      ]
+    },
+    {
+      "id": "haywire-2",
+      "name": "Haywire",
+      "genres": [
+        "hard rock"
+      ]
+    },
+    {
+      "id": "home-front",
+      "name": "Home Front",
+      "genres": [
+        "post-punk",
+        "punk"
+      ],
+      "description": "Home Front er et canadisk post-punk band fra Edmonton, Alberta. Bandet blev dannet af Graeme McKinnon og Clint Frazier og har udgivet albummerne Games of Power og Watch It Die samt EP'erne Think of the Lie og Nation.",
+      "descriptionSource": "AI-sammenfattet fra Wikipedia (openai/gpt-oss-120b)",
+      "descriptionUrl": "https://en.wikipedia.org/wiki/Home_Front_(band)"
+    },
+    {
+      "id": "humanitys-last-breath-2",
+      "name": "Humanity’s Last Breath",
+      "genres": [
+        "deathcore",
+        "djent",
+        "progressive metal"
+      ]
+    },
+    {
+      "id": "i-prevail-2",
+      "name": "I Prevail",
+      "genres": [
+        "post-hardcore",
+        "pop-punk",
+        "metalcore"
+      ]
+    },
+    {
+      "id": "judas-priest-2",
+      "name": "Judas Priest",
+      "genres": [
+        "heavy metal music",
+        "traditional heavy metal"
+      ]
+    },
+    {
+      "id": "kanonenfieber-2",
+      "name": "Kanonenfieber",
+      "genres": [
+        "death metal",
+        "black metal"
+      ]
+    },
+    {
+      "id": "kansas",
+      "name": "Kansas",
+      "genres": [
+        "progressive rock",
+        "album-oriented rock",
+        "hard rock"
+      ],
+      "description": "Kansas er et amerikansk rockband fra Topeka, Kansas. De opnåede popularitet i 1970'erne med album-orienteret rock og senere med hits som \"Carry On Wayward Son\" og \"Dust in the Wind\". Bandet har haft flere guld- og platinalbum samt solgt millioner af singler.",
+      "descriptionSource": "AI-sammenfattet fra Wikipedia (openai/gpt-oss-120b)",
+      "descriptionUrl": "https://en.wikipedia.org/wiki/Kansas_(band)"
+    },
+    {
+      "id": "king-yosef-2",
+      "name": "King Yosef",
+      "genres": [
+        "industrial metal"
+      ]
+    },
+    {
+      "id": "kroyer",
+      "name": "KRØYER",
+      "genres": [
+        "portrait"
+      ]
+    },
+    {
+      "id": "ladrones-2",
+      "name": "LADRONES"
+    },
+    {
+      "id": "lynyrd-skynyrd-2",
+      "name": "Lynyrd Skynyrd",
+      "genres": [
+        "southern rock",
+        "hard rock",
+        "blues rock"
+      ],
+      "description": "Lynyrd Skynyrd er et amerikansk rockband, der slog igennem i sydstaterne i 1973. Efter et flystyrt i 1977, hvor forsanger Ronnie Van Zant døde, blev bandet genforenet i 1987 med Johnny Van Zant som frontmand. Bandet blev optaget i Rock and Roll Hall of Fame i 2006.",
+      "descriptionSource": "AI-sammenfattet fra Wikipedia (openai/gpt-oss-120b)",
+      "descriptionUrl": "https://da.wikipedia.org/wiki/Lynyrd_Skynyrd"
+    },
+    {
+      "id": "motionless-in-white-2",
+      "name": "Motionless in White",
+      "genres": [
+        "metalcore"
+      ]
+    },
+    {
+      "id": "netherwilds",
+      "name": "NETHERWILDS"
+    },
+    {
+      "id": "nile",
+      "name": "Nile",
+      "genres": [
+        "technical death metal",
+        "death metal"
+      ]
+    },
+    {
+      "id": "ondt-blod-2",
+      "name": "Ondt Blod"
+    },
+    {
+      "id": "onslaught",
+      "name": "Onslaught",
+      "genres": [
+        "thrash metal"
+      ]
+    },
+    {
+      "id": "orbit-culture-2",
+      "name": "Orbit Culture",
+      "genres": [
+        "melodic death metal",
+        "groove metal"
+      ],
+      "description": "Orbit Culture er et svensk melodic death metal-band fra Eksjö. Bandet består af vokalist og rytmeguitarist Niklas Karlsson, leadguitarist Richard Hansson, bassist Fredrik Lennartsson og trommeslager Christopher Wallerstedt.",
+      "descriptionSource": "AI-sammenfattet fra Wikipedia (openai/gpt-oss-120b)",
+      "descriptionUrl": "https://en.wikipedia.org/wiki/Orbit_Culture"
+    },
+    {
+      "id": "paradise-lost",
+      "name": "Paradise Lost",
+      "genres": [
+        "gothic metal",
+        "death-doom",
+        "doom metal"
+      ]
+    },
+    {
+      "id": "parkway-drive",
+      "name": "Parkway Drive",
+      "genres": [
+        "metalcore",
+        "heavy metal music"
+      ]
+    },
+    {
+      "id": "pierce-the-veil-2",
+      "name": "Pierce the Veil",
+      "genres": [
+        "hardcore punk",
+        "alternative rock",
+        "pop-punk"
+      ]
+    },
+    {
+      "id": "pintglass-2",
+      "name": "PINTGLASS"
+    },
+    {
+      "id": "primus",
+      "name": "Primus",
+      "genres": [
+        "progressive rock",
+        "progressive metal",
+        "alternative rock"
+      ]
+    },
+    {
+      "id": "raunchy-2",
+      "name": "Raunchy",
+      "genres": [
+        "alternative metal",
+        "melodic death metal",
+        "industrial metal"
+      ]
+    },
+    {
+      "id": "sevendust",
+      "name": "Sevendust",
+      "genres": [
+        "alternative metal",
+        "nu metal"
+      ],
+      "description": "Sevendust er et amerikansk rockband. De spiller inden for genrerne alternative metal og nu metal.",
+      "descriptionSource": "AI-sammenfattet fra Wikipedia (openai/gpt-oss-120b)",
+      "descriptionUrl": "https://da.wikipedia.org/wiki/Sevendust"
+    },
+    {
+      "id": "showing-teeth",
+      "name": "SHOWING TEETH"
+    },
+    {
+      "id": "split-dogs",
+      "name": "SPLIT DOGS"
+    },
+    {
+      "id": "static-x-2",
+      "name": "Static-X",
+      "genres": [
+        "industrial metal",
+        "nu metal"
+      ]
+    },
+    {
+      "id": "sublime",
+      "name": "Sublime",
+      "genres": [
+        "ska punk",
+        "reggae rock"
+      ]
+    },
+    {
+      "id": "sunken-2",
+      "name": "SUNKEN"
+    },
+    {
+      "id": "tear-dungeon-2",
+      "name": "TEAR DUNGEON"
+    },
+    {
+      "id": "the-barbarians-of-california-2",
+      "name": "The Barbarians of California"
+    },
+    {
+      "id": "the-dark-fm",
+      "name": "THE DARK.FM",
+      "description": "THE DARK.FM er et industrial‑band fra Los Angeles med frontmand Craig Johns Jr., guitarist Alan Ashby, bassist Nick Goins og trommeslager Derek Vautrinot. De har indgået kontrakt med det tyske label Arising Empire og udgivet singler som Chemicals og Circles. Bandet har spillet på Diablo‑scenen i april 2026 og skal optræde på ShipRocked 2027.",
+      "descriptionSource": "AI-sammenfattet fra festivalens side (openai/gpt-oss-120b)",
+      "descriptionUrl": "https://copenhell.dk/artist/the-dark-fm/"
+    },
+    {
+      "id": "the-mainliners",
+      "name": "THE MAINLINERS"
+    },
+    {
+      "id": "vidnet-2",
+      "name": "VIDNET"
+    },
+    {
+      "id": "watain-2",
+      "name": "Watain",
+      "genres": [
+        "black metal"
+      ]
+    },
+    {
+      "id": "wind-rose",
+      "name": "Wind Rose",
+      "genres": [
+        "power metal",
+        "folk metal"
+      ]
+    },
+    {
+      "id": "wyatt-e",
+      "name": "WYATT E.",
+      "description": "WYATT E. er et belgisk band, der spiller drone og doom med inspiration fra Mellemøstens oldtid. Deres musik kombinerer saz, viola, sitar, trompet, analoge og digitale lag, og de har samarbejdet med vokalist Nina Saeidi og korleder Tomer Damsky. Albummet er mixet af Tim De Gieter, som også har arbejdet med Amenra og Brutus.",
+      "descriptionSource": "AI-sammenfattet fra festivalens side (openai/gpt-oss-120b)",
+      "descriptionUrl": "https://copenhell.dk/artist/wyatt-e/"
+    },
+    {
+      "id": "xcomm",
+      "name": "XCOMM"
+    }
+  ],
+  "performances": [
+    {
+      "id": "copenhell-2027-amon-amarth-2",
+      "artistId": "amon-amarth-2",
+      "status": "announced",
+      "firstSeen": "2026-12-18",
+      "url": "https://copenhell.dk/artist/amon-amarth-2/"
+    },
+    {
+      "id": "copenhell-2027-angel-dust-2",
+      "artistId": "angel-dust-2",
+      "status": "announced",
+      "firstSeen": "2026-12-18",
+      "url": "https://copenhell.dk/artist/angel-dust-2/"
+    },
+    {
+      "id": "copenhell-2027-ashes-of-billy-2",
+      "artistId": "ashes-of-billy-2",
+      "status": "announced",
+      "firstSeen": "2026-12-18",
+      "url": "https://copenhell.dk/artist/ashes-of-billy-2/"
+    },
+    {
+      "id": "copenhell-2027-babe-haven-2",
+      "artistId": "babe-haven-2",
+      "status": "announced",
+      "firstSeen": "2026-12-18",
+      "url": "https://copenhell.dk/artist/babe-haven-2/"
+    },
+    {
+      "id": "copenhell-2027-bad-breeding-2",
+      "artistId": "bad-breeding-2",
+      "status": "announced",
+      "firstSeen": "2026-12-18",
+      "url": "https://copenhell.dk/artist/bad-breeding-2/"
+    },
+    {
+      "id": "copenhell-2027-baest-2",
+      "artistId": "baest-2",
+      "status": "announced",
+      "firstSeen": "2026-12-18",
+      "url": "https://copenhell.dk/artist/baest-2/"
+    },
+    {
+      "id": "copenhell-2027-big-ass-truck-i-e",
+      "artistId": "big-ass-truck-i-e",
+      "status": "announced",
+      "firstSeen": "2026-12-18",
+      "url": "https://copenhell.dk/artist/big-ass-truck-i-e/"
+    },
+    {
+      "id": "copenhell-2027-bloodstain-2",
+      "artistId": "bloodstain-2",
+      "status": "announced",
+      "firstSeen": "2026-12-18",
+      "url": "https://copenhell.dk/artist/bloodstain-2/"
+    },
+    {
+      "id": "copenhell-2027-brutus-2",
+      "artistId": "brutus-2",
+      "status": "announced",
+      "firstSeen": "2026-12-18",
+      "url": "https://copenhell.dk/artist/brutus-2/"
+    },
+    {
+      "id": "copenhell-2027-clutch-2",
+      "artistId": "clutch-2",
+      "status": "announced",
+      "firstSeen": "2026-12-18",
+      "url": "https://copenhell.dk/artist/clutch-2/"
+    },
+    {
+      "id": "copenhell-2027-coilguns-2",
+      "artistId": "coilguns-2",
+      "status": "announced",
+      "firstSeen": "2026-12-18",
+      "url": "https://copenhell.dk/artist/coilguns-2/"
+    },
+    {
+      "id": "copenhell-2027-cold-culture-2",
+      "artistId": "cold-culture-2",
+      "status": "announced",
+      "firstSeen": "2026-12-18",
+      "url": "https://copenhell.dk/artist/cold-culture-2/"
+    },
+    {
+      "id": "copenhell-2027-crocell-2",
+      "artistId": "crocell-2",
+      "status": "announced",
+      "firstSeen": "2026-12-18",
+      "url": "https://copenhell.dk/artist/crocell-2/"
+    },
+    {
+      "id": "copenhell-2027-cryptopsy",
+      "artistId": "cryptopsy",
+      "status": "announced",
+      "firstSeen": "2026-12-18",
+      "url": "https://copenhell.dk/artist/cryptopsy/"
+    },
+    {
+      "id": "copenhell-2027-d-a-d-2",
+      "artistId": "d-a-d-2",
+      "status": "announced",
+      "firstSeen": "2026-12-18",
+      "url": "https://copenhell.dk/artist/d-a-d-2/"
+    },
+    {
+      "id": "copenhell-2027-dread-witch-2",
+      "artistId": "dread-witch-2",
+      "status": "announced",
+      "firstSeen": "2026-12-18",
+      "url": "https://copenhell.dk/artist/dread-witch-2/"
+    },
+    {
+      "id": "copenhell-2027-faith-no-more-2",
+      "artistId": "faith-no-more-2",
+      "status": "announced",
+      "firstSeen": "2026-12-18",
+      "url": "https://copenhell.dk/artist/faith-no-more-2/"
+    },
+    {
+      "id": "copenhell-2027-feral-nature-2",
+      "artistId": "feral-nature-2",
+      "status": "announced",
+      "firstSeen": "2026-12-18",
+      "url": "https://copenhell.dk/artist/feral-nature-2/"
+    },
+    {
+      "id": "copenhell-2027-feuerschwanz",
+      "artistId": "feuerschwanz",
+      "status": "announced",
+      "firstSeen": "2026-12-18",
+      "url": "https://copenhell.dk/artist/feuerschwanz/"
+    },
+    {
+      "id": "copenhell-2027-fu-manchu-2",
+      "artistId": "fu-manchu-2",
+      "status": "announced",
+      "firstSeen": "2026-12-18",
+      "url": "https://copenhell.dk/artist/fu-manchu-2/"
+    },
+    {
+      "id": "copenhell-2027-guttural-disgorge-2",
+      "artistId": "guttural-disgorge-2",
+      "status": "announced",
+      "firstSeen": "2026-12-18",
+      "url": "https://copenhell.dk/artist/guttural-disgorge-2/"
+    },
+    {
+      "id": "copenhell-2027-gwar-2",
+      "artistId": "gwar-2",
+      "status": "announced",
+      "firstSeen": "2026-12-18",
+      "url": "https://copenhell.dk/artist/gwar-2/"
+    },
+    {
+      "id": "copenhell-2027-haywire-2",
+      "artistId": "haywire-2",
+      "status": "announced",
+      "firstSeen": "2026-12-18",
+      "url": "https://copenhell.dk/artist/haywire-2/"
+    },
+    {
+      "id": "copenhell-2027-home-front",
+      "artistId": "home-front",
+      "status": "announced",
+      "firstSeen": "2026-12-18",
+      "url": "https://copenhell.dk/artist/home-front/"
+    },
+    {
+      "id": "copenhell-2027-humanitys-last-breath-2",
+      "artistId": "humanitys-last-breath-2",
+      "status": "announced",
+      "firstSeen": "2026-12-18",
+      "url": "https://copenhell.dk/artist/humanitys-last-breath-2/"
+    },
+    {
+      "id": "copenhell-2027-i-prevail-2",
+      "artistId": "i-prevail-2",
+      "status": "announced",
+      "firstSeen": "2026-12-18",
+      "url": "https://copenhell.dk/artist/i-prevail-2/"
+    },
+    {
+      "id": "copenhell-2027-judas-priest-2",
+      "artistId": "judas-priest-2",
+      "status": "announced",
+      "firstSeen": "2026-12-18",
+      "url": "https://copenhell.dk/artist/judas-priest-2/"
+    },
+    {
+      "id": "copenhell-2027-kanonenfieber-2",
+      "artistId": "kanonenfieber-2",
+      "status": "announced",
+      "firstSeen": "2026-12-18",
+      "url": "https://copenhell.dk/artist/kanonenfieber-2/"
+    },
+    {
+      "id": "copenhell-2027-kansas",
+      "artistId": "kansas",
+      "status": "announced",
+      "firstSeen": "2026-12-18",
+      "url": "https://copenhell.dk/artist/kansas/"
+    },
+    {
+      "id": "copenhell-2027-king-yosef-2",
+      "artistId": "king-yosef-2",
+      "status": "announced",
+      "firstSeen": "2026-12-18",
+      "url": "https://copenhell.dk/artist/king-yosef-2/"
+    },
+    {
+      "id": "copenhell-2027-kroyer",
+      "artistId": "kroyer",
+      "status": "announced",
+      "firstSeen": "2026-12-18",
+      "url": "https://copenhell.dk/artist/kroyer/"
+    },
+    {
+      "id": "copenhell-2027-ladrones-2",
+      "artistId": "ladrones-2",
+      "status": "announced",
+      "firstSeen": "2026-12-18",
+      "url": "https://copenhell.dk/artist/ladrones-2/"
+    },
+    {
+      "id": "copenhell-2027-lynyrd-skynyrd-2",
+      "artistId": "lynyrd-skynyrd-2",
+      "status": "announced",
+      "firstSeen": "2026-12-18",
+      "url": "https://copenhell.dk/artist/lynyrd-skynyrd-2/"
+    },
+    {
+      "id": "copenhell-2027-motionless-in-white-2",
+      "artistId": "motionless-in-white-2",
+      "status": "announced",
+      "firstSeen": "2026-12-18",
+      "url": "https://copenhell.dk/artist/motionless-in-white-2/"
+    },
+    {
+      "id": "copenhell-2027-netherwilds",
+      "artistId": "netherwilds",
+      "status": "announced",
+      "firstSeen": "2026-12-18",
+      "url": "https://copenhell.dk/artist/netherwilds/"
+    },
+    {
+      "id": "copenhell-2027-nile",
+      "artistId": "nile",
+      "status": "announced",
+      "firstSeen": "2026-12-18",
+      "url": "https://copenhell.dk/artist/nile/"
+    },
+    {
+      "id": "copenhell-2027-ondt-blod-2",
+      "artistId": "ondt-blod-2",
+      "status": "announced",
+      "firstSeen": "2026-12-18",
+      "url": "https://copenhell.dk/artist/ondt-blod-2/"
+    },
+    {
+      "id": "copenhell-2027-onslaught",
+      "artistId": "onslaught",
+      "status": "announced",
+      "firstSeen": "2026-12-18",
+      "url": "https://copenhell.dk/artist/onslaught/"
+    },
+    {
+      "id": "copenhell-2027-orbit-culture-2",
+      "artistId": "orbit-culture-2",
+      "status": "announced",
+      "firstSeen": "2026-12-18",
+      "url": "https://copenhell.dk/artist/orbit-culture-2/"
+    },
+    {
+      "id": "copenhell-2027-paradise-lost",
+      "artistId": "paradise-lost",
+      "status": "announced",
+      "firstSeen": "2026-12-18",
+      "url": "https://copenhell.dk/artist/paradise-lost/"
+    },
+    {
+      "id": "copenhell-2027-parkway-drive",
+      "artistId": "parkway-drive",
+      "status": "announced",
+      "firstSeen": "2026-12-18",
+      "url": "https://copenhell.dk/artist/parkway-drive/"
+    },
+    {
+      "id": "copenhell-2027-pierce-the-veil-2",
+      "artistId": "pierce-the-veil-2",
+      "status": "announced",
+      "firstSeen": "2026-12-18",
+      "url": "https://copenhell.dk/artist/pierce-the-veil-2/"
+    },
+    {
+      "id": "copenhell-2027-pintglass-2",
+      "artistId": "pintglass-2",
+      "status": "announced",
+      "firstSeen": "2026-12-18",
+      "url": "https://copenhell.dk/artist/pintglass-2/"
+    },
+    {
+      "id": "copenhell-2027-primus",
+      "artistId": "primus",
+      "status": "announced",
+      "firstSeen": "2026-12-18",
+      "url": "https://copenhell.dk/artist/primus/"
+    },
+    {
+      "id": "copenhell-2027-raunchy-2",
+      "artistId": "raunchy-2",
+      "status": "announced",
+      "firstSeen": "2026-12-18",
+      "url": "https://copenhell.dk/artist/raunchy-2/"
+    },
+    {
+      "id": "copenhell-2027-sevendust",
+      "artistId": "sevendust",
+      "status": "announced",
+      "firstSeen": "2026-12-18",
+      "url": "https://copenhell.dk/artist/sevendust/"
+    },
+    {
+      "id": "copenhell-2027-showing-teeth",
+      "artistId": "showing-teeth",
+      "status": "announced",
+      "firstSeen": "2026-12-18",
+      "url": "https://copenhell.dk/artist/showing-teeth/"
+    },
+    {
+      "id": "copenhell-2027-split-dogs",
+      "artistId": "split-dogs",
+      "status": "announced",
+      "firstSeen": "2026-12-18",
+      "url": "https://copenhell.dk/artist/split-dogs/"
+    },
+    {
+      "id": "copenhell-2027-static-x-2",
+      "artistId": "static-x-2",
+      "status": "announced",
+      "firstSeen": "2026-12-18",
+      "url": "https://copenhell.dk/artist/static-x-2/"
+    },
+    {
+      "id": "copenhell-2027-sublime",
+      "artistId": "sublime",
+      "status": "announced",
+      "firstSeen": "2026-12-18",
+      "url": "https://copenhell.dk/artist/sublime/"
+    },
+    {
+      "id": "copenhell-2027-sunken-2",
+      "artistId": "sunken-2",
+      "status": "announced",
+      "firstSeen": "2026-12-18",
+      "url": "https://copenhell.dk/artist/sunken-2/"
+    },
+    {
+      "id": "copenhell-2027-tear-dungeon-2",
+      "artistId": "tear-dungeon-2",
+      "status": "announced",
+      "firstSeen": "2026-12-18",
+      "url": "https://copenhell.dk/artist/tear-dungeon-2/"
+    },
+    {
+      "id": "copenhell-2027-the-barbarians-of-california-2",
+      "artistId": "the-barbarians-of-california-2",
+      "status": "announced",
+      "firstSeen": "2026-12-18",
+      "url": "https://copenhell.dk/artist/the-barbarians-of-california-2/"
+    },
+    {
+      "id": "copenhell-2027-the-dark-fm",
+      "artistId": "the-dark-fm",
+      "status": "announced",
+      "firstSeen": "2026-12-18",
+      "url": "https://copenhell.dk/artist/the-dark-fm/"
+    },
+    {
+      "id": "copenhell-2027-the-mainliners",
+      "artistId": "the-mainliners",
+      "status": "announced",
+      "firstSeen": "2026-12-18",
+      "url": "https://copenhell.dk/artist/the-mainliners/"
+    },
+    {
+      "id": "copenhell-2027-vidnet-2",
+      "artistId": "vidnet-2",
+      "status": "announced",
+      "firstSeen": "2026-12-18",
+      "url": "https://copenhell.dk/artist/vidnet-2/"
+    },
+    {
+      "id": "copenhell-2027-watain-2",
+      "artistId": "watain-2",
+      "status": "announced",
+      "firstSeen": "2026-12-18",
+      "url": "https://copenhell.dk/artist/watain-2/"
+    },
+    {
+      "id": "copenhell-2027-wind-rose",
+      "artistId": "wind-rose",
+      "status": "announced",
+      "firstSeen": "2026-12-18",
+      "url": "https://copenhell.dk/artist/wind-rose/"
+    },
+    {
+      "id": "copenhell-2027-wyatt-e",
+      "artistId": "wyatt-e",
+      "status": "announced",
+      "firstSeen": "2026-12-18",
+      "url": "https://copenhell.dk/artist/wyatt-e/"
+    },
+    {
+      "id": "copenhell-2027-xcomm",
+      "artistId": "xcomm",
+      "status": "announced",
+      "firstSeen": "2026-12-18",
+      "url": "https://copenhell.dk/artist/xcomm/"
+    }
+  ]
+}

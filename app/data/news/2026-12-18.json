@@ -1,0 +1,511 @@
+{
+  "date": "2026-12-18",
+  "since": "2026-12-11",
+  "festivals": [
+    {
+      "festival": "copenhell",
+      "year": 2027,
+      "first": true,
+      "items": [
+        {
+          "performanceId": "copenhell-2027-amon-amarth-2",
+          "name": "Amon Amarth",
+          "url": "https://copenhell.dk/artist/amon-amarth-2/",
+          "genres": [
+            "melodic death metal"
+          ],
+          "about": "Amon Amarth er et svensk melodic death metal-band fra Tumba, der blev dannet i 1988 under navnet Scum og spillede grindcore. I 1992 skiftede de navn til Amon Amarth, et navn fra J.R.R. Tolkiens Midgård, og fokuserer på vikingetemaer.",
+          "aboutSource": "AI-sammenfattet fra Wikipedia (openai/gpt-oss-120b)",
+          "aboutUrl": "https://da.wikipedia.org/wiki/Amon_Amarth"
+        },
+        {
+          "performanceId": "copenhell-2027-angel-dust-2",
+          "name": "Angel Dust",
+          "url": "https://copenhell.dk/artist/angel-dust-2/",
+          "genres": [
+            "power metal",
+            "heavy metal music",
+            "speed metal"
+          ],
+          "about": "Angel Dust er et tysk heavy metal-band fra Dortmund. Bandet var oprindeligt aktiv fra 1984 til 1990 som speed- og thrashmetal, og de skiftede til en power/progressiv metal-lyd, da de genopstod i 1998.",
+          "aboutSource": "AI-sammenfattet fra Wikipedia (openai/gpt-oss-120b)",
+          "aboutUrl": "https://en.wikipedia.org/wiki/Angel_Dust_(German_band)"
+        },
+        {
+          "performanceId": "copenhell-2027-ashes-of-billy-2",
+          "name": "ASHES OF BILLY",
+          "url": "https://copenhell.dk/artist/ashes-of-billy-2/",
+          "about": "ASHES OF BILLY er et rockband fra Roskilde med Daniel Aabenhus Herman (guitar/vokal), Anton Stampe (bas) og Johan Borgaa (trommer). Deres lyd beskrives som grungy, punket heavyrock med påvirkning fra 90’ernes Seattle. Bandet har spillet koncerter i Danmark, på Summer of ’99 Festival i USA og Sweden Rock samt på COPENHELLs Gehenna-scene.",
+          "aboutSource": "AI-sammenfattet fra festivalens side (openai/gpt-oss-120b)",
+          "aboutUrl": "https://copenhell.dk/artist/ashes-of-billy-2/"
+        },
+        {
+          "performanceId": "copenhell-2027-babe-haven-2",
+          "name": "Babe Haven",
+          "url": "https://copenhell.dk/artist/babe-haven-2/",
+          "about": "Babe Haven er et band fra North Carolina, der kombinerer 90'ernes feministiske punk med tunge riffs. Deres musik blander riot grrrl, nu‑metal, thrash og hardcore og teksterne omhandler sexisme, LGBT+-spørgsmål og kvinders rolle i rock. De har delt scene med Mannequin Pussy, Otoboke Beaver og Soft Play.",
+          "aboutSource": "AI-sammenfattet fra festivalens side (openai/gpt-oss-120b)",
+          "aboutUrl": "https://copenhell.dk/artist/babe-haven-2/"
+        },
+        {
+          "performanceId": "copenhell-2027-bad-breeding-2",
+          "name": "BAD BREEDING",
+          "url": "https://copenhell.dk/artist/bad-breeding-2/",
+          "about": "BAD BREEDING er et britisk hardcore-band fra Stevenage, der beskrives som industrielt anarkopunk med rå intensitet. Deres tekster fokuserer på nedskæringspolitik, afindustrialisering og udfordringer i den britiske arbejderklasse.",
+          "aboutSource": "AI-sammenfattet fra festivalens side (openai/gpt-oss-120b)",
+          "aboutUrl": "https://copenhell.dk/artist/bad-breeding-2/"
+        },
+        {
+          "performanceId": "copenhell-2027-baest-2",
+          "name": "Baest",
+          "url": "https://copenhell.dk/artist/baest-2/",
+          "genres": [
+            "death metal"
+          ],
+          "about": "BAEST er et dansk dødsmetalband fra Aarhus. De har spillet på festivaler som Copenhell, Roskilde Festival og Royal Metal Fest. Bandet har vundet Gaffa-prisen for \"Årets Danske Hardrock/Metal udgivelse\" flere gange.",
+          "aboutSource": "AI-sammenfattet fra Wikipedia (openai/gpt-oss-120b)",
+          "aboutUrl": "https://da.wikipedia.org/wiki/Baest"
+        },
+        {
+          "performanceId": "copenhell-2027-big-ass-truck-i-e",
+          "name": "BIG ASS TRUCK I.E.",
+          "url": "https://copenhell.dk/artist/big-ass-truck-i-e/",
+          "about": "BIG ASS TRUCK I.E. kommer fra San Bernardino i Inland Empire øst for Los Angeles. De spiller tung beatdown hardcore med tunge riffs og breakdowns. Bandet har udgivet en demo, flere singler og har spillet på amerikanske festivaler som Louder Than Life, Riot Fest og Furnace Fest.",
+          "aboutSource": "AI-sammenfattet fra festivalens side (openai/gpt-oss-120b)",
+          "aboutUrl": "https://copenhell.dk/artist/big-ass-truck-i-e/"
+        },
+        {
+          "performanceId": "copenhell-2027-bloodstain-2",
+          "name": "Bloodstain",
+          "url": "https://copenhell.dk/artist/bloodstain-2/",
+          "genres": [
+            "thrash metal"
+          ],
+          "about": "Bloodstain er et fire‑personers thrash‑metalband fra Sverige, dannet i slutningen af 2023 med inspiration fra tidlig Bay Area‑thrash og klassisk heavy metal. De udgav debut‑EP’en I Am Death og har spillet på festivaler som Sweden Rock, Storsjöyran og Malmöfestivalen, og i 2026 udgav de deres debutalbum.",
+          "aboutSource": "AI-sammenfattet fra festivalens side (openai/gpt-oss-120b)",
+          "aboutUrl": "https://copenhell.dk/artist/bloodstain-2/"
+        },
+        {
+          "performanceId": "copenhell-2027-brutus-2",
+          "name": "BRUTUS",
+          "url": "https://copenhell.dk/artist/brutus-2/",
+          "about": "BRUTUS er et belgisk trio fra Leuven, bestående af Stefanie Mannaerts (trommer og vokal), Stijn Vanhoegaerden (guitar) og Peter Mulders (bas). Deres lyd kombinerer post‑hardcore, post‑metal og post‑rock med langsomt opbyggende sange. De har turneret med Chelsea Wolfe, Russian Circles og Thrice og har spillet på festivaler som Roadburn, Rock am Ring, Download, Pinkpop og COPENHELL.",
+          "aboutSource": "AI-sammenfattet fra festivalens side (openai/gpt-oss-120b)",
+          "aboutUrl": "https://copenhell.dk/artist/brutus-2/"
+        },
+        {
+          "performanceId": "copenhell-2027-clutch-2",
+          "name": "Clutch",
+          "url": "https://copenhell.dk/artist/clutch-2/",
+          "genres": [
+            "hard rock",
+            "stoner rock",
+            "blues rock"
+          ],
+          "about": "Clutch er et amerikansk rockband fra Germantown, Maryland. Bandet spiller hard rock, stoner rock og blues rock og har udgivet flere studie- og livealbums. De er kendt som en af pionererne inden for stoner rock.",
+          "aboutSource": "AI-sammenfattet fra Wikipedia (openai/gpt-oss-120b)",
+          "aboutUrl": "https://en.wikipedia.org/wiki/Clutch_(band)"
+        },
+        {
+          "performanceId": "copenhell-2027-coilguns-2",
+          "name": "COILGUNS",
+          "url": "https://copenhell.dk/artist/coilguns-2/"
+        },
+        {
+          "performanceId": "copenhell-2027-cold-culture-2",
+          "name": "COLD CULTURE",
+          "url": "https://copenhell.dk/artist/cold-culture-2/"
+        },
+        {
+          "performanceId": "copenhell-2027-crocell-2",
+          "name": "CROCELL",
+          "url": "https://copenhell.dk/artist/crocell-2/",
+          "about": "CROCELL er et dansk ekstremmetalband, der spiller sort, melodisk dødsmetal. I foråret 2026 udgav de albummet Swarm of Insects, deres første album med guitarist Mads Bertram Gath, som de indspillede selv.",
+          "aboutSource": "AI-sammenfattet fra festivalens side (openai/gpt-oss-120b)",
+          "aboutUrl": "https://copenhell.dk/artist/crocell-2/"
+        },
+        {
+          "performanceId": "copenhell-2027-cryptopsy",
+          "name": "Cryptopsy",
+          "url": "https://copenhell.dk/artist/cryptopsy/",
+          "genres": [
+            "technical death metal",
+            "brutal death metal"
+          ]
+        },
+        {
+          "performanceId": "copenhell-2027-d-a-d-2",
+          "name": "D-A-D",
+          "url": "https://copenhell.dk/artist/d-a-d-2/",
+          "genres": [
+            "hard rock"
+          ]
+        },
+        {
+          "performanceId": "copenhell-2027-dread-witch-2",
+          "name": "DREAD WITCH",
+          "url": "https://copenhell.dk/artist/dread-witch-2/"
+        },
+        {
+          "performanceId": "copenhell-2027-faith-no-more-2",
+          "name": "Faith No More",
+          "url": "https://copenhell.dk/artist/faith-no-more-2/",
+          "genres": [
+            "alternative rock",
+            "alternative metal"
+          ]
+        },
+        {
+          "performanceId": "copenhell-2027-feral-nature-2",
+          "name": "FERAL NATURE",
+          "url": "https://copenhell.dk/artist/feral-nature-2/"
+        },
+        {
+          "performanceId": "copenhell-2027-feuerschwanz",
+          "name": "Feuerschwanz",
+          "url": "https://copenhell.dk/artist/feuerschwanz/",
+          "genres": [
+            "medieval metal",
+            "folk metal",
+            "power metal"
+          ]
+        },
+        {
+          "performanceId": "copenhell-2027-fu-manchu-2",
+          "name": "Fu Manchu",
+          "url": "https://copenhell.dk/artist/fu-manchu-2/",
+          "genres": [
+            "stoner rock"
+          ],
+          "about": "Fu Manchu er et amerikansk stoner rock-band fra Orange County, Californien. Bandet består af Scott Hill (leadvokal og guitar), Brad Davis (bas), Bob Balch (leadguitar) og Scott Reeder (trommer).",
+          "aboutSource": "AI-sammenfattet fra Wikipedia (openai/gpt-oss-120b)",
+          "aboutUrl": "https://en.wikipedia.org/wiki/Fu_Manchu_(band)"
+        },
+        {
+          "performanceId": "copenhell-2027-guttural-disgorge-2",
+          "name": "GUTTURAL DISGORGE",
+          "url": "https://copenhell.dk/artist/guttural-disgorge-2/"
+        },
+        {
+          "performanceId": "copenhell-2027-gwar-2",
+          "name": "Gwar",
+          "url": "https://copenhell.dk/artist/gwar-2/",
+          "genres": [
+            "thrash metal",
+            "shock rock",
+            "crossover thrash"
+          ]
+        },
+        {
+          "performanceId": "copenhell-2027-haywire-2",
+          "name": "Haywire",
+          "url": "https://copenhell.dk/artist/haywire-2/",
+          "genres": [
+            "hard rock"
+          ]
+        },
+        {
+          "performanceId": "copenhell-2027-home-front",
+          "name": "Home Front",
+          "url": "https://copenhell.dk/artist/home-front/",
+          "genres": [
+            "post-punk",
+            "punk"
+          ],
+          "about": "Home Front er et canadisk post-punk band fra Edmonton, Alberta. Bandet blev dannet af Graeme McKinnon og Clint Frazier og har udgivet albummerne Games of Power og Watch It Die samt EP'erne Think of the Lie og Nation.",
+          "aboutSource": "AI-sammenfattet fra Wikipedia (openai/gpt-oss-120b)",
+          "aboutUrl": "https://en.wikipedia.org/wiki/Home_Front_(band)"
+        },
+        {
+          "performanceId": "copenhell-2027-humanitys-last-breath-2",
+          "name": "Humanity’s Last Breath",
+          "url": "https://copenhell.dk/artist/humanitys-last-breath-2/",
+          "genres": [
+            "deathcore",
+            "djent",
+            "progressive metal"
+          ]
+        },
+        {
+          "performanceId": "copenhell-2027-i-prevail-2",
+          "name": "I Prevail",
+          "url": "https://copenhell.dk/artist/i-prevail-2/",
+          "genres": [
+            "post-hardcore",
+            "pop-punk",
+            "metalcore"
+          ]
+        },
+        {
+          "performanceId": "copenhell-2027-judas-priest-2",
+          "name": "Judas Priest",
+          "url": "https://copenhell.dk/artist/judas-priest-2/",
+          "genres": [
+            "heavy metal music",
+            "traditional heavy metal"
+          ]
+        },
+        {
+          "performanceId": "copenhell-2027-kanonenfieber-2",
+          "name": "Kanonenfieber",
+          "url": "https://copenhell.dk/artist/kanonenfieber-2/",
+          "genres": [
+            "death metal",
+            "black metal"
+          ]
+        },
+        {
+          "performanceId": "copenhell-2027-kansas",
+          "name": "Kansas",
+          "url": "https://copenhell.dk/artist/kansas/",
+          "genres": [
+            "progressive rock",
+            "album-oriented rock",
+            "hard rock"
+          ],
+          "about": "Kansas er et amerikansk rockband fra Topeka, Kansas. De opnåede popularitet i 1970'erne med album-orienteret rock og senere med hits som \"Carry On Wayward Son\" og \"Dust in the Wind\". Bandet har haft flere guld- og platinalbum samt solgt millioner af singler.",
+          "aboutSource": "AI-sammenfattet fra Wikipedia (openai/gpt-oss-120b)",
+          "aboutUrl": "https://en.wikipedia.org/wiki/Kansas_(band)"
+        },
+        {
+          "performanceId": "copenhell-2027-king-yosef-2",
+          "name": "King Yosef",
+          "url": "https://copenhell.dk/artist/king-yosef-2/",
+          "genres": [
+            "industrial metal"
+          ]
+        },
+        {
+          "performanceId": "copenhell-2027-kroyer",
+          "name": "KRØYER",
+          "url": "https://copenhell.dk/artist/kroyer/",
+          "genres": [
+            "portrait"
+          ]
+        },
+        {
+          "performanceId": "copenhell-2027-ladrones-2",
+          "name": "LADRONES",
+          "url": "https://copenhell.dk/artist/ladrones-2/"
+        },
+        {
+          "performanceId": "copenhell-2027-lynyrd-skynyrd-2",
+          "name": "Lynyrd Skynyrd",
+          "url": "https://copenhell.dk/artist/lynyrd-skynyrd-2/",
+          "genres": [
+            "southern rock",
+            "hard rock",
+            "blues rock"
+          ],
+          "about": "Lynyrd Skynyrd er et amerikansk rockband, der slog igennem i sydstaterne i 1973. Efter et flystyrt i 1977, hvor forsanger Ronnie Van Zant døde, blev bandet genforenet i 1987 med Johnny Van Zant som frontmand. Bandet blev optaget i Rock and Roll Hall of Fame i 2006.",
+          "aboutSource": "AI-sammenfattet fra Wikipedia (openai/gpt-oss-120b)",
+          "aboutUrl": "https://da.wikipedia.org/wiki/Lynyrd_Skynyrd"
+        },
+        {
+          "performanceId": "copenhell-2027-motionless-in-white-2",
+          "name": "Motionless in White",
+          "url": "https://copenhell.dk/artist/motionless-in-white-2/",
+          "genres": [
+            "metalcore"
+          ]
+        },
+        {
+          "performanceId": "copenhell-2027-netherwilds",
+          "name": "NETHERWILDS",
+          "url": "https://copenhell.dk/artist/netherwilds/"
+        },
+        {
+          "performanceId": "copenhell-2027-nile",
+          "name": "Nile",
+          "url": "https://copenhell.dk/artist/nile/",
+          "genres": [
+            "technical death metal",
+            "death metal"
+          ]
+        },
+        {
+          "performanceId": "copenhell-2027-ondt-blod-2",
+          "name": "Ondt Blod",
+          "url": "https://copenhell.dk/artist/ondt-blod-2/"
+        },
+        {
+          "performanceId": "copenhell-2027-onslaught",
+          "name": "Onslaught",
+          "url": "https://copenhell.dk/artist/onslaught/",
+          "genres": [
+            "thrash metal"
+          ]
+        },
+        {
+          "performanceId": "copenhell-2027-orbit-culture-2",
+          "name": "Orbit Culture",
+          "url": "https://copenhell.dk/artist/orbit-culture-2/",
+          "genres": [
+            "melodic death metal",
+            "groove metal"
+          ],
+          "about": "Orbit Culture er et svensk melodic death metal-band fra Eksjö. Bandet består af vokalist og rytmeguitarist Niklas Karlsson, leadguitarist Richard Hansson, bassist Fredrik Lennartsson og trommeslager Christopher Wallerstedt.",
+          "aboutSource": "AI-sammenfattet fra Wikipedia (openai/gpt-oss-120b)",
+          "aboutUrl": "https://en.wikipedia.org/wiki/Orbit_Culture"
+        },
+        {
+          "performanceId": "copenhell-2027-paradise-lost",
+          "name": "Paradise Lost",
+          "url": "https://copenhell.dk/artist/paradise-lost/",
+          "genres": [
+            "gothic metal",
+            "death-doom",
+            "doom metal"
+          ]
+        },
+        {
+          "performanceId": "copenhell-2027-parkway-drive",
+          "name": "Parkway Drive",
+          "url": "https://copenhell.dk/artist/parkway-drive/",
+          "genres": [
+            "metalcore",
+            "heavy metal music"
+          ]
+        },
+        {
+          "performanceId": "copenhell-2027-pierce-the-veil-2",
+          "name": "Pierce the Veil",
+          "url": "https://copenhell.dk/artist/pierce-the-veil-2/",
+          "genres": [
+            "hardcore punk",
+            "alternative rock",
+            "pop-punk"
+          ]
+        },
+        {
+          "performanceId": "copenhell-2027-pintglass-2",
+          "name": "PINTGLASS",
+          "url": "https://copenhell.dk/artist/pintglass-2/"
+        },
+        {
+          "performanceId": "copenhell-2027-primus",
+          "name": "Primus",
+          "url": "https://copenhell.dk/artist/primus/",
+          "genres": [
+            "progressive rock",
+            "progressive metal",
+            "alternative rock"
+          ]
+        },
+        {
+          "performanceId": "copenhell-2027-raunchy-2",
+          "name": "Raunchy",
+          "url": "https://copenhell.dk/artist/raunchy-2/",
+          "genres": [
+            "alternative metal",
+            "melodic death metal",
+            "industrial metal"
+          ]
+        },
+        {
+          "performanceId": "copenhell-2027-sevendust",
+          "name": "Sevendust",
+          "url": "https://copenhell.dk/artist/sevendust/",
+          "genres": [
+            "alternative metal",
+            "nu metal"
+          ],
+          "about": "Sevendust er et amerikansk rockband. De spiller inden for genrerne alternative metal og nu metal.",
+          "aboutSource": "AI-sammenfattet fra Wikipedia (openai/gpt-oss-120b)",
+          "aboutUrl": "https://da.wikipedia.org/wiki/Sevendust"
+        },
+        {
+          "performanceId": "copenhell-2027-showing-teeth",
+          "name": "SHOWING TEETH",
+          "url": "https://copenhell.dk/artist/showing-teeth/"
+        },
+        {
+          "performanceId": "copenhell-2027-split-dogs",
+          "name": "SPLIT DOGS",
+          "url": "https://copenhell.dk/artist/split-dogs/"
+        },
+        {
+          "performanceId": "copenhell-2027-static-x-2",
+          "name": "Static-X",
+          "url": "https://copenhell.dk/artist/static-x-2/",
+          "genres": [
+            "industrial metal",
+            "nu metal"
+          ]
+        },
+        {
+          "performanceId": "copenhell-2027-sublime",
+          "name": "Sublime",
+          "url": "https://copenhell.dk/artist/sublime/",
+          "genres": [
+            "ska punk",
+            "reggae rock"
+          ]
+        },
+        {
+          "performanceId": "copenhell-2027-sunken-2",
+          "name": "SUNKEN",
+          "url": "https://copenhell.dk/artist/sunken-2/"
+        },
+        {
+          "performanceId": "copenhell-2027-tear-dungeon-2",
+          "name": "TEAR DUNGEON",
+          "url": "https://copenhell.dk/artist/tear-dungeon-2/"
+        },
+        {
+          "performanceId": "copenhell-2027-the-barbarians-of-california-2",
+          "name": "The Barbarians of California",
+          "url": "https://copenhell.dk/artist/the-barbarians-of-california-2/"
+        },
+        {
+          "performanceId": "copenhell-2027-the-dark-fm",
+          "name": "THE DARK.FM",
+          "url": "https://copenhell.dk/artist/the-dark-fm/",
+          "about": "THE DARK.FM er et industrial‑band fra Los Angeles med frontmand Craig Johns Jr., guitarist Alan Ashby, bassist Nick Goins og trommeslager Derek Vautrinot. De har indgået kontrakt med det tyske label Arising Empire og udgivet singler som Chemicals og Circles. Bandet har spillet på Diablo‑scenen i april 2026 og skal optræde på ShipRocked 2027.",
+          "aboutSource": "AI-sammenfattet fra festivalens side (openai/gpt-oss-120b)",
+          "aboutUrl": "https://copenhell.dk/artist/the-dark-fm/"
+        },
+        {
+          "performanceId": "copenhell-2027-the-mainliners",
+          "name": "THE MAINLINERS",
+          "url": "https://copenhell.dk/artist/the-mainliners/"
+        },
+        {
+          "performanceId": "copenhell-2027-vidnet-2",
+          "name": "VIDNET",
+          "url": "https://copenhell.dk/artist/vidnet-2/"
+        },
+        {
+          "performanceId": "copenhell-2027-watain-2",
+          "name": "Watain",
+          "url": "https://copenhell.dk/artist/watain-2/",
+          "genres": [
+            "black metal"
+          ]
+        },
+        {
+          "performanceId": "copenhell-2027-wind-rose",
+          "name": "Wind Rose",
+          "url": "https://copenhell.dk/artist/wind-rose/",
+          "genres": [
+            "power metal",
+            "folk metal"
+          ]
+        },
+        {
+          "performanceId": "copenhell-2027-wyatt-e",
+          "name": "WYATT E.",
+          "url": "https://copenhell.dk/artist/wyatt-e/",
+          "about": "WYATT E. er et belgisk band, der spiller drone og doom med inspiration fra Mellemøstens oldtid. Deres musik kombinerer saz, viola, sitar, trompet, analoge og digitale lag, og de har samarbejdet med vokalist Nina Saeidi og korleder Tomer Damsky. Albummet er mixet af Tim De Gieter, som også har arbejdet med Amenra og Brutus.",
+          "aboutSource": "AI-sammenfattet fra festivalens side (openai/gpt-oss-120b)",
+          "aboutUrl": "https://copenhell.dk/artist/wyatt-e/"
+        },
+        {
+          "performanceId": "copenhell-2027-xcomm",
+          "name": "XCOMM",
+          "url": "https://copenhell.dk/artist/xcomm/"
+        }
+      ]
+    }
+  ]
+}
