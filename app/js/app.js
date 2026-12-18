@@ -1,4 +1,4 @@
-// Front page (app/index.html): search across festivals (spec 009), weekly news (spec 003) and festival cards.
+// Front page (app/index.html): search across festivals (spec 009), festival cards, then weekly news (spec 003).
 import { BASE, loadFestivals, themeStyle, dateRange, countdown, el, registerServiceWorker } from './core.js';
 import { buildIndex, search, searchYear, appearanceLabel, appearanceHref } from './search.js';
 import { readFollowed, toggleFollow, countFor, unread, issueTitle, newsCount, SEEN_KEY } from './news.js';
@@ -161,8 +161,8 @@ async function main() {
         el('h1', {}, 'Festivalsommer 2027'),
         el('p', { class: 'muted' }, 'Vælg en festival. Læg den på hjemmeskærmen for hurtig adgang.')),
       searchBox(festivals, grid),
-      await newsSection(festivals, site),
       grid,
+      await newsSection(festivals, site),
       el('footer', { class: 'muted small' },
         'Data hentes fra festivalernes egne sider. Uofficiel app – ikke tilknyttet festivalerne.'));
     if (location.hash === '#nyheder') document.getElementById('nyheder').scrollIntoView();
