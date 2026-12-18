@@ -26,3 +26,22 @@
 Cloudflare Worker med KV: `POST /push/subscribe`, `POST /push/unsubscribe`, `POST /push/notify` (kun med secret fra
 Actions). VAPID-nøgler: offentlig i `site.json`, privat i Worker-secrets. `news.yml` kalder `/push/notify` efter
 udgivelse. iPhone kræver hjemmeskærmsapp (iOS 16.4+).
+
+## Revision 3: AI-tekst og arkiv
+
+### Constitution Check (tillæg)
+| Princip | Opfyldt ved |
+|---|---|
+| II Ingen opdigtede fakta | Modellen får kun Last.fm-bio og -tags og skal svare tomt, hvis kilden er utilstrækkelig. Navnetjek, afvisning af flertydige sider, årstalstjek og længdegrænse før noget gemmes. Kilde og link vises altid |
+| III Statisk først | Teksten laves i Actions og gemmes i `lineup.json`/udgaven – appen kalder ingen AI |
+| IV Dataminimering | Kun kunstnernavne sendes til Last.fm og Groq; ingen brugerdata |
+| VII Hensynsfuld indsamling | Ét Last.fm-opslag pr. ny kunstner; tekster genbruges; højst 40 opslag pr. kørsel |
+| IX Testdisciplin | Last.fm og Groq testes med falske svar (fetch injiceres); validering og fallback-model testes |
+
+### Tekniske valg
+- `scripts/enrich.mjs`: Last.fm `artist.getinfo` (autocorrect fra) → tjek → Groq chat completions (JSON-svar) med
+  `openai/gpt-oss-120b` og fallback `llama-3.3-70b-versatile` (006 FR-006) → validering → gemmes på kunstneren.
+  Uden `GROQ_API_KEY` eller `LASTFM_API_KEY` springes trinnet over (nyhederne udkommer stadig).
+- `news.mjs` lægger `about`, `genres`, `aboutSource`, `aboutUrl` på hvert navn i udgaven, så arkivet bevarer teksten,
+  som den var den uge.
+- Arkiv: `app/nyheder/index.html` + `app/js/archive.js` (genbruger visningen fra forsiden, flyttet til `news-view.js`).

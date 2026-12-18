@@ -1,6 +1,6 @@
 # Feature 003 – Ugentlige nyheder om nye kunstnere
 
-**Status**: Revision 2 – nyheder i appen (mail droppet 2026-12-18) · **Oprettet**: 2026-12-18
+**Status**: Revision 3 – nyheder i appen med AI-tekst om kunstnerne og arkiv · **Oprettet**: 2026-12-18
 **Constitution**: 1.1.0 (II, III, IV, VIII)
 
 ## Formål
@@ -29,6 +29,21 @@ den manuelle tilmelding og al persondata fra løsningen (constitution IV).
 - **FR-007** (Del 2, kræver Platform-API) Push-besked, når en udgave er udkommet, til dem, der har slået det til –
   kun for de festivaler, de følger. Gemmes pr. telefon: push-adresse og festival-ID'er. Intet andet.
 
+## Revision 3 (2026-12-18): AI-tekst og arkiv
+Ejeren vil have nyhederne »beefet op« med tekst om kunstnerne og et arkiv over alle udgaver.
+
+- **FR-008** Hvert nyt navn får, når kilden tillader det, 2–3 sætninger på dansk om kunstneren og op til tre genrer.
+  Teksten skrives af en sprogmodel (Groq, som 006) **kun** ud fra en navngiven kilde – kunstnerens Last.fm-side (bio
+  og tags) – og vises med »AI-sammenfattet fra Last.fm« og link til kilden (constitution II).
+- **FR-009** Ingen tekst hellere end en forkert: mangler kilden, er den tynd, matcher navnet ikke, eller er det en
+  side for flere kunstnere med samme navn, vises kun navnet. Svaret afvises, hvis det nævner årstal, der ikke står i
+  kilden, indeholder links eller er for langt.
+- **FR-010** Teksten gemmes på kunstneren i `lineup.json` (`description`, `descriptionSource`, `descriptionUrl`,
+  `genres`) og genbruges; den genereres kun for nye navne (og et begrænset antal ældre pr. kørsel).
+- **FR-011** Arkiv: en side med alle udgaver nogensinde, nyeste først, grupperet pr. måned; hver udgave har sit eget
+  link (`nyheder/?dato=ÅÅÅÅ-MM-DD`) og kan vises for »mine festivaler« eller alle. Udgaver slettes aldrig.
+
 ## Åbne punkter
 - [X] Ugedag og klokkeslæt: fredag kl. 17 (dansk tid)
 - [ ] Del 2: Cloudflare-konto og API-token (ejeren)
+- [ ] Secrets `GROQ_API_KEY` og `LASTFM_API_KEY` i GitHub (ejeren) – uden dem udkommer nyhederne uden AI-tekst
