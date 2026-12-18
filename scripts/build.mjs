@@ -26,11 +26,10 @@ const icons = (prefix, id) => [
 
 const files = new Map();
 
-// Site settings (site.json): the newsletter sign-up address stays null until the owner chooses it (spec 003).
+// Site settings (site.json), e.g. when the weekly news comes out (spec 003). No personal data belongs here.
 const site = readJson(join(ROOT, 'site.json'));
-const address = site.newsletter?.address;
-if (address != null && !/^[^\s@<>]+@[^\s@<>]+\.[^\s@<>]+$/.test(address)) {
-  console.error('site.json: newsletter.address skal være en e-mailadresse eller null');
+if (JSON.stringify(site).includes('@')) {
+  console.error('site.json: ingen e-mailadresser (constitution IV)');
   process.exit(1);
 }
 files.set('data/site.json', json({ generated: 'scripts/build.mjs – rediger site.json', ...site }));

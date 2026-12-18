@@ -35,23 +35,15 @@ npm run serve      # http://localhost:8080
 - **Android/desktop Chrome:** knappen *Læg på hjemmeskærm* på festivalens side, eller langt tryk på app-ikonet for
   genveje til alle festivaler.
 
-## Ugentligt nyhedsbrev (hurtig start, specs/003)
-`.github/workflows/newsletter.yml` kører fredag kl. 17 (dansk tid): henter lineup fra festivalernes egne programsider, finder nye navne
-siden sidst og sender én mail pr. modtager med nye navne for de festivaler, modtageren følger.
+## Ugentlige nyheder i appen (specs/003)
+`.github/workflows/news.yml` kører fredag kl. 17 (dansk tid): henter lineup fra festivalernes egne programsider og
+udgiver ugens nye navne som `app/data/news/<dato>.json`. Brugerne følger festivaler direkte i appen – valget gemmes
+kun på telefonen. Ingen mail, ingen konti, ingen secrets.
 
-Secrets: `SMTP_HOST`, `SMTP_PORT`, `SMTP_USER`, `SMTP_PASSWORD`, `MAIL_FROM` og `NEWSLETTER_RECIPIENTS` – én linje pr.
-modtager:
-```
-navn@example.com copenhell,roskilde
-en@anden.dk smukfest
-```
-Afprøv uden at sende: *Actions → Ugentligt nyhedsbrev → Run workflow* (dry run er standard), eller lokalt:
+Afprøv uden at udgive: *Actions → Ugentlige nyheder → Run workflow* (dry run er standard), eller lokalt:
 ```bash
 node scripts/lineup.mjs
-NEWSLETTER_RECIPIENTS="dig@example.com copenhell" MAIL_FROM=dig@example.com node scripts/newsletter.mjs --dry-run
+node scripts/news.mjs --dry-run
 ```
-Første kørsel er baseline: navnene derfra regnes ikke som nye.
-
-**Tilmelding:** brugerne vælger festivaler på forsiden (»Ugentlige nyheder«) og sender en udfyldt mail til adressen i
-`site.json` (`newsletter.address`). Mailen indeholder fx `festivaler: copenhell,roskilde` – tilføj afsenderen med den
-liste som en linje i `NEWSLETTER_RECIPIENTS`. Afmelding og skift kommer som svar på nyhedsmailene.
+Første kørsel er baseline: navnene derfra regnes ikke som nye. Push-besked, når nyhederne er klar, kræver Platform-API
+(Cloudflare Worker) – se `specs/003-ugentlig-nyhed/plan.md`, del 2.

@@ -1,31 +1,34 @@
-# Feature 003 – Ugentligt nyhedsbrev om nye kunstnere
+# Feature 003 – Ugentlige nyheder om nye kunstnere
 
-**Status**: Hurtig start implementeret – se plan.md/tasks.md (prioritet: høj – Copenhell og Roskilde annoncerer 2027-navne nu) · **Oprettet**: 2026-12-18
-**Constitution**: 1.0.0 (II, III, IV)
+**Status**: Revision 2 – nyheder i appen (mail droppet 2026-12-18) · **Oprettet**: 2026-12-18
+**Constitution**: 1.1.0 (II, III, IV, VIII)
 
 ## Formål
-Brugere, der tilmelder sig en eller flere festivaler, får én gang om ugen en oversigt over ugens nye navne.
+Hver fredag kl. 17 (dansk tid) samler appen ugens nye navne pr. festival. Brugeren følger de festivaler, de vil,
+direkte i appen og får – når Platform-API er klar – en push-besked, når ugens nyheder er udkommet.
+
+## Ændring fra revision 1
+Ejeren har droppet nyhedsbrev på mail: ingen e-mailadresser, ingen modtagerliste, ingen mailtjeneste. Det fjerner
+den manuelle tilmelding og al persondata fra løsningen (constitution IV).
 
 ## Brugerscenarier
-1. Jeg åbner Copenhell i appen, trykker »Tilmeld«, skriver min e-mail og bekræfter via link i mailen.
-2. Hver uge får jeg én mail med nye navne for de festivaler, jeg følger – grupperet pr. festival.
-3. Jeg afmelder én festival eller alle med ét klik i mailen; mine data slettes ved fuld afmelding.
+1. Jeg trykker »Følg« på Copenhell og Roskilde. Valget gemmes kun på min telefon.
+2. Fredag kl. 17 står »Nyt i uge 2« øverst på forsiden med ugens nye navne for de festivaler, jeg følger – grupperet
+   pr. festival i festivalens farver. Et tryk på et navn åbner kunstnerens kort i programmet.
+3. Jeg kan bladre tilbage i tidligere uger.
+4. (Del 2) Jeg slår push til og får en besked fredag kl. 17: »4 nye navne: Copenhell (3), Roskilde (1)«.
 
 ## Krav
-- **FR-001** Tilmelding pr. festival via Platform-API (`POST /subscribe`), dobbelt opt-in med bekræftelseslink.
-- **FR-002** Ugentligt job samler `Performance` med `firstSeen` inden for de seneste 7 dage pr. festival.
-- **FR-003** Mailen viser pr. navn: kunstner, genre (hvis kendt), dag/scene (hvis kendt), Spotify-link, link til
-  kunstneren i appen. Afsenderen fremstår i festivalens farve i mailens topbånd.
-- **FR-004** Uger uden nye navne for en abonnents festivaler: ingen mail.
-- **FR-005** Afmeldingslink pr. festival og samlet; `List-Unsubscribe`-header.
-- **FR-006** Gemt pr. abonnent: e-mail, festival-ID'er, bekræftet-tidspunkt, afmeldingstoken. Intet andet.
-- **FR-007** Web push som tilvalg (kræver hjemmeskærmsapp på iPhone, iOS 16.4+).
-
-## Hurtig start (før appens Platform-API er klar)
-Generalisér `copenhell_agent.py` fra CopenHell-repoet til Copenhell + Roskilde + Smukfest, kør ugentligt i Actions
-og send til en manuelt vedligeholdt modtagerliste i GitHub Secrets. Modtagerne flyttes til Platform-API senere.
+- **FR-001** Følg/stop med at følge pr. festival i appen (forside og festivalside); gemt lokalt, ingen konto.
+- **FR-002** Ugentligt job fredag kl. 17 dansk tid samler `Performance` med `firstSeen` efter sidste udgave
+  (ellers de seneste 7 dage); første hentning er baseline og ikke nyt. Aldrig to udgaver samme dag.
+- **FR-003** En udgave viser pr. navn: kunstner, dag/tid/scene (hvis kendt), Spotify-link og link til kortet i appen.
+- **FR-004** Uger uden nye navne: ingen udgave.
+- **FR-005** Udgaver er statiske filer (`app/data/news/`), så de virker offline, når de er hentet (VIII).
+- **FR-006** Følger man ingen festivaler, vises alle festivaler med en opfordring til at vælge.
+- **FR-007** (Del 2, kræver Platform-API) Push-besked, når en udgave er udkommet, til dem, der har slået det til –
+  kun for de festivaler, de følger. Gemmes pr. telefon: push-adresse og festival-ID'er. Intet andet.
 
 ## Åbne punkter
 - [X] Ugedag og klokkeslæt: fredag kl. 17 (dansk tid)
-- [ ] Mailtjeneste (transaktionel, EU-data, SPF/DKIM på eget domæne)
-- [ ] Domæne til afsender
+- [ ] Del 2: Cloudflare-konto og API-token (ejeren)

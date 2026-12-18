@@ -1,18 +1,18 @@
-name: Ugentligt nyhedsbrev (nye navne)
+name: Ugentlige nyheder (nye navne)
 
-# Spec 003, hurtig start: hent lineup → send mails → commit lineup og state.
-# Committes først efter afsendelse, så en fejlet afsendelse finder de samme navne igen næste gang.
+# Spec 003, revision 2: hent lineup → udgiv ugens nyheder i appen → byg → commit → deploy.
+# Ingen mail og ingen persondata – udgaven er statiske filer i app/data/news/.
 
 on:
   schedule:
     # Fredag kl. 17 dansk tid. Cron er UTC: 15:00 UTC = 17 sommertid, 16:00 UTC = 17 vintertid.
-    # Trinnet »Fredag kl. 17?« lader kun den rigtige kørsel sende; newsletter.mjs sender aldrig to gange samme dag.
+    # Trinnet »Fredag kl. 17?« lader kun den rigtige kørsel udgive; news.mjs kører aldrig to gange samme dag.
     - cron: '0 15 * * 5'
     - cron: '0 16 * * 5'
   workflow_dispatch:
     inputs:
       dry_run:
-        description: 'Send ingen mails (skriv dem kun i loggen som antal) og commit intet'
+        description: 'Vis kun, hvad der ville blive udgivet – commit intet'
         type: boolean
         default: true
 
@@ -21,11 +21,11 @@ permissions:
   actions: write
 
 concurrency:
-  group: newsletter
+  group: news
   cancel-in-progress: false
 
 jobs:
-  newsletter:
+  news:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -35,9 +35,9 @@ jobs:
         run: |
           hour=$(TZ=Europe/Copenhagen date +%H)
           today=$(TZ=Europe/Copenhagen date +%F)
-          sent=$(sed -n 's/.*"lastSent": *"\([0-9-]*\)".*/\1/p' newsletter/state.json 2>/dev/null || true)
-          if [ "${{ github.event_name }}" = "schedule" ] && { [ "$hour" != "17" ] && [ "$hour" != "18" ] || [ "$sent" = "$today" ]; }; then
-            echo "Kl. $hour i Danmark, sidst sendt ${sent:-aldrig} – denne kørsel sender ikke"
+          ran=$(sed -n 's/.*"lastRun": *"\([0-9-]*\)".*/\1/p' app/data/news/index.json 2>/dev/null || true)
+          if [ "${{ github.event_name }}" = "schedule" ] && { [ "$hour" != "17" ] && [ "$hour" != "18" ] || [ "$ran" = "$today" ]; }; then
+            echo "Kl. $hour i Danmark, sidst kørt ${ran:-aldrig} – denne kørsel udgiver ikke"
             echo "go=false" >> "$GITHUB_OUTPUT"
           else
             echo "go=true" >> "$GITHUB_OUTPUT"
@@ -56,36 +56,27 @@ jobs:
         continue-on-error: true
         run: node scripts/lineup.mjs
 
+      - name: Udgiv ugens nyheder
+        if: steps.when.outputs.go == 'true'
+        run: node scripts/news.mjs ${{ inputs.dry_run && '--dry-run' || '' }}
+
       - name: Byg (lineup-år i app/data/festivals.json)
         if: steps.when.outputs.go == 'true'
         run: npm run build
 
-      - name: Send nyhedsbrev
-        if: steps.when.outputs.go == 'true'
-        env:
-          DRY_RUN: ${{ inputs.dry_run && '--dry-run' || '' }}
-          NEWSLETTER_RECIPIENTS: ${{ secrets.NEWSLETTER_RECIPIENTS }}
-          MAIL_FROM: ${{ secrets.MAIL_FROM }}
-          SMTP_HOST: ${{ secrets.SMTP_HOST }}
-          SMTP_PORT: ${{ secrets.SMTP_PORT }}
-          SMTP_USER: ${{ secrets.SMTP_USER }}
-          SMTP_PASSWORD: ${{ secrets.SMTP_PASSWORD }}
-          APP_URL: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}/
-        run: node scripts/newsletter.mjs $DRY_RUN
-
-      - name: Commit lineup og state
+      - name: Commit og deploy
         if: ${{ steps.when.outputs.go == 'true' && !inputs.dry_run }}
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
-          git add app newsletter
+          git add app
           if git diff --cached --quiet; then echo "Intet at committe"; exit 0; fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit -m "Nyhedsbrev: lineup og state $(date -u +%F) (via Actions)"
+          git commit -m "Ugentlige nyheder $(TZ=Europe/Copenhagen date +%F) (via Actions)"
           git push
           # Push med GITHUB_TOKEN starter ikke andre workflows – start deploy eksplicit
           gh workflow run pages.yml --ref "${GITHUB_REF_NAME}"
-        env:
-          GH_TOKEN: ${{ github.token }}
 
       - name: Fejl, hvis en festival ikke kunne hentes
         if: ${{ steps.when.outputs.go == 'true' && steps.lineup.outcome == 'failure' }}

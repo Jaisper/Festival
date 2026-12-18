@@ -3,6 +3,7 @@
 import { BASE, loadFestivals, applyTheme, dateRange, countdown, el, registerServiceWorker } from './core.js';
 import { installCard } from './install.js';
 import { renderProgram } from './program.js';
+import { readFollowed, toggleFollow } from './news.js';
 
 const app = document.getElementById('app');
 const id = document.body.dataset.festival;
@@ -37,6 +38,18 @@ async function programSection(festival) {
   }
 }
 
+// Follow this festival's weekly news (stored only on this phone, spec 003 FR-001).
+function followButton(festival) {
+  const btn = el('button', { class: 'btn follow', type: 'button' });
+  const show = (on) => {
+    btn.setAttribute('aria-pressed', String(on));
+    btn.textContent = on ? `✓ Du følger ${festival.shortName}` : `Følg ${festival.shortName}`;
+  };
+  btn.addEventListener('click', () => show(toggleFollow(localStorage, festival.id)));
+  show(readFollowed(localStorage).has(festival.id));
+  return btn;
+}
+
 // Arriving from a search result (spec 009): scroll to the artist's card and mark it briefly.
 function focusFromHash() {
   const id = decodeURIComponent(location.hash.slice(1));
@@ -64,9 +77,10 @@ async function main() {
         edition.verify ? el('p', { class: 'small meta' }, 'Datoer afventer bekræftelse fra festivalen.') : null),
       await programSection(festival),
       el('section', { class: 'card', 'aria-labelledby': 'news-h' },
-        el('h2', { id: 'news-h' }, 'Ugentlige nyheder'),
-        el('p', {}, `Få en mail hver fredag kl. 17 med nye navne til ${festival.shortName} – og de andre festivaler, du vælger.`),
-        el('a', { class: 'btn', href: `${BASE}?tilmeld=${encodeURIComponent(festival.id)}#nyheder` }, 'Vælg festivaler og tilmeld')),
+        el('h2', { id: 'news-h' }, 'Ugens nye navne'),
+        el('p', {}, `Hver fredag kl. 17 samler forsiden ugens nye navne fra de festivaler, du følger.`),
+        followButton(festival),
+        el('a', { class: 'link small', href: `${BASE}#nyheder` }, 'Se nyhederne på forsiden')),
       installCard(festival));
     document.title = `${festival.name} ${edition.year}`;
     focusFromHash();

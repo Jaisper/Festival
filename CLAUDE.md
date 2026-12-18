@@ -12,25 +12,25 @@
   `app/f/<id>/` genereres. `npm test` fejler, hvis de ikke er ajour.
 - Nye eller ændrede farver: `npm test` tjekker kontrast (WCAG AA). Ikoner: `python3 scripts/build_icons.py`.
 - Brugertekst på dansk, kode på engelsk.
-- Lineup-kilder står i config (`lineup.url`, `lineup.artistPath`) – aldrig i `scripts/`. Ingen e-mailadresser i repo eller logs.
+- Lineup-kilder står i config (`lineup.url`, `lineup.artistPath`) – aldrig i `scripts/`. Ingen e-mailadresser eller anden persondata i repo, app eller logs.
 - Kør `npm test` før commit. Hellere flere små commits pr. spec end én stor.
 - Release: hæv versionen i `package.json`, tilføj en sektion øverst i `CHANGELOG.md`, tag `vX.Y.Z` på `main`.
 
 ## Struktur
 - `festivals/<id>/config.json` – én pr. festival (schema: `schemas/festival.schema.json`)
-- `site.json` – fælles indstillinger (adresse til nyhedstilmelding); bygges til `app/data/site.json`
+- `site.json` – fælles indstillinger (fx tidspunkt for nyheder; ingen persondata); bygges til `app/data/site.json`
 - `schemas/` – JSON-schemas for config og genererede data
 - `scripts/build.mjs` – genererer data, manifester og festivalsider fra configs
 - `scripts/build_icons.py` – genererer PNG-ikoner (192/512/180) pr. festival og til appen
 - `scripts/convert_cached_lineup.mjs` – konverterer gamle apps' `CACHED_LINEUP` med `festivals/<id>/archive/<år>.json`
 - `scripts/lineup.mjs` + `scripts/adapters/` – henter lineup til `app/data/<id>/<år>/lineup.json` (bevarer `firstSeen`)
-- `scripts/newsletter.mjs` + `scripts/smtp.mjs` – ugentligt nyhedsbrev (specs/003); `newsletter/state.json` = sidst sendt
-- `.github/workflows/newsletter.yml` – ugentligt job: lineup → mails → commit. Modtagere i secret `NEWSLETTER_RECIPIENTS`
+- `scripts/news.mjs` – ugentlige nyheder i appen (specs/003): `app/data/news/<dato>.json` + `index.json`
+- `.github/workflows/news.yml` – fredag kl. 17: lineup → udgave → build → commit → deploy
 - `app/` – statisk PWA, udgives på GitHub Pages
   - `index.html` – festivalvælger; `f/<id>/index.html` – festivalside med eget manifest (eget hjemmeskærmsikon)
   - `js/core.js` (data og tema), `js/app.js` (vælger), `js/festival.js` (festivalside), `js/install.js` (genveje)
   - `js/schedule.js` (programlogik uden DOM, testes i Node), `js/program.js` (dagsplan, tidslinje, Min plan – specs/008)
-  - `js/search.js` (søgning på tværs, uden DOM – specs/009), `js/subscribe.js` (tilmeldingsmail – specs/003)
+  - `js/search.js` (søgning på tværs, uden DOM – specs/009), `js/news.js` (følg festivaler, ugens nyheder – specs/003)
   - `sw.js` – offline-cache
 - `tests/` – `node --test`
 - `specs/` – én mappe pr. feature

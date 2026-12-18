@@ -81,7 +81,7 @@ test('app-manifest har en genvej pr. festival', () => {
 });
 
 test('ingen festivalnavne hardcodet i app-koden (constitution I)', () => {
-  for (const file of ['js/core.js', 'js/app.js', 'js/festival.js', 'js/install.js', 'js/program.js', 'js/schedule.js', 'js/search.js', 'js/subscribe.js', 'sw.js', 'css/app.css']) {
+  for (const file of ['js/core.js', 'js/app.js', 'js/festival.js', 'js/install.js', 'js/program.js', 'js/schedule.js', 'js/search.js', 'js/news.js', 'sw.js', 'css/app.css']) {
     const src = readFileSync(join(ROOT, 'app', file), 'utf8').toLowerCase();
     for (const f of festivals) assert.ok(!src.includes(f.id), `${file} nævner ${f.id}`);
   }

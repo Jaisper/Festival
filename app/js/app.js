@@ -1,18 +1,11 @@
-// Front page (app/index.html): search across festivals (spec 009), festival cards and newsletter sign-up (spec 003).
+// Front page (app/index.html): search across festivals (spec 009), weekly news (spec 003) and festival cards.
 import { BASE, loadFestivals, themeStyle, dateRange, countdown, el, registerServiceWorker } from './core.js';
 import { buildIndex, search, searchYear, appearanceLabel, appearanceHref } from './search.js';
-import { subscribeMail } from './subscribe.js';
+import { readFollowed, toggleFollow, sectionsFor, countFor, unread, issueTitle, newsCount, SEEN_KEY } from './news.js';
+import { spotifySearch } from './schedule.js';
 
 const app = document.getElementById('app');
 
-async function loadSite() {
-  try {
-    const res = await fetch(`${BASE}data/site.json`, { cache: 'no-cache' });
-    return res.ok ? await res.json() : {};
-  } catch {
-    return {};
-  }
-}
 
 function festivalCard(f) {
   return el('li', { 'data-festival-card': f.id },
@@ -90,45 +83,106 @@ function searchBox(festivals, grid) {
     input, status, results);
 }
 
-function newsletterCard(festivals, site) {
-  const address = site.newsletter?.address;
-  const preselect = new Set((new URLSearchParams(location.search).get('tilmeld') ?? '').split(',').filter(Boolean));
-  const inputs = festivals.map((f) => el('input', { type: 'checkbox', value: f.id, checked: preselect.has(f.id) }));
-  const boxes = festivals.map((f, n) => el('label', { class: 'check', style: themeStyle(f.theme) }, inputs[n], el('span', {}, f.name)));
-  const hint = el('p', { class: 'small muted', role: 'status' });
-  const button = el('a', { class: 'btn', role: 'button' }, 'Tilmeld via mail');
-
-  function refresh() {
-    const chosen = festivals.filter((_, n) => inputs[n].checked);
-    const ready = address && chosen.length;
-    button.toggleAttribute('aria-disabled', !ready);
-    if (ready) button.setAttribute('href', subscribeMail(address, chosen));
-    else button.removeAttribute('href');
-    hint.textContent = !address ? 'Tilmelding åbner snart.'
-      : !chosen.length ? 'Vælg mindst én festival.'
-        : 'Din mailapp åbner med en færdig mail – tryk send. Skift eller afmeld ved at svare på en nyhedsmail.';
+async function loadJson(path) {
+  try {
+    const res = await fetch(`${BASE}${path}`, { cache: 'no-cache' });
+    return res.ok ? await res.json() : null;
+  } catch {
+    return null;
   }
-  for (const i of inputs) i.addEventListener('change', refresh);
-  refresh();
+}
 
-  return el('section', { class: 'card newsletter', id: 'nyheder', 'aria-labelledby': 'nyheder-h' },
-    el('h2', { id: 'nyheder-h' }, 'Ugentlige nyheder'),
-    el('p', {}, `Hver ${site.newsletter?.schedule ?? 'uge'}: nye navne fra de festivaler, du vælger. Ingen mail, hvis der ikke er nyt.`),
-    el('fieldset', { class: 'checks' }, el('legend', { class: 'sr-only' }, 'Festivaler'), boxes),
-    button, hint);
+function issueSection({ festival: f, year, items }) {
+  return el('section', { class: 'news-festival', style: themeStyle(f.theme) },
+    el('h3', { class: 'news-band' }, `${f.name} · ${newsCount(items.length)}`),
+    el('ul', { class: 'news-items', role: 'list' },
+      items.map((it) => el('li', { class: 'news-item' },
+        el('a', { class: 'news-name', href: `${f.path}?year=${year}#${encodeURIComponent(it.performanceId)}` }, it.name),
+        [it.day, it.start, it.stage].some(Boolean) ? el('span', { class: 'news-meta' }, [it.day, it.start, it.stage].filter(Boolean).join(' · ')) : null,
+        el('a', { class: 'news-spotify', href: spotifySearch(it.name), target: '_blank', rel: 'noopener', 'aria-label': `Søg efter ${it.name} på Spotify`, title: 'Spotify' }, '♫')))));
+}
+
+// Weekly news (spec 003, revision 2): follow festivals on this phone, read the latest issue and earlier weeks.
+async function newsSection(festivals, site) {
+  const byId = new Map(festivals.map((f) => [f.id, f]));
+  const schedule = site.news?.schedule ?? 'fredag kl. 17';
+  const index = (await loadJson('data/news/index.json')) ?? { issues: [] };
+  const issues = new Map();
+  const loadIssue = async (date) => {
+    if (!issues.has(date)) issues.set(date, await loadJson(`data/news/${date}.json`));
+    return issues.get(date);
+  };
+  const seenBefore = localStorage.getItem(SEEN_KEY);
+  const body = el('div', { class: 'news-body', 'aria-live': 'polite' });
+  const badge = el('span', { class: 'news-badge' });
+
+  const inputs = festivals.map((f) => el('input', { type: 'checkbox', value: f.id }));
+  const chips = festivals.map((f, n) => el('label', { class: 'check', style: themeStyle(f.theme) }, inputs[n], el('span', {}, f.shortName)));
+
+  const sections = (issue, followed) => sectionsFor(issue, followed)
+    .filter((s) => byId.has(s.festival))
+    .map((s) => issueSection({ ...s, festival: byId.get(s.festival) }));
+
+  async function render() {
+    const followed = readFollowed(localStorage);
+    inputs.forEach((i) => (i.checked = followed.has(i.value)));
+    const fresh = unread(index, followed, seenBefore);
+    badge.textContent = fresh.length ? 'Nyt' : '';
+    badge.hidden = !fresh.length;
+    const hint = followed.size ? null
+      : el('p', { class: 'small muted' }, 'Du følger ingen festivaler endnu – her er nyt fra dem alle. Vælg dine ovenfor.');
+    const mine = index.issues.filter((e) => countFor(e, followed) > 0);
+    if (!mine.length) {
+      body.replaceChildren(hint ?? '', el('p', {}, index.issues.length
+        ? 'Intet nyt fra dine festivaler endnu.'
+        : `Første udgave kommer ${schedule}, når festivalerne har annonceret nye navne.`));
+      return;
+    }
+    const [latest, ...earlier] = mine;
+    const issue = await loadIssue(latest.date);
+    body.replaceChildren(...[
+      hint ?? '',
+      el('h3', { class: 'news-title' }, `${issueTitle(latest.date)} · ${newsCount(countFor(latest, followed))}`),
+      sections(issue, followed),
+      earlier.length ? el('h3', { class: 'news-title muted' }, 'Tidligere uger') : '',
+      earlier.slice(0, 12).map((e) => {
+        const box = el('div', { class: 'news-earlier' });
+        return el('details', {
+          ontoggle: async (ev) => {
+            if (ev.target.open && !box.childElementCount) box.replaceChildren(...sections(await loadIssue(e.date), followed));
+          },
+        }, el('summary', {}, `${issueTitle(e.date)} · ${newsCount(countFor(e, followed))}`), box);
+      })].flat(Infinity));
+    if (index.issues[0]) localStorage.setItem(SEEN_KEY, index.issues[0].date);
+  }
+
+  for (const i of inputs) {
+    i.addEventListener('change', () => {
+      toggleFollow(localStorage, i.value);
+      render();
+    });
+  }
+  await render();
+
+  return el('section', { class: 'card news', id: 'nyheder', 'aria-labelledby': 'nyheder-h' },
+    el('h2', { id: 'nyheder-h' }, 'Ugens nye navne ', badge),
+    el('p', { class: 'small muted' }, `Ny udgave hver ${schedule}, når der er nyt. Følg dine festivaler – valget gemmes kun på denne telefon.`),
+    el('fieldset', { class: 'checks' }, el('legend', { class: 'sr-only' }, 'Festivaler du følger'), chips),
+    body,
+    el('p', { class: 'small muted' }, 'Push-besked, når ugens nyheder er klar, kommer snart.'));
 }
 
 async function main() {
   try {
-    const [festivals, site] = await Promise.all([loadFestivals(), loadSite()]);
+    const [festivals, site] = await Promise.all([loadFestivals(), loadJson('data/site.json').then((x) => x ?? {})]);
     const grid = el('ul', { class: 'festival-grid', role: 'list' }, festivals.map(festivalCard));
     app.replaceChildren(
       el('header', { class: 'hero' },
         el('h1', {}, 'Festivalsommer 2027'),
         el('p', { class: 'muted' }, 'Vælg en festival. Læg den på hjemmeskærmen for hurtig adgang.')),
       searchBox(festivals, grid),
+      await newsSection(festivals, site),
       grid,
-      newsletterCard(festivals, site),
       el('footer', { class: 'muted small' },
         'Data hentes fra festivalernes egne sider. Uofficiel app – ikke tilknyttet festivalerne.'));
     if (location.hash === '#nyheder') document.getElementById('nyheder').scrollIntoView();
