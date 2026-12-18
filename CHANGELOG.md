@@ -1,8 +1,8 @@
 # Changelog
 
 ## Ikke udgivet
-- Forsiden: kompakt top (ejerens ønske) – app-ikonet som sticker, »Festival/sommer« tæt sat, rastersol bag »2027«
-  og ikonets lydsøjler i festivalernes egne farver; tættere festivallinjer.
+- Forsiden: kompakt og enkel top (ejerens ønske) – kun app-ikonet som sticker og »Festival/sommer« tæt sat;
+  rastersol og stempel fjernet; tættere festivallinjer.
 - Forside og arkiv som serigraferet gig-plakat (ejerens ønske: »mere kant, mere artistic«): flade trykfarver på
   natteblåt papir, ikonets sol som tofarvet raster i forskudt tryk, stempel »Uofficiel«, display-skrift (Anton, OFL,
   ligger selv i `app/fonts/`) og mono til småtekst. Festivalerne står som linjer på plakaten (dato, navn, by,

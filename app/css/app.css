@@ -22,8 +22,8 @@ a { color: inherit; }
 .small { font-size: 0.875rem; }
 .error { background: #5c1a1a; color: #fff; padding: 12px; border-radius: var(--radius); }
 
-/* Front page and archive – a screen-printed gig poster: flat inks on night-blue paper, halftone sun from the app
-   icon, misregistered type, a rubber stamp, the festivals as lines on the bill, the new names as a line-up poster. */
+/* Front page and archive – a gig poster: flat inks on night-blue paper, the app icon as a sticker, the festivals as
+   lines on the bill, the new names as a line-up poster. */
 @font-face {
   font-family: 'Anton'; font-style: normal; font-weight: 400; font-display: swap;
   src: url(../fonts/anton-latin.woff2) format('woff2');
@@ -49,52 +49,22 @@ body.home main { position: relative; z-index: 1; max-width: 1080px; }
 body.home h1, body.home h2, body.home .news-title { font-family: var(--display); font-weight: 400; text-transform: uppercase; letter-spacing: .01em; }
 body.home h2 { font-size: clamp(1.8rem, 5vw, 2.6rem); line-height: 1; }
 
-/* Hero: a compact masthead built from the app icon – the icon as a sticker, the halftone sun, the sound bars */
+/* Hero: a compact masthead – the app icon as a sticker and the title, nothing else */
 .hero {
   position: relative; overflow: hidden; margin: 0 calc(var(--gap) * -1); padding: 22px var(--gap) 14px;
-  display: grid; grid-template-columns: auto 1fr auto; grid-template-areas: 'icon title side' 'lead lead lead';
+  display: grid; grid-template-columns: auto 1fr; grid-template-areas: 'icon title' 'lead lead';
   align-items: center; column-gap: clamp(12px, 3vw, 28px);
   border-bottom: 3px solid var(--ink-cream);
-}
-.halftone-sun { /* the icon's sun as a two-colour halftone, printed slightly out of register */
-  position: absolute; z-index: -1; top: -35%; right: -9%; width: min(46vw, 320px); aspect-ratio: 1; border-radius: 50%;
-  background: radial-gradient(circle, var(--ink-orange) 38%, transparent 41%) 0 0 / 9px 9px;
-  -webkit-mask: radial-gradient(circle at 42% 55%, #000 0 30%, transparent 70%); mask: radial-gradient(circle at 42% 55%, #000 0 30%, transparent 70%);
-}
-.halftone-sun::after {
-  content: ''; position: absolute; inset: 0; border-radius: 50%; transform: translate(7px, -5px);
-  background: radial-gradient(circle, var(--ink-red) 30%, transparent 33%) 4px 4px / 9px 9px; mix-blend-mode: screen;
 }
 .hero-icon { /* the app icon as a sticker slapped on the poster */
   grid-area: icon; width: clamp(64px, 13vw, 124px); height: auto; border-radius: 22%; transform: rotate(-8deg);
   box-shadow: 0 0 0 3px var(--ink-cream), 4px 6px 0 3px color-mix(in srgb, #000 55%, transparent);
 }
 .hero-title { grid-area: title; margin: 0; line-height: .8; font-size: clamp(2.5rem, 9.5vw, 6.2rem); display: grid; }
-.hero-title span { display: block; color: var(--ink-cream); text-shadow: .035em .025em 0 color-mix(in srgb, var(--ink-red) 85%, transparent); }
-.hero-title .ht-1 { transform: rotate(-2deg); transform-origin: left; }
-.hero-title .ht-2 { padding-left: .35em; color: transparent; -webkit-text-stroke: max(1.5px, .022em) var(--ink-cream); text-shadow: none; }
+.hero-title span { display: block; color: var(--ink-cream); }
+.hero-title .ht-2 { padding-left: .35em; color: transparent; -webkit-text-stroke: max(1.5px, .022em) var(--ink-cream); }
 @supports not (-webkit-text-stroke: 1px black) { .hero-title .ht-2 { color: var(--ink-cream); } }
-.hero-side { grid-area: side; position: relative; display: grid; justify-items: center; gap: 4px; }
-.ht-3 { font: 400 clamp(2.2rem, 7.5vw, 4.6rem)/.85 var(--display); color: var(--ink-orange); transform: rotate(4deg);
-  text-shadow: .03em .02em 0 color-mix(in srgb, var(--ink-yellow) 80%, transparent); }
-.eq { display: flex; align-items: flex-end; gap: clamp(3px, .7vw, 6px); height: clamp(28px, 6vw, 52px); }
-.eq i { display: block; width: clamp(5px, 1.1vw, 9px); border-radius: 9px; background: var(--c); box-shadow: 0 0 0 1.5px var(--ink-cream);
-  transform-origin: bottom; animation: eq 1s ease-in-out infinite alternate; }
-.eq i:nth-child(6n+1) { height: 45%; animation-delay: -.2s; }
-.eq i:nth-child(6n+2) { height: 80%; animation-delay: -.7s; }
-.eq i:nth-child(6n+3) { height: 100%; animation-delay: -.4s; }
-.eq i:nth-child(6n+4) { height: 65%; animation-delay: -.9s; }
-.eq i:nth-child(6n+5) { height: 90%; animation-delay: -.1s; }
-.eq i:nth-child(6n) { height: 50%; animation-delay: -.5s; }
-@keyframes eq { to { transform: scaleY(.4); } }
-.stamp { /* rubber stamp */
-  position: absolute; left: -18px; top: -6px; padding: 2px 6px; transform: rotate(-14deg);
-  font: 800 .62rem/1 var(--mono); text-transform: uppercase; letter-spacing: .18em; color: var(--ink-red);
-  border: 2px solid var(--ink-red); border-radius: 4px; background: color-mix(in srgb, var(--bg) 60%, transparent);
-}
-.hero-lead { grid-area: lead; position: relative; margin: 14px 0 0; justify-self: start; padding-right: 6px; background: var(--bg); font: 700 .72rem/1.4 var(--mono); color: var(--ink-cream); text-transform: uppercase; letter-spacing: .12em; }
-@media (prefers-reduced-motion: reduce) { .eq i { animation: none; } }
-@media (max-width: 560px) { .stamp { display: none; } }
+.hero-lead { grid-area: lead; margin: 14px 0 0; font: 700 .72rem/1.4 var(--mono); color: var(--ink-cream); text-transform: uppercase; letter-spacing: .12em; }
 
 /* Search: a line to write on */
 body.home .search { margin: 4px 0 14px; }

@@ -185,17 +185,11 @@ async function main() {
     const grid = el('ul', { class: 'festival-grid', role: 'list' }, festivals.map(festivalCard));
     app.replaceChildren(
       el('header', { class: 'hero' },
-        el('span', { class: 'halftone-sun', 'aria-hidden': 'true' }),
         el('img', { class: 'hero-icon', src: 'icons/app-192.png', alt: '', width: 192, height: 192 }),
         el('h1', { class: 'hero-title', 'aria-label': 'Festivalsommer 2027' },
           el('span', { class: 'ht-1', 'aria-hidden': 'true' }, 'Festival'),
           el('span', { class: 'ht-2', 'aria-hidden': 'true' }, 'sommer')),
-        el('div', { class: 'hero-side', 'aria-hidden': 'true' },
-          // the icon's sound bars, one per festival in its own colour
-          el('span', { class: 'eq' }, festivals.map((f) => el('i', { style: `--c:${f.theme.accent}` }))),
-          el('span', { class: 'ht-3' }, '2027'),
-          el('span', { class: 'stamp' }, 'Uofficiel')),
-        el('p', { class: 'hero-lead' }, `${festivals.length} festivaler · program · din plan · nye navne hver fredag`)),
+        el('p', { class: 'hero-lead' }, `2027 · ${festivals.length} festivaler · program · din plan · nye navne hver fredag`)),
       searchBox(festivals, grid),
       grid,
       await lineupPoster(),
