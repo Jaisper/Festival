@@ -15,6 +15,10 @@ on:
         description: 'Vis kun, hvad der ville blive udgivet – commit intet'
         type: boolean
         default: true
+      force:
+        description: 'Lav dagens udgave igen (fx efter manglende AI-tekst) – samme navne, nye tekster'
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -66,7 +70,7 @@ jobs:
 
       - name: Udgiv ugens nyheder
         if: steps.when.outputs.go == 'true'
-        run: node scripts/news.mjs ${{ inputs.dry_run && '--dry-run' || '' }}
+        run: node scripts/news.mjs ${{ inputs.dry_run && '--dry-run' || '' }} ${{ inputs.force && '--force' || '' }}
 
       - name: Byg (lineup-år i app/data/festivals.json)
         if: steps.when.outputs.go == 'true'
