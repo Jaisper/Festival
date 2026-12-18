@@ -7,14 +7,41 @@ import { loadJson, issueSections } from './news-view.js';
 const app = document.getElementById('app');
 
 
+// One line on the bill: date stamp, the name as big as it gets, countdown. The festival's own ink shows as a swatch
+// and floods the line on hover/focus (its text-on-brand pair is AA-tested).
+const shortMonth = new Intl.DateTimeFormat('da-DK', { month: 'short' });
+function stamp({ start, end }) {
+  const s = new Date(`${start}T12:00:00`);
+  const e = new Date(`${end}T12:00:00`);
+  const m = (d) => shortMonth.format(d).replace('.', '');
+  return s.getMonth() === e.getMonth() ? `${s.getDate()}–${e.getDate()} ${m(e)}` : `${s.getDate()} ${m(s)}–${e.getDate()} ${m(e)}`;
+}
+
 function festivalCard(f) {
+  const text = countdown(f.edition);
+  const [, days, unit] = /^(\d+) (.+)$/.exec(text) ?? [];
   return el('li', { 'data-festival-card': f.id },
-    el('a', { class: 'festival-card', href: f.path, style: themeStyle(f.theme) },
-      el('span', { class: 'monogram', 'aria-hidden': 'true' }, f.monogram),
-      el('span', { class: 'fc-body' },
-        el('strong', { class: 'fc-name' }, f.name),
-        el('span', { class: 'fc-meta' }, `${dateRange(f.edition)} · ${f.city}`)),
-      el('span', { class: 'fc-count' }, countdown(f.edition))));
+    el('a', { class: 'bill-row', href: f.path, style: themeStyle(f.theme), 'aria-label': `${f.name}, ${dateRange(f.edition)}, ${f.city}, ${text}` },
+      el('span', { class: 'bill-date', 'aria-hidden': 'true' }, stamp(f.edition)),
+      el('span', { class: 'bill-name', 'aria-hidden': 'true' }, f.name),
+      el('span', { class: 'bill-city', 'aria-hidden': 'true' }, f.city),
+      el('span', { class: 'bill-count', 'aria-hidden': 'true' }, days ? [el('b', {}, days), ` ${unit}`] : text)));
+}
+
+// The week's new names set as a line-up poster. Order: festivals interleaved as in the issue; the size follows the
+// length of the name (short names big, so the lines fill) – typography, not billing, and the caption says so.
+async function lineupPoster() {
+  const index = await loadJson('data/news/index.json');
+  const latest = index?.issues?.[0] && await loadJson(`data/news/${index.issues[0].date}.json`);
+  const lists = (latest?.festivals ?? []).map((f) => f.items.map((i) => i.name));
+  const names = [];
+  for (let n = 0; names.length < 48 && lists.some((l) => n < l.length); n++) for (const l of lists) if (l[n]) names.push(l[n]);
+  if (names.length < 6) return '';
+  const size = (name) => (name.length <= 6 ? 'xl' : name.length <= 10 ? 'l' : name.length <= 15 ? 'm' : 's');
+  return el('section', { class: 'poster', 'aria-labelledby': 'poster-h' },
+    el('h2', { id: 'poster-h', class: 'poster-head' }, el('span', {}, 'Nye navne'), el('span', { class: 'poster-sub' }, issueTitle(index.issues[0].date))),
+    el('ul', { class: 'poster-names' }, names.map((n, i) => el('li', { class: `pn-${size(n)} ink-${i % 3}` }, n))),
+    el('p', { class: 'poster-note' }, 'Størrelsen er typografi, ikke rangorden. Alle navne og tekster i »Ugens nye navne« herunder.'));
 }
 
 // Which festival cards to show for a search: matching festivals; none while artists match; all otherwise.
@@ -158,10 +185,16 @@ async function main() {
     const grid = el('ul', { class: 'festival-grid', role: 'list' }, festivals.map(festivalCard));
     app.replaceChildren(
       el('header', { class: 'hero' },
-        el('h1', {}, 'Festivalsommer 2027'),
-        el('p', { class: 'muted' }, 'Vælg en festival. Læg den på hjemmeskærmen for hurtig adgang.')),
+        el('span', { class: 'halftone-sun', 'aria-hidden': 'true' }),
+        el('p', { class: 'stamp' }, 'Uofficiel', el('br'), `${festivals.length} festivaler`),
+        el('h1', { class: 'hero-title', 'aria-label': 'Festivalsommer 2027' },
+          el('span', { class: 'ht-1', 'aria-hidden': 'true' }, 'Festival'),
+          el('span', { class: 'ht-2', 'aria-hidden': 'true' }, 'sommer'),
+          el('span', { class: 'ht-3', 'aria-hidden': 'true' }, '2027')),
+        el('p', { class: 'hero-lead' }, 'Program · din plan · nye navne hver fredag. Læg den på hjemmeskærmen.')),
       searchBox(festivals, grid),
       grid,
+      await lineupPoster(),
       await newsSection(festivals, site),
       el('footer', { class: 'muted small' },
         'Data hentes fra festivalernes egne sider. Uofficiel app – ikke tilknyttet festivalerne.'));

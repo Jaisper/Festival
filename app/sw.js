@@ -1,7 +1,7 @@
 // Offline cache – knows no festival by name (constitution I).
 // Shell: pre-cached. Everything else same-origin (festival pages, icons): stale-while-revalidate.
 // Data (data/*.json): network-first with cache fallback. Bump VERSION when shell files change.
-const VERSION = 'v6';
+const VERSION = 'v7';
 const SHELL = `shell-${VERSION}`;
 const RUNTIME = 'runtime';
 const SHELL_URLS = [
@@ -9,7 +9,7 @@ const SHELL_URLS = [
   'js/core.js', 'js/app.js', 'js/festival.js', 'js/install.js', 'js/program.js', 'js/schedule.js', 'js/search.js', 'js/news.js',
   'js/news-view.js', 'js/archive.js', 'nyheder/', 'nyheder/index.html',
   'data/site.json',
-  'data/festivals.json', 'icons/app-192.png',
+  'data/festivals.json', 'icons/app-192.png', 'fonts/anton-latin.woff2',
 ];
 
 self.addEventListener('install', (event) => {

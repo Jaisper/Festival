@@ -1,6 +1,14 @@
 # Changelog
 
 ## Ikke udgivet
+- Forside og arkiv som serigraferet gig-plakat (ejerens ønske: »mere kant, mere artistic«): flade trykfarver på
+  natteblåt papir, ikonets sol som tofarvet raster i forskudt tryk, stempel »Uofficiel«, display-skrift (Anton, OFL,
+  ligger selv i `app/fonts/`) og mono til småtekst. Festivalerne står som linjer på plakaten (dato, navn, by,
+  nedtælling; festivalens egen farve fylder linjen ved tryk). Ugens nye navne sat som line-up-plakat – størrelsen følger
+  navnets længde og står som typografi, ikke rangorden.
+- Smukfest: navne fra programsiden via ny adapter `embedded`, der læser programdata inde i siden (felter og filter i
+  config – kun »Musik 2027«); scene og tid, når Smukfest lægger dem ud. Dato fra kilden bliver festivaldag (to søndage
+  skelnes på datoen); en optræden før kl. 6 hører til aftenen før. Diagnoseværktøjet viser nu ét helt objekt fra siden.
 - Forsiden: festivalkortene står før »Ugens nye navne« (ejerens ønske).
 - Roskilde: manuel navneliste (`festivals/roskilde/lineup.txt`, adapter `manual`), da siden står bag Cloudflare-captcha
   (fundet med det nye diagnoseværktøj `scripts/probe.mjs`). Ugentlig kørsel fejler ikke længere på Roskilde.
