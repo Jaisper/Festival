@@ -1,7 +1,7 @@
 // Offline cache – knows no festival by name (constitution I).
 // Shell: pre-cached. Everything else same-origin (festival pages, icons): stale-while-revalidate.
 // Data (data/*.json): network-first with cache fallback. Bump VERSION when shell files change.
-const VERSION = 'v5';
+const VERSION = 'v6';
 const SHELL = `shell-${VERSION}`;
 const RUNTIME = 'runtime';
 const SHELL_URLS = [
