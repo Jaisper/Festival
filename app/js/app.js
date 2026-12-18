@@ -8,10 +8,12 @@ const app = document.getElementById('app');
 
 
 // Poster tile: the countdown as the big number, the monogram as an outlined watermark.
-function festivalCard(f) {
+function festivalCard(f, next) {
+  const first = f === next;
   const text = countdown(f.edition);
   const [, days, unit] = /^(\d+) (.+)$/.exec(text) ?? [];
   return el('li', { 'data-festival-card': f.id },
+    first ? el('span', { class: 'fc-flag', 'aria-hidden': 'true' }, 'Næste') : '',
     el('a', { class: 'festival-card', href: f.path, style: themeStyle(f.theme), 'aria-label': `${f.name}, ${dateRange(f.edition)}, ${f.city}, ${text}` },
       el('span', { class: 'fc-mark', 'aria-hidden': 'true' }, f.monogram),
       el('span', { class: 'fc-count', 'aria-hidden': 'true' },
@@ -173,15 +175,17 @@ async function newsSection(festivals, site) {
 async function main() {
   try {
     const [festivals, site] = await Promise.all([loadFestivals(), loadJson('data/site.json').then((x) => x ?? {})]);
-    const grid = el('ul', { class: 'festival-grid', role: 'list' }, festivals.map(festivalCard));
+    const grid = el('ul', { class: 'festival-grid', role: 'list' }, festivals.map((f, _, all) => festivalCard(f, all.find((x) => countdown(x.edition) !== 'Slut for i år'))));
     app.replaceChildren(
       el('header', { class: 'hero' },
-        el('p', { class: 'hero-kicker' }, `${festivals.length} festivaler · én sommer`),
+        el('p', { class: 'hero-kicker' }, el('span', { class: 'eq', 'aria-hidden': 'true' }, [1, 2, 3, 4, 5].map(() => el('i'))),
+          `${festivals.length} festivaler · én sommer`),
         el('h1', { class: 'hero-title', 'aria-label': 'Festivalsommer 2027' },
           el('span', { 'aria-hidden': 'true' }, 'Festival'),
           el('span', { class: 'outline', 'aria-hidden': 'true' }, 'sommer'),
-          el('span', { class: 'hero-year', 'aria-hidden': 'true' }, '’27')),
-        el('p', { class: 'hero-lead' }, 'Program, din egen plan og ugens nye navne. Læg den på hjemmeskærmen.')),
+          el('span', { class: 'sun', 'aria-hidden': 'true' }, el('span', {}, '’27'))),
+        el('p', { class: 'hero-lead' }, 'Program, din egen plan og ugens nye navne. Læg den på hjemmeskærmen.'),
+        el('span', { class: 'tents', 'aria-hidden': 'true' })),
       await ticker(),
       searchBox(festivals, grid),
       grid,

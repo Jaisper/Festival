@@ -3,7 +3,9 @@
 ## Ikke udgivet
 - Forside og arkiv i plakat-stil (ejerens ønske: »mere kant«): smal display-skrift (Anton, OFL, ligger selv i
   `app/fonts/` – ingen tredjepart), solnedgangsglød og korn, skråt bånd med de nyeste navne (står stille ved reduceret
-  bevægelse), festivalkort som plakat-fliser med stor nedtælling, monogram-vandmærke og hårde skygger.
+  bevægelse), festivalkort som plakat-fliser med stor nedtælling, monogram-vandmærke og hårde skygger. Motiver fra
+  app-ikonet: solskive med året (hvor ikonet har kraniet), teltspidser med flag, lydsøjler, natteblå-til-lilla himmel og
+  solnedgangsgradient; »Næste«-vimpel på den førstkommende festival.
 - Smukfest: navne fra programsiden via ny adapter `embedded`, der læser programdata inde i siden (felter og filter i
   config – kun »Musik 2027«); scene og tid, når Smukfest lægger dem ud. Dato fra kilden bliver festivaldag (to søndage
   skelnes på datoen); en optræden før kl. 6 hører til aftenen før. Diagnoseværktøjet viser nu ét helt objekt fra siden.
