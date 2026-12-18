@@ -64,6 +64,7 @@ jobs:
         id: enrich
         if: steps.when.outputs.go == 'true'
         continue-on-error: true
+        timeout-minutes: 20
         env:
           GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
         run: node scripts/enrich.mjs --today "$(date -u +%F)"
@@ -86,6 +87,7 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git commit -m "Ugentlige nyheder $(TZ=Europe/Copenhagen date +%F) (via Actions)"
+          git pull --rebase origin "${GITHUB_REF_NAME}"   # main may have moved while the run worked
           git push
           # Push med GITHUB_TOKEN starter ikke andre workflows – start deploy eksplicit
           gh workflow run pages.yml --ref "${GITHUB_REF_NAME}"

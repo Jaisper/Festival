@@ -216,3 +216,28 @@ test('MusicBrainz 503 stopper ikke kunstneren – den får bare ingen genrer der
   const s = await artistSource('Baest', { ...web, mbPause: 0 });
   assert.deepEqual([s.label, s.tags], ['Wikipedia', []]);
 });
+
+test('bremser: Groq svarer ikke to gange i træk → stop; tidsloft nået → stop; resten prøves igen næste uge', async () => {
+  const names = ['Alpha', 'Beta', 'Gamma'];
+  const many = () => ({
+    baseline: '2027-01-01',
+    artists: names.map((n) => ({ id: n.toLowerCase(), name: n })),
+    performances: names.map((n, i) => ({ id: `p${i}`, artistId: n.toLowerCase(), firstSeen: '2027-01-12', status: 'announced', url: `https://fest.test/${n}/` })),
+  });
+  const entities = Object.fromEntries(names.map((n, i) => [`Q${i + 1}`, band(n)]));
+  const intros = Object.fromEntries(names.map((n) => [`en:${n}`, BIO]));
+  const logs = [];
+  let l = many();
+  let web = fakeWeb({ entities: { ...entities, ...GENRES }, intros, groq: [429] });
+  const r = await enrichLineup(l, { since: '2027-01-08', today: '2027-01-15', limit: 40, older: 0, keys, fetchImpl: web.fetchImpl, pause: 0, wait: async () => {}, log: (m) => logs.push(m) });
+  assert.match(r.stopped, /Groq svarede ikke to gange i træk/);
+  assert.equal(web.calls.filter((c) => c.startsWith('model:')).length, 2 * 6); // 2 artists × 2 models × 3 attempts
+  assert.ok(l.artists.every((a) => !a.description && !a.descriptionChecked)); // open → next week
+
+  l = many();
+  web = fakeWeb({ entities: { ...entities, ...GENRES }, intros });
+  let t = 0;
+  const r2 = await enrichLineup(l, { since: '2027-01-08', limit: 40, older: 0, keys, fetchImpl: web.fetchImpl, pause: 0, deadline: 1, now: () => t++ });
+  assert.match(r2.stopped, /tidsloftet/);
+  assert.equal(l.artists.filter((a) => a.description).length, 2); // t=0 and t=1 pass, t=2 > deadline
+});

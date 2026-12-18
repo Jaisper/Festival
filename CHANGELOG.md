@@ -1,6 +1,9 @@
 # Changelog
 
 ## Ikke udgivet
+- Ugentlig kørsel kan ikke længere trække ud: AI-teksten stopper, når Groq ikke har svaret for to navne i træk, og
+  efter højst 12 minutter (`--minutes`); trinnet har desuden et loft på 20 minutter. Navne uden tekst prøves igen
+  næste uge. Commit-trinnet henter main før push, så en merge under kørslen ikke giver afvist push.
 - Festivalsiderne efter ejerens gamle festival-app: centreret logo i display-skrift, spærret undertekst, årstals-badge
   med kant, korn og et tæt program (3 px mellemrum, navne i smal skrift, dage med prik). Tider og accenttekst i
   festivalens egen farve, kun når den kan læses (`app/js/colors.js`, testet for alle festivaler); »Følg« i toppen.
