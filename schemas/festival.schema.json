@@ -69,7 +69,7 @@
         },
         "source": {
           "type": "string",
-          "pattern": "^https://"
+          "pattern": "^(https://\\S+|manuel: .+)$"
         },
         "verify": {
           "type": "boolean"

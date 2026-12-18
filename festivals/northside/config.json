@@ -1,0 +1,29 @@
+{
+  "id": "northside",
+  "name": "NorthSide",
+  "shortName": "NorthSide",
+  "monogram": "NS",
+  "city": "Aarhus (Eskelunden)",
+  "website": "https://www.northside.dk/",
+  "programUrl": "https://www.northside.dk/",
+  "edition": {
+    "year": 2027,
+    "start": "2027-06-10",
+    "end": "2027-06-12",
+    "source": "manuel: ejerens oversigt over de store festivaler (skærmbillede 2026-12-18)",
+    "verify": true
+  },
+  "theme": {
+    "brand": "#0c3540",
+    "onBrand": "#ffffff",
+    "bg": "#0c3540",
+    "surface": "#124652",
+    "text": "#eef7f6",
+    "muted": "#b3d1cf",
+    "accent": "#4fd1c5",
+    "onAccent": "#0c3540",
+    "highlight": "#f6e05e",
+    "source": "Pladsholder – afventer festivalens egne farver",
+    "verify": true
+  }
+}

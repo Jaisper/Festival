@@ -1,6 +1,7 @@
 # Changelog
 
 ## Ikke udgivet
+- 007: Tinderbox, NorthSide og Distortion tilføjet (constitution 1.1.0) – datoer og farver afventer bekræftelse.
 - 003 hurtig start: ugentligt nyhedsbrev om nye navne pr. festival i GitHub Actions (modtagere i secret).
 - Lineup-kilde i festival-config og adapter `links`; `lineup.json` med bevaret `firstSeen`, baseline og sikkerhedsnet.
 - SMTP-klient uden afhængigheder; tests for adapter, merge, mail og SMTP.

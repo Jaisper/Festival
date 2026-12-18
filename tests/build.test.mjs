@@ -8,8 +8,8 @@ import { ROOT, loadFestivals, readJson, validate, contrast } from '../scripts/li
 const festivals = loadFestivals();
 const schema = readJson(join(ROOT, 'schemas', 'festival.schema.json'));
 
-test('scope: Copenhell, Roskilde og Smukfest', () => {
-  assert.deepEqual(festivals.map((f) => f.id).sort(), ['copenhell', 'roskilde', 'smukfest']);
+test('scope: de seks store festivaler (constitution 1.1.0)', () => {
+  assert.deepEqual(festivals.map((f) => f.id).sort(), ['copenhell', 'distortion', 'northside', 'roskilde', 'smukfest', 'tinderbox']);
 });
 
 for (const f of festivals) {
@@ -19,6 +19,10 @@ for (const f of festivals) {
 
   test(`${f.id}: mappenavn = id`, () => {
     assert.ok(existsSync(join(ROOT, 'festivals', f.id, 'config.json')));
+  });
+
+  test(`${f.id}: manuel kilde kræver verify: true`, () => {
+    if (f.edition.source.startsWith('manuel:')) assert.equal(f.edition.verify, true);
   });
 
   test(`${f.id}: edition start ≤ slut`, () => {

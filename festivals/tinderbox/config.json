@@ -1,0 +1,29 @@
+{
+  "id": "tinderbox",
+  "name": "Tinderbox",
+  "shortName": "Tinderbox",
+  "monogram": "TB",
+  "city": "Odense (Tusindårsskoven)",
+  "website": "https://www.tinderbox.dk/",
+  "programUrl": "https://www.tinderbox.dk/",
+  "edition": {
+    "year": 2027,
+    "start": "2027-06-24",
+    "end": "2027-06-26",
+    "source": "manuel: ejerens oversigt over de store festivaler (skærmbillede 2026-12-18)",
+    "verify": true
+  },
+  "theme": {
+    "brand": "#24123f",
+    "onBrand": "#ffffff",
+    "bg": "#24123f",
+    "surface": "#331b57",
+    "text": "#f6f1ff",
+    "muted": "#c9bce3",
+    "accent": "#ff8a5c",
+    "onAccent": "#24123f",
+    "highlight": "#ffd166",
+    "source": "Pladsholder – afventer festivalens egne farver",
+    "verify": true
+  }
+}

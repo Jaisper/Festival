@@ -1,0 +1,29 @@
+{
+  "id": "distortion",
+  "name": "Distortion",
+  "shortName": "Distortion",
+  "monogram": "DI",
+  "city": "København (byens gader)",
+  "website": "https://www.cphdistortion.dk/",
+  "programUrl": "https://www.cphdistortion.dk/",
+  "edition": {
+    "year": 2027,
+    "start": "2027-06-02",
+    "end": "2027-06-06",
+    "source": "manuel: ejerens oversigt over de store festivaler (skærmbillede 2026-12-18)",
+    "verify": true
+  },
+  "theme": {
+    "brand": "#1b0b1e",
+    "onBrand": "#ffffff",
+    "bg": "#1b0b1e",
+    "surface": "#2a1230",
+    "text": "#fff0f8",
+    "muted": "#e0b8d0",
+    "accent": "#ff4fa3",
+    "onAccent": "#1b0b1e",
+    "highlight": "#ffe14d",
+    "source": "Pladsholder – afventer festivalens egne farver",
+    "verify": true
+  }
+}
