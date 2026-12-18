@@ -179,12 +179,28 @@
       "monogram": "SF",
       "city": "Skanderborg (Bøgeskoven)",
       "website": "https://www.smukfest.dk/",
-      "programUrl": "https://www.smukfest.dk/",
+      "programUrl": "https://www.smukfest.dk/program",
       "edition": {
         "year": 2027,
         "start": "2027-08-01",
         "end": "2027-08-08",
         "source": "https://festivaly.eu/smukfest-2027",
+        "verify": true
+      },
+      "lineup": {
+        "adapter": "embedded",
+        "url": "https://www.smukfest.dk/program",
+        "match": {
+          "modelId": "artistPage",
+          "contentType.name": "Musik 2027"
+        },
+        "fields": {
+          "name": "title",
+          "slug": "slug",
+          "stage": "location.name",
+          "start": "startTime",
+          "path": "_prefix"
+        },
         "verify": true
       },
       "theme": {

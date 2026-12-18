@@ -4,6 +4,9 @@
 - Forside og arkiv i plakat-stil (ejerens ønske: »mere kant«): smal display-skrift (Anton, OFL, ligger selv i
   `app/fonts/` – ingen tredjepart), solnedgangsglød og korn, skråt bånd med de nyeste navne (står stille ved reduceret
   bevægelse), festivalkort som plakat-fliser med stor nedtælling, monogram-vandmærke og hårde skygger.
+- Smukfest: navne fra programsiden via ny adapter `embedded`, der læser programdata inde i siden (felter og filter i
+  config – kun »Musik 2027«); scene og tid, når Smukfest lægger dem ud. Dato fra kilden bliver festivaldag (to søndage
+  skelnes på datoen); en optræden før kl. 6 hører til aftenen før. Diagnoseværktøjet viser nu ét helt objekt fra siden.
 - Forsiden: festivalkortene står før »Ugens nye navne« (ejerens ønske).
 - Roskilde: manuel navneliste (`festivals/roskilde/lineup.txt`, adapter `manual`), da siden står bag Cloudflare-captcha
   (fundet med det nye diagnoseværktøj `scripts/probe.mjs`). Ugentlig kørsel fejler ikke længere på Roskilde.

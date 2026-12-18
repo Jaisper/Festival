@@ -79,6 +79,11 @@ test('lineup-kilder: artistPath er gyldig regex med en gruppe til slug (links); 
       parseManual(readFileSync(join(ROOT, 'festivals', f.id, f.lineup.file), 'utf8'), f.lineup);
       continue;
     }
+    assert.ok(f.lineup.url.startsWith(new URL(f.website).origin), `${f.id}: kilden skal være festivalens egen side`);
+    if (f.lineup.adapter === 'embedded') {
+      assert.ok(Object.keys(f.lineup.match).some((k) => !k.includes('.')), `${f.id}: match mangler nøgle uden punktum`);
+      continue;
+    }
     const re = new RegExp(f.lineup.artistPath);
     assert.ok(new RegExp(`${re.source}|`).exec('').length >= 2, `${f.id}: artistPath mangler gruppe`);
     assert.ok(f.lineup.url.startsWith(new URL(f.website).origin), `${f.id}: kilden skal være festivalens egen side`);
@@ -163,4 +168,36 @@ test('merge: dag og scene fra programmet; nye dage og scener tilføjes; tavs sid
   assert.equal(silent.day, 'ons');
   const timed = mergeLineup(first.lineup, a({ day: 'Ons', start: '21:00' }), { festival, today: '2027-01-08' }).lineup.performances[0];
   assert.deepEqual([timed.day, timed.start, timed.status], ['ons', '21:00', 'scheduled']);
+});
+
+test('adapter embedded: kunstnere fra data i siden – kun dem, config peger på', async () => {
+  const { extractEmbedded } = await import('../scripts/adapters/embedded.mjs');
+  const html = readFileSync(join(ROOT, 'tests', 'fixtures', 'embedded-program.html'), 'utf8');
+  const source = {
+    url: 'https://example.org/program',
+    match: { modelId: 'artistPage', 'contentType.name': 'Musik 2027' },
+    fields: { name: 'title', slug: 'slug', stage: 'location.name', start: 'startTime', path: '_prefix' },
+  };
+  const found = extractEmbedded(html, source);
+  assert.deepEqual(found.map((a) => a.slug).sort(), ['emma-sehested-hoeg', 'hugorm', 'steve-angello', 'tessa']);
+  const by = Object.fromEntries(found.map((a) => [a.slug, a]));
+  assert.deepEqual(by['steve-angello'], { slug: 'steve-angello', name: 'Steve Angello', url: 'https://example.org/performers/steve-angello', stage: 'EKKO' });
+  assert.equal(by['emma-sehested-hoeg'].name, 'Emma Sehested Høeg');
+  // efter midnat hører til aftenen før
+  assert.deepEqual([by['emma-sehested-hoeg'].day, by['emma-sehested-hoeg'].start], ['2027-08-05', '00:30']);
+  assert.deepEqual([by.tessa.day, by.tessa.start, by.tessa.stage], ['2027-08-04', '21:15', 'Bøgescenen']);
+  assert.equal(by.hugorm.url, 'https://example.org/performers/hugorm');
+  // uden sti-felt: artistUrl, ellers programsiden
+  const plain = extractEmbedded(html, { ...source, fields: { name: 'title', slug: 'slug' }, artistUrl: 'https://example.org/a/{slug}' });
+  assert.equal(plain.find((a) => a.slug === 'tessa').url, 'https://example.org/a/tessa');
+  assert.throws(() => extractEmbedded(html, { ...source, match: { 'contentType.name': 'Musik 2027' } }), /nøgle uden punktum/);
+});
+
+test('dage: en dato fra kilden bliver en festivaldag – kun inden for festivalens datoer', async () => {
+  const { festivalDay } = await import('../scripts/days.mjs');
+  const edition = { start: '2027-08-01', end: '2027-08-08' }; // to søndage
+  assert.deepEqual(festivalDay(edition, '2027-08-04'), { key: 'ons', label: 'Onsdag', date: '2027-08-04' });
+  assert.deepEqual(festivalDay(edition, '2027-08-08'), { key: 'son_8', label: 'Søndag 8/8', date: '2027-08-08' });
+  assert.equal(festivalDay(edition, '2027-08-09'), null);
+  assert.equal(festivalDay(edition, 'Søn'), null);
 });
