@@ -292,7 +292,9 @@
       "genres": [
         "portrait"
       ],
-      "descriptionChecked": "2026-12-18"
+      "description": "Peder Severin Krøyer var en norsk-dansk maler, født 23. juli 1851 i Stavanger og død 20. eller 21. november 1909 i Skagen. Han voksede op hos sin moster i København, og hans onkel var den danske zoolog Henrik Nikolai Krøyer. Krøyer er kendt som en af Skagensmalerne.",
+      "descriptionSource": "AI-sammenfattet fra Wikipedia (openai/gpt-oss-20b)",
+      "descriptionUrl": "https://da.wikipedia.org/wiki/P.S._Kr%C3%B8yer"
     },
     {
       "id": "ladrones-2",

@@ -356,6 +356,9 @@
           "genres": [
             "portrait"
           ],
+          "about": "Peder Severin Krøyer var en norsk-dansk maler, født 23. juli 1851 i Stavanger og død 20. eller 21. november 1909 i Skagen. Han voksede op hos sin moster i København, og hans onkel var den danske zoolog Henrik Nikolai Krøyer. Krøyer er kendt som en af Skagensmalerne.",
+          "aboutSource": "AI-sammenfattet fra Wikipedia (openai/gpt-oss-20b)",
+          "aboutUrl": "https://da.wikipedia.org/wiki/P.S._Kr%C3%B8yer",
           "day": "Fredag"
         },
         {
@@ -680,6 +683,241 @@
           "aboutSource": "AI-sammenfattet fra Wikipedia (openai/gpt-oss-120b)",
           "aboutUrl": "https://en.wikipedia.org/wiki/XCOMM",
           "day": "Lørdag"
+        }
+      ]
+    },
+    {
+      "festival": "smukfest",
+      "year": 2027,
+      "first": true,
+      "items": [
+        {
+          "performanceId": "smukfest-2027-ahadadream",
+          "name": "Ahadadream",
+          "url": "https://www.smukfest.dk/performers/ahadadream",
+          "about": "Ahadadream er en britisk-pakistansk DJ og producer, der kombinerer elektroniske rytmer, tunge basgange og sydasiatiske percussion. Han har optrådt på Coachella og Lollapalooza og er kendt for sit virale Boiler Room-set.",
+          "aboutSource": "AI-sammenfattet fra festivalens side (openai/gpt-oss-20b)",
+          "aboutUrl": "https://www.smukfest.dk/performers/ahadadream",
+          "stage": "EKKO"
+        },
+        {
+          "performanceId": "smukfest-2027-ashes-of-billy",
+          "name": "Ashes of Billy",
+          "url": "https://www.smukfest.dk/performers/ashes-of-billy",
+          "about": "Ashes of Billy er et dansk rockband bestående af unge drenge, der spiller energisk rock’n’roll med store guitarer. Bandet har tidligere delt scenen med Psyched Up Janis, Siamese og Ugly Kid Joe og får stigende radiospilletid samt en voksende fanskare.",
+          "aboutSource": "AI-sammenfattet fra festivalens side (openai/gpt-oss-20b)",
+          "aboutUrl": "https://www.smukfest.dk/performers/ashes-of-billy"
+        },
+        {
+          "performanceId": "smukfest-2027-bbyclose",
+          "name": "bbyclose",
+          "url": "https://www.smukfest.dk/performers/bbyclose",
+          "about": "bbyclose er en britisk kunstner, der kombinerer fængende vokaler med housebeats og klubenergi. Hun har samarbejdet med FISHER, Sub Focus og Dimension, og har udgivet solo‑numre som “ego”, “dream about u” og “temptations”.",
+          "aboutSource": "AI-sammenfattet fra festivalens side (openai/gpt-oss-120b)",
+          "aboutUrl": "https://www.smukfest.dk/performers/bbyclose",
+          "stage": "EKKO"
+        },
+        {
+          "performanceId": "smukfest-2027-boaboa",
+          "name": "BOABOA",
+          "url": "https://www.smukfest.dk/performers/boaboa",
+          "about": "BOABOA består af Otto Høgh Carstens, Amma Raastoff og Oscar Von Lindholm Bjerrehuus. De kombinerer pulserende tech‑house, melodisk pop og kluborienteret house. I 2026 skrev de kontrakt med Spinnin’ Records og udgav singlen ‘SAVIOUR’.",
+          "aboutSource": "AI-sammenfattet fra festivalens side (openai/gpt-oss-20b)",
+          "aboutUrl": "https://www.smukfest.dk/performers/boaboa",
+          "stage": "EKKO"
+        },
+        {
+          "performanceId": "smukfest-2027-central-cee",
+          "name": "Central Cee",
+          "url": "https://www.smukfest.dk/performers/central-cee",
+          "genres": [
+            "uk drill",
+            "uk rap",
+            "trap music"
+          ],
+          "about": "Central Cee er en britisk rapper fra Shepherd's Bush, London. Han er kendt for drill, rap og trap musik. Han har udgivet mixtapes som Wild West og 23, og hans singler \"Doja\" og \"Sprinter\" har nået høje placeringer på UK Charts.",
+          "aboutSource": "AI-sammenfattet fra Wikipedia (openai/gpt-oss-20b)",
+          "aboutUrl": "https://en.wikipedia.org/wiki/Central_Cee",
+          "day": "Fredag",
+          "start": "21:00",
+          "stage": "Bøgescenerne"
+        },
+        {
+          "performanceId": "smukfest-2027-crankdat",
+          "name": "Crankdat",
+          "url": "https://www.smukfest.dk/performers/crankdat",
+          "genres": [
+            "dubstep"
+          ],
+          "about": "Christian Smith, født 2. marts 1997, er kendt under pseudonymet Crankdat. Han er amerikansk DJ og producer inden for elektronisk dansemusik. Hans musik er klassificeret som dubstep.",
+          "aboutSource": "AI-sammenfattet fra Wikipedia (openai/gpt-oss-20b)",
+          "aboutUrl": "https://en.wikipedia.org/wiki/Crankdat",
+          "stage": "EKKO"
+        },
+        {
+          "performanceId": "smukfest-2027-dj-sash",
+          "name": "DJ SASH!",
+          "url": "https://www.smukfest.dk/performers/dj-sash",
+          "stage": "EKKO"
+        },
+        {
+          "performanceId": "smukfest-2027-ella-augusta",
+          "name": "Ella Augusta",
+          "url": "https://www.smukfest.dk/performers/ella-augusta"
+        },
+        {
+          "performanceId": "smukfest-2027-eloq",
+          "name": "ELOQ",
+          "url": "https://www.smukfest.dk/performers/eloq",
+          "stage": "EKKO"
+        },
+        {
+          "performanceId": "smukfest-2027-emma-sehested-hoeg",
+          "name": "Emma Sehested Høeg",
+          "url": "https://www.smukfest.dk/performers/emma-sehested-hoeg",
+          "day": "Onsdag",
+          "start": "16:30",
+          "stage": "Bøgescenerne"
+        },
+        {
+          "performanceId": "smukfest-2027-faustix",
+          "name": "Faustix",
+          "url": "https://www.smukfest.dk/performers/faustix",
+          "stage": "EKKO"
+        },
+        {
+          "performanceId": "smukfest-2027-gravagerz",
+          "name": "Gravagerz",
+          "url": "https://www.smukfest.dk/performers/gravagerz",
+          "stage": "EKKO"
+        },
+        {
+          "performanceId": "smukfest-2027-hugorm",
+          "name": "HUGORM",
+          "url": "https://www.smukfest.dk/performers/hugorm",
+          "day": "Lørdag",
+          "start": "18:45",
+          "stage": "Bøgescenerne"
+        },
+        {
+          "performanceId": "smukfest-2027-john-newman",
+          "name": "John Newman",
+          "url": "https://www.smukfest.dk/performers/john-newman",
+          "stage": "EKKO"
+        },
+        {
+          "performanceId": "smukfest-2027-jonah-blacksmith",
+          "name": "Jonah Blacksmith",
+          "url": "https://www.smukfest.dk/performers/jonah-blacksmith",
+          "day": "Onsdag",
+          "start": "14:15",
+          "stage": "Bøgescenerne"
+        },
+        {
+          "performanceId": "smukfest-2027-juste",
+          "name": "Justė",
+          "url": "https://www.smukfest.dk/performers/juste"
+        },
+        {
+          "performanceId": "smukfest-2027-kato",
+          "name": "KATO",
+          "url": "https://www.smukfest.dk/performers/kato"
+        },
+        {
+          "performanceId": "smukfest-2027-kliken",
+          "name": "KLIKEN",
+          "url": "https://www.smukfest.dk/performers/kliken"
+        },
+        {
+          "performanceId": "smukfest-2027-mat-eclair",
+          "name": "Mat Eclair",
+          "url": "https://www.smukfest.dk/performers/mat-eclair",
+          "stage": "EKKO"
+        },
+        {
+          "performanceId": "smukfest-2027-medina",
+          "name": "Medina",
+          "url": "https://www.smukfest.dk/performers/medina",
+          "day": "Fredag",
+          "start": "23:15",
+          "stage": "Bøgescenerne"
+        },
+        {
+          "performanceId": "smukfest-2027-nile-rodgers-and-chic",
+          "name": "Nile Rodgers & CHIC",
+          "url": "https://www.smukfest.dk/performers/nile-rodgers-and-chic",
+          "day": "Onsdag",
+          "start": "18:45",
+          "stage": "Bøgescenerne"
+        },
+        {
+          "performanceId": "smukfest-2027-nova-blue",
+          "name": "Nova Blue",
+          "url": "https://www.smukfest.dk/performers/nova-blue",
+          "stage": "EKKO"
+        },
+        {
+          "performanceId": "smukfest-2027-paydar",
+          "name": "Paydar",
+          "url": "https://www.smukfest.dk/performers/paydar"
+        },
+        {
+          "performanceId": "smukfest-2027-pitbull",
+          "name": "Pitbull",
+          "url": "https://www.smukfest.dk/performers/pitbull",
+          "day": "Onsdag",
+          "start": "21:00",
+          "stage": "Bøgescenerne"
+        },
+        {
+          "performanceId": "smukfest-2027-rasmus-seebach",
+          "name": "Rasmus Seebach",
+          "url": "https://www.smukfest.dk/performers/rasmus-seebach",
+          "day": "Onsdag",
+          "start": "23:30",
+          "stage": "Bøgescenerne"
+        },
+        {
+          "performanceId": "smukfest-2027-roya",
+          "name": "ROYA",
+          "url": "https://www.smukfest.dk/performers/roya"
+        },
+        {
+          "performanceId": "smukfest-2027-skye-newman",
+          "name": "Skye Newman",
+          "url": "https://www.smukfest.dk/performers/skye-newman"
+        },
+        {
+          "performanceId": "smukfest-2027-steve-angello",
+          "name": "Steve Angello",
+          "url": "https://www.smukfest.dk/performers/steve-angello",
+          "stage": "EKKO"
+        },
+        {
+          "performanceId": "smukfest-2027-sub-focus",
+          "name": "Sub Focus",
+          "url": "https://www.smukfest.dk/performers/sub-focus"
+        },
+        {
+          "performanceId": "smukfest-2027-sys-bjerre",
+          "name": "Sys Bjerre",
+          "url": "https://www.smukfest.dk/performers/sys-bjerre"
+        },
+        {
+          "performanceId": "smukfest-2027-tessa",
+          "name": "Tessa",
+          "url": "https://www.smukfest.dk/performers/tessa"
+        },
+        {
+          "performanceId": "smukfest-2027-tmple",
+          "name": "TMPLE",
+          "url": "https://www.smukfest.dk/performers/tmple",
+          "stage": "EKKO"
+        },
+        {
+          "performanceId": "smukfest-2027-trine-dyrholm",
+          "name": "Trine Dyrholm",
+          "url": "https://www.smukfest.dk/performers/trine-dyrholm"
         }
       ]
     }

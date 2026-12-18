@@ -217,7 +217,9 @@
         "verify": true
       },
       "path": "f/smukfest/",
-      "lineupYears": []
+      "lineupYears": [
+        2027
+      ]
     }
   ]
 }
