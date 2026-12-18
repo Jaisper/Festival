@@ -138,7 +138,7 @@
       "properties": {
         "adapter": {
           "type": "string",
-          "pattern": "^(links|manual)$"
+          "pattern": "^(links|manual|embedded)$"
         },
         "url": {
           "type": "string",
@@ -158,6 +158,51 @@
         "artistUrl": {
           "type": "string",
           "pattern": "^https://\\S*\\{slug\\}"
+        },
+        "match": {
+          "type": "object",
+          "minProperties": 1,
+          "propertyNames": {
+            "type": "string",
+            "pattern": "^[A-Za-z_][\\w]*(\\.[A-Za-z_][\\w]*)*$"
+          },
+          "additionalProperties": {
+            "type": [
+              "string",
+              "number",
+              "boolean"
+            ]
+          }
+        },
+        "fields": {
+          "type": "object",
+          "required": [
+            "name",
+            "slug"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "name": {
+              "type": "string",
+              "pattern": "^[A-Za-z_][\\w]*(\\.[A-Za-z_][\\w]*)*$"
+            },
+            "slug": {
+              "type": "string",
+              "pattern": "^[A-Za-z_][\\w]*(\\.[A-Za-z_][\\w]*)*$"
+            },
+            "stage": {
+              "type": "string",
+              "pattern": "^[A-Za-z_][\\w]*(\\.[A-Za-z_][\\w]*)*$"
+            },
+            "start": {
+              "type": "string",
+              "pattern": "^[A-Za-z_][\\w]*(\\.[A-Za-z_][\\w]*)*$"
+            },
+            "path": {
+              "type": "string",
+              "pattern": "^[A-Za-z_][\\w]*(\\.[A-Za-z_][\\w]*)*$"
+            }
+          }
         }
       }
     }

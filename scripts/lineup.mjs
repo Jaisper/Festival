@@ -12,8 +12,9 @@ import { pathToFileURL } from 'node:url';
 import { ROOT, loadFestivals, readJson } from './lib.mjs';
 import * as links from './adapters/links.mjs';
 import * as manual from './adapters/manual.mjs';
+import * as embedded from './adapters/embedded.mjs';
 
-const ADAPTERS = { links, manual };
+const ADAPTERS = { links, manual, embedded };
 export const MAX_REMOVED_SHARE = 0.2;
 
 export const lineupPath = (festival) => join(ROOT, 'app', 'data', festival.id, String(festival.edition.year), 'lineup.json');
