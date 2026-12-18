@@ -79,8 +79,8 @@ export function renderMail(digest, { appUrl, replyTo }) {
     return `
     <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="border-collapse:collapse;margin:0 0 24px;">
       <tr><td bgcolor="${esc(t.brand)}" style="background:${esc(t.brand)};color:${esc(t.onBrand)};padding:14px 16px;font-family:Arial,sans-serif;">
-        <div style="font-size:20px;font-weight:bold;">${esc(f.name)} ${f.edition.year}</div>
-        <div style="font-size:13px;">${count(items.length)}</div>
+        <!-- Only large bold text on the band: onBrand is checked at 3:1 (large text), constitution VI -->
+        <div style="font-size:20px;font-weight:bold;">${esc(f.name)} ${f.edition.year} · ${count(items.length)}</div>
       </td></tr>
       ${rows}
       <tr><td style="padding:10px 16px;font-family:Arial,sans-serif;font-size:13px;">
