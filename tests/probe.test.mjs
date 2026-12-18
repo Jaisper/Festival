@@ -24,3 +24,13 @@ test('probe: links grupperet efter mønster, kun samme site, flest først', asyn
     { pattern: '/info/…', count: 1, examples: [{ href: '/info/faq', text: 'FAQ' }] },
   ]);
 });
+
+test('probe: data i siden – store scripts, hyppige nøgler og eksempler på navne', async () => {
+  const { embeddedData } = await import('../scripts/probe.mjs');
+  const blob = JSON.stringify({ items: Array.from({ length: 200 }, (_, i) => ({ name: `Band ${i}`, slug: `band-${i}`, stage: 'Bøgescenerne' })) });
+  const d = embeddedData(`<script id="__DATA__" type="application/json">${blob}</script><script>small()</script>`);
+  assert.deepEqual(d.scripts.map((s) => s.id), ['__DATA__']);
+  assert.ok(d.topKeys.includes('name:200'));
+  assert.deepEqual(d.samples.stage, { distinct: 1, examples: ['Bøgescenerne'] });
+  assert.equal(d.samples.name.distinct, 200);
+});

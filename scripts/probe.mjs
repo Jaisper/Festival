@@ -40,8 +40,8 @@ export function linkPatterns(html, base) {
     }
     if (u.origin !== origin) continue;
     const segs = u.pathname.split('/').filter(Boolean);
-    if (segs.length < 2) continue;
-    const pattern = `/${segs[0]}/${segs.length > 2 ? `${segs[1]}/…` : '…'}`;
+    if (!segs.length) continue;
+    const pattern = segs.length === 1 ? '/…' : `/${segs[0]}/${segs.length > 2 ? `${segs[1]}/…` : '…'}`;
     const text = inner.replace(/<[^>]*>/g, ' ').replace(/\s+/g, ' ').trim().slice(0, 60);
     const g = groups.get(pattern) ?? { pattern, count: 0, examples: [], seen: new Set() };
     if (!g.seen.has(u.pathname)) {
@@ -52,6 +52,28 @@ export function linkPatterns(html, base) {
     groups.set(pattern, g);
   }
   return [...groups.values()].sort((a, b) => b.count - a.count).map(({ seen, ...g }) => g);
+}
+
+// Data inside the page (frameworks that build the page in the browser): each inline <script> with id/type and size,
+// the most frequent JSON keys, and a few "name"/"title"-like values – enough to choose where an adapter reads.
+export function embeddedData(html) {
+  const scripts = [...html.matchAll(/<script\b([^>]*)>([\s\S]*?)<\/script>/gi)].map(([, attrs, body]) => ({
+    id: attrs.match(/\bid=["']([^"']+)/i)?.[1] ?? '',
+    type: attrs.match(/\btype=["']([^"']+)/i)?.[1] ?? '',
+    src: attrs.match(/\bsrc=["']([^"']+)/i)?.[1] ?? '',
+    bytes: body.length,
+  }));
+  const big = scripts.filter((s) => s.bytes > 5000);
+  const text = html.replace(/\\"/g, '"');
+  const keys = new Map();
+  for (const [, k] of text.matchAll(/"([A-Za-z_][\w-]{1,30})"\s*:/g)) keys.set(k, (keys.get(k) ?? 0) + 1);
+  const topKeys = [...keys].sort((a, b) => b[1] - a[1]).slice(0, 30).map(([k, n]) => `${k}:${n}`);
+  const samples = {};
+  for (const k of ['name', 'title', 'slug', 'artist', 'artistName', 'headline', 'url', 'href', 'stage', 'day', 'date', 'category', 'type']) {
+    const vals = [...new Set([...text.matchAll(new RegExp(`"${k}"\\s*:\\s*"([^"]{1,80})"`, 'g'))].map((m) => m[1]))];
+    if (vals.length) samples[k] = { distinct: vals.length, examples: vals.slice(0, 8) };
+  }
+  return { scripts: big, topKeys, samples };
 }
 
 export function robotsFor(text, agent = 'festival-platform-bot') {
@@ -91,6 +113,11 @@ async function main(urls) {
           for (const g of linkPatterns(body, url).slice(0, 12)) {
             console.log(`    ${String(g.count).padStart(4)}  ${g.pattern}   fx ${g.examples.map((e) => `${e.href} »${e.text}«`).join(' · ')}`);
           }
+          const data = embeddedData(body);
+          console.log('    store inline-scripts:');
+          for (const sc of data.scripts) console.log(`      id=${sc.id || '-'} type=${sc.type || '-'} ${sc.bytes} bytes`);
+          console.log(`    hyppigste JSON-nøgler: ${data.topKeys.join(' ')}`);
+          for (const [k, v] of Object.entries(data.samples)) console.log(`    "${k}" (${v.distinct} forskellige): ${v.examples.map((e) => `»${e}«`).join(' ')}`);
         }
       } catch (err) {
         console.log(`--- ${name}: fejl: ${err.message}`);
