@@ -7,14 +7,32 @@ import { loadJson, issueSections } from './news-view.js';
 const app = document.getElementById('app');
 
 
+// Poster tile: the countdown as the big number, the monogram as an outlined watermark.
 function festivalCard(f) {
+  const text = countdown(f.edition);
+  const [, days, unit] = /^(\d+) (.+)$/.exec(text) ?? [];
   return el('li', { 'data-festival-card': f.id },
-    el('a', { class: 'festival-card', href: f.path, style: themeStyle(f.theme) },
-      el('span', { class: 'monogram', 'aria-hidden': 'true' }, f.monogram),
-      el('span', { class: 'fc-body' },
+    el('a', { class: 'festival-card', href: f.path, style: themeStyle(f.theme), 'aria-label': `${f.name}, ${dateRange(f.edition)}, ${f.city}, ${text}` },
+      el('span', { class: 'fc-mark', 'aria-hidden': 'true' }, f.monogram),
+      el('span', { class: 'fc-count', 'aria-hidden': 'true' },
+        days ? [el('b', {}, days), el('small', {}, unit)] : el('b', { class: 'fc-now' }, text)),
+      el('span', { class: 'fc-body', 'aria-hidden': 'true' },
         el('strong', { class: 'fc-name' }, f.name),
-        el('span', { class: 'fc-meta' }, `${dateRange(f.edition)} · ${f.city}`)),
-      el('span', { class: 'fc-count' }, countdown(f.edition))));
+        el('span', { class: 'fc-meta' }, `${dateRange(f.edition)} · ${f.city}`))));
+}
+
+// A moving band with the newest names (latest issue, festivals interleaved). Decorative: the news section below
+// has the same names for screen readers. Stands still with prefers-reduced-motion.
+async function ticker() {
+  const index = await loadJson('data/news/index.json');
+  const latest = index?.issues?.[0] && await loadJson(`data/news/${index.issues[0].date}.json`);
+  const lists = (latest?.festivals ?? []).map((f) => f.items.map((i) => i.name));
+  const names = [];
+  for (let n = 0; names.length < 40 && lists.some((l) => n < l.length); n++) for (const l of lists) if (l[n]) names.push(l[n]);
+  if (names.length < 4) return '';
+  const run = () => el('span', { class: 'ticker-run' }, names.map((n) => [el('span', {}, n), el('i', {}, '✦')]));
+  return el('div', { class: 'ticker-wrap', 'aria-hidden': 'true' },
+    el('div', { class: 'ticker' }, el('div', { class: 'ticker-track' }, run(), run())));
 }
 
 // Which festival cards to show for a search: matching festivals; none while artists match; all otherwise.
@@ -158,8 +176,13 @@ async function main() {
     const grid = el('ul', { class: 'festival-grid', role: 'list' }, festivals.map(festivalCard));
     app.replaceChildren(
       el('header', { class: 'hero' },
-        el('h1', {}, 'Festivalsommer 2027'),
-        el('p', { class: 'muted' }, 'Vælg en festival. Læg den på hjemmeskærmen for hurtig adgang.')),
+        el('p', { class: 'hero-kicker' }, `${festivals.length} festivaler · én sommer`),
+        el('h1', { class: 'hero-title', 'aria-label': 'Festivalsommer 2027' },
+          el('span', { 'aria-hidden': 'true' }, 'Festival'),
+          el('span', { class: 'outline', 'aria-hidden': 'true' }, 'sommer'),
+          el('span', { class: 'hero-year', 'aria-hidden': 'true' }, '’27')),
+        el('p', { class: 'hero-lead' }, 'Program, din egen plan og ugens nye navne. Læg den på hjemmeskærmen.')),
+      await ticker(),
       searchBox(festivals, grid),
       grid,
       await newsSection(festivals, site),

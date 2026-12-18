@@ -1,6 +1,9 @@
 # Changelog
 
 ## Ikke udgivet
+- Forside og arkiv i plakat-stil (ejerens ønske: »mere kant«): smal display-skrift (Anton, OFL, ligger selv i
+  `app/fonts/` – ingen tredjepart), solnedgangsglød og korn, skråt bånd med de nyeste navne (står stille ved reduceret
+  bevægelse), festivalkort som plakat-fliser med stor nedtælling, monogram-vandmærke og hårde skygger.
 - Forsiden: festivalkortene står før »Ugens nye navne« (ejerens ønske).
 - Roskilde: manuel navneliste (`festivals/roskilde/lineup.txt`, adapter `manual`), da siden står bag Cloudflare-captcha
   (fundet med det nye diagnoseværktøj `scripts/probe.mjs`). Ugentlig kørsel fejler ikke længere på Roskilde.

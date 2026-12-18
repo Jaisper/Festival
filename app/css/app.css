@@ -22,28 +22,128 @@ a { color: inherit; }
 .small { font-size: 0.875rem; }
 .error { background: #5c1a1a; color: #fff; padding: 12px; border-radius: var(--radius); }
 
-/* Selector */
-.hero { padding: 24px 0 8px; }
-.festival-grid { list-style: none; padding: 0; margin: 16px 0; display: grid; gap: var(--gap); }
-.festival-card {
-  display: grid; grid-template-columns: auto 1fr auto; align-items: center; gap: 16px;
-  padding: 18px; border-radius: var(--radius); text-decoration: none;
-  background: var(--brand); color: var(--text);
-  border: 1px solid color-mix(in srgb, var(--text) 18%, transparent);
-  transition: transform .12s ease;
+/* Front page – festival poster look: condensed display type, sunset glow, grain, hard shadows. */
+@font-face {
+  font-family: 'Anton'; font-style: normal; font-weight: 400; font-display: swap;
+  src: url(../fonts/anton-latin.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+20AC, U+2122, U+2212;
 }
-.festival-card:active { transform: scale(.98); }
-.festival-card:focus-visible { outline: 3px solid var(--highlight); outline-offset: 3px; }
+@font-face {
+  font-family: 'Anton'; font-style: normal; font-weight: 400; font-display: swap;
+  src: url(../fonts/anton-latin-ext.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+1E00-1E9F, U+1EF2-1EFF, U+A720-A7FF;
+}
+:root { --display: 'Anton', Impact, 'Arial Narrow Bold', sans-serif; }
+body.home {
+  background:
+    radial-gradient(60rem 30rem at 85% -8rem, color-mix(in srgb, var(--accent) 45%, transparent), transparent 70%),
+    radial-gradient(40rem 26rem at -10% 28rem, color-mix(in srgb, #ff3d6e 28%, transparent), transparent 70%),
+    var(--bg);
+  background-attachment: fixed; overflow-x: clip;
+}
+body.home::before { /* film grain */
+  content: ''; position: fixed; inset: 0; pointer-events: none; z-index: 0; opacity: .14; mix-blend-mode: overlay;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+body.home main { position: relative; z-index: 1; max-width: 1040px; }
+body.home h1, body.home h2, body.home .news-title { font-family: var(--display); font-weight: 400; text-transform: uppercase; letter-spacing: .01em; }
+body.home h2 { font-size: clamp(1.8rem, 5vw, 2.6rem); line-height: 1; }
+
+.hero { padding: 28px 0 4px; }
+.hero-kicker {
+  display: inline-block; margin: 0 0 14px; padding: 4px 10px; transform: rotate(-2deg);
+  background: var(--text); color: var(--bg); font-weight: 800; font-size: .8rem; text-transform: uppercase; letter-spacing: .14em;
+}
+.hero-title {
+  font-family: var(--display); font-weight: 400; text-transform: uppercase;
+  font-size: clamp(3.6rem, 15vw, 9.5rem); line-height: .86; letter-spacing: -.01em; margin: 0;
+  display: flex; flex-wrap: wrap; align-items: baseline; column-gap: .18em;
+}
+.hero-title span { display: block; }
+.hero-title .outline { color: transparent; -webkit-text-stroke: max(2px, .025em) var(--text); }
+@supports not (-webkit-text-stroke: 1px black) { .hero-title .outline { color: var(--text); } }
+.hero-year { color: var(--accent); transform: rotate(-6deg) translateY(-.06em); }
+.hero-lead { max-width: 34ch; margin: 18px 0 0; font-size: 1.15rem; color: var(--muted); }
+
+/* Ticker with the newest names */
+.ticker-wrap { /* full bleed, clips the tilted band so the page never scrolls sideways */
+  width: 100vw; margin: 6px 0 14px calc(50% - 50vw); padding: 26px 0; overflow: hidden;
+}
+.ticker {
+  margin: 0 -40px; transform: rotate(-2.5deg); overflow: hidden;
+  background: var(--accent); color: var(--on-accent); box-shadow: 0 6px 0 color-mix(in srgb, #000 55%, transparent);
+  border-block: 3px solid var(--on-accent);
+}
+.ticker-track { display: flex; width: max-content; animation: ticker 60s linear infinite; }
+.ticker-run { display: flex; align-items: center; gap: .6em; padding: 10px .3em; white-space: nowrap; }
+.ticker-run span { font-family: var(--display); font-size: clamp(1.4rem, 4vw, 2rem); text-transform: uppercase; line-height: 1; }
+.ticker-run i { font-style: normal; font-size: 1rem; }
+@keyframes ticker { to { transform: translateX(-50%); } }
+@media (prefers-reduced-motion: reduce) { .ticker-track { animation: none; } }
+
+/* Festival cards as poster tiles */
+.festival-grid { list-style: none; padding: 0; margin: 22px 0 36px; display: grid; gap: 20px; }
+@media (min-width: 640px) {
+  .festival-grid { grid-template-columns: 1fr 1fr; }
+  .festival-grid > li:first-child:not([hidden]), .festival-grid > li:last-child:nth-child(even) { grid-column: 1 / -1; }
+  .festival-grid > li:first-child .festival-card { min-height: 220px; }
+  .festival-grid > li:first-child .fc-name { font-size: clamp(3rem, 8vw, 5rem); }
+}
+.festival-card {
+  position: relative; overflow: hidden; isolation: isolate;
+  display: grid; grid-template-rows: auto 1fr; gap: 14px; min-height: 190px; height: 100%;
+  padding: 18px 20px 20px; text-decoration: none; background: var(--brand); color: var(--text);
+  clip-path: polygon(0 0, calc(100% - 28px) 0, 100% 28px, 100% 100%, 0 100%);
+  box-shadow: inset 0 -6px 0 var(--accent);
+  transition: transform .15s ease, filter .15s ease;
+}
+.festival-grid > li { filter: drop-shadow(7px 7px 0 color-mix(in srgb, #000 60%, transparent)); }
+.festival-card:hover { transform: translate(-3px, -3px) rotate(-.4deg); }
+.festival-card:active { transform: translate(2px, 2px); }
+.festival-card:focus-visible { outline: 4px solid var(--highlight); outline-offset: -4px; }
+.fc-mark { /* outlined monogram watermark */
+  position: absolute; z-index: -1; right: -.06em; bottom: -.2em;
+  font-family: var(--display); font-size: 9rem; line-height: 1; text-transform: uppercase;
+  color: transparent; -webkit-text-stroke: 2px color-mix(in srgb, var(--accent) 70%, transparent); opacity: .55;
+}
+.fc-count { display: flex; align-items: baseline; gap: 8px; }
+.fc-count b { font-family: var(--display); font-weight: 400; font-size: 2.6rem; line-height: .9; }
+.fc-count small, .fc-now { font-weight: 800; text-transform: uppercase; letter-spacing: .12em; font-size: .78rem; }
+.fc-now { font-family: inherit; }
+.fc-body { display: grid; align-content: end; gap: 6px; }
+.fc-name {
+  font-family: var(--display); font-weight: 400; text-transform: uppercase; line-height: .92;
+  font-size: clamp(2.2rem, 7vw, 3rem); overflow-wrap: anywhere;
+}
+.fc-meta { font-size: .9rem; font-weight: 600; max-width: 30ch; }
+@media (prefers-reduced-motion: reduce) { .festival-card { transition: none; } .festival-card:hover { transform: none; } }
+/* Monogram tile (festival page header etc.) */
 .monogram {
   display: grid; place-items: center; width: 56px; height: 56px; border-radius: 12px;
   font-weight: 900; font-size: 1.25rem; color: var(--on-brand);
   border-bottom: 4px solid var(--accent); background: color-mix(in srgb, var(--brand) 85%, #000);
 }
-.fc-body { display: grid; }
-.fc-name { font-size: 1.25rem; }
-.fc-meta { font-size: 0.9rem; }
-.fc-count { font-weight: 700; font-size: 0.9rem; white-space: nowrap; }
 footer { margin-top: 32px; }
+
+/* Search on the front page: hard edges */
+body.home .search-input {
+  border-radius: 4px; border: 3px solid var(--text); min-height: 56px; font-size: 1.1rem; font-weight: 600;
+  background: color-mix(in srgb, var(--bg) 70%, transparent); box-shadow: 5px 5px 0 var(--accent);
+}
+body.home .search-input:focus-visible { outline: none; box-shadow: 5px 5px 0 var(--highlight); }
+body.home .search-input::placeholder { color: var(--muted); }
+
+/* News block on the front page */
+body.home .news {
+  border-radius: 0; padding: 22px 20px; border: 3px solid var(--text);
+  box-shadow: 8px 8px 0 var(--accent); background: var(--surface);
+}
+body.home .news h2 { transform: rotate(-1.5deg); transform-origin: left; }
+body.home .news-badge { font-family: system-ui, sans-serif; letter-spacing: .1em; transform: rotate(4deg); }
+body.home .news-title { font-size: 1.5rem; line-height: 1.05; }
+body.home .news-festival { border-radius: 0; }
+body.home .news-band { font-family: var(--display); font-weight: 400; text-transform: uppercase; font-size: 1.4rem; letter-spacing: .02em; }
+body.home .check { border-radius: 4px; }
 
 /* Festival page */
 .topbar { padding: 4px 0 12px; }
@@ -68,7 +168,6 @@ footer { margin-top: 32px; }
 }
 .btn:disabled { opacity: .5; cursor: default; }
 .link { font-weight: 600; }
-@media (prefers-reduced-motion: reduce) { .festival-card { transition: none; } }
 
 /* Program and day plan (spec 008) */
 body[data-festival] main { max-width: 1100px; }
@@ -221,3 +320,4 @@ body[data-festival] main { max-width: 1100px; }
 a.btn { display: inline-flex; align-items: center; text-decoration: none; }
 .news .checks { grid-template-columns: repeat(auto-fill, minmax(min(9rem, 45%), 1fr)); gap: 6px; }
 .news .check { min-height: 40px; padding: 6px 10px; font-size: .95rem; }
+body.home .news-name { font-family: var(--display); font-weight: 400; font-size: 1.35rem; letter-spacing: .01em; text-transform: uppercase; line-height: 1.05; }
