@@ -1,9 +1,10 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { readFileSync, readdirSync } from 'node:fs';
+import { readFileSync, readdirSync, existsSync } from 'node:fs';
 import { join } from 'node:path';
 import { ROOT, loadFestivals } from '../scripts/lib.mjs';
 import { extractArtists, decodeEntities } from '../scripts/adapters/links.mjs';
+import { parseManual } from '../scripts/adapters/manual.mjs';
 import { mergeLineup, inWindow } from '../scripts/lineup.mjs';
 
 const source = { url: 'https://example.test/program/', artistPath: '^https://example\\.test/artist/([a-z0-9-]+)/?$' };
@@ -71,8 +72,13 @@ test('festivalvindue: ingen hentning efter sidste festivaldag (constitution VII)
   assert.ok(!inWindow(festival, '2027-06-27'));
 });
 
-test('lineup-kilder: artistPath er gyldig regex med en gruppe til slug', () => {
+test('lineup-kilder: artistPath er gyldig regex med en gruppe til slug (links); manuel liste findes (manual)', () => {
   for (const f of loadFestivals().filter((x) => x.lineup)) {
+    if (f.lineup.adapter === 'manual') {
+      assert.ok(f.lineup.file && existsSync(join(ROOT, 'festivals', f.id, f.lineup.file)), `${f.id}: ${f.lineup.file} mangler`);
+      parseManual(readFileSync(join(ROOT, 'festivals', f.id, f.lineup.file), 'utf8'), f.lineup);
+      continue;
+    }
     const re = new RegExp(f.lineup.artistPath);
     assert.ok(new RegExp(`${re.source}|`).exec('').length >= 2, `${f.id}: artistPath mangler gruppe`);
     assert.ok(f.lineup.url.startsWith(new URL(f.website).origin), `${f.id}: kilden skal være festivalens egen side`);
@@ -110,4 +116,17 @@ test('merge: AI-tekst, genrer og kildens stavemåde bevares ved næste hentning'
   const renamed = mergeLineup(prev, scraped('Amon Amarth (SE)'), { festival, today: '2027-01-08' }).lineup.artists[0];
   assert.equal(renamed.name, 'Amon Amarth (SE)');
   assert.equal(renamed.description, 'Svensk band.');
+});
+
+test('manuel liste: kommentarer og tomme linjer ignoreres; link valgfrit; dubletter én gang; ugyldigt link afvises', () => {
+  const source = { url: 'https://fest.test/program', artistUrl: 'https://fest.test/musik/{slug}' };
+  const text = '# kommentar\n\nGorillaz\nRøyksopp | https://fest.test/musik/royksopp-2\n  Sigur Rós   # islandsk\ngorillaz\n';
+  assert.deepEqual(parseManual(text, source), [
+    { slug: 'gorillaz', name: 'Gorillaz', url: 'https://fest.test/musik/gorillaz' },
+    { slug: 'royksopp', name: 'Røyksopp', url: 'https://fest.test/musik/royksopp-2' },
+    { slug: 'sigur-ros', name: 'Sigur Rós', url: 'https://fest.test/musik/sigur-ros' },
+  ]);
+  assert.deepEqual(parseManual('Band', { url: 'https://fest.test/program' })[0].url, 'https://fest.test/program');
+  assert.throws(() => parseManual('Band | javascript:alert(1)', source), /ugyldigt link/);
+  assert.deepEqual(parseManual('# kun kommentarer\n', source), []);
 });

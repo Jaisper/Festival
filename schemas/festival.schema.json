@@ -132,14 +132,13 @@
       "required": [
         "adapter",
         "url",
-        "artistPath",
         "verify"
       ],
       "additionalProperties": false,
       "properties": {
         "adapter": {
           "type": "string",
-          "pattern": "^links$"
+          "pattern": "^(links|manual)$"
         },
         "url": {
           "type": "string",
@@ -151,6 +150,14 @@
         },
         "verify": {
           "type": "boolean"
+        },
+        "file": {
+          "type": "string",
+          "pattern": "^[a-z0-9-]+\\.txt$"
+        },
+        "artistUrl": {
+          "type": "string",
+          "pattern": "^https://\\S*\\{slug\\}"
         }
       }
     }

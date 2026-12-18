@@ -1,6 +1,8 @@
 # Changelog
 
 ## Ikke udgivet
+- Roskilde: manuel navneliste (`festivals/roskilde/lineup.txt`, adapter `manual`), da siden står bag Cloudflare-captcha
+  (fundet med det nye diagnoseværktøj `scripts/probe.mjs`). Ugentlig kørsel fejler ikke længere på Roskilde.
 - Nyt app-ikon fra ejeren (`assets/app-icon.png`) – hjemmeskærm, favicon og maskable til Android; festivalernes
   egne monogram-ikoner er uændrede. Forside og arkiv i ikonets farver (natteblå og solnedgangsorange; AA testet),
   også i manifest og statuslinje.
