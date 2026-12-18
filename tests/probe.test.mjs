@@ -34,3 +34,11 @@ test('probe: data i siden – store scripts, hyppige nøgler og eksempler på na
   assert.deepEqual(d.samples.stage, { distinct: 1, examples: ['Bøgescenerne'] });
   assert.equal(d.samples.name.distinct, 200);
 });
+
+test('objectAround finds the smallest object holding the needle', async () => {
+  const { objectAround } = await import('../scripts/probe.mjs');
+  const text = '{"items":[{"id":"1","slug":"a","stage":{"name":"X"}},{"id":"2","slug":"b"}]}';
+  assert.equal(objectAround(text, '"slug":"b"'), '{"id":"2","slug":"b"}');
+  assert.equal(objectAround(text, '"slug":"a"'), '{"id":"1","slug":"a","stage":{"name":"X"}}');
+  assert.equal(objectAround(text, '"slug":"z"'), null);
+});

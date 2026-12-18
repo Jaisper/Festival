@@ -73,7 +73,32 @@ export function embeddedData(html) {
     const vals = [...new Set([...text.matchAll(new RegExp(`"${k}"\\s*:\\s*"([^"]{1,80})"`, 'g'))].map((m) => m[1]))];
     if (vals.length) samples[k] = { distinct: vals.length, examples: vals.slice(0, 8) };
   }
-  return { scripts: big, topKeys, samples };
+  return { scripts: big, topKeys, samples, text };
+}
+
+// The smallest JSON object around the first occurrence of needle, so we can see how one entry is built.
+export function objectAround(text, needle, max = 2500) {
+  const at = text.indexOf(needle);
+  if (at < 0) return null;
+  let depth = 0;
+  let start = -1;
+  for (let i = at; i >= 0; i--) {
+    if (text[i] === '}') depth++;
+    else if (text[i] === '{') {
+      if (depth === 0) { start = i; break; }
+      depth--;
+    }
+  }
+  if (start < 0) return null;
+  depth = 0;
+  for (let i = start; i < text.length; i++) {
+    if (text[i] === '{') depth++;
+    else if (text[i] === '}' && --depth === 0) {
+      const obj = text.slice(start, i + 1);
+      return obj.length > max ? `${obj.slice(0, max)} …(${obj.length} tegn)` : obj;
+    }
+  }
+  return null;
 }
 
 export function robotsFor(text, agent = 'festival-platform-bot') {
@@ -118,6 +143,14 @@ async function main(urls) {
           for (const sc of data.scripts) console.log(`      id=${sc.id || '-'} type=${sc.type || '-'} ${sc.bytes} bytes`);
           console.log(`    hyppigste JSON-nøgler: ${data.topKeys.join(' ')}`);
           for (const [k, v] of Object.entries(data.samples)) console.log(`    "${k}" (${v.distinct} forskellige): ${v.examples.map((e) => `»${e}«`).join(' ')}`);
+          const slug = data.samples.slug?.examples[1];
+          if (slug) {
+            const needle = `"slug":"${slug}"`;
+            console.log(`    første objekt med ${needle}:`);
+            console.log(`      ${objectAround(data.text, needle) ?? '(ikke fundet)'}`);
+            const seen = data.text.split(needle).length - 1;
+            console.log(`    ${needle} forekommer ${seen} gange`);
+          }
         }
       } catch (err) {
         console.log(`--- ${name}: fejl: ${err.message}`);
