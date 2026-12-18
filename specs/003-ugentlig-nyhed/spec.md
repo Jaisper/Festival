@@ -34,8 +34,10 @@ den manuelle tilmelding og al persondata fra løsningen (constitution IV).
 Ejeren vil have nyhederne »beefet op« med tekst om kunstnerne og et arkiv over alle udgaver.
 
 - **FR-008** Hvert nyt navn får, når kilden tillader det, 2–3 sætninger på dansk om kunstneren og op til tre genrer.
-  Teksten skrives af en sprogmodel (Groq, som 006) **kun** ud fra en navngiven kilde – kunstnerens Last.fm-side (bio
-  og tags) – og vises med »AI-sammenfattet fra Last.fm« og link til kilden (constitution II).
+  Teksten skrives af en sprogmodel (Groq, som 006) **kun** ud fra en navngiven, gratis kilde – kunstnerens
+  Wikipedia-artikel (fundet via Wikidata) eller festivalens egen kunstnerside; genrer fra Wikidata/MusicBrainz – og vises
+  med »AI-sammenfattet fra Wikipedia« (eller »… fra festivalens side«) og link til kilden (constitution II).
+  *Ændret 2026-12-18: Last.fm droppet (betaling); ejeren valgte Wikipedia, MusicBrainz og festivalens side.*
 - **FR-009** Ingen tekst hellere end en forkert: mangler kilden, er den tynd, matcher navnet ikke, eller er det en
   side for flere kunstnere med samme navn, vises kun navnet. Svaret afvises, hvis det nævner årstal, der ikke står i
   kilden, indeholder links eller er for langt.
@@ -47,4 +49,4 @@ Ejeren vil have nyhederne »beefet op« med tekst om kunstnerne og et arkiv over
 ## Åbne punkter
 - [X] Ugedag og klokkeslæt: fredag kl. 17 (dansk tid)
 - [ ] Del 2: Cloudflare-konto og API-token (ejeren)
-- [ ] Secrets `GROQ_API_KEY` og `LASTFM_API_KEY` i GitHub (ejeren) – uden dem udkommer nyhederne uden AI-tekst
+- [X] Secret `GROQ_API_KEY` i GitHub (ejeren) – uden den udkommer nyhederne uden AI-tekst

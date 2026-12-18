@@ -4,7 +4,7 @@
 - Nyt app-ikon fra ejeren (`assets/app-icon.png`) – hjemmeskærm, favicon og maskable til Android; festivalernes
   egne monogram-ikoner er uændrede. Forside og arkiv i ikonets farver (natteblå og solnedgangsorange; AA testet),
   også i manifest og statuslinje.
-- 003 revision 3: nyhederne får 2–3 sætninger og genrer om hvert nyt navn, AI-sammenfattet fra Last.fm (Groq) med kilde
+- 003 revision 3: nyhederne får 2–3 sætninger og genrer om hvert nyt navn, AI-sammenfattet (Groq) fra Wikipedia eller festivalens egen side med kilde
   og link – ingen tekst hellere end en forkert; arkiv med alle udgaver (`nyheder/`, eget link pr. udgave, mine/alle).
 - 009: søg kunstnere på tværs af alle festivaler (og festivaler på navn/by) fra forsiden; resultat → kunstnerens kort.
 - 003 revision 2: ugentlige nyheder direkte i appen i stedet for mail – følg festivaler lokalt, »Ugens nye navne« på

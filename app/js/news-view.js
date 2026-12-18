@@ -1,7 +1,7 @@
 // Shared rendering of a news issue (spec 003): used by the front page and the archive (app/nyheder/).
 // The AI text is always shown with its source and a link to it (constitution II, FR-008).
 import { BASE, themeStyle, el } from './core.js';
-import { sectionsFor, newsCount } from './news.js';
+import { sectionsFor, newsCount, sourceParts } from './news.js';
 import { spotifySearch } from './schedule.js';
 
 export async function loadJson(path) {
@@ -15,10 +15,11 @@ export async function loadJson(path) {
 
 function about(it) {
   if (!it.about) return null;
+  const { lead, name } = sourceParts(it.aboutSource);
   return el('div', { class: 'news-about' },
     el('p', {}, it.about),
-    el('p', { class: 'news-source' }, 'AI-sammenfattet fra ',
-      it.aboutUrl ? el('a', { href: it.aboutUrl, target: '_blank', rel: 'noopener' }, 'Last.fm') : 'Last.fm'));
+    el('p', { class: 'news-source' }, lead,
+      it.aboutUrl ? el('a', { href: it.aboutUrl, target: '_blank', rel: 'noopener' }, name) : name));
 }
 
 function item(f, year, it) {

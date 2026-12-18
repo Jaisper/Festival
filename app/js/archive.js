@@ -69,7 +69,7 @@ async function main() {
       el('header', { class: 'hero' },
         el('p', { class: 'small' }, el('a', { href: `${BASE}#nyheder` }, '← Forsiden')),
         el('h1', {}, 'Nyhedsarkiv'),
-        el('p', { class: 'muted' }, `Alle ${issues.length === 1 ? 'udgaver (1)' : `${issues.length} udgaver`} af ugens nye navne. Teksterne om kunstnerne er AI-sammenfattet fra Last.fm.`)),
+        el('p', { class: 'muted' }, `Alle ${issues.length === 1 ? 'udgaver (1)' : `${issues.length} udgaver`} af ugens nye navne. Teksterne om kunstnerne er AI-sammenfattet fra Wikipedia eller festivalens egen side – kilden står ved hver tekst.`)),
       el('fieldset', { class: 'card checks archive-mode' },
         el('legend', { class: 'sr-only' }, 'Vis'),
         el('label', { class: 'check' }, radios[0], el('span', {}, followed.size ? `Mine festivaler (${followed.size})` : 'Mine festivaler – følg nogen på forsiden')),

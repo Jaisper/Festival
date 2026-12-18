@@ -56,13 +56,12 @@ jobs:
         continue-on-error: true
         run: node scripts/lineup.mjs
 
-      - name: AI-tekst om nye navne (Last.fm + Groq; springes over uden secrets)
+      - name: AI-tekst om nye navne (Wikipedia/festivalens side + Groq; springes over uden GROQ_API_KEY)
         id: enrich
         if: steps.when.outputs.go == 'true'
         continue-on-error: true
         env:
           GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
-          LASTFM_API_KEY: ${{ secrets.LASTFM_API_KEY }}
         run: node scripts/enrich.mjs --today "$(date -u +%F)"
 
       - name: Udgiv ugens nyheder
