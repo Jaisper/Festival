@@ -45,5 +45,10 @@ Afprøv uden at udgive: *Actions → Ugentlige nyheder → Run workflow* (dry ru
 node scripts/lineup.mjs
 node scripts/news.mjs --dry-run
 ```
+Hvert nyt navn får 2–3 sætninger og genrer, **AI-sammenfattet fra Last.fm** (Groq) – kun ud fra kunstnerens
+Last.fm-side, vist med kilde og link; er kilden tynd, tvetydig eller svaret mistænkeligt, vises kun navnet
+(`scripts/enrich.mjs`). Kræver repo-secrets `GROQ_API_KEY` og `LASTFM_API_KEY`; uden dem udkommer nyhederne uden tekst.
+Alle udgaver ligger i arkivet `nyheder/` (eget link pr. udgave: `nyheder/?dato=ÅÅÅÅ-MM-DD`).
+
 Første kørsel er baseline: navnene derfra regnes ikke som nye. Push-besked, når nyhederne er klar, kræver Platform-API
 (Cloudflare Worker) – se `specs/003-ugentlig-nyhed/plan.md`, del 2.

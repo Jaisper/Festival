@@ -183,7 +183,8 @@ body[data-festival] main { max-width: 1100px; }
 .news-festival { margin: 0 0 12px; border-radius: 10px; overflow: hidden; background: var(--bg); }
 .news-band { margin: 0; padding: 10px 14px; font-size: 1rem; background: var(--brand); color: var(--text); border-bottom: 3px solid var(--accent); }
 .news-items { list-style: none; margin: 0; padding: 4px 0; }
-.news-item { display: flex; align-items: center; gap: 4px 10px; flex-wrap: wrap; padding: 8px 14px; color: var(--text); }
+.news-item { padding: 10px 14px; color: var(--text); }
+.news-head { display: flex; align-items: center; gap: 4px 10px; flex-wrap: wrap; }
 .news-item + .news-item { border-top: 1px solid color-mix(in srgb, var(--text) 12%, transparent); }
 .news-name { font-weight: 800; text-decoration: none; }
 .news-name:hover, .news-name:focus-visible { text-decoration: underline; }
@@ -192,6 +193,19 @@ body[data-festival] main { max-width: 1100px; }
 .news details { margin: 6px 0; }
 .news summary { cursor: pointer; font-weight: 700; min-height: 36px; display: flex; align-items: center; }
 .news-earlier { margin-top: 8px; }
+/* AI text and genres (spec 003 revision 3) */
+.news-genres { list-style: none; display: flex; flex-wrap: wrap; gap: 4px; margin: 6px 0 0; padding: 0; }
+.news-genres li { font-size: .8rem; padding: 2px 8px; border-radius: 999px; border: 1px solid color-mix(in srgb, var(--text) 30%, transparent); }
+.news-about { margin-top: 6px; max-width: 60ch; }
+.news-about p { margin: 0; line-height: 1.45; }
+.news-about .news-source { margin-top: 4px; font-size: .8rem; color: var(--muted); }
+.news-about .news-source a { color: inherit; }
+.news-archive-link { margin: 12px 0 0; font-weight: 700; }
+.archive-mode { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(14rem, 100%), 1fr)); gap: 6px; }
+.archive-month { font-size: .95rem; text-transform: capitalize; margin: 14px 0 6px; }
+.archive-list ul { list-style: none; margin: 0; padding: 0; }
+.archive-list li a { display: flex; align-items: center; min-height: 40px; }
+.archive-list a[aria-current="page"] { font-weight: 800; }
 .follow[aria-pressed="true"] { background: transparent; color: var(--text); box-shadow: inset 0 0 0 2px var(--accent); }
 
 /* Festival checkboxes (follow) */

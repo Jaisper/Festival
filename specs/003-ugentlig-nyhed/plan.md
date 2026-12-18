@@ -42,6 +42,10 @@ udgivelse. iPhone kræver hjemmeskærmsapp (iOS 16.4+).
 - `scripts/enrich.mjs`: Last.fm `artist.getinfo` (autocorrect fra) → tjek → Groq chat completions (JSON-svar) med
   `openai/gpt-oss-120b` og fallback `llama-3.3-70b-versatile` (006 FR-006) → validering → gemmes på kunstneren.
   Uden `GROQ_API_KEY` eller `LASTFM_API_KEY` springes trinnet over (nyhederne udkommer stadig).
+- Ældre navne (FR-010): efter ugens nye højst 10 ældre pr. kørsel. Får et navn ingen tekst (ingen side, tynd eller
+  tvetydig kilde, afvist svar), markeres det `descriptionChecked: ÅÅÅÅ-MM-DD` og prøves ikke igen; ved nedbrud hos
+  Last.fm eller Groq markeres intet, så det prøves næste uge.
 - `news.mjs` lægger `about`, `genres`, `aboutSource`, `aboutUrl` på hvert navn i udgaven, så arkivet bevarer teksten,
   som den var den uge.
 - Arkiv: `app/nyheder/index.html` + `app/js/archive.js` (genbruger visningen fra forsiden, flyttet til `news-view.js`).
+  Forsiden viser seneste udgave, fire tidligere uger og link til arkivet.

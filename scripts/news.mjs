@@ -21,20 +21,32 @@ export function daysBefore(date, days) {
 export function newItems(lineup, since) {
   if (!lineup) return [];
   const after = lineup.baseline > since ? lineup.baseline : since;
-  const names = new Map(lineup.artists.map((a) => [a.id, a.name]));
+  const artists = new Map(lineup.artists.map((a) => [a.id, a]));
   const stages = new Map((lineup.stages ?? []).map((s) => [s.id, s.name]));
   const days = new Map((lineup.days ?? []).map((d) => [d.key, d.label]));
   return lineup.performances
     .filter((p) => p.status !== 'cancelled' && p.firstSeen > after)
     .map((p) => ({
       performanceId: p.id,
-      name: names.get(p.artistId) ?? p.artistId,
+      name: artists.get(p.artistId)?.name ?? p.artistId,
       url: p.url,
+      ...about(artists.get(p.artistId)),
       ...(p.day && days.has(p.day) ? { day: days.get(p.day) } : {}),
       ...(p.start ? { start: p.start } : {}),
       ...(p.stageId && stages.has(p.stageId) ? { stage: stages.get(p.stageId) } : {}),
     }))
     .sort((a, b) => a.name.localeCompare(b.name, 'da'));
+}
+
+// AI text (scripts/enrich.mjs) always travels with its source (constitution II, spec 003 FR-008).
+function about(artist) {
+  if (!artist) return {};
+  return {
+    ...(artist.genres?.length ? { genres: artist.genres.slice(0, 3) } : {}),
+    ...(artist.description && artist.descriptionSource
+      ? { about: artist.description, aboutSource: artist.descriptionSource, ...(artist.descriptionUrl ? { aboutUrl: artist.descriptionUrl } : {}) }
+      : {}),
+  };
 }
 
 // One issue for all festivals; null when nothing is new (FR-004).

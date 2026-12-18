@@ -1,6 +1,8 @@
 # Changelog
 
 ## Ikke udgivet
+- 003 revision 3: nyhederne får 2–3 sætninger og genrer om hvert nyt navn, AI-sammenfattet fra Last.fm (Groq) med kilde
+  og link – ingen tekst hellere end en forkert; arkiv med alle udgaver (`nyheder/`, eget link pr. udgave, mine/alle).
 - 009: søg kunstnere på tværs af alle festivaler (og festivaler på navn/by) fra forsiden; resultat → kunstnerens kort.
 - 003 revision 2: ugentlige nyheder direkte i appen i stedet for mail – følg festivaler lokalt, »Ugens nye navne« på
   forsiden med tidligere uger, »Følg« på festivalsiden; udgives fredag kl. 17 dansk tid. Al mailkode fjernet.

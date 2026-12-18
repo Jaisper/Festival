@@ -55,3 +55,21 @@ export function issueTitle(date) {
 }
 
 export const newsCount = (n) => (n === 1 ? '1 nyt navn' : `${n} nye navne`);
+
+// Archive (FR-011): issues newest first, grouped by month ("december 2026").
+export function byMonth(issues) {
+  const groups = new Map();
+  for (const e of [...issues].sort((a, b) => b.date.localeCompare(a.date))) {
+    const [y, m] = e.date.split('-').map(Number);
+    const key = `${MONTHS[m - 1]} ${y}`;
+    if (!groups.has(key)) groups.set(key, []);
+    groups.get(key).push(e);
+  }
+  return [...groups].map(([month, entries]) => ({ month, entries }));
+}
+
+// The issue the archive shows: ?dato= if it exists, else the newest.
+export function pickIssue(index, date) {
+  const dates = (index?.issues ?? []).map((e) => e.date);
+  return dates.includes(date) ? date : dates[0] ?? null;
+}

@@ -17,12 +17,12 @@
 - [X] T035 Dokumentation: README, CLAUDE.md, CHANGELOG
 
 ## Revision 3 – AI-tekst og arkiv
-- [ ] T050 `lineup.schema.json`: `descriptionUrl` på kunstner
-- [ ] T051 `scripts/enrich.mjs`: Last.fm-opslag, Groq med fallback, validering (navn, flertydighed, årstal, længde) + tests
-- [ ] T052 `news.mjs`: tekst, genrer og kilde på hvert navn i udgaven
-- [ ] T053 Visning: tekst, genrer og »AI-sammenfattet fra Last.fm« i nyhederne
-- [ ] T054 Arkivside med alle udgaver, eget link pr. udgave, mine/alle festivaler
-- [ ] T055 `news.yml`: berig-trin med `GROQ_API_KEY`/`LASTFM_API_KEY`; dokumentation
+- [X] T050 `lineup.schema.json`: `descriptionUrl` på kunstner
+- [X] T051 `scripts/enrich.mjs`: Last.fm-opslag, Groq med fallback, validering (navn, flertydighed, årstal, længde) + tests
+- [X] T052 `news.mjs`: tekst, genrer og kilde på hvert navn i udgaven
+- [X] T053 Visning: tekst, genrer og »AI-sammenfattet fra Last.fm« i nyhederne
+- [X] T054 Arkivside med alle udgaver, eget link pr. udgave, mine/alle festivaler
+- [X] T055 `news.yml`: berig-trin med `GROQ_API_KEY`/`LASTFM_API_KEY`; dokumentation
 - [ ] T056 Secrets i GitHub (ejeren)
 
 ## Revision 2, del 2 – push (kræver Cloudflare)

@@ -25,12 +25,14 @@
 - `scripts/convert_cached_lineup.mjs` – konverterer gamle apps' `CACHED_LINEUP` med `festivals/<id>/archive/<år>.json`
 - `scripts/lineup.mjs` + `scripts/adapters/` – henter lineup til `app/data/<id>/<år>/lineup.json` (bevarer `firstSeen`)
 - `scripts/news.mjs` – ugentlige nyheder i appen (specs/003): `app/data/news/<dato>.json` + `index.json`
-- `.github/workflows/news.yml` – fredag kl. 17: lineup → udgave → build → commit → deploy
+- `scripts/enrich.mjs` – AI-tekst om nye navne (specs/003 rev. 3): kun fra Last.fm, Groq, valideret; gemmes på kunstneren
+- `.github/workflows/news.yml` – fredag kl. 17: lineup → AI-tekst → udgave → build → commit → deploy
 - `app/` – statisk PWA, udgives på GitHub Pages
   - `index.html` – festivalvælger; `f/<id>/index.html` – festivalside med eget manifest (eget hjemmeskærmsikon)
   - `js/core.js` (data og tema), `js/app.js` (vælger), `js/festival.js` (festivalside), `js/install.js` (genveje)
   - `js/schedule.js` (programlogik uden DOM, testes i Node), `js/program.js` (dagsplan, tidslinje, Min plan – specs/008)
-  - `js/search.js` (søgning på tværs, uden DOM – specs/009), `js/news.js` (følg festivaler, ugens nyheder – specs/003)
+  - `js/search.js` (søgning på tværs, uden DOM – specs/009), `js/news.js` (følg festivaler, ugens nyheder – specs/003),
+    `js/news-view.js` (visning af en udgave), `js/archive.js` + `nyheder/index.html` (arkiv)
   - `sw.js` – offline-cache
 - `tests/` – `node --test`
 - `specs/` – én mappe pr. feature

@@ -56,6 +56,15 @@ jobs:
         continue-on-error: true
         run: node scripts/lineup.mjs
 
+      - name: AI-tekst om nye navne (Last.fm + Groq; springes over uden secrets)
+        id: enrich
+        if: steps.when.outputs.go == 'true'
+        continue-on-error: true
+        env:
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          LASTFM_API_KEY: ${{ secrets.LASTFM_API_KEY }}
+        run: node scripts/enrich.mjs --today "$(date -u +%F)"
+
       - name: Udgiv ugens nyheder
         if: steps.when.outputs.go == 'true'
         run: node scripts/news.mjs ${{ inputs.dry_run && '--dry-run' || '' }}
@@ -83,3 +92,7 @@ jobs:
         run: |
           echo "::error::Mindst én festivals lineup kunne ikke hentes – se trinnet 'Hent lineup'"
           exit 1
+
+      - name: Advarsel, hvis AI-teksten fejlede
+        if: ${{ steps.when.outputs.go == 'true' && steps.enrich.outcome == 'failure' }}
+        run: echo "::warning::AI-teksten kunne ikke laves – nyhederne er udgivet uden tekst; se trinnet 'AI-tekst'"

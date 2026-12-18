@@ -4,7 +4,7 @@ import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { ROOT, readJson } from '../scripts/lib.mjs';
 import { newItems, buildIssue, updateIndex, alreadyRan, sinceFor, daysBefore } from '../scripts/news.mjs';
-import { readFollowed, toggleFollow, sectionsFor, countFor, unread, issueTitle, newsCount } from '../app/js/news.js';
+import { readFollowed, toggleFollow, sectionsFor, countFor, unread, issueTitle, newsCount, byMonth, pickIssue } from '../app/js/news.js';
 
 const lineup = (perfs, extra = {}) => ({
   year: 2027,
@@ -97,4 +97,18 @@ test('ingen mail og ingen e-mailadresser i appen eller site.json (revision 2, co
   for (const f of ['js/app.js', 'js/festival.js', 'js/news.js']) {
     assert.ok(!/mailto:|@[a-z0-9-]+\.[a-z]/i.test(readFileSync(join(ROOT, 'app', f), 'utf8')), f);
   }
+});
+
+test('arkiv: nyeste først pr. måned; ?dato= vælger udgaven, ellers den nyeste (FR-011)', () => {
+  const issues = [{ date: '2027-01-08' }, { date: '2027-02-05' }, { date: '2026-12-25' }, { date: '2027-01-22' }];
+  assert.deepEqual(byMonth(issues).map((g) => [g.month, g.entries.map((e) => e.date)]), [
+    ['februar 2027', ['2027-02-05']],
+    ['januar 2027', ['2027-01-22', '2027-01-08']],
+    ['december 2026', ['2026-12-25']],
+  ]);
+  const index = { issues: [{ date: '2027-01-22' }, { date: '2027-01-08' }] };
+  assert.equal(pickIssue(index, '2027-01-08'), '2027-01-08');
+  assert.equal(pickIssue(index, '2099-01-01'), '2027-01-22');
+  assert.equal(pickIssue(index, null), '2027-01-22');
+  assert.equal(pickIssue({ issues: [] }, null), null);
 });

@@ -1,8 +1,8 @@
 // Front page (app/index.html): search across festivals (spec 009), weekly news (spec 003) and festival cards.
 import { BASE, loadFestivals, themeStyle, dateRange, countdown, el, registerServiceWorker } from './core.js';
 import { buildIndex, search, searchYear, appearanceLabel, appearanceHref } from './search.js';
-import { readFollowed, toggleFollow, sectionsFor, countFor, unread, issueTitle, newsCount, SEEN_KEY } from './news.js';
-import { spotifySearch } from './schedule.js';
+import { readFollowed, toggleFollow, countFor, unread, issueTitle, newsCount, SEEN_KEY } from './news.js';
+import { loadJson, issueSections } from './news-view.js';
 
 const app = document.getElementById('app');
 
@@ -83,26 +83,7 @@ function searchBox(festivals, grid) {
     input, status, results);
 }
 
-async function loadJson(path) {
-  try {
-    const res = await fetch(`${BASE}${path}`, { cache: 'no-cache' });
-    return res.ok ? await res.json() : null;
-  } catch {
-    return null;
-  }
-}
-
-function issueSection({ festival: f, year, items }) {
-  return el('section', { class: 'news-festival', style: themeStyle(f.theme) },
-    el('h3', { class: 'news-band' }, `${f.name} · ${newsCount(items.length)}`),
-    el('ul', { class: 'news-items', role: 'list' },
-      items.map((it) => el('li', { class: 'news-item' },
-        el('a', { class: 'news-name', href: `${f.path}?year=${year}#${encodeURIComponent(it.performanceId)}` }, it.name),
-        [it.day, it.start, it.stage].some(Boolean) ? el('span', { class: 'news-meta' }, [it.day, it.start, it.stage].filter(Boolean).join(' · ')) : null,
-        el('a', { class: 'news-spotify', href: spotifySearch(it.name), target: '_blank', rel: 'noopener', 'aria-label': `Søg efter ${it.name} på Spotify`, title: 'Spotify' }, '♫')))));
-}
-
-// Weekly news (spec 003, revision 2): follow festivals on this phone, read the latest issue and earlier weeks.
+// Weekly news (spec 003): follow festivals on this phone, read the latest issue, a few earlier weeks and the archive.
 async function newsSection(festivals, site) {
   const byId = new Map(festivals.map((f) => [f.id, f]));
   const schedule = site.news?.schedule ?? 'fredag kl. 17';
@@ -119,9 +100,7 @@ async function newsSection(festivals, site) {
   const inputs = festivals.map((f) => el('input', { type: 'checkbox', value: f.id }));
   const chips = festivals.map((f, n) => el('label', { class: 'check', style: themeStyle(f.theme) }, inputs[n], el('span', {}, f.shortName)));
 
-  const sections = (issue, followed) => sectionsFor(issue, followed)
-    .filter((s) => byId.has(s.festival))
-    .map((s) => issueSection({ ...s, festival: byId.get(s.festival) }));
+  const sections = (issue, followed) => issueSections(issue, followed, byId);
 
   async function render() {
     const followed = readFollowed(localStorage);
@@ -145,14 +124,15 @@ async function newsSection(festivals, site) {
       el('h3', { class: 'news-title' }, `${issueTitle(latest.date)} · ${newsCount(countFor(latest, followed))}`),
       sections(issue, followed),
       earlier.length ? el('h3', { class: 'news-title muted' }, 'Tidligere uger') : '',
-      earlier.slice(0, 12).map((e) => {
+      earlier.slice(0, 4).map((e) => {
         const box = el('div', { class: 'news-earlier' });
         return el('details', {
           ontoggle: async (ev) => {
             if (ev.target.open && !box.childElementCount) box.replaceChildren(...sections(await loadIssue(e.date), followed));
           },
         }, el('summary', {}, `${issueTitle(e.date)} · ${newsCount(countFor(e, followed))}`), box);
-      })].flat(Infinity));
+      }),
+      el('p', { class: 'news-archive-link' }, el('a', { href: 'nyheder/' }, `Arkiv – alle ${index.issues.length} udgaver →`))].flat(Infinity));
     if (index.issues[0]) localStorage.setItem(SEEN_KEY, index.issues[0].date);
   }
 
