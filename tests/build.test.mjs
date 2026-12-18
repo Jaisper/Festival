@@ -81,7 +81,7 @@ test('app-manifest har en genvej pr. festival', () => {
 });
 
 test('ingen festivalnavne hardcodet i app-koden (constitution I)', () => {
-  for (const file of ['js/core.js', 'js/app.js', 'js/festival.js', 'js/install.js', 'js/program.js', 'js/schedule.js', 'js/search.js', 'js/news.js', 'js/news-view.js', 'js/archive.js', 'nyheder/index.html', 'sw.js', 'css/app.css']) {
+  for (const file of ['js/core.js', 'js/app.js', 'js/festival.js', 'js/install.js', 'js/program.js', 'js/schedule.js', 'js/search.js', 'js/news.js', 'js/news-view.js', 'js/archive.js', 'js/colors.js', 'nyheder/index.html', 'sw.js', 'css/app.css']) {
     const src = readFileSync(join(ROOT, 'app', file), 'utf8').toLowerCase();
     for (const f of festivals) assert.ok(!src.includes(f.id), `${file} nævner ${f.id}`);
   }
@@ -110,4 +110,14 @@ test('appens egne farver (forside, arkiv) fra app-ikonet: WCAG AA og samme farve
   for (const page of ['index.html', 'nyheder/index.html']) {
     assert.match(readFileSync(join(ROOT, 'app', page), 'utf8'), new RegExp(`theme-color" content="${root.brand}"`));
   }
+});
+
+test('festivalsider: tider og accenttekst i festivalens egen farve – kun når den kan læses (WCAG AA)', async () => {
+  const { inks, contrast } = await import('../app/js/colors.js');
+  for (const f of loadFestivals()) {
+    const { time, pop } = inks(f.theme);
+    assert.ok(contrast(time, f.theme.surface) >= 4.5, `${f.id}: --time ${time} på surface`);
+    assert.ok(contrast(pop, f.theme.bg) >= 4.5, `${f.id}: --pop ${pop} på bg`);
+  }
+  assert.equal(inks({ surface: '#fff4ec', bg: '#e8621e', highlight: '#ffffff', accent: '#1a1a1a', text: '#1a1a1a' }).time, '#1a1a1a');
 });

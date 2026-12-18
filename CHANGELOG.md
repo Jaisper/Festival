@@ -1,6 +1,9 @@
 # Changelog
 
 ## Ikke udgivet
+- Festivalsiderne efter ejerens gamle festival-app: centreret logo i display-skrift, spærret undertekst, årstals-badge
+  med kant, korn og et tæt program (3 px mellemrum, navne i smal skrift, dage med prik). Tider og accenttekst i
+  festivalens egen farve, kun når den kan læses (`app/js/colors.js`, testet for alle festivaler); »Følg« i toppen.
 - Forsiden: kompakt og enkel top (ejerens ønske) – kun app-ikonet som sticker og »Festival/sommer« tæt sat;
   rastersol og stempel fjernet; tættere festivallinjer.
 - Forside og arkiv som serigraferet gig-plakat (ejerens ønske: »mere kant, mere artistic«): flade trykfarver på
