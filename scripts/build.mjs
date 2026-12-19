@@ -103,7 +103,7 @@ for (const f of festivals) {
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="apple-touch-icon" href="../../icons/${f.id}-180.png">
-<link rel="icon" href="../../icons/${f.id}-192.png">
+<link rel="icon" href="../../icons/${f.favicon ?? `${f.id}-192.png`}"${f.favicon?.endsWith('.svg') ? ' type="image/svg+xml"' : ''}>
 <link rel="stylesheet" href="../../css/app.css">
 <style>:root{${vars}}</style>
 </head>

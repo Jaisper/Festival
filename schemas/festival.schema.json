@@ -221,6 +221,11 @@
         }
       }
     },
+    "favicon": {
+      "type": "string",
+      "pattern": "^[a-z0-9-]+\\.(png|svg)$",
+      "description": "Fane-ikon i app/icons/ (fx fra festivalens gamle app); uden det bruges festivalens app-ikon"
+    },
     "genres": {
       "type": "array",
       "minItems": 3,
