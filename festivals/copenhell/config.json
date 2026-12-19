@@ -10,7 +10,12 @@
     "adapter": "links",
     "url": "https://copenhell.dk/program/",
     "artistPath": "^https://copenhell\\.dk/artist/([a-z0-9-]+)/?$",
-    "verify": true
+    "verify": true,
+    "file": "lineup.txt",
+    "check": {
+      "url": "https://open.spotify.com/playlist/6Y8XNl0zn0rxAhpRPRau9k",
+      "note": "Fan-playliste (Lars), som ejeren har valgt som kontrol"
+    }
   },
   "edition": {
     "year": 2027,

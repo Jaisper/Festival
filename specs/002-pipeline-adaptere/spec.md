@@ -38,3 +38,6 @@ line-up-playliste på Spotify.
 
 Constitution Check: I (ingen festival i koden – playliste og ejer er config), II (kun festivalens egen playliste),
 IV (kun kunstnernavne læses), VII (officielt API, intet omgås; én kørsel om ugen). Test: `tests/pipeline.test.mjs`.
+- **FR-011** Kontrol-playliste (`lineup.check`, alle adaptere): navne på playlisten, som kilden ikke har, skrives som
+  advarsel i kørslen – de tilføjes aldrig (II). Copenhell bruger en fan-playliste som kontrol efter ejerens valg.
+- **FR-012** Håndholdt liste (`lineup.file`) flettes ind for alle kilder i `lineup.mjs` (kilden vinder på stavning/link).

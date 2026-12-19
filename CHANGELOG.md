@@ -1,6 +1,9 @@
 # Changelog
 
 ## Ikke udgivet
+- Kontrol-playliste (`lineup.check`): navne på en Spotify-playliste, som kilden mangler, vises som advarsel i den
+  ugentlige kørsel – tilføjes aldrig. Copenhell kontrolleres mod Lars' »Copenhell 2027«. Håndholdt liste
+  (`lineup.file`) virker nu for alle kilder; Saltatio Mortis og PeelingFlesh lagt ind for Copenhell (ejerens ønske).
 - Ny lineup-adapter `spotify` (spec 002, FR-007–010): festivalens officielle playliste via Spotifys Web API, kun fra
   festivalens egen konto, flettet med den manuelle liste. Kræver secrets `SPOTIFY_CLIENT_ID`/`SPOTIFY_CLIENT_SECRET`.
 - 006 revision 2: Groq-nøglen kan sættes én gang på forsiden og gælder alle festivaler. Klar til fælles nøgle: en
