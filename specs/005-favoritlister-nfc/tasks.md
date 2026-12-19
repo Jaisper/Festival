@@ -8,4 +8,4 @@
 
 ## Senere – Platform-API
 - [ ] T010 Signerede lister med fast URL, følg og »+3 siden sidst« (FR-001–008)
-- [ ] T011 QR-kode genereret lokalt (FR-006)
+- [X] T011 QR-kode genereret lokalt (FR-006) – `app/js/qr.js`, »Vis QR-kode« i del-panelet med initialerne ved siden af
