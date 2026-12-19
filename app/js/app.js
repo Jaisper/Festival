@@ -29,22 +29,6 @@ function festivalCard(f) {
       el('span', { class: 'bill-count', 'aria-hidden': 'true' }, days ? [el('b', {}, days), ` ${unit}`] : text)));
 }
 
-// The week's new names set as a line-up poster. Order: festivals interleaved as in the issue; the size follows the
-// length of the name (short names big, so the lines fill) – typography, not billing, and the caption says so.
-async function lineupPoster() {
-  const index = await loadJson('data/news/index.json');
-  const latest = index?.issues?.[0] && await loadJson(`data/news/${index.issues[0].date}.json`);
-  const lists = (latest?.festivals ?? []).map((f) => f.items.map((i) => i.name));
-  const names = [];
-  for (let n = 0; names.length < 48 && lists.some((l) => n < l.length); n++) for (const l of lists) if (l[n]) names.push(l[n]);
-  if (names.length < 6) return '';
-  const size = (name) => (name.length <= 6 ? 'xl' : name.length <= 10 ? 'l' : name.length <= 15 ? 'm' : 's');
-  return el('section', { class: 'poster', 'aria-labelledby': 'poster-h' },
-    el('h2', { id: 'poster-h', class: 'poster-head' }, el('span', {}, 'Nye navne'), el('span', { class: 'poster-sub' }, issueTitle(index.issues[0].date))),
-    el('ul', { class: 'poster-names' }, names.map((n, i) => el('li', { class: `pn-${size(n)} ink-${i % 3}` }, n))),
-    el('p', { class: 'poster-note' }, 'Størrelsen er typografi, ikke rangorden. Alle navne og tekster i »Ugens nye navne« herunder.'));
-}
-
 // Which festival cards to show for a search: matching festivals; none while artists match; all otherwise.
 function showCards(grid, hit) {
   for (const li of grid.children) {
@@ -204,7 +188,6 @@ async function main() {
         el('p', { class: 'hero-lead' }, `2027 · ${festivals.length} festivaler · program · din plan · nye navne hver fredag`)),
       searchBox(festivals, grid),
       grid,
-      await lineupPoster(),
       await newsSection(festivals, site),
       aiSection(site),
       el('footer', { class: 'muted small' },
