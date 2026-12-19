@@ -37,6 +37,8 @@
   - `index.html` – festivalvælger; `f/<id>/index.html` – festivalside med eget manifest (eget hjemmeskærmsikon)
   - `js/core.js` (data og tema), `js/app.js` (vælger), `js/festival.js` (festivalside), `js/install.js` (genveje)
   - `js/schedule.js` (programlogik uden DOM, testes i Node), `js/program.js` (dagsplan, tidslinje, Min plan – specs/008)
+  - `js/recommend.js` (AI-anbefaler uden DOM) + `js/recommend-view.js` (♡, genrer, egen Groq-nøgle – specs/006);
+    `js/colors.js` (læsbare festivalfarver `--time`/`--pop`)
   - `js/search.js` (søgning på tværs, uden DOM – specs/009), `js/news.js` (følg festivaler, ugens nyheder – specs/003),
     `js/news-view.js` (visning af en udgave), `js/archive.js` + `nyheder/index.html` (arkiv)
   - `sw.js` – offline-cache

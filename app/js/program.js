@@ -22,7 +22,8 @@ function savePlan(key, plan) {
 
 const count = (n) => (n === 1 ? '1 navn' : `${n} navne`);
 
-export function renderProgram({ festival, lineup }) {
+// likes (optional): { has(artistId), toggle(artistId) } – the ♥ that feeds the AI recommender (spec 006).
+export function renderProgram({ festival, lineup, likes = null }) {
   const program = buildProgram(lineup);
   const key = planKey(festival.id, lineup.year);
   const plan = loadPlan(key);
@@ -73,7 +74,7 @@ export function renderProgram({ festival, lineup }) {
 
   function card(item, { showStage = false, style } = {}) {
     const node = el('div', {
-      class: 'band', 'data-id': item.id, id: item.id, style,
+      class: 'band', 'data-id': item.id, 'data-artist': item.artistId, id: item.id, style,
       onclick: (e) => {
         if (!e.target.closest('a, button')) toggle(item);
       },
@@ -83,10 +84,25 @@ export function renderProgram({ festival, lineup }) {
       el('a', { class: 'band-name', href: item.url, target: '_blank', rel: 'noopener' }, item.name),
       showStage && item.stage ? el('span', { class: 'band-stage' }, item.stage.name) : null),
     el('div', { class: 'band-actions' },
+      likes ? el('button', { class: 'band-like', type: 'button', onclick: () => like(item) }) : null,
       el('a', { class: 'band-spotify', href: spotifySearch(item.name), target: '_blank', rel: 'noopener', 'aria-label': `Søg efter ${item.name} på Spotify`, title: 'Spotify' }, '♫'),
       el('button', { class: 'band-plan', type: 'button', onclick: () => toggle(item) })));
     setPlanned(node, plan.has(item.id), item);
+    if (likes) setLiked(node, likes.has(item.artistId), item);
     return node;
+  }
+
+  function setLiked(card, on, item) {
+    card.classList.toggle('liked', on);
+    const btn = card.querySelector('.band-like');
+    btn.setAttribute('aria-pressed', String(on));
+    btn.setAttribute('aria-label', `${on ? 'Fjern' : 'Marker'} ${item.name} ${on ? 'fra' : 'som'} kan lide`);
+    btn.textContent = on ? '♥' : '♡';
+  }
+
+  function like(item) {
+    const on = likes.toggle(item.artistId);
+    for (const node of root.querySelectorAll(`[data-artist="${CSS.escape(item.artistId)}"]`)) setLiked(node, on, item);
   }
 
   function listView(day) {
