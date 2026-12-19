@@ -1,6 +1,7 @@
 # Changelog
 
 ## Ikke udgivet
+- Fane-ikoner fra de gamle apps: Roskildes orange ikon og Copenhells 💀 (`favicon` i config, filer i app/icons/).
 - AI-anbefaler: Roskilde får den gamle apps 13 genrer (Pop, Rock, R&B, Indie Rock, Hip-hop/Rap, Elektronisk, Punk,
   Heavy, Singer-songwriter, Folk/Traditional, Latin, Global/Afro, Eksperimentel) via `genres` i config – før var der
   kun genrer for 5 af 49 navne. Andre festivaler kan få deres egen liste samme vej.

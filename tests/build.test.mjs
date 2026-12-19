@@ -121,3 +121,11 @@ test('festivalsider: tider og accenttekst i festivalens egen farve – kun når 
   }
   assert.equal(inks({ surface: '#fff4ec', bg: '#e8621e', highlight: '#ffffff', accent: '#1a1a1a', text: '#1a1a1a' }).time, '#1a1a1a');
 });
+
+test('fane-ikoner: festivalens favicon findes i app/icons og bruges på festivalsiden', () => {
+  for (const f of festivals.filter((x) => x.favicon)) {
+    assert.ok(existsSync(join(ROOT, 'app', 'icons', f.favicon)), `${f.id}: app/icons/${f.favicon} mangler`);
+    const page = readFileSync(join(ROOT, 'app', 'f', f.id, 'index.html'), 'utf8');
+    assert.ok(page.includes(`<link rel="icon" href="../../icons/${f.favicon}"`), `${f.id}: favicon ikke på siden`);
+  }
+});
