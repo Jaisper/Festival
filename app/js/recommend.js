@@ -1,5 +1,5 @@
-// AI recommender (spec 006, BYOK path FR-007): the visitor's own Groq key, stored only in this browser. No DOM here,
-// so it can be tested in Node. Knows no festival by name (constitution I); the model may only pick artists from the
+// AI recommender (spec 006): the visitor's own Groq key (BYOK, FR-007) or the shared key behind the platform's Worker
+// (FR-001, worker/). No DOM here, so it is used by the app, the Worker and the tests in Node. Knows no festival by name (constitution I); the model may only pick artists from the
 // lineup, by id, and anything else is dropped (constitution II, FR-003). Nothing personal goes into the prompt –
 // only the bands, genres and artists the visitor chose (constitution IV).
 export const MODELS = ['openai/gpt-oss-120b', 'openai/gpt-oss-20b'];
@@ -64,6 +64,39 @@ export function parseRecommendations(content, lineup, liked = []) {
     if (out.length >= MAX_RECS) break;
   }
   return out;
+}
+
+// What the app sends to the Worker – and all the Worker accepts: ids and short strings, nothing else (FR-005, IV).
+export function cleanRequest(body) {
+  const strings = (v, max, len) => (Array.isArray(v) ? v : []).filter((x) => typeof x === 'string')
+    .map((x) => x.trim().slice(0, len)).filter(Boolean).slice(0, max);
+  const festivalId = String(body?.festivalId ?? '');
+  const year = Number(body?.year);
+  if (!/^[a-z0-9-]{1,40}$/.test(festivalId) || !Number.isInteger(year) || year < 2000 || year > 2100) return null;
+  const req = {
+    festivalId,
+    year,
+    liked: [...new Set(strings(body.liked, 200, 120))].sort(),
+    genres: [...new Set(strings(body.genres, 14, 40).map((g) => g.toLowerCase()))].sort(),
+    own: ownFavorites(strings(body.own, MAX_OWN, 60).join(',')),
+  };
+  return req.liked.length || req.genres.length || req.own.length ? req : null;
+}
+
+// The shared key: the Worker builds the prompt from the published lineup and returns validated recommendations.
+// They are validated again here against the lineup the visitor sees.
+export async function askWorker(endpoint, request, lineup, { fetchImpl = fetch } = {}) {
+  let res;
+  try {
+    res = await fetchImpl(endpoint, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(request) });
+  } catch {
+    throw new Error('Ingen forbindelse til AI-tjenesten – prøv igen, når du har net.');
+  }
+  const data = await res.json().catch(() => ({}));
+  if (res.status === 429) throw new Error('Den fælles AI-nøgle har travlt lige nu – prøv igen om lidt, eller brug din egen nøgle.');
+  if (!res.ok) throw new Error(data.error || `AI-tjenesten svarede ikke (HTTP ${res.status}).`);
+  const recs = parseRecommendations(JSON.stringify({ recommendations: (data.recommendations ?? []).map((r) => ({ id: r.artistId, reason: r.reason })) }), lineup, request.liked);
+  return { recs, model: data.model };
 }
 
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));

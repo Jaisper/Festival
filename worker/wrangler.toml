@@ -1,0 +1,18 @@
+# Cloudflare Worker for the shared AI key (spec 006 T010). Deploy: see worker/README.md.
+# The key is a secret, never in this file: `npx wrangler secret put GROQ_API_KEY`.
+name = "festival-ai"
+main = "index.mjs"
+compatibility_date = "2026-12-01"
+
+[vars]
+SITE_URL = "https://jaisper.github.io/Festival/"
+ALLOWED_ORIGINS = "https://jaisper.github.io"
+
+# 6 recommendations per visitor per minute (the IP is only used as the counter's key, not stored).
+[[ratelimits]]
+name = "LIMITER"
+namespace_id = "1001"
+
+  [ratelimits.simple]
+  limit = 6
+  period = 60

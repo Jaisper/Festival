@@ -1,7 +1,9 @@
-// The recommender section under the program (spec 006, BYOK): ♥ bands in the program, pick genres from the festival's
-// own lineup, add up to three favourite artists, and ask Groq with your own key (kept only in this browser).
+// The recommender section under the program (spec 006): ♥ bands in the program, pick genres from the festival's own
+// lineup, add up to three favourite artists, and ask Groq – with your own key (kept only in this browser) if you have
+// one, else through the platform's Worker with the shared key (`endpoint` from site.json), else ask for a key.
 import { el } from './core.js';
-import { genreOptions, ownFavorites, buildMessages, parseRecommendations, askGroq, keyStore, likesKey, MAX_OWN } from './recommend.js';
+import { genreOptions, ownFavorites, buildMessages, parseRecommendations, askGroq, askWorker, cleanRequest, likesKey, MAX_OWN } from './recommend.js';
+import { readKey, keySettings } from './ai-key.js';
 
 const store = {
   get: (k, fallback) => { try { return JSON.parse(localStorage.getItem(k)) ?? fallback; } catch { return fallback; } },
@@ -31,43 +33,17 @@ export function createLikes(festivalId, year) {
   return likes;
 }
 
-export function recommendSection({ festival, lineup, likes, programRoot }) {
+export function recommendSection({ festival, lineup, likes, programRoot, endpoint = '' }) {
   const genres = genreOptions(lineup);
   const chosen = new Set();
   const counter = el('p', { class: 'rec-counter', role: 'status' });
-  const own = el('input', { type: 'text', class: 'rec-own', maxlength: '200', autocomplete: 'off', placeholder: festival.favoriteExamples?.length ? `Fx ${festival.favoriteExamples.join(', ')}` : 'Kunstnere, du godt kan lide', 'aria-label': `Op til ${MAX_OWN} yndlingskunstnere, adskilt med komma` });
+  const ownInput = el('input', { type: 'text', class: 'rec-own', maxlength: '200', autocomplete: 'off', placeholder: festival.favoriteExamples?.length ? `Fx ${festival.favoriteExamples.join(', ')}` : 'Kunstnere, du godt kan lide', 'aria-label': `Op til ${MAX_OWN} yndlingskunstnere, adskilt med komma` });
   const status = el('p', { class: 'rec-status', role: 'status' });
   const results = el('ol', { class: 'rec-results' });
   const button = el('button', { class: 'btn rec-go', type: 'button', onclick: run }, 'Find anbefalinger ud fra mine valg');
 
-  const keyInput = el('input', { type: 'password', class: 'rec-key', autocomplete: 'off', placeholder: 'gsk_…', 'aria-label': 'Groq API-nøgle' });
-  const keyNote = el('p', { class: 'small rec-key-note', role: 'status' });
-  const readKey = () => { try { return localStorage.getItem(keyStore) ?? ''; } catch { return ''; } };
-  const hasKey = () => Boolean(readKey());
-  const settings = el('details', { class: 'rec-settings' },
-    el('summary', {}, '⚙ AI-indstillinger (din Groq-nøgle)'),
-    el('p', { class: 'small' }, 'Gratis nøgle på console.groq.com → API Keys → Create. Nøglen gemmes kun i denne browser og sendes kun til Groq sammen med dine valg – ingen andre data.'),
-    el('div', { class: 'rec-key-row' }, keyInput,
-      el('button', { class: 'btn btn-small', type: 'button', onclick: saveKey }, 'Gem'),
-      el('button', { class: 'view-toggle', type: 'button', onclick: forgetKey }, 'Glem')),
-    keyNote);
-
-  function saveKey() {
-    const k = keyInput.value.trim();
-    if (!/^gsk_\w{20,}$/.test(k)) {
-      keyNote.textContent = '✗ En Groq-nøgle starter med gsk_';
-      return;
-    }
-    try { localStorage.setItem(keyStore, k); } catch { /* private mode */ }
-    keyInput.value = '';
-    keyNote.textContent = '✓ Nøgle gemt i denne browser';
-    update();
-  }
-  function forgetKey() {
-    try { localStorage.removeItem(keyStore); } catch { /* ignore */ }
-    keyNote.textContent = 'Nøglen er glemt';
-    update();
-  }
+  const key = keySettings({ shared: Boolean(endpoint), onChange: () => update() });
+  const settings = key.box;
 
   const chips = genres.map((g) => el('button', {
     class: 'genre-chip', type: 'button', 'aria-pressed': 'false',
@@ -83,13 +59,12 @@ export function recommendSection({ festival, lineup, likes, programRoot }) {
     const parts = [
       likes.set.size ? `♥ ${likes.set.size}` : '',
       chosen.size ? `${chosen.size} ${chosen.size === 1 ? 'genre' : 'genrer'}` : '',
-      ownFavorites(own.value).length ? `${ownFavorites(own.value).length} egne` : '',
+      ownFavorites(ownInput.value).length ? `${ownFavorites(ownInput.value).length} egne` : '',
     ].filter(Boolean);
     counter.textContent = parts.length ? `Valgt: ${parts.join(' · ')}` : 'Tryk ♡ på navne, du kan lide, vælg genrer eller skriv egne favoritter.';
     button.disabled = !parts.length;
-    if (!hasKey()) keyNote.textContent ||= 'Ingen nøgle gemt endnu.';
   }
-  own.addEventListener('input', update);
+  ownInput.addEventListener('input', update);
   likes.onChange = update;
 
   function mark(recs) {
@@ -114,11 +89,10 @@ export function recommendSection({ festival, lineup, likes, programRoot }) {
   }
 
   async function run() {
-    const key = readKey();
-    if (!key) {
-      settings.open = true;
-      keyNote.textContent = '✗ Gem din Groq-nøgle først';
-      keyInput.focus();
+    const ownKey = readKey();
+    if (!ownKey && !endpoint) {
+      key.focus();
+      key.note.textContent = '✗ Gem din Groq-nøgle først';
       return;
     }
     const liked = [...likes.set];
@@ -126,9 +100,15 @@ export function recommendSection({ festival, lineup, likes, programRoot }) {
     status.textContent = 'AI’en lytter til dine valg …';
     results.replaceChildren();
     try {
-      const messages = buildMessages({ festival, lineup, liked, genres: [...chosen], own: ownFavorites(own.value) });
-      const { content } = await askGroq(messages, { key, onStatus: (m) => (status.textContent = m) });
-      const recs = parseRecommendations(content, lineup, liked);
+      const wishes = { liked, genres: [...chosen], own: ownFavorites(ownInput.value) };
+      let recs;
+      if (ownKey) {
+        const { content } = await askGroq(buildMessages({ festival, lineup, ...wishes }), { key: ownKey, onStatus: (m) => (status.textContent = m) });
+        recs = parseRecommendations(content, lineup, liked);
+      } else {
+        const request = cleanRequest({ festivalId: festival.id, year: lineup.year, ...wishes });
+        ({ recs } = await askWorker(endpoint, request, lineup));
+      }
       if (!recs.length) throw new Error('AI’en gav ingen brugbare forslag fra programmet. Prøv igen eller vælg flere.');
       mark(recs);
       results.replaceChildren(...recs.map((r, i) => {
@@ -153,7 +133,7 @@ export function recommendSection({ festival, lineup, likes, programRoot }) {
     likes.clear();
     chosen.clear();
     chips.forEach((c) => c.setAttribute('aria-pressed', 'false'));
-    own.value = '';
+    ownInput.value = '';
     for (const n of programRoot.querySelectorAll('.band.liked')) {
       n.classList.remove('liked');
       const b = n.querySelector('.band-like');
@@ -172,7 +152,7 @@ export function recommendSection({ festival, lineup, likes, programRoot }) {
     el('p', { class: 'program-note' }, 'Tryk ♡ på de navne, du kender og kan lide. Vælg genrer og egne favoritter – så foreslår AI’en, hvem du også bør opleve.'),
     genres.length ? [el('h3', { class: 'rec-sub' }, 'Favoritgenrer', el('span', {}, ' (valgfrit)')), el('div', { class: 'genre-grid' }, chips)] : null,
     el('h3', { class: 'rec-sub' }, 'Egne favoritkunstnere', el('span', {}, ` (valgfrit – op til ${MAX_OWN}, adskilt med komma)`)),
-    own,
+    ownInput,
     counter,
     el('div', { class: 'rec-actions' }, button,
       el('button', { class: 'view-toggle', type: 'button', onclick: reset }, 'Nulstil valg')),

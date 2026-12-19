@@ -3,6 +3,7 @@ import { BASE, loadFestivals, themeStyle, dateRange, countdown, el, registerServ
 import { buildIndex, search, searchYear, appearanceLabel, appearanceHref } from './search.js';
 import { readFollowed, toggleFollow, countFor, unread, issueTitle, newsCount, SEEN_KEY } from './news.js';
 import { loadJson, issueSections } from './news-view.js';
+import { keySettings } from './ai-key.js';
 
 const app = document.getElementById('app');
 
@@ -179,6 +180,17 @@ async function newsSection(festivals, site) {
     el('p', { class: 'small muted' }, 'Push-besked, når ugens nyheder er klar, kommer snart.'));
 }
 
+// The Groq key for the AI recommender on every festival page (spec 006 FR-016) – set once here.
+function aiSection(site) {
+  const shared = Boolean(site.ai?.endpoint);
+  return el('section', { class: 'ai-home', 'aria-labelledby': 'ai-h' },
+    el('h2', { id: 'ai-h' }, 'AI-anbefalinger'),
+    el('p', { class: 'small muted' }, shared
+      ? 'Tryk ♡ på bands under hver festival og få forslag til, hvem du også bør opleve. Det virker uden opsætning.'
+      : 'Tryk ♡ på bands under hver festival og få forslag til, hvem du også bør opleve. Gem din Groq-nøgle her én gang – så virker det på alle festivaler.'),
+    keySettings({ shared }).box);
+}
+
 async function main() {
   try {
     const [festivals, site] = await Promise.all([loadFestivals(), loadJson('data/site.json').then((x) => x ?? {})]);
@@ -194,6 +206,7 @@ async function main() {
       grid,
       await lineupPoster(),
       await newsSection(festivals, site),
+      aiSection(site),
       el('footer', { class: 'muted small' },
         'Data hentes fra festivalernes egne sider. Uofficiel app – ikke tilknyttet festivalerne.'));
     if (location.hash === '#nyheder') document.getElementById('nyheder').scrollIntoView();
