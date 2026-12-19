@@ -3,6 +3,7 @@
 ## Ikke udgivet
 - Groq-nøglefeltet er ikke længere et adgangskodefelt (vises stadig som prikker): Chrome tilbød gemte adgangskoder,
   når man trykkede i søgefeltet på forsiden. v16.
+- Fane-ikoner fra de gamle apps: Roskildes orange ikon og Copenhells 💀 (`favicon` i config, filer i app/icons/).
 - AI-anbefaler: Roskilde får den gamle apps 13 genrer (Pop, Rock, R&B, Indie Rock, Hip-hop/Rap, Elektronisk, Punk,
   Heavy, Singer-songwriter, Folk/Traditional, Latin, Global/Afro, Eksperimentel) via `genres` i config – før var der
   kun genrer for 5 af 49 navne. Andre festivaler kan få deres egen liste samme vej.
