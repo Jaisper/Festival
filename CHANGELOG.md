@@ -1,6 +1,8 @@
 # Changelog
 
 ## Ikke udgivet
+- AI-anbefaler: eksemplerne i »Egne favoritkunstnere« passer til festivalen (`favoriteExamples` i config, fx metal for
+  Copenhell) – ejerens ønske; uden eksempler en neutral tekst.
 - 006 revision 1: AI-anbefalinger på festivalsiderne som i den gamle app – ♡ på navne, man kan lide, favoritgenrer fra
   festivalens egen lineup, op til tre egne favoritkunstnere og egen Groq-nøgle (kun i browseren). Rangeret liste med
   dag/scene og begrundelse; forslagene lyser op i programmet (top 10 i guld). Kun kunstnere fra lineup.
