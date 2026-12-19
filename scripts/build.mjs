@@ -32,6 +32,10 @@ if (JSON.stringify(site).includes('@')) {
   console.error('site.json: ingen e-mailadresser (constitution IV)');
   process.exit(1);
 }
+if (site.ai?.endpoint && !/^https:\/\/[^\s/]+\/\S*$/.test(site.ai.endpoint)) {
+  console.error('site.json: ai.endpoint skal være en https-adresse (Workeren, spec 006) eller tom');
+  process.exit(1);
+}
 files.set('data/site.json', json({ generated: 'scripts/build.mjs – rediger site.json', ...site }));
 
 // Years with a lineup in app/data/<id>/<year>/lineup.json (written by the pipeline or the 2026 conversion).

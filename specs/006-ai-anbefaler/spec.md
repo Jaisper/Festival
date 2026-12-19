@@ -1,6 +1,6 @@
 # Feature 006 – AI-anbefaler
 
-**Status**: Revision 1 (BYOK) implementeret · Worker planlagt · **Oprettet**: 2026-12-18 · **Constitution**: 1.1.0 (I, II, III, IV, VI)
+**Status**: Revision 1 (BYOK) implementeret · Revision 2 (fælles nøgle) kodet – Worker deployes af ejeren · **Oprettet**: 2026-12-18 · **Constitution**: 1.1.0 (I, II, III, IV, VI)
 
 ## Formål
 Personlige forslag ud fra favoritter, genrer og fritekst – uden at brugeren selv skal have en Groq-nøgle, og uden
@@ -25,3 +25,12 @@ Ejeren savner den gamle apps anbefaler. Worker kræver Cloudflare-konto, så BYO
 - **FR-014** Resultat: rangeret liste med dag/scene/tid og begrundelse markeret »AI-begrundelser kan tage fejl«;
   forslagene markeres i programmet, top 10 fremhævet.
 - **FR-015** Kun lineup-kunstnere (id-validering), ikke allerede valgte, højst 15; begrundelser uden links/markup.
+
+## Revision 2 – fælles nøgle fra forsiden (ejerens ønske, 2026-12-19)
+- **FR-016** Groq-nøglen sættes én gang – på forsiden eller under en festival – og gælder alle festivaler (samme
+  browserlager for hele sitet).
+- **FR-017** Fælles nøgle via Worker (FR-001): appen sender kun festival-id, år, ♥-id'er, genrer og egne favoritter;
+  Workeren bygger prompten ud fra sitets publicerede lineup og validerer svaret (FR-003). Nøglen ligger kun i
+  Worker-secrets – aldrig i appen eller repoet.
+- **FR-018** Egen nøgle går forud for den fælles; uden Worker (`ai.endpoint` tom i site.json) kræves egen nøgle som før.
+- **FR-019** Værn: kun sitets origin, lille body, 6 kald/min pr. besøgende (IP kun som tæller), cache 6 timer.

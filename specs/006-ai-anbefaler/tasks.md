@@ -7,6 +7,8 @@
 - [X] T004 Styling efter den gamle app (guld top 10, genreknapper), service worker v9
 - [X] T005 CHANGELOG, CLAUDE.md
 
-## Senere – platform-API (kræver Cloudflare)
-- [ ] T010 Worker `POST /recommend` med nøgle i Worker-secrets, rate limit og cache (FR-001, FR-005)
-- [ ] T011 Appen bruger Worker, når den findes; BYOK som fallback
+## Revision 2 – fælles nøgle
+- [X] T010 Worker med nøgle i Worker-secrets, origin-tjek, rate limit og cache (FR-001, FR-005, FR-017, FR-019) + tests
+- [X] T011 Appen bruger Workeren, når `ai.endpoint` er sat; egen nøgle går forud (FR-018)
+- [X] T012 Nøgle-indstilling på forsiden, fælles for alle festivaler (FR-016); service worker v10
+- [ ] T013 Ejeren: Cloudflare-konto, `wrangler secret put GROQ_API_KEY`, `wrangler deploy`, adressen i `site.json` (worker/README.md)

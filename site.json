@@ -1,5 +1,8 @@
 {
   "news": {
     "schedule": "fredag kl. 17"
+  },
+  "ai": {
+    "endpoint": ""
   }
 }

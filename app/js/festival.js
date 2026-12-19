@@ -5,6 +5,7 @@ import { installCard } from './install.js';
 import { renderProgram } from './program.js';
 import { createLikes, recommendSection } from './recommend-view.js';
 import { readFollowed, toggleFollow } from './news.js';
+import { loadJson } from './news-view.js';
 
 const app = document.getElementById('app');
 const id = document.body.dataset.festival;
@@ -18,10 +19,12 @@ export function pickYear(festival, requested) {
 }
 
 // Program with ♥ on every card, and the AI recommender under it (spec 006).
-function withRecommender(festival, lineup) {
+// `endpoint`: the shared key's Worker from site.json (empty until it is deployed).
+async function withRecommender(festival, lineup) {
   const likes = createLikes(festival.id, lineup.year);
   const program = renderProgram({ festival, lineup, likes });
-  return [program, recommendSection({ festival, lineup, likes, programRoot: program })];
+  const endpoint = (await loadJson('data/site.json'))?.ai?.endpoint ?? '';
+  return [program, recommendSection({ festival, lineup, likes, programRoot: program, endpoint })];
 }
 
 async function programSection(festival) {
@@ -40,7 +43,7 @@ async function programSection(festival) {
         el('h2', { id: 'program-h', class: 'section-label' }, `Program ${year}`),
         older ? el('p', { class: 'program-note' }, `Programmet for ${festival.edition.year} er ikke annonceret endnu. Her er programmet fra ${year}.`) : null,
         officialLink),
-      ...withRecommender(festival, lineup));
+      ...(await withRecommender(festival, lineup)));
   } catch {
     return intro('Programmet kunne ikke hentes. Prøv igen, når du har net.');
   }
