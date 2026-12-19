@@ -122,7 +122,39 @@ export function robotsFor(text, agent = 'festival-platform-bot') {
   return out;
 }
 
-async function main(urls) {
+// Wikipedia through its API (no '&' on the command line): wiki:<lang>:<Title_with_underscores> prints the article's
+// sections and wikitext; wikisearch:<lang>:<words_with_underscores> lists matching titles.
+export function wikiUrl(arg) {
+  const m = /^(wiki|wikisearch):([a-z]{2,3}):(.+)$/.exec(arg);
+  if (!m) return null;
+  const [, kind, lang, words] = m;
+  const text = words.replace(/_/g, ' ');
+  const params = kind === 'wiki'
+    ? { action: 'parse', page: text, prop: 'sections|wikitext', redirects: '1', format: 'json', formatversion: '2' }
+    : { action: 'query', list: 'search', srsearch: text, srlimit: '10', format: 'json', formatversion: '2' };
+  return `https://${lang}.wikipedia.org/w/api.php?${new URLSearchParams(params)}`;
+}
+
+async function wiki(url) {
+  console.log(`\n=== ${url}`);
+  try {
+    const res = await fetch(url, { headers: { 'User-Agent': BOT, Accept: 'application/json' }, signal: AbortSignal.timeout(20000) });
+    const data = await res.json();
+    if (data.error) return console.log(`--- fejl: ${data.error.info}`);
+    if (data.query) return console.log(data.query.search.map((r) => `    ${r.title}`).join('\n') || '    (intet)');
+    console.log(`--- ${data.parse.title}: ${data.parse.sections.map((x) => `${'#'.repeat(x.level)} ${x.line}`).join(' | ')}`);
+    console.log(data.parse.wikitext.slice(0, 30000));
+  } catch (err) {
+    console.log(`--- fejl: ${err.message}`);
+  }
+}
+
+async function main(args) {
+  const urls = [];
+  for (const a of args) {
+    if (wikiUrl(a)) await wiki(wikiUrl(a));
+    else urls.push(a);
+  }
   for (const url of urls) {
     console.log(`\n=== ${url}`);
     for (const [name, headers] of Object.entries(VARIANTS)) {
