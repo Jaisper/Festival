@@ -33,6 +33,21 @@
     "highlight": "#ffffff",
     "source": "Jaisper/Roskilde index.html"
   },
+  "genres": [
+    "Pop",
+    "Rock",
+    "R&B",
+    "Indie Rock",
+    "Hip-hop/Rap",
+    "Elektronisk",
+    "Punk",
+    "Heavy",
+    "Singer-songwriter",
+    "Folk/Traditional",
+    "Latin",
+    "Global/Afro",
+    "Eksperimentel"
+  ],
   "favoriteExamples": [
     "Arctic Monkeys",
     "Björk",

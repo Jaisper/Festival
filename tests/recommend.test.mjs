@@ -70,3 +70,9 @@ test('anbefaler: 429 → vent én gang, så mindre model; afvist nøgle giver kl
   assert.equal(r.model, 'openai/gpt-oss-20b');
   await assert.rejects(askGroq([], { key: 'k', fetchImpl: async () => ({ ok: false, status: 401 }) }), /afviste nøglen/);
 });
+
+test('genreknapper: festivalens egen liste fra config går forud for lineup', () => {
+  const lineup = { artists: [{ id: 'a', name: 'A', genres: ['metal'] }], performances: [{ artistId: 'a' }] };
+  assert.deepEqual(genreOptions(lineup, 14, ['Pop', 'Rock', 'Pop']), ['Pop', 'Rock']);
+  assert.deepEqual(genreOptions(lineup, 14, []), ['metal']);
+});

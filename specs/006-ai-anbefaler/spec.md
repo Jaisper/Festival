@@ -20,6 +20,8 @@ hallucinerede kunstnere.
 Ejeren savner den gamle apps anbefaler. Worker kræver Cloudflare-konto, så BYOK (FR-007) bygges først:
 - **FR-010** ♡ på hvert kort i programmet (»kan lide«), gemt lokalt pr. festival og år.
 - **FR-011** Genrevalg fra festivalens egen lineup (hyppigste genrer fra pipelinens kilder) – ingen fast genreliste i koden.
+  Revision 2026-12-19: en festival kan have sin egen liste i config (`genres`, fx Roskildes brede genrer fra den gamle
+  app); den går forud. Prompten beder modellen bruge sin viden om kunstnerne og beslægtede subgenrer.
 - **FR-012** Op til tre egne favoritkunstnere (fritekst).
 - **FR-013** Egen Groq-nøgle i denne browser (samme nøgle som den gamle app på samme domæne); sendes kun til Groq.
 - **FR-014** Resultat: rangeret liste med dag/scene/tid og begrundelse markeret »AI-begrundelser kan tage fejl«;

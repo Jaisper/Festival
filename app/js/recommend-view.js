@@ -34,7 +34,7 @@ export function createLikes(festivalId, year) {
 }
 
 export function recommendSection({ festival, lineup, likes, programRoot, endpoint = '' }) {
-  const genres = genreOptions(lineup);
+  const genres = genreOptions(lineup, 14, festival.genres);
   const chosen = new Set();
   const counter = el('p', { class: 'rec-counter', role: 'status' });
   const ownInput = el('input', { type: 'text', class: 'rec-own', maxlength: '200', autocomplete: 'off', placeholder: festival.favoriteExamples?.length ? `Fx ${festival.favoriteExamples.join(', ')}` : 'Kunstnere, du godt kan lide', 'aria-label': `Op til ${MAX_OWN} yndlingskunstnere, adskilt med komma` });
