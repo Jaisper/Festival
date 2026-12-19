@@ -1,6 +1,8 @@
 # Changelog
 
 ## Ikke udgivet
+- Ny lineup-adapter `spotify` (spec 002, FR-007–010): festivalens officielle playliste via Spotifys Web API, kun fra
+  festivalens egen konto, flettet med den manuelle liste. Kræver secrets `SPOTIFY_CLIENT_ID`/`SPOTIFY_CLIENT_SECRET`.
 - 006 revision 2: Groq-nøglen kan sættes én gang på forsiden og gælder alle festivaler. Klar til fælles nøgle: en
   Cloudflare Worker (`worker/`) med nøglen i secrets, origin-tjek, rate limit og cache – når den er deployet og
   `ai.endpoint` står i site.json, virker anbefalingerne uden egen nøgle. Service worker v10.

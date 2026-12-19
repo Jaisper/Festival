@@ -28,7 +28,9 @@
 - `scripts/news.mjs` – ugentlige nyheder i appen (specs/003): `app/data/news/<dato>.json` + `index.json`
 - `scripts/adapters/` – `links` (artistlinks på festivalens programside), `embedded` (programdata, der ligger som JSON
   i siden – hvilke objekter og felter står i config `lineup.match`/`lineup.fields`; Smukfest) og `manual` (håndholdt
-  liste i `festivals/<id>/lineup.txt` – Roskilde, hvis side står bag Cloudflare-captcha); `scripts/probe.mjs` + workflow
+  liste i `festivals/<id>/lineup.txt` – Roskilde, hvis side står bag Cloudflare-captcha) og `spotify` (festivalens
+  officielle playliste via Spotifys Web API, kun fra `lineup.owner`, flettet med `lineup.file`; secrets
+  `SPOTIFY_CLIENT_ID`/`SPOTIFY_CLIENT_SECRET`); `scripts/probe.mjs` + workflow
   *Diagnose en kilde* viser svar, links og data i siden, når en kilde skal undersøges
 - `scripts/enrich.mjs` – AI-tekst om nye navne (specs/003 rev. 3): Groq, valideret; gemmes på kunstneren
 - `scripts/artist-sources.mjs` – gratis kilder uden nøgle: Wikidata → Wikipedia, MusicBrainz (genrer), festivalens kunstnerside

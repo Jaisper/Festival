@@ -138,7 +138,7 @@
       "properties": {
         "adapter": {
           "type": "string",
-          "pattern": "^(links|manual|embedded)$"
+          "pattern": "^(links|manual|embedded|spotify)$"
         },
         "url": {
           "type": "string",
@@ -154,6 +154,11 @@
         "file": {
           "type": "string",
           "pattern": "^[a-z0-9-]+\\.txt$"
+        },
+        "owner": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9._-]{1,64}$",
+          "description": "Spotify: festivalens egen konto (ejer-id) – kun dens playliste læses"
         },
         "artistUrl": {
           "type": "string",
