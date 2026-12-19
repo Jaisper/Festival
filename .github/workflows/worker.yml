@@ -51,6 +51,7 @@ jobs:
           apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
           workingDirectory: worker
+          wranglerVersion: '4.176.0'   # wrangler 3 ignores [[ratelimits]] (the per-visitor limit)
           secrets: |
             GROQ_API_KEY
         env:
@@ -70,11 +71,32 @@ jobs:
             if (s.ai?.endpoint === url) { console.log("site.json har allerede adressen"); process.exit(0); }
             s.ai = { ...s.ai, endpoint: url }; fs.writeFileSync("site.json", JSON.stringify(s, null, 2) + "\n");'
           if git diff --quiet site.json; then exit 0; fi
+          git stash push --include-untracked -- worker >/dev/null 2>&1 || true   # files left by wrangler
           npm run build
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add site.json app/data/site.json
           git commit -m "AI-Worker: adressen i site.json (via Actions)"
-          git pull --rebase origin "${GITHUB_REF_NAME}"
+          git pull --rebase --autostash origin "${GITHUB_REF_NAME}"
           git push
           gh workflow run pages.yml --ref "${GITHUB_REF_NAME}"
+
+      - name: Røgtest – Workeren svarer med forslag fra programmet
+        if: steps.ready.outputs.go == 'true'
+        env:
+          URL: ${{ steps.deploy.outputs.deployment-url }}
+        run: |
+          case "$URL" in https://*) ;; *) echo "Ingen adresse – springes over"; exit 0;; esac
+          body=$(node -e '
+            const fs = require("fs");
+            const { festivals } = JSON.parse(fs.readFileSync("app/data/festivals.json", "utf8"));
+            const f = festivals.find((x) => x.lineupYears?.includes(x.edition.year));
+            const lineup = JSON.parse(fs.readFileSync(`app/data/${f.id}/${f.edition.year}/lineup.json`, "utf8"));
+            console.log(JSON.stringify({ festivalId: f.id, year: f.edition.year, liked: [lineup.artists[0].id] }));')
+          origin=$(node -p 'new URL(JSON.parse(require("fs").readFileSync("worker/wrangler.toml","utf8").match(/SITE_URL = (".*")/)[1])).origin')
+          code=$(curl -s -o out.json -w '%{http_code}' -X POST "$URL" -H "Origin: $origin" -H 'Content-Type: application/json' -d "$body")
+          echo "HTTP $code"; head -c 600 out.json; echo
+          other=$(curl -s -o /dev/null -w '%{http_code}' -X POST "$URL" -H 'Origin: https://example.com' -H 'Content-Type: application/json' -d "$body")
+          echo "fremmed origin: HTTP $other"
+          [ "$other" = "403" ] || { echo "::error::Workeren tager imod kald fra fremmede sider"; exit 1; }
+          case "$code" in 200) ;; 429) echo "::warning::Groq har travlt lige nu – Workeren svarer, men uden forslag";; *) echo "::error::Workeren svarede HTTP $code"; exit 1;; esac
