@@ -1,0 +1,6 @@
+# Copenhell – navne lagt ind i hånden ud over copenhell.dk/program (fletter ind i den ugentlige kørsel).
+# Ét navn pr. linje, valgfrit » | https://link«. Fjern et navn, når det står på copenhell.dk (eller er aflyst).
+#
+# Fra kontrol-playlisten (Lars' »Copenhell 2027«), tilføjet efter ejerens ønske 2026-12-19:
+Saltatio Mortis
+PeelingFlesh

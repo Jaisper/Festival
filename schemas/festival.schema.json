@@ -155,6 +155,16 @@
           "type": "string",
           "pattern": "^[a-z0-9-]+\\.txt$"
         },
+        "check": {
+          "type": "object",
+          "required": ["url"],
+          "additionalProperties": false,
+          "description": "Spotify-playliste som kontrol: navne på den, som kilden mangler, logges som advarsel – tilføjes aldrig",
+          "properties": {
+            "url": { "type": "string", "pattern": "^https://open\\.spotify\\.com/" },
+            "note": { "type": "string", "maxLength": 120 }
+          }
+        },
         "owner": {
           "type": "string",
           "pattern": "^[A-Za-z0-9._-]{1,64}$",

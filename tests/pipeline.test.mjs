@@ -240,3 +240,22 @@ test('spotify: festivalens playliste – første kunstner pr. nummer, én gang, 
   assert.deepEqual(await fetchLineup(source, { festival, env: {}, fetchImpl, log: () => {} }), [], 'uden nøgler: kun manuel liste');
   await assert.rejects(fetchLineup(source, { festival: { ...festival, edition: { year: 2028 } }, env, fetchImpl, log: () => {} }), /nævner ikke 2028/);
 });
+
+test('håndholdt liste flettes ind for alle kilder; kontrol-playlisten tilføjer intet, den melder kun', async () => {
+  const { withHandList, checkAgainstPlaylist } = await import('../scripts/lineup.mjs');
+  const copenhell = loadFestivals().find((f) => f.lineup?.check && f.lineup?.file);
+  assert.ok(copenhell, 'mindst én festival med kontrol og håndholdt liste');
+  const merged = withHandList([{ slug: 'x-band', name: 'X Band', url: 'https://x' }], copenhell);
+  const hand = parseManual(readFileSync(join(ROOT, 'festivals', copenhell.id, copenhell.lineup.file), 'utf8'), copenhell.lineup);
+  assert.equal(merged.length, 1 + hand.length);
+  assert.equal(merged[0].slug, 'x-band');
+
+  const fetchImpl = async (url) => {
+    if (String(url).includes('accounts.spotify.com')) return Response.json({ access_token: 't' });
+    if (String(url).includes('/items?')) return Response.json({ items: [{ track: { artists: [{ name: 'X Band' }] } }, { track: { artists: [{ name: 'Wrong Rapper' }] } }], next: null });
+    return Response.json({ name: 'Fan list', owner: { id: 'fan' } });
+  };
+  const env = { SPOTIFY_CLIENT_ID: 'a', SPOTIFY_CLIENT_SECRET: 'b' };
+  assert.deepEqual(await checkAgainstPlaylist(copenhell, merged, { env, fetchImpl }), ['Wrong Rapper']);
+  assert.deepEqual(await checkAgainstPlaylist(copenhell, merged, { env: {}, fetchImpl }), [], 'uden nøgler: ingen kontrol');
+});

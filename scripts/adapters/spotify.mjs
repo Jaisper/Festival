@@ -4,14 +4,10 @@
 // artists are not counted: they are not necessarily on the bill). Only the playlist's owner given in config is
 // accepted (lineup.owner), so a fan's copy can never become the line-up, and its title must name the edition's year
 // (constitution II).
-// A hand-kept list (lineup.file, same format as "manual") is merged in, so names the playlist lacks can be added.
+// A hand-kept list (lineup.file) is merged in by scripts/lineup.mjs, as for every source.
 // Needs SPOTIFY_CLIENT_ID and SPOTIFY_CLIENT_SECRET (GitHub secrets); without them only the hand-kept list is read.
 // Knows no festival by name (constitution I).
-import { readFileSync, existsSync } from 'node:fs';
-import { join } from 'node:path';
-import { ROOT } from '../lib.mjs';
 import { slugify } from '../convert_cached_lineup.mjs';
-import { parseManual } from './manual.mjs';
 
 const API = 'https://api.spotify.com/v1';
 export const emptyIsOk = true;
@@ -68,21 +64,12 @@ export function toLineup(artists, source, fallback = source.url) {
   });
 }
 
-// Hand-kept names first win on spelling and link; the playlist adds the rest.
-export function mergeFound(manual, fromPlaylist) {
-  const bySlug = new Map(manual.map((a) => [a.slug, a]));
-  for (const a of fromPlaylist) if (!bySlug.has(a.slug)) bySlug.set(a.slug, a);
-  return [...bySlug.values()];
-}
-
 export async function fetchLineup(source, { festival, env = process.env, fetchImpl = fetch, log = console.log } = {}) {
-  const path = source.file && join(ROOT, 'festivals', festival.id, source.file);
-  const manual = path && existsSync(path) ? parseManual(readFileSync(path, 'utf8'), source) : [];
   const id = playlistId(source.url);
   if (!id) throw new Error(`lineup.url er ikke en Spotify-playliste: ${source.url}`);
   if (!env.SPOTIFY_CLIENT_ID || !env.SPOTIFY_CLIENT_SECRET) {
-    log(`${festival.id}: SPOTIFY_CLIENT_ID/SECRET mangler – kun den manuelle liste (${manual.length} navne) bruges`);
-    return manual;
+    log(`${festival.id}: SPOTIFY_CLIENT_ID/SECRET mangler – kun den manuelle liste bruges`);
+    return [];
   }
   const bearer = await token({ id: env.SPOTIFY_CLIENT_ID, secret: env.SPOTIFY_CLIENT_SECRET, fetchImpl });
   const list = await playlistArtists(id, bearer, { fetchImpl });
@@ -94,5 +81,5 @@ export async function fetchLineup(source, { festival, env = process.env, fetchIm
   if (year && !list.name.includes(year) && !list.name.includes(`'${year.slice(2)}`) && !list.name.includes(` ${year.slice(2)}`)) {
     throw new Error(`playlistens titel »${list.name}« nævner ikke ${year} – opdatér lineup.url til årets playliste`);
   }
-  return mergeFound(manual, toLineup(list.artists, source, festival.programUrl ?? source.url));
+  return toLineup(list.artists, source, festival.programUrl ?? source.url);
 }

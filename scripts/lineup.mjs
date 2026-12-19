@@ -3,7 +3,6 @@
 // more than 20 % of the known names (spec 002 FR-004).
 // Usage: node scripts/lineup.mjs [--today YYYY-MM-DD] [--only <id>]
 // Exit code 1 if any festival failed; the others are still written.
-import { normalize } from '../app/js/search.js';
 import { festivalDay } from './days.mjs';
 import { slugify } from './convert_cached_lineup.mjs';
 import { writeFileSync, mkdirSync, existsSync } from 'node:fs';
@@ -14,6 +13,9 @@ import * as links from './adapters/links.mjs';
 import * as manual from './adapters/manual.mjs';
 import * as embedded from './adapters/embedded.mjs';
 import * as spotify from './adapters/spotify.mjs';
+import { parseManual } from './adapters/manual.mjs';
+import { readFileSync } from 'node:fs';
+import { normalize } from '../app/js/search.js';
 
 const ADAPTERS = { links, manual, embedded, spotify };
 export const MAX_REMOVED_SHARE = 0.2;
@@ -99,6 +101,27 @@ export function mergeLineup(prev, found, { festival, today }) {
   return { lineup, changes };
 }
 
+// Names kept by hand (lineup.file) next to any source – the source wins on spelling and link (spec 002 FR-009).
+export function withHandList(found, festival) {
+  const { file, adapter } = festival.lineup;
+  if (!file || adapter === 'manual') return found;
+  const path = join(ROOT, 'festivals', festival.id, file);
+  if (!existsSync(path)) return found;
+  const bySlug = new Map(found.map((a) => [a.slug, a]));
+  for (const a of parseManual(readFileSync(path, 'utf8'), festival.lineup)) if (!bySlug.has(a.slug)) bySlug.set(a.slug, a);
+  return [...bySlug.values()];
+}
+
+// A playlist as control (lineup.check): names on it that the lineup lacks are only reported, never added.
+export async function checkAgainstPlaylist(festival, found, { env = process.env, fetchImpl = fetch } = {}) {
+  const check = festival.lineup.check;
+  if (!check || !env.SPOTIFY_CLIENT_ID || !env.SPOTIFY_CLIENT_SECRET) return [];
+  const bearer = await spotify.token({ id: env.SPOTIFY_CLIENT_ID, secret: env.SPOTIFY_CLIENT_SECRET, fetchImpl });
+  const list = await spotify.playlistArtists(spotify.playlistId(check.url), bearer, { fetchImpl });
+  const ours = new Set(found.map((a) => normalize(a.name)));
+  return list.artists.map((a) => a.name).filter((n) => !ours.has(normalize(n)));
+}
+
 export function inWindow(festival, today) {
   return today <= festival.edition.end;
 }
@@ -122,7 +145,13 @@ async function main(args) {
       continue;
     }
     try {
-      const found = await ADAPTERS[festival.lineup.adapter].fetchLineup(festival.lineup, { festival });
+      const found = withHandList(await ADAPTERS[festival.lineup.adapter].fetchLineup(festival.lineup, { festival }), festival);
+      try {
+        const missing = await checkAgainstPlaylist(festival, found);
+        if (missing.length) console.log(`::warning::${festival.id}: kontrol-playlisten har ${missing.length} navne, kilden ikke har: ${missing.join(', ')} – tjek dem, og læg de rigtige i festivals/${festival.id}/${festival.lineup.file ?? 'lineup.txt'}`);
+      } catch (err) {
+        console.log(`::warning::${festival.id}: kontrol-playlisten kunne ikke læses: ${err.message}`);
+      }
       if (!found.length && (festival.lineup.adapter === 'manual' || ADAPTERS[festival.lineup.adapter].emptyIsOk)) {
         console.log(`${festival.id}: ingen navne endnu – springes over`);
         continue;
