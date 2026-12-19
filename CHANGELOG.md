@@ -1,6 +1,9 @@
 # Changelog
 
 ## Ikke udgivet
+- Festivalsiden er slanket (ejerens ønske): festivalnavnet i toppen er link til det officielle program; årstal,
+  nedtælling, datobekræftelse, Følg-knap, nyhedslink og »Se det officielle program« er fjernet. Festivaler følges
+  på forsiden. v14.
 - Forsiden: »Nye navne«-plakaten er fjernet – for meget fyld (ejerens ønske). Nyhederne står i »Ugens nye navne«. v13.
 - Workflow *Deploy AI-Worker*: deployer den fælles Groq-nøgles Worker via Cloudflare API-token (GitHub-secrets),
   lægger nøglen som Worker-secret og skriver adressen i site.json. Vejledning i worker/README.md.
