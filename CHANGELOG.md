@@ -1,6 +1,8 @@
 # Changelog
 
 ## Ikke udgivet
+- Opdateringer slår igennem med det samme: service workeren henter den nye version uden om browserens HTTP-cache,
+  rydder gamle kopier og genindlæser siden én gang, når den nye version tager over (ejeren så gammel tekst). v12.
 - Programmet: kun +-knappen lægger et navn i planen – et tryk på kortet eller navnet gør ikke længere (ejerens ønske).
   Navnet åbner kunstnersiden. Service worker v11.
 - Kontrol-playliste (`lineup.check`): navne på en Spotify-playliste, som kilden mangler, vises som advarsel i den
