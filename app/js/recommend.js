@@ -13,8 +13,10 @@ const active = (lineup) => {
   return lineup.artists.filter((a) => ids.has(a.id));
 };
 
-// The festival's own genres: the most common ones among its artists (from the sources the pipeline names).
-export function genreOptions(lineup, max = 14) {
+// The genre chips: the festival's own list from config (`genres`, fx the old app's broad genres) when it has one,
+// else the most common genres among its artists (from the sources the pipeline names).
+export function genreOptions(lineup, max = 14, preset = []) {
+  if (preset?.length) return [...new Set(preset)].slice(0, max);
   const counts = new Map();
   for (const a of active(lineup)) for (const g of new Set((a.genres ?? []).map((x) => x.toLowerCase().trim()))) counts.set(g, (counts.get(g) ?? 0) + 1);
   return [...counts].sort((x, y) => y[1] - x[1] || x[0].localeCompare(y[0], 'da')).slice(0, max).map(([g]) => g);
@@ -30,7 +32,7 @@ export function buildMessages({ festival, lineup, liked = [], genres = [], own =
   const wishes = [
     likedNames.length ? `Kan lide (på festivalen): ${likedNames.join(', ')}` : '',
     own.length ? `Yndlingskunstnere generelt (ikke nødvendigvis på festivalen): ${own.join(', ')}` : '',
-    genres.length ? `Foretrukne genrer: ${genres.join(', ')}` : '',
+    genres.length ? `Foretrukne genrer (inkl. beslægtede subgenrer – brug din viden om kunstnerne): ${genres.join(', ')}` : '',
   ].filter(Boolean).join('\n');
   return [
     { role: 'system', content: 'Du er koncertanbefaler på en festival. Du vælger KUN blandt kunstnerne på listen og bruger deres id præcist som skrevet. '

@@ -1,6 +1,9 @@
 # Changelog
 
 ## Ikke udgivet
+- AI-anbefaler: Roskilde får den gamle apps 13 genrer (Pop, Rock, R&B, Indie Rock, Hip-hop/Rap, Elektronisk, Punk,
+  Heavy, Singer-songwriter, Folk/Traditional, Latin, Global/Afro, Eksperimentel) via `genres` i config – før var der
+  kun genrer for 5 af 49 navne. Andre festivaler kan få deres egen liste samme vej.
 - Festivalsiden er slanket (ejerens ønske): festivalnavnet i toppen er link til det officielle program; årstal,
   nedtælling, datobekræftelse, Følg-knap, nyhedslink og »Se det officielle program« er fjernet. Festivaler følges
   på forsiden. v14.
