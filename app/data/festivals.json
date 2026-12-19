@@ -29,6 +29,11 @@
         "source": "Pladsholder – afventer festivalens egne farver",
         "verify": true
       },
+      "favoriteExamples": [
+        "Peggy Gou",
+        "Fred again..",
+        "Kölsch"
+      ],
       "path": "f/distortion/",
       "lineupYears": []
     },
@@ -60,6 +65,11 @@
         "source": "Pladsholder – afventer festivalens egne farver",
         "verify": true
       },
+      "favoriteExamples": [
+        "Arctic Monkeys",
+        "Florence + The Machine",
+        "The National"
+      ],
       "path": "f/northside/",
       "lineupYears": []
     },
@@ -96,6 +106,11 @@
         "highlight": "#d4a843",
         "source": "Jaisper/CopenHell index.html"
       },
+      "favoriteExamples": [
+        "Metallica",
+        "Slayer",
+        "Pantera"
+      ],
       "path": "f/copenhell/",
       "lineupYears": [
         2026,
@@ -130,6 +145,11 @@
         "source": "Pladsholder – afventer festivalens egne farver",
         "verify": true
       },
+      "favoriteExamples": [
+        "The Killers",
+        "Martin Garrix",
+        "Tove Lo"
+      ],
       "path": "f/tinderbox/",
       "lineupYears": []
     },
@@ -167,6 +187,11 @@
         "highlight": "#ffffff",
         "source": "Jaisper/Roskilde index.html"
       },
+      "favoriteExamples": [
+        "Arctic Monkeys",
+        "Björk",
+        "Kendrick Lamar"
+      ],
       "path": "f/roskilde/",
       "lineupYears": [
         2026
@@ -216,6 +241,11 @@
         "source": "Pladsholder (skovgrøn) – afventer Smukfests egne farver",
         "verify": true
       },
+      "favoriteExamples": [
+        "Lukas Graham",
+        "Dua Lipa",
+        "Kashmir"
+      ],
       "path": "f/smukfest/",
       "lineupYears": [
         2027

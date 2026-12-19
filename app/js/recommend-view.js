@@ -35,7 +35,7 @@ export function recommendSection({ festival, lineup, likes, programRoot }) {
   const genres = genreOptions(lineup);
   const chosen = new Set();
   const counter = el('p', { class: 'rec-counter', role: 'status' });
-  const own = el('input', { type: 'text', class: 'rec-own', maxlength: '200', autocomplete: 'off', placeholder: 'Fx Metallica, Robyn, Kashmir', 'aria-label': `Op til ${MAX_OWN} yndlingskunstnere, adskilt med komma` });
+  const own = el('input', { type: 'text', class: 'rec-own', maxlength: '200', autocomplete: 'off', placeholder: festival.favoriteExamples?.length ? `Fx ${festival.favoriteExamples.join(', ')}` : 'Kunstnere, du godt kan lide', 'aria-label': `Op til ${MAX_OWN} yndlingskunstnere, adskilt med komma` });
   const status = el('p', { class: 'rec-status', role: 'status' });
   const results = el('ol', { class: 'rec-results' });
   const button = el('button', { class: 'btn rec-go', type: 'button', onclick: run }, 'Find anbefalinger ud fra mine valg');

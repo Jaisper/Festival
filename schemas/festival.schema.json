@@ -205,6 +205,17 @@
           }
         }
       }
+    },
+    "favoriteExamples": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 3,
+      "items": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 40
+      },
+      "description": "Eksempler i feltet »Egne favoritkunstnere« (AI-anbefaler, specs/006) – kunstnere, festivalens publikum typisk kan lide; ikke en påstand om lineup"
     }
   },
   "$defs": {

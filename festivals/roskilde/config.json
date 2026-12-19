@@ -31,5 +31,10 @@
     "onAccent": "#ffffff",
     "highlight": "#ffffff",
     "source": "Jaisper/Roskilde index.html"
-  }
+  },
+  "favoriteExamples": [
+    "Arctic Monkeys",
+    "Björk",
+    "Kendrick Lamar"
+  ]
 }
