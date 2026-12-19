@@ -1,0 +1,589 @@
+{
+  "festival": "roskilde",
+  "year": 2027,
+  "source": "https://open.spotify.com/playlist/3BeLkBX5h44oWg2umtoExW",
+  "baseline": "2026-12-19",
+  "artists": [
+    {
+      "id": "454",
+      "name": "454",
+      "descriptionChecked": "2026-12-19"
+    },
+    {
+      "id": "adela",
+      "name": "ADÉLA",
+      "genres": [
+        "pop music"
+      ],
+      "description": "Adéla Jergová er en slovakisk sanger, sangskriver og danser, der startede som balletdanser og senere gik over til popmusik. Hun blev kendt efter at have deltaget i talentkonkurrencen Dream Academy i 2023 og har siden udgivet en EP og et studiealbum, som har nået hitlister i flere lande.",
+      "descriptionSource": "AI-sammenfattet fra Wikipedia (openai/gpt-oss-120b)",
+      "descriptionUrl": "https://en.wikipedia.org/wiki/Ad%C3%A9la"
+    },
+    {
+      "id": "annika",
+      "name": "Annika",
+      "description": "Annika vender tilbage til Orange Scene, hvor hun i 2025 var den yngste kunstner, der åbnede scenen. Hun er kendt for popmusik med eksperimenterende elementer og har tidligere udgivet singler som \"Livsforladt\" og \"Desperado\". På den kommende nattekoncert vil hun præsentere en mere dramatisk og elektronisk side af sin musik.",
+      "descriptionSource": "AI-sammenfattet fra festivalens side (openai/gpt-oss-120b)",
+      "descriptionUrl": "https://www.roskilde-festival.dk/program/musik/annika"
+    },
+    {
+      "id": "atarashii-gakko",
+      "name": "Atarashii Gakko!",
+      "genres": [
+        "j-pop"
+      ],
+      "description": "Atarashii Gakko! er en japansk pigegruppe, der debuterede i Japan i juni 2017 med singlen \"Dokubana\" og i verden i januar 2021 med \"Nainainai\". Gruppen har optrådt på Jimmy Kimmel Live! i december 2023 og har spillet i Nordamerika samt på Nippon Budokan i januar 2024.",
+      "descriptionSource": "AI-sammenfattet fra Wikipedia (openai/gpt-oss-120b)",
+      "descriptionUrl": "https://en.wikipedia.org/wiki/Atarashii_Gakko!"
+    },
+    {
+      "id": "bed",
+      "name": "bed",
+      "description": "Bed er et Tokyo-band, der blander postpunk, indierock og elektroniske rave-elementer. Bandet begyndte at røre på sig i Japans undergrundsscene i 2021 og har spillet energifyldte shows, der kombinerer punkkælder og rave. De vil optræde live på Roskilde Festival i sommer.",
+      "descriptionSource": "AI-sammenfattet fra festivalens side (openai/gpt-oss-20b)",
+      "descriptionUrl": "https://www.roskilde-festival.dk/program/musik/bed"
+    },
+    {
+      "id": "billie-eilish",
+      "name": "Billie Eilish",
+      "genres": [
+        "electropop",
+        "indie pop",
+        "alternative pop"
+      ],
+      "description": "Billie Eilish er en amerikansk sangerinde og sangskriver, født 18. december 2001. Hendes debut-EP Don't Smile at Me, udgivet i august 2017, indbragte en guldplade hos RIAA, og fem af sangene er RIAA-certificerede. Hun har modtaget ni Grammys, to AMAs, tre BRITs, tre VMAs, to Golden Globe og to Oscars for bedste sang.",
+      "descriptionSource": "AI-sammenfattet fra Wikipedia (openai/gpt-oss-20b)",
+      "descriptionUrl": "https://da.wikipedia.org/wiki/Billie_Eilish"
+    },
+    {
+      "id": "caroline-polachek",
+      "name": "Caroline Polachek",
+      "genres": [
+        "synth-pop",
+        "indie pop"
+      ],
+      "description": "Caroline Polachek er en amerikansk sanger, sangskriver og producer. Hun grundlagde indie pop-bandet Chairlift og har senere udgivet soloalbum som \"Pang\" og \"Desire, I Want To Turn Into You\". Hun har samarbejdet med artister som Blood Orange, Charli XCX og Flume.",
+      "descriptionSource": "AI-sammenfattet fra Wikipedia (openai/gpt-oss-20b)",
+      "descriptionUrl": "https://en.wikipedia.org/wiki/Caroline_Polachek"
+    },
+    {
+      "id": "celso-pina",
+      "name": "Celso Piña",
+      "genres": [
+        "cumbia"
+      ],
+      "description": "Celso Piña Arvizu var en mexicansk sanger, komponist og akkordeonist, primært inden for cumbia. Han var en pioner i at blande tropiske lyde og kombinerede cumbia med regional mexicansk musik, cumbia sonidera, ska, reggae, rap/hip‑hop og R&B.",
+      "descriptionSource": "AI-sammenfattet fra Wikipedia (openai/gpt-oss-20b)",
+      "descriptionUrl": "https://en.wikipedia.org/wiki/Celso_Pi%C3%B1a"
+    },
+    {
+      "id": "denzel-curry",
+      "name": "Denzel Curry"
+    },
+    {
+      "id": "dinosaur-jr",
+      "name": "Dinosaur Jr."
+    },
+    {
+      "id": "drain",
+      "name": "DRAIN"
+    },
+    {
+      "id": "emma-sehested-hoeg",
+      "name": "Emma Sehested Høeg"
+    },
+    {
+      "id": "ezra-collective",
+      "name": "Ezra Collective"
+    },
+    {
+      "id": "feeble-little-horse",
+      "name": "feeble little horse"
+    },
+    {
+      "id": "hekt",
+      "name": "Hekt"
+    },
+    {
+      "id": "icekiid",
+      "name": "ICEKIID"
+    },
+    {
+      "id": "james-k",
+      "name": "james K"
+    },
+    {
+      "id": "jay-mitta",
+      "name": "Jay Mitta"
+    },
+    {
+      "id": "john-glacier",
+      "name": "John Glacier"
+    },
+    {
+      "id": "jump-source",
+      "name": "Jump Source"
+    },
+    {
+      "id": "karpe",
+      "name": "Karpe"
+    },
+    {
+      "id": "kelsey-lu",
+      "name": "Kelsey Lu"
+    },
+    {
+      "id": "konvent",
+      "name": "Konvent"
+    },
+    {
+      "id": "kundo",
+      "name": "Kundo"
+    },
+    {
+      "id": "lambrini-girls",
+      "name": "Lambrini Girls"
+    },
+    {
+      "id": "liim",
+      "name": "Liim"
+    },
+    {
+      "id": "marstein",
+      "name": "Marstein"
+    },
+    {
+      "id": "mekdes",
+      "name": "Mekdes"
+    },
+    {
+      "id": "muna",
+      "name": "MUNA"
+    },
+    {
+      "id": "neurosis",
+      "name": "Neurosis"
+    },
+    {
+      "id": "nu-jazz",
+      "name": "Nu Jazz"
+    },
+    {
+      "id": "patti-smith",
+      "name": "Patti Smith"
+    },
+    {
+      "id": "picture",
+      "name": "Picture"
+    },
+    {
+      "id": "pond",
+      "name": "Pond"
+    },
+    {
+      "id": "portrayal-of-guilt",
+      "name": "Portrayal of Guilt"
+    },
+    {
+      "id": "prostitute",
+      "name": "Prostitute"
+    },
+    {
+      "id": "putumayo",
+      "name": "Putumayo"
+    },
+    {
+      "id": "rigmor",
+      "name": "Rigmor"
+    },
+    {
+      "id": "suki-waterhouse",
+      "name": "Suki Waterhouse"
+    },
+    {
+      "id": "tame-impala",
+      "name": "Tame Impala"
+    },
+    {
+      "id": "the-avalanches",
+      "name": "The Avalanches"
+    },
+    {
+      "id": "the-war-on-drugs",
+      "name": "The War On Drugs"
+    },
+    {
+      "id": "thundercat",
+      "name": "Thundercat"
+    },
+    {
+      "id": "twisted-teens",
+      "name": "Twisted Teens"
+    },
+    {
+      "id": "underscores",
+      "name": "underscores"
+    },
+    {
+      "id": "untitled-halo",
+      "name": "untitled (halo)"
+    },
+    {
+      "id": "violet-grohl",
+      "name": "Violet Grohl"
+    },
+    {
+      "id": "westside-cowboy",
+      "name": "Westside Cowboy"
+    },
+    {
+      "id": "yeison-landero",
+      "name": "YEISON LANDERO"
+    }
+  ],
+  "performances": [
+    {
+      "id": "roskilde-2027-454",
+      "artistId": "454",
+      "status": "announced",
+      "firstSeen": "2026-12-19",
+      "url": "https://www.roskilde-festival.dk/program/musik/454"
+    },
+    {
+      "id": "roskilde-2027-adela",
+      "artistId": "adela",
+      "status": "announced",
+      "firstSeen": "2026-12-19",
+      "url": "https://www.roskilde-festival.dk/program/musik/adela"
+    },
+    {
+      "id": "roskilde-2027-annika",
+      "artistId": "annika",
+      "status": "announced",
+      "firstSeen": "2026-12-19",
+      "url": "https://www.roskilde-festival.dk/program/musik/annika"
+    },
+    {
+      "id": "roskilde-2027-atarashii-gakko",
+      "artistId": "atarashii-gakko",
+      "status": "announced",
+      "firstSeen": "2026-12-19",
+      "url": "https://www.roskilde-festival.dk/program/musik/atarashii-gakko"
+    },
+    {
+      "id": "roskilde-2027-bed",
+      "artistId": "bed",
+      "status": "announced",
+      "firstSeen": "2026-12-19",
+      "url": "https://www.roskilde-festival.dk/program/musik/bed"
+    },
+    {
+      "id": "roskilde-2027-billie-eilish",
+      "artistId": "billie-eilish",
+      "status": "announced",
+      "firstSeen": "2026-12-19",
+      "url": "https://www.roskilde-festival.dk/program/musik/billie-eilish"
+    },
+    {
+      "id": "roskilde-2027-caroline-polachek",
+      "artistId": "caroline-polachek",
+      "status": "announced",
+      "firstSeen": "2026-12-19",
+      "url": "https://www.roskilde-festival.dk/program/musik/caroline-polachek"
+    },
+    {
+      "id": "roskilde-2027-celso-pina",
+      "artistId": "celso-pina",
+      "status": "announced",
+      "firstSeen": "2026-12-19",
+      "url": "https://www.roskilde-festival.dk/program/musik/celso-pina"
+    },
+    {
+      "id": "roskilde-2027-denzel-curry",
+      "artistId": "denzel-curry",
+      "status": "announced",
+      "firstSeen": "2026-12-19",
+      "url": "https://www.roskilde-festival.dk/program/musik/denzel-curry"
+    },
+    {
+      "id": "roskilde-2027-dinosaur-jr",
+      "artistId": "dinosaur-jr",
+      "status": "announced",
+      "firstSeen": "2026-12-19",
+      "url": "https://www.roskilde-festival.dk/program/musik/dinosaur-jr"
+    },
+    {
+      "id": "roskilde-2027-drain",
+      "artistId": "drain",
+      "status": "announced",
+      "firstSeen": "2026-12-19",
+      "url": "https://www.roskilde-festival.dk/program/musik/drain"
+    },
+    {
+      "id": "roskilde-2027-emma-sehested-hoeg",
+      "artistId": "emma-sehested-hoeg",
+      "status": "announced",
+      "firstSeen": "2026-12-19",
+      "url": "https://www.roskilde-festival.dk/program/musik/emma-sehested-hoeg"
+    },
+    {
+      "id": "roskilde-2027-ezra-collective",
+      "artistId": "ezra-collective",
+      "status": "announced",
+      "firstSeen": "2026-12-19",
+      "url": "https://www.roskilde-festival.dk/program/musik/ezra-collective"
+    },
+    {
+      "id": "roskilde-2027-feeble-little-horse",
+      "artistId": "feeble-little-horse",
+      "status": "announced",
+      "firstSeen": "2026-12-19",
+      "url": "https://www.roskilde-festival.dk/program/musik/feeble-little-horse"
+    },
+    {
+      "id": "roskilde-2027-hekt",
+      "artistId": "hekt",
+      "status": "announced",
+      "firstSeen": "2026-12-19",
+      "url": "https://www.roskilde-festival.dk/program/musik/hekt"
+    },
+    {
+      "id": "roskilde-2027-icekiid",
+      "artistId": "icekiid",
+      "status": "announced",
+      "firstSeen": "2026-12-19",
+      "url": "https://www.roskilde-festival.dk/program/musik/icekiid"
+    },
+    {
+      "id": "roskilde-2027-james-k",
+      "artistId": "james-k",
+      "status": "announced",
+      "firstSeen": "2026-12-19",
+      "url": "https://www.roskilde-festival.dk/program/musik/james-k"
+    },
+    {
+      "id": "roskilde-2027-jay-mitta",
+      "artistId": "jay-mitta",
+      "status": "announced",
+      "firstSeen": "2026-12-19",
+      "url": "https://www.roskilde-festival.dk/program/musik/jay-mitta"
+    },
+    {
+      "id": "roskilde-2027-john-glacier",
+      "artistId": "john-glacier",
+      "status": "announced",
+      "firstSeen": "2026-12-19",
+      "url": "https://www.roskilde-festival.dk/program/musik/john-glacier"
+    },
+    {
+      "id": "roskilde-2027-jump-source",
+      "artistId": "jump-source",
+      "status": "announced",
+      "firstSeen": "2026-12-19",
+      "url": "https://www.roskilde-festival.dk/program/musik/jump-source"
+    },
+    {
+      "id": "roskilde-2027-karpe",
+      "artistId": "karpe",
+      "status": "announced",
+      "firstSeen": "2026-12-19",
+      "url": "https://www.roskilde-festival.dk/program/musik/karpe"
+    },
+    {
+      "id": "roskilde-2027-kelsey-lu",
+      "artistId": "kelsey-lu",
+      "status": "announced",
+      "firstSeen": "2026-12-19",
+      "url": "https://www.roskilde-festival.dk/program/musik/kelsey-lu"
+    },
+    {
+      "id": "roskilde-2027-konvent",
+      "artistId": "konvent",
+      "status": "announced",
+      "firstSeen": "2026-12-19",
+      "url": "https://www.roskilde-festival.dk/program/musik/konvent"
+    },
+    {
+      "id": "roskilde-2027-kundo",
+      "artistId": "kundo",
+      "status": "announced",
+      "firstSeen": "2026-12-19",
+      "url": "https://www.roskilde-festival.dk/program/musik/kundo"
+    },
+    {
+      "id": "roskilde-2027-lambrini-girls",
+      "artistId": "lambrini-girls",
+      "status": "announced",
+      "firstSeen": "2026-12-19",
+      "url": "https://www.roskilde-festival.dk/program/musik/lambrini-girls"
+    },
+    {
+      "id": "roskilde-2027-liim",
+      "artistId": "liim",
+      "status": "announced",
+      "firstSeen": "2026-12-19",
+      "url": "https://www.roskilde-festival.dk/program/musik/liim"
+    },
+    {
+      "id": "roskilde-2027-marstein",
+      "artistId": "marstein",
+      "status": "announced",
+      "firstSeen": "2026-12-19",
+      "url": "https://www.roskilde-festival.dk/program/musik/marstein"
+    },
+    {
+      "id": "roskilde-2027-mekdes",
+      "artistId": "mekdes",
+      "status": "announced",
+      "firstSeen": "2026-12-19",
+      "url": "https://www.roskilde-festival.dk/program/musik/mekdes"
+    },
+    {
+      "id": "roskilde-2027-muna",
+      "artistId": "muna",
+      "status": "announced",
+      "firstSeen": "2026-12-19",
+      "url": "https://www.roskilde-festival.dk/program/musik/muna"
+    },
+    {
+      "id": "roskilde-2027-neurosis",
+      "artistId": "neurosis",
+      "status": "announced",
+      "firstSeen": "2026-12-19",
+      "url": "https://www.roskilde-festival.dk/program/musik/neurosis"
+    },
+    {
+      "id": "roskilde-2027-nu-jazz",
+      "artistId": "nu-jazz",
+      "status": "announced",
+      "firstSeen": "2026-12-19",
+      "url": "https://www.roskilde-festival.dk/program/musik/nu-jazz"
+    },
+    {
+      "id": "roskilde-2027-patti-smith",
+      "artistId": "patti-smith",
+      "status": "announced",
+      "firstSeen": "2026-12-19",
+      "url": "https://www.roskilde-festival.dk/program/musik/patti-smith"
+    },
+    {
+      "id": "roskilde-2027-picture",
+      "artistId": "picture",
+      "status": "announced",
+      "firstSeen": "2026-12-19",
+      "url": "https://www.roskilde-festival.dk/program/musik/picture"
+    },
+    {
+      "id": "roskilde-2027-pond",
+      "artistId": "pond",
+      "status": "announced",
+      "firstSeen": "2026-12-19",
+      "url": "https://www.roskilde-festival.dk/program/musik/pond"
+    },
+    {
+      "id": "roskilde-2027-portrayal-of-guilt",
+      "artistId": "portrayal-of-guilt",
+      "status": "announced",
+      "firstSeen": "2026-12-19",
+      "url": "https://www.roskilde-festival.dk/program/musik/portrayal-of-guilt"
+    },
+    {
+      "id": "roskilde-2027-prostitute",
+      "artistId": "prostitute",
+      "status": "announced",
+      "firstSeen": "2026-12-19",
+      "url": "https://www.roskilde-festival.dk/program/musik/prostitute"
+    },
+    {
+      "id": "roskilde-2027-putumayo",
+      "artistId": "putumayo",
+      "status": "announced",
+      "firstSeen": "2026-12-19",
+      "url": "https://www.roskilde-festival.dk/program/musik/putumayo"
+    },
+    {
+      "id": "roskilde-2027-rigmor",
+      "artistId": "rigmor",
+      "status": "announced",
+      "firstSeen": "2026-12-19",
+      "url": "https://www.roskilde-festival.dk/program/musik/rigmor"
+    },
+    {
+      "id": "roskilde-2027-suki-waterhouse",
+      "artistId": "suki-waterhouse",
+      "status": "announced",
+      "firstSeen": "2026-12-19",
+      "url": "https://www.roskilde-festival.dk/program/musik/suki-waterhouse"
+    },
+    {
+      "id": "roskilde-2027-tame-impala",
+      "artistId": "tame-impala",
+      "status": "announced",
+      "firstSeen": "2026-12-19",
+      "url": "https://www.roskilde-festival.dk/program/musik/tame-impala"
+    },
+    {
+      "id": "roskilde-2027-the-avalanches",
+      "artistId": "the-avalanches",
+      "status": "announced",
+      "firstSeen": "2026-12-19",
+      "url": "https://www.roskilde-festival.dk/program/musik/the-avalanches"
+    },
+    {
+      "id": "roskilde-2027-the-war-on-drugs",
+      "artistId": "the-war-on-drugs",
+      "status": "announced",
+      "firstSeen": "2026-12-19",
+      "url": "https://www.roskilde-festival.dk/program/musik/the-war-on-drugs"
+    },
+    {
+      "id": "roskilde-2027-thundercat",
+      "artistId": "thundercat",
+      "status": "announced",
+      "firstSeen": "2026-12-19",
+      "url": "https://www.roskilde-festival.dk/program/musik/thundercat"
+    },
+    {
+      "id": "roskilde-2027-twisted-teens",
+      "artistId": "twisted-teens",
+      "status": "announced",
+      "firstSeen": "2026-12-19",
+      "url": "https://www.roskilde-festival.dk/program/musik/twisted-teens"
+    },
+    {
+      "id": "roskilde-2027-underscores",
+      "artistId": "underscores",
+      "status": "announced",
+      "firstSeen": "2026-12-19",
+      "url": "https://www.roskilde-festival.dk/program/musik/underscores"
+    },
+    {
+      "id": "roskilde-2027-untitled-halo",
+      "artistId": "untitled-halo",
+      "status": "announced",
+      "firstSeen": "2026-12-19",
+      "url": "https://www.roskilde-festival.dk/program/musik/untitled-halo"
+    },
+    {
+      "id": "roskilde-2027-violet-grohl",
+      "artistId": "violet-grohl",
+      "status": "announced",
+      "firstSeen": "2026-12-19",
+      "url": "https://www.roskilde-festival.dk/program/musik/violet-grohl"
+    },
+    {
+      "id": "roskilde-2027-westside-cowboy",
+      "artistId": "westside-cowboy",
+      "status": "announced",
+      "firstSeen": "2026-12-19",
+      "url": "https://www.roskilde-festival.dk/program/musik/westside-cowboy"
+    },
+    {
+      "id": "roskilde-2027-yeison-landero",
+      "artistId": "yeison-landero",
+      "status": "announced",
+      "firstSeen": "2026-12-19",
+      "url": "https://www.roskilde-festival.dk/program/musik/yeison-landero"
+    }
+  ]
+}

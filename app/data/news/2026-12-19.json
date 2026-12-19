@@ -1,0 +1,856 @@
+{
+  "date": "2026-12-19",
+  "since": "2026-12-18",
+  "festivals": [
+    {
+      "festival": "distortion",
+      "year": 2027,
+      "first": true,
+      "items": [
+        {
+          "performanceId": "distortion-2027-chris-stassy",
+          "name": "CHRIS STASSY",
+          "url": "https://www.cphdistortion.dk/"
+        },
+        {
+          "performanceId": "distortion-2027-cloudy",
+          "name": "CLOUDY",
+          "url": "https://www.cphdistortion.dk/"
+        },
+        {
+          "performanceId": "distortion-2027-dj-gigola",
+          "name": "DJ Gigola",
+          "url": "https://www.cphdistortion.dk/"
+        },
+        {
+          "performanceId": "distortion-2027-matisa",
+          "name": "Matisa",
+          "url": "https://www.cphdistortion.dk/"
+        },
+        {
+          "performanceId": "distortion-2027-silva-bumpa",
+          "name": "Silva Bumpa",
+          "url": "https://www.cphdistortion.dk/"
+        },
+        {
+          "performanceId": "distortion-2027-skin-on-skin",
+          "name": "Skin On Skin",
+          "url": "https://www.cphdistortion.dk/"
+        },
+        {
+          "performanceId": "distortion-2027-volantis",
+          "name": "Volantis",
+          "url": "https://www.cphdistortion.dk/"
+        },
+        {
+          "performanceId": "distortion-2027-vtss",
+          "name": "VTSS",
+          "url": "https://www.cphdistortion.dk/",
+          "genres": [
+            "electronic",
+            "techno"
+          ]
+        }
+      ]
+    },
+    {
+      "festival": "northside",
+      "year": 2027,
+      "first": true,
+      "items": [
+        {
+          "performanceId": "northside-2027-akriila",
+          "name": "Akriila",
+          "url": "https://www.northside.dk/",
+          "genres": [
+            "latin pop",
+            "latin trap",
+            "neoperreo"
+          ],
+          "about": "Akriila, født Fernanda Patricia Sepúlveda Tapia i Maipú, Chile, er en sanger-sangskriver og rapper bosat i Santiago. Hun er kendt for latin pop, latin trap og neoperreo og har udgivet en debutalbum og en deluxe‑udgave. Hendes tekster kredser ofte om kærlighed, sex og hjertesorg.",
+          "aboutSource": "AI-sammenfattet fra Wikipedia (openai/gpt-oss-120b)",
+          "aboutUrl": "https://en.wikipedia.org/wiki/Akriila"
+        },
+        {
+          "performanceId": "northside-2027-angine-de-poitrine",
+          "name": "Angine de Poitrine",
+          "url": "https://www.northside.dk/",
+          "genres": [
+            "experimental rock",
+            "instrumental composition",
+            "microtonal music"
+          ],
+          "about": "Angine de Poitrine er et canadisk rockduo fra Saguenay, Quebec, bestående af de anonyme medlemmer Khn de Poitrine (guitar, bass) og Klek de Poitrine (drums). De spiller komplekse mikrotonale kompositioner inden for math rock og experimental rock og optræder i store papier-mâché masker og sort-hvide polka-dot kostumer.",
+          "aboutSource": "AI-sammenfattet fra Wikipedia (openai/gpt-oss-120b)",
+          "aboutUrl": "https://en.wikipedia.org/wiki/Angine_de_Poitrine"
+        },
+        {
+          "performanceId": "northside-2027-bicep",
+          "name": "Bicep",
+          "url": "https://www.northside.dk/",
+          "genres": [
+            "electronic music",
+            "jazz house"
+          ],
+          "about": "Bicep er et elektronisk musikproduktions- og DJ-duo fra Belfast i Nordirland bestående af Andrew Ferguson og Matthew McBriar. De arbejder inden for elektronisk musik, herunder elementer af jazz house.",
+          "aboutSource": "AI-sammenfattet fra Wikipedia (openai/gpt-oss-120b)",
+          "aboutUrl": "https://en.wikipedia.org/wiki/Bicep_(duo)"
+        },
+        {
+          "performanceId": "northside-2027-bryartz",
+          "name": "Bryartz",
+          "url": "https://www.northside.dk/"
+        },
+        {
+          "performanceId": "northside-2027-cake",
+          "name": "Cake",
+          "url": "https://www.northside.dk/",
+          "genres": [
+            "alternative rock",
+            "experimental rock",
+            "rock music"
+          ],
+          "about": "Cake er et amerikansk band fra Sacramento, Californien. Bandet kombinerer elementer fra funk, pop, jazz, rap og country og er kendt for tekster med ordspil samt guitarriffs og trompetsoloer. Forsangeren John McGrea leverer sang og rap i deres musik.",
+          "aboutSource": "AI-sammenfattet fra Wikipedia (openai/gpt-oss-120b)",
+          "aboutUrl": "https://da.wikipedia.org/wiki/Cake"
+        },
+        {
+          "performanceId": "northside-2027-calvin-harris",
+          "name": "Calvin Harris",
+          "url": "https://www.northside.dk/"
+        },
+        {
+          "performanceId": "northside-2027-carllo-yaboy",
+          "name": "CARLLO YABOY",
+          "url": "https://www.northside.dk/"
+        },
+        {
+          "performanceId": "northside-2027-chris-lake",
+          "name": "Chris Lake",
+          "url": "https://www.northside.dk/",
+          "genres": [
+            "house music"
+          ],
+          "about": "Chris Lake er en engelsk producer og DJ inden for elektronisk dansemusik. Han er medlem af Under Construction sammen med Fisher og af Anti Up med Chris Lorenzo.",
+          "aboutSource": "AI-sammenfattet fra Wikipedia (openai/gpt-oss-120b)",
+          "aboutUrl": "https://en.wikipedia.org/wiki/Chris_Lake"
+        },
+        {
+          "performanceId": "northside-2027-chvrches",
+          "name": "Chvrches",
+          "url": "https://www.northside.dk/",
+          "genres": [
+            "synth-pop",
+            "indietronica"
+          ],
+          "about": "Chvrches er et synth‑pop band fra Glasgow i Skotland. Bandet består af Lauren Mayberry, Iain Cook og Martin Doherty, med Jonny Scott som uofficiel medlem siden 2018. Deres musik kombinerer synth‑pop med indietronica, indie pop og elektronisk dans.",
+          "aboutSource": "AI-sammenfattet fra Wikipedia (openai/gpt-oss-120b)",
+          "aboutUrl": "https://en.wikipedia.org/wiki/Chvrches"
+        },
+        {
+          "performanceId": "northside-2027-jalen-ngonda",
+          "name": "Jalen Ngonda",
+          "url": "https://www.northside.dk/",
+          "genres": [
+            "soul"
+          ],
+          "about": "Jalen Ngonda er en amerikansk musiker, der bor i England. Han er primært sanger og spiller også flere instrumenter live, og hans musik er inspireret af Motown-soul. Han blev kendt med sit debutalbum Come Around and Love Me fra 2023.",
+          "aboutSource": "AI-sammenfattet fra Wikipedia (openai/gpt-oss-120b)",
+          "aboutUrl": "https://en.wikipedia.org/wiki/Jalen_Ngonda"
+        },
+        {
+          "performanceId": "northside-2027-joey-valence-brae",
+          "name": "Joey Valence & Brae",
+          "url": "https://www.northside.dk/",
+          "genres": [
+            "hip-hop"
+          ],
+          "about": "Joey Valence & Brae er et amerikansk hip‑hop‑duo fra State College, Pennsylvania, bestående af rapperne Joseph Bertolino (Joey Valence) og Braedan Lugue (Brae). Duoen begyndte at lave musik sammen i 2021 og fik deres gennembrud med singlen \"Punk Tactics\", som er certificeret RIAA Gold. De har udgivet tre studiealbums: Punk Tactics, No Hands og Hyperyouth.",
+          "aboutSource": "AI-sammenfattet fra Wikipedia (openai/gpt-oss-120b)",
+          "aboutUrl": "https://en.wikipedia.org/wiki/Joey_Valence_%26_Brae"
+        },
+        {
+          "performanceId": "northside-2027-jungle",
+          "name": "Jungle",
+          "url": "https://www.northside.dk/",
+          "genres": [
+            "rock music",
+            "pop rock",
+            "punk-rock"
+          ],
+          "about": "Jungle er et britisk band grundlagt i begyndelsen af 2013 af de London-baserede producere Josh Lloyd‑Watson og Tom McFarland. Bandet spiller rock, pop‑rock og punk‑rock.",
+          "aboutSource": "AI-sammenfattet fra Wikipedia (openai/gpt-oss-120b)",
+          "aboutUrl": "https://en.wikipedia.org/wiki/Jungle_(band)"
+        },
+        {
+          "performanceId": "northside-2027-kind-mod-kind",
+          "name": "Kind mod Kind",
+          "url": "https://www.northside.dk/",
+          "genres": [
+            "electronic music",
+            "pop music"
+          ],
+          "about": "Kind mod Kind er et dansk band med medlemmerne Mads Skogstad Boldt Rasmussen, Andreas Grønne, Julius Amdisen, Gustav Lahrmann og Mikkel Marcus Strandberg. De laver elektronisk og popmusik og udgav deres debut-EP i 2022 samt debutalbum i 2023.",
+          "aboutSource": "AI-sammenfattet fra Wikipedia (openai/gpt-oss-120b)",
+          "aboutUrl": "https://da.wikipedia.org/wiki/Kind_mod_Kind"
+        },
+        {
+          "performanceId": "northside-2027-marshmello",
+          "name": "Marshmello",
+          "url": "https://www.northside.dk/"
+        },
+        {
+          "performanceId": "northside-2027-mille",
+          "name": "Mille",
+          "url": "https://www.northside.dk/"
+        },
+        {
+          "performanceId": "northside-2027-milo-j",
+          "name": "Milo j",
+          "url": "https://www.northside.dk/",
+          "genres": [
+            "trap music"
+          ],
+          "about": "Milo J, født Camilo Joaquín Villarruel, er en argentinsk rapper, sanger, producer og sangskriver. Han har opnået international anerkendelse med en Bzrp Music Sessions og et samarbejds-EP i 2023. Samme år blev han nomineret til Latin Grammy for Best Rap/Hip Hop Song.",
+          "aboutSource": "AI-sammenfattet fra Wikipedia (openai/gpt-oss-120b)",
+          "aboutUrl": "https://en.wikipedia.org/wiki/Milo_J"
+        },
+        {
+          "performanceId": "northside-2027-mph",
+          "name": "MPH",
+          "url": "https://www.northside.dk/"
+        },
+        {
+          "performanceId": "northside-2027-omah-lay",
+          "name": "Omah Lay",
+          "url": "https://www.northside.dk/",
+          "genres": [
+            "afrobeat",
+            "afrobeats",
+            "contemporary r&b"
+          ],
+          "about": "Omah Lay er en nigeriansk sanger, sangskriver og musikproducer. Han er kendt for singler som \"Bad Influence\" og \"Do Not Disturb\" og har opnået international anerkendelse. Hans musik beskrives som afrobeat, afrobeats og contemporary R&B.",
+          "aboutSource": "AI-sammenfattet fra Wikipedia (openai/gpt-oss-120b)",
+          "aboutUrl": "https://en.wikipedia.org/wiki/Omah_Lay"
+        },
+        {
+          "performanceId": "northside-2027-phoebe-bridgers",
+          "name": "Phoebe Bridgers",
+          "url": "https://www.northside.dk/",
+          "genres": [
+            "indie folk",
+            "indie rock",
+            "indie pop"
+          ],
+          "about": "Phoebe Lucille Bridgers er en amerikansk singer-songwriter. Hun er medlem af supergruppen boygenius sammen med Julien Baker og Lucy Dacus og har også dannet Better Oblivion Community Center med Conor Oberst. Hun har modtaget fire Grammy‑nomineringer.",
+          "aboutSource": "AI-sammenfattet fra Wikipedia (openai/gpt-oss-120b)",
+          "aboutUrl": "https://da.wikipedia.org/wiki/Phoebe_Bridgers"
+        },
+        {
+          "performanceId": "northside-2027-pollyfromthedirt",
+          "name": "Pollyfromthedirt",
+          "url": "https://www.northside.dk/"
+        },
+        {
+          "performanceId": "northside-2027-sivas",
+          "name": "Sivas",
+          "url": "https://www.northside.dk/",
+          "genres": [
+            "rapping"
+          ],
+          "about": "Sivas, egentlig Siavash Memaran‑Torbati, er en dansk rapper med iranske rødder. Han er født den 16. december 1984 i Teheran, Iran.",
+          "aboutSource": "AI-sammenfattet fra Wikipedia (openai/gpt-oss-120b)",
+          "aboutUrl": "https://da.wikipedia.org/wiki/Sivas_(musiker)"
+        },
+        {
+          "performanceId": "northside-2027-smooch",
+          "name": "Smooch!",
+          "url": "https://www.northside.dk/"
+        },
+        {
+          "performanceId": "northside-2027-smogmaend",
+          "name": "Smøgmænd",
+          "url": "https://www.northside.dk/"
+        },
+        {
+          "performanceId": "northside-2027-snuggle",
+          "name": "snuggle",
+          "url": "https://www.northside.dk/"
+        },
+        {
+          "performanceId": "northside-2027-the-strokes",
+          "name": "The Strokes",
+          "url": "https://www.northside.dk/",
+          "genres": [
+            "rock music",
+            "indie rock",
+            "garage rock"
+          ],
+          "about": "The Strokes er en amerikansk rockgruppe fra New York med fem medlemmer: Julian Casablancas (vokal), Albert Hammond Jr. (guitar), Nick Valensi (guitar), Nikolai Fraiture (bas) og Fabrizio Moretti (tromme). Gruppen spiller rock, indie rock og garage rock.",
+          "aboutSource": "AI-sammenfattet fra Wikipedia (openai/gpt-oss-120b)",
+          "aboutUrl": "https://da.wikipedia.org/wiki/The_Strokes"
+        },
+        {
+          "performanceId": "northside-2027-the-subs",
+          "name": "The Subs",
+          "url": "https://www.northside.dk/",
+          "genres": [
+            "electro"
+          ]
+        },
+        {
+          "performanceId": "northside-2027-tinariwen",
+          "name": "Tinariwen",
+          "url": "https://www.northside.dk/",
+          "genres": [
+            "world music",
+            "desert blues"
+          ],
+          "about": "Tinariwen er en malisk musikgruppe, der blev dannet i 1982 i Muammar Gaddafis lejre af tuaregiske oprørere. De spiller Tishoumaren og synger ofte på Tamasheq eller fransk, med tekster om ønsket om uafhængighed fra Mali. I 2000 udgav de deres første cd-album, The Radio Tisdas Sessions, som var deres første udgivelse uden for Afrika.",
+          "aboutSource": "AI-sammenfattet fra Wikipedia (openai/gpt-oss-120b)",
+          "aboutUrl": "https://da.wikipedia.org/wiki/Tinariwen"
+        },
+        {
+          "performanceId": "northside-2027-truman-sinclair",
+          "name": "Truman Sinclair",
+          "url": "https://www.northside.dk/"
+        },
+        {
+          "performanceId": "northside-2027-tsar-b",
+          "name": "Tsar B",
+          "url": "https://www.northside.dk/"
+        },
+        {
+          "performanceId": "northside-2027-turnstile",
+          "name": "Turnstile",
+          "url": "https://www.northside.dk/",
+          "genres": [
+            "hardcore punk"
+          ],
+          "about": "Turnstile er et amerikansk rockband fra Baltimore, Maryland. Bandet består af Brendan Yates (vokal), Pat McCrory og Meg Mills (guitar), Franz Lyons (bas) og Daniel Fang (trommer. De startede som et hardcore punk‑band og har udgivet albummer som Glow On og Never Enough, som har modtaget Grammy‑nomineringer og vundet Grammy for Best Metal Performance og Best Rock Album.",
+          "aboutSource": "AI-sammenfattet fra Wikipedia (openai/gpt-oss-120b)",
+          "aboutUrl": "https://en.wikipedia.org/wiki/Turnstile_(band)"
+        },
+        {
+          "performanceId": "northside-2027-twin-temple",
+          "name": "Twin Temple",
+          "url": "https://www.northside.dk/",
+          "genres": [
+            "doo-wop",
+            "rockabilly"
+          ],
+          "about": "Twin Temple er et amerikansk rockduo bestående af det gifte par Alexandra og Zachary James. De beskriver deres lyd som \"Satanic doo-wop\" og er påvirket af amerikanske rock‑and‑roll‑bands fra 1950’erne og 1960’erne.",
+          "aboutSource": "AI-sammenfattet fra Wikipedia (openai/gpt-oss-120b)",
+          "aboutUrl": "https://en.wikipedia.org/wiki/Twin_Temple"
+        },
+        {
+          "performanceId": "northside-2027-von-quar",
+          "name": "Von Quar",
+          "url": "https://www.northside.dk/"
+        },
+        {
+          "performanceId": "northside-2027-wallows",
+          "name": "Wallows",
+          "url": "https://www.northside.dk/",
+          "genres": [
+            "indie pop"
+          ],
+          "about": "Wallows er et amerikansk alternativt rockband fra Los Angeles bestående af Dylan Minnette, Braeden Lemasters og Cole Preston. Bandet begyndte at udgive sange uafhængigt i april 2017 og har siden udgivet flere EP’er og albums på Atlantic Records.",
+          "aboutSource": "AI-sammenfattet fra Wikipedia (openai/gpt-oss-120b)",
+          "aboutUrl": "https://en.wikipedia.org/wiki/Wallows"
+        }
+      ]
+    },
+    {
+      "festival": "tinderbox",
+      "year": 2027,
+      "first": true,
+      "items": [
+        {
+          "performanceId": "tinderbox-2027-alison-moyet",
+          "name": "Alison Moyet",
+          "url": "https://www.tinderbox.dk/",
+          "genres": [
+            "pop music",
+            "new wave",
+            "contemporary r&b"
+          ],
+          "about": "Alison Moyet er en engelsk pop-sangerinde, der startede som sanger i duoen Yazoo i 1982 sammen med Vince Clarke. Efter Yazoo har hun udgivet flere solo-album og haft flere singler i de britiske top‑30.",
+          "aboutSource": "AI-sammenfattet fra Wikipedia (openai/gpt-oss-120b)",
+          "aboutUrl": "https://da.wikipedia.org/wiki/Alison_Moyet"
+        },
+        {
+          "performanceId": "tinderbox-2027-becky-g",
+          "name": "Becky G",
+          "url": "https://www.tinderbox.dk/",
+          "genres": [
+            "pop music",
+            "hip-hop",
+            "latin music"
+          ],
+          "about": "Becky G er en amerikansk sanger, der startede med at uploade cover på YouTube i 2011. Hun har udgivet både engelsksprogede og spanske singler og album inden for pop, hip‑hop og latin musik.",
+          "aboutSource": "AI-sammenfattet fra Wikipedia (openai/gpt-oss-120b)",
+          "aboutUrl": "https://en.wikipedia.org/wiki/Becky_G"
+        },
+        {
+          "performanceId": "tinderbox-2027-benny-jamz",
+          "name": "Benny Jamz",
+          "url": "https://www.tinderbox.dk/",
+          "genres": [
+            "hip-hop"
+          ],
+          "about": "Benny Jamz, også kendt som Højer Øye, er en dansk‑jamaicansk rapper og producer, der er medlem af rapgruppen B.O.C. og har været med i Molotov Movement. I april 2026 blev han annonceret som oplægsholder på Grøn, men festivalen annullerede hans optræden kort tid efter.",
+          "aboutSource": "AI-sammenfattet fra Wikipedia (openai/gpt-oss-120b)",
+          "aboutUrl": "https://da.wikipedia.org/wiki/Benny_Jamz"
+        },
+        {
+          "performanceId": "tinderbox-2027-boaboa",
+          "name": "BOABOA",
+          "url": "https://www.tinderbox.dk/"
+        },
+        {
+          "performanceId": "tinderbox-2027-carllo-yaboy",
+          "name": "CARLLO YABOY",
+          "url": "https://www.tinderbox.dk/"
+        },
+        {
+          "performanceId": "tinderbox-2027-elsked",
+          "name": "Elsked",
+          "url": "https://www.tinderbox.dk/"
+        },
+        {
+          "performanceId": "tinderbox-2027-gilli",
+          "name": "Gilli",
+          "url": "https://www.tinderbox.dk/",
+          "genres": [
+            "hip-hop"
+          ],
+          "about": "Gilli, egentlig Kian \"Kiko\" Rosenberg Larsson, er en dansk sanger og rapper. Han har udgivet EP'en Ækte vare i 2014, debutalbumet Kiko i 2019 samt flere singler, og han har vundet Danish Music Awards for bedste danske album i 2020 og 2022. Gilli er også medlem af rapgrupperne B.O.C. og Molotov Movement.",
+          "aboutSource": "AI-sammenfattet fra Wikipedia (openai/gpt-oss-120b)",
+          "aboutUrl": "https://da.wikipedia.org/wiki/Gilli"
+        },
+        {
+          "performanceId": "tinderbox-2027-kind-mod-kind",
+          "name": "Kind mod Kind",
+          "url": "https://www.tinderbox.dk/",
+          "genres": [
+            "electronic music",
+            "pop music"
+          ],
+          "about": "Kind mod Kind er et dansk band med medlemmerne Mads Skogstad Boldt Rasmussen, Andreas Grønne, Julius Amdisen, Gustav Lahrmann og Mikkel Marcus Strandberg. De laver musik inden for elektronisk og pop.",
+          "aboutSource": "AI-sammenfattet fra Wikipedia (openai/gpt-oss-120b)",
+          "aboutUrl": "https://da.wikipedia.org/wiki/Kind_mod_Kind"
+        },
+        {
+          "performanceId": "tinderbox-2027-kings-of-leon",
+          "name": "Kings of Leon",
+          "url": "https://www.tinderbox.dk/",
+          "genres": [
+            "alternative rock"
+          ],
+          "about": "Kings of Leon er et amerikansk rockband fra Nashville, der spiller en energisk blanding af blues, country og garagerock. Bandet består af brødrene Caleb, Nathan og Jared Followill samt deres fætter Matthew Followill.",
+          "aboutSource": "AI-sammenfattet fra Wikipedia (openai/gpt-oss-120b)",
+          "aboutUrl": "https://da.wikipedia.org/wiki/Kings_of_Leon"
+        },
+        {
+          "performanceId": "tinderbox-2027-kliken",
+          "name": "KLIKEN",
+          "url": "https://www.tinderbox.dk/"
+        },
+        {
+          "performanceId": "tinderbox-2027-lamin",
+          "name": "Lamin",
+          "url": "https://www.tinderbox.dk/",
+          "about": "Lamin Nørlem Samba, født 16. maj 1995, er kendt under kunstnernavnet Lamin. Han er en dansk-gambisk rapper.",
+          "aboutSource": "AI-sammenfattet fra Wikipedia (openai/gpt-oss-120b)",
+          "aboutUrl": "https://da.wikipedia.org/wiki/Lamin"
+        },
+        {
+          "performanceId": "tinderbox-2027-lisa-ekdahl",
+          "name": "Lisa Ekdahl",
+          "url": "https://www.tinderbox.dk/",
+          "genres": [
+            "jazz",
+            "vispop"
+          ],
+          "about": "Lisa Ekdahl er en svensk sanger og sangskriver inden for pop-genren. Hendes musik blander folk og latin-jazz, og hun har også udgivet jazznumre sammen med Peter Nordahl Trio. Hun har ofte spillet koncerter i Danmark og har mange fans der.",
+          "aboutSource": "AI-sammenfattet fra Wikipedia (openai/gpt-oss-120b)",
+          "aboutUrl": "https://da.wikipedia.org/wiki/Lisa_Ekdahl"
+        },
+        {
+          "performanceId": "tinderbox-2027-mille",
+          "name": "Mille",
+          "url": "https://www.tinderbox.dk/"
+        },
+        {
+          "performanceId": "tinderbox-2027-myles-smith",
+          "name": "Myles Smith",
+          "url": "https://www.tinderbox.dk/",
+          "genres": [
+            "folk-pop",
+            "folk music",
+            "pop music"
+          ],
+          "about": "Myles Smith er en britisk sanger, der arbejder inden for folk‑pop, folk og pop. Han er kendt for singlerne \"Stargazing\" og \"Nice to Meet You\" samt sit debutalbum My Mess, My Heart, My Life.",
+          "aboutSource": "AI-sammenfattet fra Wikipedia (openai/gpt-oss-120b)",
+          "aboutUrl": "https://en.wikipedia.org/wiki/Myles_Smith"
+        },
+        {
+          "performanceId": "tinderbox-2027-pil",
+          "name": "Pil",
+          "url": "https://www.tinderbox.dk/"
+        },
+        {
+          "performanceId": "tinderbox-2027-robbie-williams",
+          "name": "Robbie Williams",
+          "url": "https://www.tinderbox.dk/",
+          "genres": [
+            "pop music",
+            "dance music",
+            "britpop"
+          ],
+          "about": "Robbie Williams er en engelsk singer-songwriter, der først blev kendt som medlem af popgruppen Take That fra 1989 til 1995 og igen fra 2010 til 2014. Han har udgivet flere soloalbum, hvoraf 11 af 12 har nået nummer 1 på UK Albums Chart. Williams har solgt omkring 75 millioner albums på verdensplan.",
+          "aboutSource": "AI-sammenfattet fra Wikipedia (openai/gpt-oss-120b)",
+          "aboutUrl": "https://da.wikipedia.org/wiki/Robbie_Williams"
+        },
+        {
+          "performanceId": "tinderbox-2027-sivas",
+          "name": "Sivas",
+          "url": "https://www.tinderbox.dk/",
+          "genres": [
+            "rapping"
+          ],
+          "about": "Siavash Memaran-Torbati, født 16. december 1984 i Teheran, Iran, er bedre kendt som Sivas eller S!vas. Han er en dansk rapper med iranske rødder.",
+          "aboutSource": "AI-sammenfattet fra Wikipedia (openai/gpt-oss-120b)",
+          "aboutUrl": "https://da.wikipedia.org/wiki/Sivas_(musiker)"
+        },
+        {
+          "performanceId": "tinderbox-2027-slash",
+          "name": "Slash",
+          "url": "https://www.tinderbox.dk/",
+          "genres": [
+            "hard rock",
+            "traditional heavy metal",
+            "blues rock"
+          ],
+          "about": "Slash, født Saul Hudson, er en engelsk el-guitarist, der er kendt som medlem af det amerikanske hard rock-band Guns N' Roses. Han har også spillet i Slash's Snakepit, Velvet Revolver og har haft en solokarriere. Hans primære guitar er en Gibson Les Paul.",
+          "aboutSource": "AI-sammenfattet fra Wikipedia (openai/gpt-oss-120b)",
+          "aboutUrl": "https://da.wikipedia.org/wiki/Slash_(musiker)"
+        },
+        {
+          "performanceId": "tinderbox-2027-smogmaend",
+          "name": "Smøgmænd",
+          "url": "https://www.tinderbox.dk/"
+        },
+        {
+          "performanceId": "tinderbox-2027-take-that",
+          "name": "Take That",
+          "url": "https://www.tinderbox.dk/",
+          "genres": [
+            "pop music",
+            "funk"
+          ],
+          "about": "Take That er et britisk boyband fra Manchester. Gruppen består i dag af Gary Barlow, Mark Owen og Howard Donald. De har udgivet flere albums, herunder Beautiful World, The Circus og Progress.",
+          "aboutSource": "AI-sammenfattet fra Wikipedia (openai/gpt-oss-120b)",
+          "aboutUrl": "https://da.wikipedia.org/wiki/Take_That"
+        },
+        {
+          "performanceId": "tinderbox-2027-von-quar",
+          "name": "Von Quar",
+          "url": "https://www.tinderbox.dk/"
+        }
+      ]
+    },
+    {
+      "festival": "roskilde",
+      "year": 2027,
+      "first": true,
+      "items": [
+        {
+          "performanceId": "roskilde-2027-454",
+          "name": "454",
+          "url": "https://www.roskilde-festival.dk/program/musik/454"
+        },
+        {
+          "performanceId": "roskilde-2027-adela",
+          "name": "ADÉLA",
+          "url": "https://www.roskilde-festival.dk/program/musik/adela",
+          "genres": [
+            "pop music"
+          ],
+          "about": "Adéla Jergová er en slovakisk sanger, sangskriver og danser, der startede som balletdanser og senere gik over til popmusik. Hun blev kendt efter at have deltaget i talentkonkurrencen Dream Academy i 2023 og har siden udgivet en EP og et studiealbum, som har nået hitlister i flere lande.",
+          "aboutSource": "AI-sammenfattet fra Wikipedia (openai/gpt-oss-120b)",
+          "aboutUrl": "https://en.wikipedia.org/wiki/Ad%C3%A9la"
+        },
+        {
+          "performanceId": "roskilde-2027-annika",
+          "name": "Annika",
+          "url": "https://www.roskilde-festival.dk/program/musik/annika",
+          "about": "Annika vender tilbage til Orange Scene, hvor hun i 2025 var den yngste kunstner, der åbnede scenen. Hun er kendt for popmusik med eksperimenterende elementer og har tidligere udgivet singler som \"Livsforladt\" og \"Desperado\". På den kommende nattekoncert vil hun præsentere en mere dramatisk og elektronisk side af sin musik.",
+          "aboutSource": "AI-sammenfattet fra festivalens side (openai/gpt-oss-120b)",
+          "aboutUrl": "https://www.roskilde-festival.dk/program/musik/annika"
+        },
+        {
+          "performanceId": "roskilde-2027-atarashii-gakko",
+          "name": "Atarashii Gakko!",
+          "url": "https://www.roskilde-festival.dk/program/musik/atarashii-gakko",
+          "genres": [
+            "j-pop"
+          ],
+          "about": "Atarashii Gakko! er en japansk pigegruppe, der debuterede i Japan i juni 2017 med singlen \"Dokubana\" og i verden i januar 2021 med \"Nainainai\". Gruppen har optrådt på Jimmy Kimmel Live! i december 2023 og har spillet i Nordamerika samt på Nippon Budokan i januar 2024.",
+          "aboutSource": "AI-sammenfattet fra Wikipedia (openai/gpt-oss-120b)",
+          "aboutUrl": "https://en.wikipedia.org/wiki/Atarashii_Gakko!"
+        },
+        {
+          "performanceId": "roskilde-2027-bed",
+          "name": "bed",
+          "url": "https://www.roskilde-festival.dk/program/musik/bed",
+          "about": "Bed er et Tokyo-band, der blander postpunk, indierock og elektroniske rave-elementer. Bandet begyndte at røre på sig i Japans undergrundsscene i 2021 og har spillet energifyldte shows, der kombinerer punkkælder og rave. De vil optræde live på Roskilde Festival i sommer.",
+          "aboutSource": "AI-sammenfattet fra festivalens side (openai/gpt-oss-20b)",
+          "aboutUrl": "https://www.roskilde-festival.dk/program/musik/bed"
+        },
+        {
+          "performanceId": "roskilde-2027-billie-eilish",
+          "name": "Billie Eilish",
+          "url": "https://www.roskilde-festival.dk/program/musik/billie-eilish",
+          "genres": [
+            "electropop",
+            "indie pop",
+            "alternative pop"
+          ],
+          "about": "Billie Eilish er en amerikansk sangerinde og sangskriver, født 18. december 2001. Hendes debut-EP Don't Smile at Me, udgivet i august 2017, indbragte en guldplade hos RIAA, og fem af sangene er RIAA-certificerede. Hun har modtaget ni Grammys, to AMAs, tre BRITs, tre VMAs, to Golden Globe og to Oscars for bedste sang.",
+          "aboutSource": "AI-sammenfattet fra Wikipedia (openai/gpt-oss-20b)",
+          "aboutUrl": "https://da.wikipedia.org/wiki/Billie_Eilish"
+        },
+        {
+          "performanceId": "roskilde-2027-caroline-polachek",
+          "name": "Caroline Polachek",
+          "url": "https://www.roskilde-festival.dk/program/musik/caroline-polachek",
+          "genres": [
+            "synth-pop",
+            "indie pop"
+          ],
+          "about": "Caroline Polachek er en amerikansk sanger, sangskriver og producer. Hun grundlagde indie pop-bandet Chairlift og har senere udgivet soloalbum som \"Pang\" og \"Desire, I Want To Turn Into You\". Hun har samarbejdet med artister som Blood Orange, Charli XCX og Flume.",
+          "aboutSource": "AI-sammenfattet fra Wikipedia (openai/gpt-oss-20b)",
+          "aboutUrl": "https://en.wikipedia.org/wiki/Caroline_Polachek"
+        },
+        {
+          "performanceId": "roskilde-2027-celso-pina",
+          "name": "Celso Piña",
+          "url": "https://www.roskilde-festival.dk/program/musik/celso-pina",
+          "genres": [
+            "cumbia"
+          ],
+          "about": "Celso Piña Arvizu var en mexicansk sanger, komponist og akkordeonist, primært inden for cumbia. Han var en pioner i at blande tropiske lyde og kombinerede cumbia med regional mexicansk musik, cumbia sonidera, ska, reggae, rap/hip‑hop og R&B.",
+          "aboutSource": "AI-sammenfattet fra Wikipedia (openai/gpt-oss-20b)",
+          "aboutUrl": "https://en.wikipedia.org/wiki/Celso_Pi%C3%B1a"
+        },
+        {
+          "performanceId": "roskilde-2027-denzel-curry",
+          "name": "Denzel Curry",
+          "url": "https://www.roskilde-festival.dk/program/musik/denzel-curry"
+        },
+        {
+          "performanceId": "roskilde-2027-dinosaur-jr",
+          "name": "Dinosaur Jr.",
+          "url": "https://www.roskilde-festival.dk/program/musik/dinosaur-jr"
+        },
+        {
+          "performanceId": "roskilde-2027-drain",
+          "name": "DRAIN",
+          "url": "https://www.roskilde-festival.dk/program/musik/drain"
+        },
+        {
+          "performanceId": "roskilde-2027-emma-sehested-hoeg",
+          "name": "Emma Sehested Høeg",
+          "url": "https://www.roskilde-festival.dk/program/musik/emma-sehested-hoeg"
+        },
+        {
+          "performanceId": "roskilde-2027-ezra-collective",
+          "name": "Ezra Collective",
+          "url": "https://www.roskilde-festival.dk/program/musik/ezra-collective"
+        },
+        {
+          "performanceId": "roskilde-2027-feeble-little-horse",
+          "name": "feeble little horse",
+          "url": "https://www.roskilde-festival.dk/program/musik/feeble-little-horse"
+        },
+        {
+          "performanceId": "roskilde-2027-hekt",
+          "name": "Hekt",
+          "url": "https://www.roskilde-festival.dk/program/musik/hekt"
+        },
+        {
+          "performanceId": "roskilde-2027-icekiid",
+          "name": "ICEKIID",
+          "url": "https://www.roskilde-festival.dk/program/musik/icekiid"
+        },
+        {
+          "performanceId": "roskilde-2027-james-k",
+          "name": "james K",
+          "url": "https://www.roskilde-festival.dk/program/musik/james-k"
+        },
+        {
+          "performanceId": "roskilde-2027-jay-mitta",
+          "name": "Jay Mitta",
+          "url": "https://www.roskilde-festival.dk/program/musik/jay-mitta"
+        },
+        {
+          "performanceId": "roskilde-2027-john-glacier",
+          "name": "John Glacier",
+          "url": "https://www.roskilde-festival.dk/program/musik/john-glacier"
+        },
+        {
+          "performanceId": "roskilde-2027-jump-source",
+          "name": "Jump Source",
+          "url": "https://www.roskilde-festival.dk/program/musik/jump-source"
+        },
+        {
+          "performanceId": "roskilde-2027-karpe",
+          "name": "Karpe",
+          "url": "https://www.roskilde-festival.dk/program/musik/karpe"
+        },
+        {
+          "performanceId": "roskilde-2027-kelsey-lu",
+          "name": "Kelsey Lu",
+          "url": "https://www.roskilde-festival.dk/program/musik/kelsey-lu"
+        },
+        {
+          "performanceId": "roskilde-2027-konvent",
+          "name": "Konvent",
+          "url": "https://www.roskilde-festival.dk/program/musik/konvent"
+        },
+        {
+          "performanceId": "roskilde-2027-kundo",
+          "name": "Kundo",
+          "url": "https://www.roskilde-festival.dk/program/musik/kundo"
+        },
+        {
+          "performanceId": "roskilde-2027-lambrini-girls",
+          "name": "Lambrini Girls",
+          "url": "https://www.roskilde-festival.dk/program/musik/lambrini-girls"
+        },
+        {
+          "performanceId": "roskilde-2027-liim",
+          "name": "Liim",
+          "url": "https://www.roskilde-festival.dk/program/musik/liim"
+        },
+        {
+          "performanceId": "roskilde-2027-marstein",
+          "name": "Marstein",
+          "url": "https://www.roskilde-festival.dk/program/musik/marstein"
+        },
+        {
+          "performanceId": "roskilde-2027-mekdes",
+          "name": "Mekdes",
+          "url": "https://www.roskilde-festival.dk/program/musik/mekdes"
+        },
+        {
+          "performanceId": "roskilde-2027-muna",
+          "name": "MUNA",
+          "url": "https://www.roskilde-festival.dk/program/musik/muna"
+        },
+        {
+          "performanceId": "roskilde-2027-neurosis",
+          "name": "Neurosis",
+          "url": "https://www.roskilde-festival.dk/program/musik/neurosis"
+        },
+        {
+          "performanceId": "roskilde-2027-nu-jazz",
+          "name": "Nu Jazz",
+          "url": "https://www.roskilde-festival.dk/program/musik/nu-jazz"
+        },
+        {
+          "performanceId": "roskilde-2027-patti-smith",
+          "name": "Patti Smith",
+          "url": "https://www.roskilde-festival.dk/program/musik/patti-smith"
+        },
+        {
+          "performanceId": "roskilde-2027-picture",
+          "name": "Picture",
+          "url": "https://www.roskilde-festival.dk/program/musik/picture"
+        },
+        {
+          "performanceId": "roskilde-2027-pond",
+          "name": "Pond",
+          "url": "https://www.roskilde-festival.dk/program/musik/pond"
+        },
+        {
+          "performanceId": "roskilde-2027-portrayal-of-guilt",
+          "name": "Portrayal of Guilt",
+          "url": "https://www.roskilde-festival.dk/program/musik/portrayal-of-guilt"
+        },
+        {
+          "performanceId": "roskilde-2027-prostitute",
+          "name": "Prostitute",
+          "url": "https://www.roskilde-festival.dk/program/musik/prostitute"
+        },
+        {
+          "performanceId": "roskilde-2027-putumayo",
+          "name": "Putumayo",
+          "url": "https://www.roskilde-festival.dk/program/musik/putumayo"
+        },
+        {
+          "performanceId": "roskilde-2027-rigmor",
+          "name": "Rigmor",
+          "url": "https://www.roskilde-festival.dk/program/musik/rigmor"
+        },
+        {
+          "performanceId": "roskilde-2027-suki-waterhouse",
+          "name": "Suki Waterhouse",
+          "url": "https://www.roskilde-festival.dk/program/musik/suki-waterhouse"
+        },
+        {
+          "performanceId": "roskilde-2027-tame-impala",
+          "name": "Tame Impala",
+          "url": "https://www.roskilde-festival.dk/program/musik/tame-impala"
+        },
+        {
+          "performanceId": "roskilde-2027-the-avalanches",
+          "name": "The Avalanches",
+          "url": "https://www.roskilde-festival.dk/program/musik/the-avalanches"
+        },
+        {
+          "performanceId": "roskilde-2027-the-war-on-drugs",
+          "name": "The War On Drugs",
+          "url": "https://www.roskilde-festival.dk/program/musik/the-war-on-drugs"
+        },
+        {
+          "performanceId": "roskilde-2027-thundercat",
+          "name": "Thundercat",
+          "url": "https://www.roskilde-festival.dk/program/musik/thundercat"
+        },
+        {
+          "performanceId": "roskilde-2027-twisted-teens",
+          "name": "Twisted Teens",
+          "url": "https://www.roskilde-festival.dk/program/musik/twisted-teens"
+        },
+        {
+          "performanceId": "roskilde-2027-underscores",
+          "name": "underscores",
+          "url": "https://www.roskilde-festival.dk/program/musik/underscores"
+        },
+        {
+          "performanceId": "roskilde-2027-untitled-halo",
+          "name": "untitled (halo)",
+          "url": "https://www.roskilde-festival.dk/program/musik/untitled-halo"
+        },
+        {
+          "performanceId": "roskilde-2027-violet-grohl",
+          "name": "Violet Grohl",
+          "url": "https://www.roskilde-festival.dk/program/musik/violet-grohl"
+        },
+        {
+          "performanceId": "roskilde-2027-westside-cowboy",
+          "name": "Westside Cowboy",
+          "url": "https://www.roskilde-festival.dk/program/musik/westside-cowboy"
+        },
+        {
+          "performanceId": "roskilde-2027-yeison-landero",
+          "name": "YEISON LANDERO",
+          "url": "https://www.roskilde-festival.dk/program/musik/yeison-landero"
+        }
+      ]
+    }
+  ]
+}

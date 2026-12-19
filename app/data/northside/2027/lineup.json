@@ -1,0 +1,523 @@
+{
+  "festival": "northside",
+  "year": 2027,
+  "source": "https://open.spotify.com/playlist/0fImJjR2llD0P6M3D1YP6o",
+  "baseline": "2026-12-19",
+  "artists": [
+    {
+      "id": "akriila",
+      "name": "Akriila",
+      "genres": [
+        "latin pop",
+        "latin trap",
+        "neoperreo"
+      ],
+      "description": "Akriila, født Fernanda Patricia Sepúlveda Tapia i Maipú, Chile, er en sanger-sangskriver og rapper bosat i Santiago. Hun er kendt for latin pop, latin trap og neoperreo og har udgivet en debutalbum og en deluxe‑udgave. Hendes tekster kredser ofte om kærlighed, sex og hjertesorg.",
+      "descriptionSource": "AI-sammenfattet fra Wikipedia (openai/gpt-oss-120b)",
+      "descriptionUrl": "https://en.wikipedia.org/wiki/Akriila"
+    },
+    {
+      "id": "angine-de-poitrine",
+      "name": "Angine de Poitrine",
+      "genres": [
+        "experimental rock",
+        "instrumental composition",
+        "microtonal music"
+      ],
+      "description": "Angine de Poitrine er et canadisk rockduo fra Saguenay, Quebec, bestående af de anonyme medlemmer Khn de Poitrine (guitar, bass) og Klek de Poitrine (drums). De spiller komplekse mikrotonale kompositioner inden for math rock og experimental rock og optræder i store papier-mâché masker og sort-hvide polka-dot kostumer.",
+      "descriptionSource": "AI-sammenfattet fra Wikipedia (openai/gpt-oss-120b)",
+      "descriptionUrl": "https://en.wikipedia.org/wiki/Angine_de_Poitrine"
+    },
+    {
+      "id": "bicep",
+      "name": "Bicep",
+      "genres": [
+        "electronic music",
+        "jazz house"
+      ],
+      "description": "Bicep er et elektronisk musikproduktions- og DJ-duo fra Belfast i Nordirland bestående af Andrew Ferguson og Matthew McBriar. De arbejder inden for elektronisk musik, herunder elementer af jazz house.",
+      "descriptionSource": "AI-sammenfattet fra Wikipedia (openai/gpt-oss-120b)",
+      "descriptionUrl": "https://en.wikipedia.org/wiki/Bicep_(duo)"
+    },
+    {
+      "id": "bryartz",
+      "name": "Bryartz",
+      "descriptionChecked": "2026-12-19"
+    },
+    {
+      "id": "cake",
+      "name": "Cake",
+      "genres": [
+        "alternative rock",
+        "experimental rock",
+        "rock music"
+      ],
+      "description": "Cake er et amerikansk band fra Sacramento, Californien. Bandet kombinerer elementer fra funk, pop, jazz, rap og country og er kendt for tekster med ordspil samt guitarriffs og trompetsoloer. Forsangeren John McGrea leverer sang og rap i deres musik.",
+      "descriptionSource": "AI-sammenfattet fra Wikipedia (openai/gpt-oss-120b)",
+      "descriptionUrl": "https://da.wikipedia.org/wiki/Cake"
+    },
+    {
+      "id": "calvin-harris",
+      "name": "Calvin Harris",
+      "descriptionChecked": "2026-12-19"
+    },
+    {
+      "id": "carllo-yaboy",
+      "name": "CARLLO YABOY",
+      "descriptionChecked": "2026-12-19"
+    },
+    {
+      "id": "chris-lake",
+      "name": "Chris Lake",
+      "genres": [
+        "house music"
+      ],
+      "description": "Chris Lake er en engelsk producer og DJ inden for elektronisk dansemusik. Han er medlem af Under Construction sammen med Fisher og af Anti Up med Chris Lorenzo.",
+      "descriptionSource": "AI-sammenfattet fra Wikipedia (openai/gpt-oss-120b)",
+      "descriptionUrl": "https://en.wikipedia.org/wiki/Chris_Lake"
+    },
+    {
+      "id": "chvrches",
+      "name": "Chvrches",
+      "genres": [
+        "synth-pop",
+        "indietronica"
+      ],
+      "description": "Chvrches er et synth‑pop band fra Glasgow i Skotland. Bandet består af Lauren Mayberry, Iain Cook og Martin Doherty, med Jonny Scott som uofficiel medlem siden 2018. Deres musik kombinerer synth‑pop med indietronica, indie pop og elektronisk dans.",
+      "descriptionSource": "AI-sammenfattet fra Wikipedia (openai/gpt-oss-120b)",
+      "descriptionUrl": "https://en.wikipedia.org/wiki/Chvrches"
+    },
+    {
+      "id": "jalen-ngonda",
+      "name": "Jalen Ngonda",
+      "genres": [
+        "soul"
+      ],
+      "description": "Jalen Ngonda er en amerikansk musiker, der bor i England. Han er primært sanger og spiller også flere instrumenter live, og hans musik er inspireret af Motown-soul. Han blev kendt med sit debutalbum Come Around and Love Me fra 2023.",
+      "descriptionSource": "AI-sammenfattet fra Wikipedia (openai/gpt-oss-120b)",
+      "descriptionUrl": "https://en.wikipedia.org/wiki/Jalen_Ngonda"
+    },
+    {
+      "id": "joey-valence-brae",
+      "name": "Joey Valence & Brae",
+      "genres": [
+        "hip-hop"
+      ],
+      "description": "Joey Valence & Brae er et amerikansk hip‑hop‑duo fra State College, Pennsylvania, bestående af rapperne Joseph Bertolino (Joey Valence) og Braedan Lugue (Brae). Duoen begyndte at lave musik sammen i 2021 og fik deres gennembrud med singlen \"Punk Tactics\", som er certificeret RIAA Gold. De har udgivet tre studiealbums: Punk Tactics, No Hands og Hyperyouth.",
+      "descriptionSource": "AI-sammenfattet fra Wikipedia (openai/gpt-oss-120b)",
+      "descriptionUrl": "https://en.wikipedia.org/wiki/Joey_Valence_%26_Brae"
+    },
+    {
+      "id": "jungle",
+      "name": "Jungle",
+      "genres": [
+        "rock music",
+        "pop rock",
+        "punk-rock"
+      ],
+      "description": "Jungle er et britisk band grundlagt i begyndelsen af 2013 af de London-baserede producere Josh Lloyd‑Watson og Tom McFarland. Bandet spiller rock, pop‑rock og punk‑rock.",
+      "descriptionSource": "AI-sammenfattet fra Wikipedia (openai/gpt-oss-120b)",
+      "descriptionUrl": "https://en.wikipedia.org/wiki/Jungle_(band)"
+    },
+    {
+      "id": "kind-mod-kind",
+      "name": "Kind mod Kind",
+      "genres": [
+        "electronic music",
+        "pop music"
+      ],
+      "description": "Kind mod Kind er et dansk band med medlemmerne Mads Skogstad Boldt Rasmussen, Andreas Grønne, Julius Amdisen, Gustav Lahrmann og Mikkel Marcus Strandberg. De laver elektronisk og popmusik og udgav deres debut-EP i 2022 samt debutalbum i 2023.",
+      "descriptionSource": "AI-sammenfattet fra Wikipedia (openai/gpt-oss-120b)",
+      "descriptionUrl": "https://da.wikipedia.org/wiki/Kind_mod_Kind"
+    },
+    {
+      "id": "marshmello",
+      "name": "Marshmello",
+      "descriptionChecked": "2026-12-19"
+    },
+    {
+      "id": "mille",
+      "name": "Mille",
+      "descriptionChecked": "2026-12-19"
+    },
+    {
+      "id": "milo-j",
+      "name": "Milo j",
+      "genres": [
+        "trap music"
+      ],
+      "description": "Milo J, født Camilo Joaquín Villarruel, er en argentinsk rapper, sanger, producer og sangskriver. Han har opnået international anerkendelse med en Bzrp Music Sessions og et samarbejds-EP i 2023. Samme år blev han nomineret til Latin Grammy for Best Rap/Hip Hop Song.",
+      "descriptionSource": "AI-sammenfattet fra Wikipedia (openai/gpt-oss-120b)",
+      "descriptionUrl": "https://en.wikipedia.org/wiki/Milo_J"
+    },
+    {
+      "id": "mph",
+      "name": "MPH",
+      "descriptionChecked": "2026-12-19"
+    },
+    {
+      "id": "omah-lay",
+      "name": "Omah Lay",
+      "genres": [
+        "afrobeat",
+        "afrobeats",
+        "contemporary r&b"
+      ],
+      "description": "Omah Lay er en nigeriansk sanger, sangskriver og musikproducer. Han er kendt for singler som \"Bad Influence\" og \"Do Not Disturb\" og har opnået international anerkendelse. Hans musik beskrives som afrobeat, afrobeats og contemporary R&B.",
+      "descriptionSource": "AI-sammenfattet fra Wikipedia (openai/gpt-oss-120b)",
+      "descriptionUrl": "https://en.wikipedia.org/wiki/Omah_Lay"
+    },
+    {
+      "id": "phoebe-bridgers",
+      "name": "Phoebe Bridgers",
+      "genres": [
+        "indie folk",
+        "indie rock",
+        "indie pop"
+      ],
+      "description": "Phoebe Lucille Bridgers er en amerikansk singer-songwriter. Hun er medlem af supergruppen boygenius sammen med Julien Baker og Lucy Dacus og har også dannet Better Oblivion Community Center med Conor Oberst. Hun har modtaget fire Grammy‑nomineringer.",
+      "descriptionSource": "AI-sammenfattet fra Wikipedia (openai/gpt-oss-120b)",
+      "descriptionUrl": "https://da.wikipedia.org/wiki/Phoebe_Bridgers"
+    },
+    {
+      "id": "pollyfromthedirt",
+      "name": "Pollyfromthedirt",
+      "descriptionChecked": "2026-12-19"
+    },
+    {
+      "id": "sivas",
+      "name": "Sivas",
+      "genres": [
+        "rapping"
+      ],
+      "description": "Sivas, egentlig Siavash Memaran‑Torbati, er en dansk rapper med iranske rødder. Han er født den 16. december 1984 i Teheran, Iran.",
+      "descriptionSource": "AI-sammenfattet fra Wikipedia (openai/gpt-oss-120b)",
+      "descriptionUrl": "https://da.wikipedia.org/wiki/Sivas_(musiker)"
+    },
+    {
+      "id": "smogmaend",
+      "name": "Smøgmænd",
+      "descriptionChecked": "2026-12-19"
+    },
+    {
+      "id": "smooch",
+      "name": "Smooch!",
+      "descriptionChecked": "2026-12-19"
+    },
+    {
+      "id": "snuggle",
+      "name": "snuggle",
+      "descriptionChecked": "2026-12-19"
+    },
+    {
+      "id": "the-strokes",
+      "name": "The Strokes",
+      "genres": [
+        "rock music",
+        "indie rock",
+        "garage rock"
+      ],
+      "description": "The Strokes er en amerikansk rockgruppe fra New York med fem medlemmer: Julian Casablancas (vokal), Albert Hammond Jr. (guitar), Nick Valensi (guitar), Nikolai Fraiture (bas) og Fabrizio Moretti (tromme). Gruppen spiller rock, indie rock og garage rock.",
+      "descriptionSource": "AI-sammenfattet fra Wikipedia (openai/gpt-oss-120b)",
+      "descriptionUrl": "https://da.wikipedia.org/wiki/The_Strokes"
+    },
+    {
+      "id": "the-subs",
+      "name": "The Subs",
+      "genres": [
+        "electro"
+      ],
+      "descriptionChecked": "2026-12-19"
+    },
+    {
+      "id": "tinariwen",
+      "name": "Tinariwen",
+      "genres": [
+        "world music",
+        "desert blues"
+      ],
+      "description": "Tinariwen er en malisk musikgruppe, der blev dannet i 1982 i Muammar Gaddafis lejre af tuaregiske oprørere. De spiller Tishoumaren og synger ofte på Tamasheq eller fransk, med tekster om ønsket om uafhængighed fra Mali. I 2000 udgav de deres første cd-album, The Radio Tisdas Sessions, som var deres første udgivelse uden for Afrika.",
+      "descriptionSource": "AI-sammenfattet fra Wikipedia (openai/gpt-oss-120b)",
+      "descriptionUrl": "https://da.wikipedia.org/wiki/Tinariwen"
+    },
+    {
+      "id": "truman-sinclair",
+      "name": "Truman Sinclair",
+      "descriptionChecked": "2026-12-19"
+    },
+    {
+      "id": "tsar-b",
+      "name": "Tsar B",
+      "descriptionChecked": "2026-12-19"
+    },
+    {
+      "id": "turnstile",
+      "name": "Turnstile",
+      "genres": [
+        "hardcore punk"
+      ],
+      "description": "Turnstile er et amerikansk rockband fra Baltimore, Maryland. Bandet består af Brendan Yates (vokal), Pat McCrory og Meg Mills (guitar), Franz Lyons (bas) og Daniel Fang (trommer. De startede som et hardcore punk‑band og har udgivet albummer som Glow On og Never Enough, som har modtaget Grammy‑nomineringer og vundet Grammy for Best Metal Performance og Best Rock Album.",
+      "descriptionSource": "AI-sammenfattet fra Wikipedia (openai/gpt-oss-120b)",
+      "descriptionUrl": "https://en.wikipedia.org/wiki/Turnstile_(band)"
+    },
+    {
+      "id": "twin-temple",
+      "name": "Twin Temple",
+      "genres": [
+        "doo-wop",
+        "rockabilly"
+      ],
+      "description": "Twin Temple er et amerikansk rockduo bestående af det gifte par Alexandra og Zachary James. De beskriver deres lyd som \"Satanic doo-wop\" og er påvirket af amerikanske rock‑and‑roll‑bands fra 1950’erne og 1960’erne.",
+      "descriptionSource": "AI-sammenfattet fra Wikipedia (openai/gpt-oss-120b)",
+      "descriptionUrl": "https://en.wikipedia.org/wiki/Twin_Temple"
+    },
+    {
+      "id": "von-quar",
+      "name": "Von Quar",
+      "descriptionChecked": "2026-12-19"
+    },
+    {
+      "id": "wallows",
+      "name": "Wallows",
+      "genres": [
+        "indie pop"
+      ],
+      "description": "Wallows er et amerikansk alternativt rockband fra Los Angeles bestående af Dylan Minnette, Braeden Lemasters og Cole Preston. Bandet begyndte at udgive sange uafhængigt i april 2017 og har siden udgivet flere EP’er og albums på Atlantic Records.",
+      "descriptionSource": "AI-sammenfattet fra Wikipedia (openai/gpt-oss-120b)",
+      "descriptionUrl": "https://en.wikipedia.org/wiki/Wallows"
+    }
+  ],
+  "performances": [
+    {
+      "id": "northside-2027-akriila",
+      "artistId": "akriila",
+      "status": "announced",
+      "firstSeen": "2026-12-19",
+      "url": "https://www.northside.dk/"
+    },
+    {
+      "id": "northside-2027-angine-de-poitrine",
+      "artistId": "angine-de-poitrine",
+      "status": "announced",
+      "firstSeen": "2026-12-19",
+      "url": "https://www.northside.dk/"
+    },
+    {
+      "id": "northside-2027-bicep",
+      "artistId": "bicep",
+      "status": "announced",
+      "firstSeen": "2026-12-19",
+      "url": "https://www.northside.dk/"
+    },
+    {
+      "id": "northside-2027-bryartz",
+      "artistId": "bryartz",
+      "status": "announced",
+      "firstSeen": "2026-12-19",
+      "url": "https://www.northside.dk/"
+    },
+    {
+      "id": "northside-2027-cake",
+      "artistId": "cake",
+      "status": "announced",
+      "firstSeen": "2026-12-19",
+      "url": "https://www.northside.dk/"
+    },
+    {
+      "id": "northside-2027-calvin-harris",
+      "artistId": "calvin-harris",
+      "status": "announced",
+      "firstSeen": "2026-12-19",
+      "url": "https://www.northside.dk/"
+    },
+    {
+      "id": "northside-2027-carllo-yaboy",
+      "artistId": "carllo-yaboy",
+      "status": "announced",
+      "firstSeen": "2026-12-19",
+      "url": "https://www.northside.dk/"
+    },
+    {
+      "id": "northside-2027-chris-lake",
+      "artistId": "chris-lake",
+      "status": "announced",
+      "firstSeen": "2026-12-19",
+      "url": "https://www.northside.dk/"
+    },
+    {
+      "id": "northside-2027-chvrches",
+      "artistId": "chvrches",
+      "status": "announced",
+      "firstSeen": "2026-12-19",
+      "url": "https://www.northside.dk/"
+    },
+    {
+      "id": "northside-2027-jalen-ngonda",
+      "artistId": "jalen-ngonda",
+      "status": "announced",
+      "firstSeen": "2026-12-19",
+      "url": "https://www.northside.dk/"
+    },
+    {
+      "id": "northside-2027-joey-valence-brae",
+      "artistId": "joey-valence-brae",
+      "status": "announced",
+      "firstSeen": "2026-12-19",
+      "url": "https://www.northside.dk/"
+    },
+    {
+      "id": "northside-2027-jungle",
+      "artistId": "jungle",
+      "status": "announced",
+      "firstSeen": "2026-12-19",
+      "url": "https://www.northside.dk/"
+    },
+    {
+      "id": "northside-2027-kind-mod-kind",
+      "artistId": "kind-mod-kind",
+      "status": "announced",
+      "firstSeen": "2026-12-19",
+      "url": "https://www.northside.dk/"
+    },
+    {
+      "id": "northside-2027-marshmello",
+      "artistId": "marshmello",
+      "status": "announced",
+      "firstSeen": "2026-12-19",
+      "url": "https://www.northside.dk/"
+    },
+    {
+      "id": "northside-2027-mille",
+      "artistId": "mille",
+      "status": "announced",
+      "firstSeen": "2026-12-19",
+      "url": "https://www.northside.dk/"
+    },
+    {
+      "id": "northside-2027-milo-j",
+      "artistId": "milo-j",
+      "status": "announced",
+      "firstSeen": "2026-12-19",
+      "url": "https://www.northside.dk/"
+    },
+    {
+      "id": "northside-2027-mph",
+      "artistId": "mph",
+      "status": "announced",
+      "firstSeen": "2026-12-19",
+      "url": "https://www.northside.dk/"
+    },
+    {
+      "id": "northside-2027-omah-lay",
+      "artistId": "omah-lay",
+      "status": "announced",
+      "firstSeen": "2026-12-19",
+      "url": "https://www.northside.dk/"
+    },
+    {
+      "id": "northside-2027-phoebe-bridgers",
+      "artistId": "phoebe-bridgers",
+      "status": "announced",
+      "firstSeen": "2026-12-19",
+      "url": "https://www.northside.dk/"
+    },
+    {
+      "id": "northside-2027-pollyfromthedirt",
+      "artistId": "pollyfromthedirt",
+      "status": "announced",
+      "firstSeen": "2026-12-19",
+      "url": "https://www.northside.dk/"
+    },
+    {
+      "id": "northside-2027-sivas",
+      "artistId": "sivas",
+      "status": "announced",
+      "firstSeen": "2026-12-19",
+      "url": "https://www.northside.dk/"
+    },
+    {
+      "id": "northside-2027-smogmaend",
+      "artistId": "smogmaend",
+      "status": "announced",
+      "firstSeen": "2026-12-19",
+      "url": "https://www.northside.dk/"
+    },
+    {
+      "id": "northside-2027-smooch",
+      "artistId": "smooch",
+      "status": "announced",
+      "firstSeen": "2026-12-19",
+      "url": "https://www.northside.dk/"
+    },
+    {
+      "id": "northside-2027-snuggle",
+      "artistId": "snuggle",
+      "status": "announced",
+      "firstSeen": "2026-12-19",
+      "url": "https://www.northside.dk/"
+    },
+    {
+      "id": "northside-2027-the-strokes",
+      "artistId": "the-strokes",
+      "status": "announced",
+      "firstSeen": "2026-12-19",
+      "url": "https://www.northside.dk/"
+    },
+    {
+      "id": "northside-2027-the-subs",
+      "artistId": "the-subs",
+      "status": "announced",
+      "firstSeen": "2026-12-19",
+      "url": "https://www.northside.dk/"
+    },
+    {
+      "id": "northside-2027-tinariwen",
+      "artistId": "tinariwen",
+      "status": "announced",
+      "firstSeen": "2026-12-19",
+      "url": "https://www.northside.dk/"
+    },
+    {
+      "id": "northside-2027-truman-sinclair",
+      "artistId": "truman-sinclair",
+      "status": "announced",
+      "firstSeen": "2026-12-19",
+      "url": "https://www.northside.dk/"
+    },
+    {
+      "id": "northside-2027-tsar-b",
+      "artistId": "tsar-b",
+      "status": "announced",
+      "firstSeen": "2026-12-19",
+      "url": "https://www.northside.dk/"
+    },
+    {
+      "id": "northside-2027-turnstile",
+      "artistId": "turnstile",
+      "status": "announced",
+      "firstSeen": "2026-12-19",
+      "url": "https://www.northside.dk/"
+    },
+    {
+      "id": "northside-2027-twin-temple",
+      "artistId": "twin-temple",
+      "status": "announced",
+      "firstSeen": "2026-12-19",
+      "url": "https://www.northside.dk/"
+    },
+    {
+      "id": "northside-2027-von-quar",
+      "artistId": "von-quar",
+      "status": "announced",
+      "firstSeen": "2026-12-19",
+      "url": "https://www.northside.dk/"
+    },
+    {
+      "id": "northside-2027-wallows",
+      "artistId": "wallows",
+      "status": "announced",
+      "firstSeen": "2026-12-19",
+      "url": "https://www.northside.dk/"
+    }
+  ]
+}
