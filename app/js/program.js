@@ -4,6 +4,7 @@
 // The plan is stored locally per festival and year (constitution IV). Knows no festival by name (constitution I).
 import { el } from './core.js';
 import { buildProgram, timeline, planKey, planText, spotifySearch, formatDate, clock, SLOT } from './schedule.js';
+import { qrSvg } from './qr.js';
 import { cleanInitials, encodePlan, decodePlan, planFromHash, addFriend, inkOn, meKey, friendsKey } from './plans.js';
 
 const read = (k, fallback) => { try { return JSON.parse(localStorage.getItem(k)) ?? fallback; } catch { return fallback; } };
@@ -47,7 +48,17 @@ export function renderProgram({ festival, lineup, likes = null }) {
   initialsInput.addEventListener('input', () => {
     initialsInput.value = cleanInitials(initialsInput.value);
     write(meKey, initialsInput.value);
+    if (!qrBox.hidden) showQr(true, { quiet: true });
   });
+  // QR code (spec 005 FR-006): drawn here from the plan link, no outside service – friends scan it with the camera.
+  const qrImg = el('img', { class: 'plan-qr-code', alt: '', width: '200', height: '200' });
+  const qrName = el('span', { class: 'plan-qr-initials' });
+  const qrNote = el('span', { class: 'small' });
+  const qrBox = el('div', { class: 'plan-qr', hidden: true }, qrImg, el('div', { class: 'plan-qr-side' }, qrName, qrNote));
+  const qrBtn = el('button', { class: 'view-toggle', type: 'button', 'aria-expanded': 'false', onclick: () => {
+    if (!qrBox.hidden) return showQr(false);
+    showQr(true);
+  } }, 'Vis QR-kode');
   const nfcBtn = 'NDEFReader' in globalThis
     ? el('button', { class: 'view-toggle', type: 'button', onclick: writeNfc }, 'Skriv NFC-tag')
     : null;
@@ -55,10 +66,12 @@ export function renderProgram({ festival, lineup, likes = null }) {
     el('div', { class: 'plan-share-row' },
       el('label', {}, 'Dine initialer ', initialsInput),
       el('button', { class: 'btn btn-small', type: 'button', onclick: share }, 'Del link'),
+      qrBtn,
       nfcBtn),
+    qrBox,
     el('p', { class: 'small muted' }, nfcBtn
-      ? 'Linket viser din plan med dine initialer hos den, der åbner det. »Skriv NFC-tag«: hold telefonen mod et tomt tag – alle telefoner åbner linket, når de holdes mod tagget.'
-      : 'Linket viser din plan med dine initialer hos den, der åbner det. NFC-tags kan skrives fra Chrome på Android; alle telefoner kan læse dem.'),
+      ? 'Linket – eller QR-koden – viser din plan med dine initialer hos den, der åbner det. »Skriv NFC-tag«: hold telefonen mod et tomt tag – alle telefoner åbner linket, når de holdes mod tagget.'
+      : 'Linket – eller QR-koden – viser din plan med dine initialer hos den, der åbner det. NFC-tags kan skrives fra Chrome på Android; alle telefoner kan læse dem.'),
     shareStatus,
     friendList);
   const shareBtn = el('button', { class: 'btn btn-small', type: 'button', 'aria-expanded': 'false', onclick: () => {
@@ -70,21 +83,39 @@ export function renderProgram({ festival, lineup, likes = null }) {
 
   function updatePlanBar() {
     planCount.textContent = plan.size ? `📅 Min plan: ${count(plan.size)}` : '📅 Tryk på + for at lægge et navn i din plan';
+    if (!qrBox.hidden) showQr(true, { quiet: true });
+  }
+
+  // Shows (or hides) the QR code for the current plan; it follows the plan and the initials while it is open.
+  function showQr(on, { quiet = false } = {}) {
+    const link = on ? planLink({ quiet }) : null;
+    qrBox.hidden = !link;
+    qrBtn.setAttribute('aria-expanded', String(Boolean(link)));
+    qrBtn.textContent = link ? 'Skjul QR-kode' : 'Vis QR-kode';
+    if (!link) return;
+    const what = `${link.initials}s plan`;
+    qrImg.src = `data:image/svg+xml,${encodeURIComponent(qrSvg(link.url, { label: what }))}`;
+    qrImg.alt = `QR-kode til ${what}`;
+    qrName.textContent = link.initials;
+    qrNote.textContent = `Scan med kameraet for at se ${what} (${count(plan.size)}).`;
+    if (!quiet) status('');
   }
 
   const status = (text) => {
     shareStatus.textContent = text;
   };
 
-  function planLink() {
+  function planLink({ quiet = false } = {}) {
     const initials = cleanInitials(initialsInput.value);
     if (!initials) {
-      status('Skriv dine initialer først – de vises hos dem, du deler med.');
-      initialsInput.focus();
+      if (!quiet) {
+        status('Skriv dine initialer først – de vises hos dem, du deler med.');
+        initialsInput.focus();
+      }
       return null;
     }
     if (!plan.size) {
-      status('Din plan er tom – tryk + på de navne, du vil se.');
+      if (!quiet) status('Din plan er tom – tryk + på de navne, du vil se.');
       return null;
     }
     const byPerf = new Map(lineup.performances.map((p) => [p.id, p.artistId]));

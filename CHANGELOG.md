@@ -1,6 +1,9 @@
 # Changelog
 
 ## Ikke udgivet
+- QR-kode til delte planer (005 FR-006): »Vis QR-kode« i del-panelet viser planens link som QR-kode med dine
+  initialer stort ved siden af – venner scanner den med kameraet. Koden tegnes lokalt i `js/qr.js` (ingen ekstern
+  tjeneste), følger planen, mens den er åben, og er testet bit for bit mod en uafhængig encoder. v18.
 - 005 revision 1 – delte planer: »Del plan« er altid synlig igen. Skriv dine initialer og del planen som link
   (delingsark eller kopiér) eller skriv den på et NFC-tag (Chrome på Android; alle telefoner kan læse tagget).
   Den, der åbner linket, ser din plan som farvede initialer (fx grøn »JL«) i kunstnerboksene; flere venner får hver
