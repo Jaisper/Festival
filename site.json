@@ -3,6 +3,6 @@
     "schedule": "fredag kl. 17"
   },
   "ai": {
-    "endpoint": ""
+    "endpoint": "https://festival-ai.hrxeno.workers.dev/"
   }
 }
