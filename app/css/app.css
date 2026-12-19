@@ -120,7 +120,7 @@ body.home .news h2 { font-size: clamp(2.4rem, 8vw, 4.6rem); line-height: .9; col
 body.home .news-badge { font-family: var(--mono); background: var(--ink-red); color: #0b0c36; border-radius: 0; transform: rotate(-6deg); }
 body.home .news-title { font-size: 1.6rem; line-height: 1.05; color: var(--ink-orange); }
 body.home .news-festival { border-radius: 0; background: transparent; border: 1px solid color-mix(in srgb, var(--ink-cream) 40%, transparent); }
-/* The festival colours stay in the band; the names are read in the page's own ink (Roskilde's dark text vanished
+/* The festival colours stay in the band; the names are read in the page's own ink (a festival's dark text vanished
    on the transparent box). */
 body.home .news-items { --text: var(--ink-cream); --muted: color-mix(in srgb, var(--ink-cream) 75%, transparent); color: var(--text); }
 body.home .news-name { color: var(--ink-cream); }
