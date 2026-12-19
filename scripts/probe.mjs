@@ -123,6 +123,10 @@ export function robotsFor(text, agent = 'festival-platform-bot') {
 }
 
 async function main(urls) {
+  if (urls[0] === 'spotify-find') {
+    const { findPlaylists } = await import('./spotify-find.mjs');
+    return findPlaylists();
+  }
   for (const url of urls) {
     console.log(`\n=== ${url}`);
     for (const [name, headers] of Object.entries(VARIANTS)) {
