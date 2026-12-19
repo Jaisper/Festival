@@ -1,6 +1,8 @@
 # Changelog
 
 ## Ikke udgivet
+- Programmet: kun +-knappen lægger et navn i planen – et tryk på kortet eller navnet gør ikke længere (ejerens ønske).
+  Navnet åbner kunstnersiden. Service worker v11.
 - Kontrol-playliste (`lineup.check`): navne på en Spotify-playliste, som kilden mangler, vises som advarsel i den
   ugentlige kørsel – tilføjes aldrig. Copenhell kontrolleres mod Lars' »Copenhell 2027«. Håndholdt liste
   (`lineup.file`) virker nu for alle kilder; Saltatio Mortis og PeelingFlesh lagt ind for Copenhell (ejerens ønske).

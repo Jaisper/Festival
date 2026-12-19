@@ -15,7 +15,7 @@ festivaler – generisk, i hver festivals egne farver, uden festivalspecifik kod
 3. **Tidslinje**: tidsgitter med scener som kolonner, faste kolonneoverskrifter og tider ved siden af, kort i
    længde efter varighed (fra data, ellers en standardlængde pr. scene i config).
 4. **Kort pr. navn**: navn (link til festivalens kunstnerside), Spotify-link og 📅 for at lægge navnet i egen plan.
-   Klik på kortet = læg i/fjern fra plan.
+   Kun +-knappen lægger i/fjerner fra plan (ejerens ønske 2026-12-19: et tryk på kortet eller navnet gør ikke).
 5. **Natlige optrædener** (00:00–05:59) hører til dagen før (`effectiveDay`, 001 FR-007).
 6. **»Scene annonceres senere«** under dagen og **»Dag annonceres senere«** til sidst for navne uden dag.
 7. **Min plan**: tæller (»📅 Min plan: 5 navne«), gemt lokalt pr. festival og år, og **Del plan** som tekst

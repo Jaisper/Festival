@@ -36,7 +36,7 @@ export function renderProgram({ festival, lineup, likes = null }) {
   const planBar = el('div', { class: 'plan-bar' }, planCount, shareBtn, shareStatus);
 
   function updatePlanBar() {
-    planCount.textContent = plan.size ? `📅 Min plan: ${count(plan.size)}` : '📅 Tryk på et navn for at lægge det i din plan';
+    planCount.textContent = plan.size ? `📅 Min plan: ${count(plan.size)}` : '📅 Tryk på + for at lægge et navn i din plan';
     shareBtn.hidden = plan.size === 0;
   }
 
@@ -73,12 +73,8 @@ export function renderProgram({ festival, lineup, likes = null }) {
   }
 
   function card(item, { showStage = false, style } = {}) {
-    const node = el('div', {
-      class: 'band', 'data-id': item.id, 'data-artist': item.artistId, id: item.id, style,
-      onclick: (e) => {
-        if (!e.target.closest('a, button')) toggle(item);
-      },
-    },
+    // Only the + button adds to the plan (owner's wish): a tap on the card or the name never does.
+    const node = el('div', { class: 'band', 'data-id': item.id, 'data-artist': item.artistId, id: item.id, style },
     el('div', { class: 'band-main' },
       item.start ? el('span', { class: 'band-time' }, item.start) : null,
       el('a', { class: 'band-name', href: item.url, target: '_blank', rel: 'noopener' }, item.name),
