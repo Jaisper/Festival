@@ -1,6 +1,7 @@
 # Changelog
 
 ## Ikke udgivet
+- Forsiden: »Nye navne«-plakaten er fjernet – for meget fyld (ejerens ønske). Nyhederne står i »Ugens nye navne«. v13.
 - Workflow *Deploy AI-Worker*: deployer den fælles Groq-nøgles Worker via Cloudflare API-token (GitHub-secrets),
   lægger nøglen som Worker-secret og skriver adressen i site.json. Vejledning i worker/README.md.
 - Opdateringer slår igennem med det samme: service workeren henter den nye version uden om browserens HTTP-cache,

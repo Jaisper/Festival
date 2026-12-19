@@ -23,7 +23,7 @@ a { color: inherit; }
 .error { background: #5c1a1a; color: #fff; padding: 12px; border-radius: var(--radius); }
 
 /* Front page and archive – a gig poster: flat inks on night-blue paper, the app icon as a sticker, the festivals as
-   lines on the bill, the new names as a line-up poster. */
+   lines on the bill. */
 @font-face {
   font-family: 'Anton'; font-style: normal; font-weight: 400; font-display: swap;
   src: url(../fonts/anton-latin.woff2) format('woff2');
@@ -104,22 +104,6 @@ body.home .search-input:focus-visible { outline: none; border-bottom-color: var(
 }
 @media (prefers-reduced-motion: reduce) { .bill-row { transition: none; } }
 
-/* The week's new names as a line-up poster */
-.poster { margin: 0 0 56px; padding: 26px 8px 18px; text-align: center; border-block: 3px solid var(--ink-cream); position: relative; }
-.poster-head { display: grid; justify-items: center; margin: 0 0 18px; }
-.poster-head span:first-child { font-size: clamp(2.2rem, 7vw, 3.6rem); color: var(--ink-orange); transform: rotate(-1.5deg); }
-.poster-sub { font: 700 .8rem var(--mono); letter-spacing: .14em; color: var(--ink-cream); margin-top: 6px; }
-.poster-names { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; justify-content: center; align-items: baseline; column-gap: .5em; row-gap: .1em; }
-.poster-names li { font-family: var(--display); text-transform: uppercase; line-height: 1; }
-.poster-names li + li::before { content: '✶'; font-size: .45em; vertical-align: .55em; margin-right: .5em; color: var(--muted); }
-.pn-xl { font-size: clamp(2.4rem, 7.5vw, 4.4rem); }
-.pn-l { font-size: clamp(1.8rem, 5.2vw, 3rem); }
-.pn-m { font-size: clamp(1.3rem, 3.6vw, 2rem); }
-.pn-s { font-size: clamp(1.05rem, 2.6vw, 1.4rem); }
-.ink-0 { color: var(--ink-cream); }
-.ink-1 { color: var(--ink-orange); }
-.ink-2 { color: var(--ink-yellow); }
-.poster-note { margin: 18px 0 0; font: .75rem var(--mono); color: var(--muted); text-transform: uppercase; letter-spacing: .06em; }
 
 /* Monogram tile (festival page header etc.) */
 .monogram {
