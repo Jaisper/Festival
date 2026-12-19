@@ -62,6 +62,16 @@ export function el(tag, attrs = {}, ...children) {
 
 export function registerServiceWorker() {
   if ('serviceWorker' in navigator && location.protocol !== 'file:') {
-    navigator.serviceWorker.register(`${BASE}sw.js`, { scope: BASE }).catch(() => {});
+    // A new version takes over while the page is open: reload once, so the new texts and code show at once.
+    // Not on the very first install (no controller yet) – then the page is already current.
+    if (navigator.serviceWorker.controller) {
+      let reloaded = false;
+      navigator.serviceWorker.addEventListener('controllerchange', () => {
+        if (reloaded) return;
+        reloaded = true;
+        location.reload();
+      });
+    }
+    navigator.serviceWorker.register(`${BASE}sw.js`, { scope: BASE, updateViaCache: 'none' }).catch(() => {});
   }
 }
