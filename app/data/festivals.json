@@ -41,7 +41,9 @@
         "Kölsch"
       ],
       "path": "f/distortion/",
-      "lineupYears": []
+      "lineupYears": [
+        2027
+      ]
     },
     {
       "id": "northside",
@@ -83,7 +85,9 @@
         "The National"
       ],
       "path": "f/northside/",
-      "lineupYears": []
+      "lineupYears": [
+        2027
+      ]
     },
     {
       "id": "copenhell",
@@ -169,7 +173,9 @@
         "Tove Lo"
       ],
       "path": "f/tinderbox/",
-      "lineupYears": []
+      "lineupYears": [
+        2027
+      ]
     },
     {
       "id": "roskilde",
@@ -213,7 +219,8 @@
       ],
       "path": "f/roskilde/",
       "lineupYears": [
-        2026
+        2026,
+        2027
       ]
     },
     {

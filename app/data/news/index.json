@@ -1,7 +1,16 @@
 {
   "generated": "scripts/news.mjs",
-  "lastRun": "2026-12-18",
+  "lastRun": "2026-12-19",
   "issues": [
+    {
+      "date": "2026-12-19",
+      "counts": {
+        "distortion": 8,
+        "northside": 33,
+        "tinderbox": 21,
+        "roskilde": 49
+      }
+    },
     {
       "date": "2026-12-18",
       "counts": {

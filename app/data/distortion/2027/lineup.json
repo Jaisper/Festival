@@ -1,0 +1,110 @@
+{
+  "festival": "distortion",
+  "year": 2027,
+  "source": "https://open.spotify.com/playlist/47Y5Fpi7B1xP963KmCCTvp",
+  "baseline": "2026-12-19",
+  "artists": [
+    {
+      "id": "chris-stassy",
+      "name": "CHRIS STASSY",
+      "descriptionChecked": "2026-12-19"
+    },
+    {
+      "id": "cloudy",
+      "name": "CLOUDY",
+      "descriptionChecked": "2026-12-19"
+    },
+    {
+      "id": "dj-gigola",
+      "name": "DJ Gigola",
+      "descriptionChecked": "2026-12-19"
+    },
+    {
+      "id": "matisa",
+      "name": "Matisa",
+      "descriptionChecked": "2026-12-19"
+    },
+    {
+      "id": "silva-bumpa",
+      "name": "Silva Bumpa",
+      "descriptionChecked": "2026-12-19"
+    },
+    {
+      "id": "skin-on-skin",
+      "name": "Skin On Skin",
+      "descriptionChecked": "2026-12-19"
+    },
+    {
+      "id": "volantis",
+      "name": "Volantis",
+      "descriptionChecked": "2026-12-19"
+    },
+    {
+      "id": "vtss",
+      "name": "VTSS",
+      "genres": [
+        "electronic",
+        "techno"
+      ],
+      "descriptionChecked": "2026-12-19"
+    }
+  ],
+  "performances": [
+    {
+      "id": "distortion-2027-chris-stassy",
+      "artistId": "chris-stassy",
+      "status": "announced",
+      "firstSeen": "2026-12-19",
+      "url": "https://www.cphdistortion.dk/"
+    },
+    {
+      "id": "distortion-2027-cloudy",
+      "artistId": "cloudy",
+      "status": "announced",
+      "firstSeen": "2026-12-19",
+      "url": "https://www.cphdistortion.dk/"
+    },
+    {
+      "id": "distortion-2027-dj-gigola",
+      "artistId": "dj-gigola",
+      "status": "announced",
+      "firstSeen": "2026-12-19",
+      "url": "https://www.cphdistortion.dk/"
+    },
+    {
+      "id": "distortion-2027-matisa",
+      "artistId": "matisa",
+      "status": "announced",
+      "firstSeen": "2026-12-19",
+      "url": "https://www.cphdistortion.dk/"
+    },
+    {
+      "id": "distortion-2027-silva-bumpa",
+      "artistId": "silva-bumpa",
+      "status": "announced",
+      "firstSeen": "2026-12-19",
+      "url": "https://www.cphdistortion.dk/"
+    },
+    {
+      "id": "distortion-2027-skin-on-skin",
+      "artistId": "skin-on-skin",
+      "status": "announced",
+      "firstSeen": "2026-12-19",
+      "url": "https://www.cphdistortion.dk/"
+    },
+    {
+      "id": "distortion-2027-volantis",
+      "artistId": "volantis",
+      "status": "announced",
+      "firstSeen": "2026-12-19",
+      "url": "https://www.cphdistortion.dk/"
+    },
+    {
+      "id": "distortion-2027-vtss",
+      "artistId": "vtss",
+      "status": "announced",
+      "firstSeen": "2026-12-19",
+      "url": "https://www.cphdistortion.dk/"
+    }
+  ]
+}
