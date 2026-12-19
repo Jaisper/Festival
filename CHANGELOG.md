@@ -1,6 +1,10 @@
 # Changelog
 
 ## Ikke udgivet
+- 005 revision 1 – delte planer: »Del plan« er altid synlig igen. Skriv dine initialer og del planen som link
+  (delingsark eller kopiér) eller skriv den på et NFC-tag (Chrome på Android; alle telefoner kan læse tagget).
+  Den, der åbner linket, ser din plan som farvede initialer (fx grøn »JL«) i kunstnerboksene; flere venner får hver
+  sin farve og kan fjernes. Ingen server – planen ligger i linket. v17.
 - Groq-nøglefeltet er ikke længere et adgangskodefelt (vises stadig som prikker): Chrome tilbød gemte adgangskoder,
   når man trykkede i søgefeltet på forsiden. v16.
 - Fane-ikoner fra de gamle apps: Roskildes orange ikon og Copenhells 💀 (`favicon` i config, filer i app/icons/).

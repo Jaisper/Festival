@@ -27,3 +27,21 @@ og opdateres hos alle, der følger den, når du ændrer den.
 
 ## Begrænsning
 Telefon-til-telefon via NFC er ikke muligt fra en webapp på iPhone. QR er primær vej mellem to iPhones.
+
+## Revision 1 – delte planer via link og NFC, uden server (ejerens ønske, 2026-12-19)
+Ejeren vil dele sin plan med venner og se flere personers planer på programmet, fx »JL« som en grøn prik i hver
+kunstnerboks. Den fulde løsning ovenfor (signerede lister, der følges og opdateres) kræver Platform-API; denne
+revision bygges først og er et øjebliksbillede, som modtageren selv åbner.
+- **FR-010** »Del plan« er altid synlig. Man skriver sine initialer (1–3 tegn, gemt lokalt) og får et link
+  `…/f/<id>/#plan=<data>` med initialer, festival, år og kunstner-id'er – ingen andre data.
+- **FR-011** Deling via telefonens delingsark (link + planen som tekst), ellers kopieres linket.
+- **FR-012** NFC: på telefoner med Web NFC (Chrome på Android) kan linket skrives på et NFC-tag. Læsning kræver
+  ingen app: iPhone og Android åbner linket. Uden Web NFC vises knappen ikke.
+- **FR-013** Når et plan-link åbnes, gemmes vennens plan lokalt (pr. festival og år) under initialerne; et nyt link
+  med samme initialer erstatter den gamle. Kun id'er fra festivalens lineup accepteres; højst 400.
+- **FR-014** Hver kunstnerboks viser en farvet mærkat med initialerne for hver ven, der har kunstneren i sin plan.
+  Hver ven får sin egen farve; teksten har mindst 4,5:1 kontrast (farve er ikke eneste kendetegn).
+- **FR-015** Venners planer kan fjernes enkeltvis.
+
+Begrænsning: et link er et øjebliksbillede – ændrer vennen sin plan, skal den deles igen. Automatisk opdatering og
+signatur (FR-001–008) kommer med Platform-API.
