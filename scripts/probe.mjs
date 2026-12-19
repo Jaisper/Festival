@@ -127,6 +127,11 @@ async function main(urls) {
     const { findPlaylists } = await import('./spotify-find.mjs');
     return findPlaylists();
   }
+  if (urls[0] === 'spotify-compare') {
+    // Compare any playlist with a festival's lineup: spotify-compare <festival-id> <playlist-url-or-id>.
+    const { compareWithPlaylist } = await import('./spotify-find.mjs');
+    return compareWithPlaylist(urls[1], urls[2]);
+  }
   if (urls[0] === 'lineup') {
     // Dry run of the lineup fetch on GitHub's servers (nothing is committed): node scripts/lineup.mjs [--only <id>].
     const { execFileSync } = await import('node:child_process');
