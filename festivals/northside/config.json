@@ -6,6 +6,12 @@
   "city": "Aarhus (Eskelunden)",
   "website": "https://www.northside.dk/",
   "programUrl": "https://www.northside.dk/",
+  "lineup": {
+    "adapter": "spotify",
+    "url": "https://open.spotify.com/playlist/0fImJjR2llD0P6M3D1YP6o",
+    "owner": "northsidefestival",
+    "verify": true
+  },
   "edition": {
     "year": 2027,
     "start": "2027-06-10",

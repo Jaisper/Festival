@@ -2,7 +2,8 @@
 // (client credentials – no user login, public playlists only). For festivals whose site refuses automated requests
 // but that keep an official playlist of the announced acts. Every track's first artist counts as one act (featured
 // artists are not counted: they are not necessarily on the bill). Only the playlist's owner given in config is
-// accepted (lineup.owner), so a fan's copy can never become the line-up (constitution II).
+// accepted (lineup.owner), so a fan's copy can never become the line-up, and its title must name the edition's year
+// (constitution II).
 // A hand-kept list (lineup.file, same format as "manual") is merged in, so names the playlist lacks can be added.
 // Needs SPOTIFY_CLIENT_ID and SPOTIFY_CLIENT_SECRET (GitHub secrets); without them only the hand-kept list is read.
 // Knows no festival by name (constitution I).
@@ -59,10 +60,11 @@ export async function playlistArtists(id, bearer, { fetchImpl = fetch } = {}) {
   return { name: meta.name, owner: meta.owner ?? {}, artists: [...names.values()] };
 }
 
-export function toLineup(artists, source) {
+// Link per act: the festival's artist page when config knows the pattern, else its program page, else the playlist.
+export function toLineup(artists, source, fallback = source.url) {
   return artists.map(({ name }) => {
     const slug = slugify(name);
-    return { slug, name, url: source.artistUrl ? source.artistUrl.replace('{slug}', slug) : source.url };
+    return { slug, name, url: source.artistUrl ? source.artistUrl.replace('{slug}', slug) : fallback };
   });
 }
 
@@ -87,5 +89,10 @@ export async function fetchLineup(source, { festival, env = process.env, fetchIm
   log(`${festival.id}: Spotify-playlisten »${list.name}« af ${list.owner.display_name ?? '?'} (ejer-id ${list.owner.id ?? '?'}) – ${list.artists.length} kunstnere`);
   if (!source.owner) throw new Error(`sæt lineup.owner til "${list.owner.id}", hvis »${list.owner.display_name}« er festivalens egen Spotify-konto`);
   if (list.owner.id !== source.owner) throw new Error(`playlisten ejes af ${list.owner.id}, ikke festivalens konto ${source.owner} – intet læst`);
-  return mergeFound(manual, toLineup(list.artists, source));
+  // Festivals reuse playlists: last year's names must never become this year's line-up.
+  const year = String(festival.edition?.year ?? '');
+  if (year && !list.name.includes(year) && !list.name.includes(`'${year.slice(2)}`) && !list.name.includes(` ${year.slice(2)}`)) {
+    throw new Error(`playlistens titel »${list.name}« nævner ikke ${year} – opdatér lineup.url til årets playliste`);
+  }
+  return mergeFound(manual, toLineup(list.artists, source, festival.programUrl ?? source.url));
 }

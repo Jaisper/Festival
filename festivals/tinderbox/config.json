@@ -6,6 +6,12 @@
   "city": "Odense (Tusindårsskoven)",
   "website": "https://www.tinderbox.dk/",
   "programUrl": "https://www.tinderbox.dk/",
+  "lineup": {
+    "adapter": "spotify",
+    "url": "https://open.spotify.com/playlist/1rYeIvMuT6IzlgLfgvLQBE",
+    "owner": "tinderbox_dk",
+    "verify": true
+  },
   "edition": {
     "year": 2027,
     "start": "2027-06-24",

@@ -227,7 +227,7 @@ test('spotify: festivalens playliste – første kunstner pr. nummer, én gang, 
     ], next: null });
     return Response.json({ name: 'Fest 2027', owner: { id: 'festofficial', display_name: 'Fest' } });
   };
-  const festival = { id: 'nofile' };
+  const festival = { id: 'nofile', edition: { year: 2027 } };
   const source = { url: `https://open.spotify.com/playlist/${id}`, artistUrl: 'https://fest.test/a/{slug}', owner: 'festofficial' };
   const env = { SPOTIFY_CLIENT_ID: 'x', SPOTIFY_CLIENT_SECRET: 'y' };
   const found = await fetchLineup(source, { festival, env, fetchImpl, log: () => {} });
@@ -238,4 +238,5 @@ test('spotify: festivalens playliste – første kunstner pr. nummer, én gang, 
   await assert.rejects(fetchLineup({ ...source, owner: 'someoneelse' }, { festival, env, fetchImpl, log: () => {} }), /ikke festivalens konto/);
   await assert.rejects(fetchLineup({ ...source, owner: undefined }, { festival, env, fetchImpl, log: () => {} }), /sæt lineup.owner til "festofficial"/);
   assert.deepEqual(await fetchLineup(source, { festival, env: {}, fetchImpl, log: () => {} }), [], 'uden nøgler: kun manuel liste');
+  await assert.rejects(fetchLineup(source, { festival: { ...festival, edition: { year: 2028 } }, env, fetchImpl, log: () => {} }), /nævner ikke 2028/);
 });

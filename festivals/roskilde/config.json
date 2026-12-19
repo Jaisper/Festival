@@ -7,8 +7,9 @@
   "website": "https://www.roskilde-festival.dk/",
   "programUrl": "https://www.roskilde-festival.dk/program",
   "lineup": {
-    "adapter": "manual",
-    "url": "https://www.roskilde-festival.dk/program",
+    "adapter": "spotify",
+    "url": "https://open.spotify.com/playlist/3BeLkBX5h44oWg2umtoExW",
+    "owner": "roskildefestival14",
     "file": "lineup.txt",
     "artistUrl": "https://www.roskilde-festival.dk/program/musik/{slug}",
     "verify": true
