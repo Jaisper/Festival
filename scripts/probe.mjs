@@ -123,6 +123,17 @@ export function robotsFor(text, agent = 'festival-platform-bot') {
 }
 
 async function main(urls) {
+  if (urls[0] === 'spotify-find') {
+    const { findPlaylists } = await import('./spotify-find.mjs');
+    return findPlaylists();
+  }
+  if (urls[0] === 'lineup') {
+    // Dry run of the lineup fetch on GitHub's servers (nothing is committed): node scripts/lineup.mjs [--only <id>].
+    const { execFileSync } = await import('node:child_process');
+    execFileSync(process.execPath, ['scripts/lineup.mjs', ...urls.slice(1)], { stdio: 'inherit' });
+    const { execSync } = await import('node:child_process');
+    return console.log(execSync('git status --short app/data', { encoding: 'utf8' }));
+  }
   for (const url of urls) {
     console.log(`\n=== ${url}`);
     for (const [name, headers] of Object.entries(VARIANTS)) {

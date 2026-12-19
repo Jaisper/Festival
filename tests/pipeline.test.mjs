@@ -5,6 +5,7 @@ import { join } from 'node:path';
 import { ROOT, loadFestivals } from '../scripts/lib.mjs';
 import { extractArtists, decodeEntities } from '../scripts/adapters/links.mjs';
 import { parseManual } from '../scripts/adapters/manual.mjs';
+import { playlistId } from '../scripts/adapters/spotify.mjs';
 import { mergeLineup, inWindow } from '../scripts/lineup.mjs';
 
 const source = { url: 'https://example.test/program/', artistPath: '^https://example\\.test/artist/([a-z0-9-]+)/?$' };
@@ -77,6 +78,11 @@ test('lineup-kilder: artistPath er gyldig regex med en gruppe til slug (links); 
     if (f.lineup.adapter === 'manual') {
       assert.ok(f.lineup.file && existsSync(join(ROOT, 'festivals', f.id, f.lineup.file)), `${f.id}: ${f.lineup.file} mangler`);
       parseManual(readFileSync(join(ROOT, 'festivals', f.id, f.lineup.file), 'utf8'), f.lineup);
+      continue;
+    }
+    if (f.lineup.adapter === 'spotify') {
+      assert.ok(playlistId(f.lineup.url), `${f.id}: lineup.url skal være en Spotify-playliste`);
+      if (f.lineup.file) parseManual(readFileSync(join(ROOT, 'festivals', f.id, f.lineup.file), 'utf8'), f.lineup);
       continue;
     }
     assert.ok(f.lineup.url.startsWith(new URL(f.website).origin), `${f.id}: kilden skal være festivalens egen side`);
@@ -200,4 +206,37 @@ test('dage: en dato fra kilden bliver en festivaldag – kun inden for festivale
   assert.deepEqual(festivalDay(edition, '2027-08-08'), { key: 'son_8', label: 'Søndag 8/8', date: '2027-08-08' });
   assert.equal(festivalDay(edition, '2027-08-09'), null);
   assert.equal(festivalDay(edition, 'Søn'), null);
+});
+
+// Adapter "spotify" (festival's own playlist via the official Web API) – mocked Spotify.
+test('spotify: festivalens playliste – første kunstner pr. nummer, én gang, kun fra festivalens konto', async () => {
+  const { fetchLineup, playlistId: pid } = await import('../scripts/adapters/spotify.mjs');
+  const id = '37i9dQZF1DXcBWIGoYBM5M';
+  assert.equal(pid(`https://open.spotify.com/playlist/${id}?si=abc`), id);
+  assert.equal(pid(`https://open.spotify.com/intl-da/playlist/${id}`), id);
+  assert.equal(pid('https://example.com/x'), null);
+  const calls = [];
+  const fetchImpl = async (url) => {
+    calls.push(String(url));
+    if (String(url).includes('accounts.spotify.com')) return Response.json({ access_token: 't' });
+    if (String(url).includes('/items?')) return Response.json({ items: [
+      { track: { artists: [{ id: '1', name: 'Alpha' }, { id: '9', name: 'Featured Guest' }] } },
+      { track: { artists: [{ id: '2', name: 'Beta Band' }] } },
+      { track: { artists: [{ id: '1', name: 'Alpha' }] } },
+      { track: null },
+    ], next: null });
+    return Response.json({ name: 'Fest 2027', owner: { id: 'festofficial', display_name: 'Fest' } });
+  };
+  const festival = { id: 'nofile', edition: { year: 2027 } };
+  const source = { url: `https://open.spotify.com/playlist/${id}`, artistUrl: 'https://fest.test/a/{slug}', owner: 'festofficial' };
+  const env = { SPOTIFY_CLIENT_ID: 'x', SPOTIFY_CLIENT_SECRET: 'y' };
+  const found = await fetchLineup(source, { festival, env, fetchImpl, log: () => {} });
+  assert.deepEqual(found, [
+    { slug: 'alpha', name: 'Alpha', url: 'https://fest.test/a/alpha' },
+    { slug: 'beta-band', name: 'Beta Band', url: 'https://fest.test/a/beta-band' },
+  ]);
+  await assert.rejects(fetchLineup({ ...source, owner: 'someoneelse' }, { festival, env, fetchImpl, log: () => {} }), /ikke festivalens konto/);
+  await assert.rejects(fetchLineup({ ...source, owner: undefined }, { festival, env, fetchImpl, log: () => {} }), /sæt lineup.owner til "festofficial"/);
+  assert.deepEqual(await fetchLineup(source, { festival, env: {}, fetchImpl, log: () => {} }), [], 'uden nøgler: kun manuel liste');
+  await assert.rejects(fetchLineup(source, { festival: { ...festival, edition: { year: 2028 } }, env, fetchImpl, log: () => {} }), /nævner ikke 2028/);
 });

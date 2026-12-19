@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
     inputs:
       urls:
-        description: 'Adresser, adskilt af mellemrum'
+        description: 'Adresser, adskilt af mellemrum – eller spotify-find'
         required: true
 
 permissions:
@@ -21,3 +21,7 @@ jobs:
         with:
           node-version: '22'
       - run: node scripts/probe.mjs ${{ inputs.urls }}
+        env:
+          # Kun til »spotify-find« (spec 002 FR-007): søg festivalernes playlister via Spotifys Web API.
+          SPOTIFY_CLIENT_ID: ${{ secrets.SPOTIFY_CLIENT_ID }}
+          SPOTIFY_CLIENT_SECRET: ${{ secrets.SPOTIFY_CLIENT_SECRET }}

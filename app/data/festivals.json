@@ -9,6 +9,12 @@
       "city": "København (byens gader)",
       "website": "https://www.cphdistortion.dk/",
       "programUrl": "https://www.cphdistortion.dk/",
+      "lineup": {
+        "adapter": "spotify",
+        "url": "https://open.spotify.com/playlist/47Y5Fpi7B1xP963KmCCTvp",
+        "owner": "distortionfestival",
+        "verify": true
+      },
       "edition": {
         "year": 2027,
         "start": "2027-06-02",
@@ -45,6 +51,12 @@
       "city": "Aarhus (Eskelunden)",
       "website": "https://www.northside.dk/",
       "programUrl": "https://www.northside.dk/",
+      "lineup": {
+        "adapter": "spotify",
+        "url": "https://open.spotify.com/playlist/0fImJjR2llD0P6M3D1YP6o",
+        "owner": "northsidefestival",
+        "verify": true
+      },
       "edition": {
         "year": 2027,
         "start": "2027-06-10",
@@ -125,6 +137,12 @@
       "city": "Odense (Tusindårsskoven)",
       "website": "https://www.tinderbox.dk/",
       "programUrl": "https://www.tinderbox.dk/",
+      "lineup": {
+        "adapter": "spotify",
+        "url": "https://open.spotify.com/playlist/1rYeIvMuT6IzlgLfgvLQBE",
+        "owner": "tinderbox_dk",
+        "verify": true
+      },
       "edition": {
         "year": 2027,
         "start": "2027-06-24",
@@ -162,8 +180,9 @@
       "website": "https://www.roskilde-festival.dk/",
       "programUrl": "https://www.roskilde-festival.dk/program",
       "lineup": {
-        "adapter": "manual",
-        "url": "https://www.roskilde-festival.dk/program",
+        "adapter": "spotify",
+        "url": "https://open.spotify.com/playlist/3BeLkBX5h44oWg2umtoExW",
+        "owner": "roskildefestival14",
         "file": "lineup.txt",
         "artistUrl": "https://www.roskilde-festival.dk/program/musik/{slug}",
         "verify": true

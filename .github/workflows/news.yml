@@ -58,6 +58,9 @@ jobs:
         id: lineup
         if: steps.when.outputs.go == 'true'
         continue-on-error: true
+        env:
+          SPOTIFY_CLIENT_ID: ${{ secrets.SPOTIFY_CLIENT_ID }}
+          SPOTIFY_CLIENT_SECRET: ${{ secrets.SPOTIFY_CLIENT_SECRET }}
         run: node scripts/lineup.mjs
 
       - name: AI-tekst om nye navne (Wikipedia/festivalens side + Groq; springes over uden GROQ_API_KEY)

@@ -13,8 +13,9 @@ import { ROOT, loadFestivals, readJson } from './lib.mjs';
 import * as links from './adapters/links.mjs';
 import * as manual from './adapters/manual.mjs';
 import * as embedded from './adapters/embedded.mjs';
+import * as spotify from './adapters/spotify.mjs';
 
-const ADAPTERS = { links, manual, embedded };
+const ADAPTERS = { links, manual, embedded, spotify };
 export const MAX_REMOVED_SHARE = 0.2;
 
 export const lineupPath = (festival) => join(ROOT, 'app', 'data', festival.id, String(festival.edition.year), 'lineup.json');
@@ -122,8 +123,8 @@ async function main(args) {
     }
     try {
       const found = await ADAPTERS[festival.lineup.adapter].fetchLineup(festival.lineup, { festival });
-      if (!found.length && festival.lineup.adapter === 'manual') {
-        console.log(`${festival.id}: ingen navne i festivals/${festival.id}/${festival.lineup.file} endnu – springes over`);
+      if (!found.length && (festival.lineup.adapter === 'manual' || ADAPTERS[festival.lineup.adapter].emptyIsOk)) {
+        console.log(`${festival.id}: ingen navne endnu – springes over`);
         continue;
       }
       const { lineup, changes } = mergeLineup(readLineup(festival), found, { festival, today });
