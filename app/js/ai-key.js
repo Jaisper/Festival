@@ -11,7 +11,12 @@ export const validKey = (k) => /^gsk_\w{20,}$/.test(k);
 
 // The settings box. `shared`: whether the site has a shared key (Worker), so the text can say the own key is optional.
 export function keySettings({ shared = false, onChange = () => {}, open = false } = {}) {
-  const input = el('input', { type: 'password', class: 'rec-key', autocomplete: 'off', placeholder: 'gsk_…', 'aria-label': 'Groq API-nøgle' });
+  // A text field shown as dots (CSS), not type=password: a password field makes browsers treat the page as a login
+  // and offer saved passwords in the search field (owner's report).
+  const input = el('input', {
+    type: 'text', class: 'rec-key', autocomplete: 'off', autocapitalize: 'off', spellcheck: 'false',
+    'data-1p-ignore': '', 'data-lpignore': 'true', placeholder: 'gsk_…', 'aria-label': 'Groq API-nøgle',
+  });
   const note = el('p', { class: 'small rec-key-note', role: 'status' });
   const state = () => {
     note.textContent = readKey() ? '✓ Din egen nøgle bruges på alle festivaler.'

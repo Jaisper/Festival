@@ -393,6 +393,7 @@ body[data-festival] .card { border-radius: 3px; border: 1px solid color-mix(in s
   background: var(--surface); color: var(--text); border: 1px solid color-mix(in srgb, var(--text) 20%, transparent);
 }
 .rec-own::placeholder, .rec-key::placeholder { color: var(--muted); }
+.rec-key:not(:placeholder-shown) { -webkit-text-security: disc; text-security: disc; } /* the key as dots, without a password field */
 .rec-counter { margin: 16px 0 0; color: var(--muted); font-size: .95rem; }
 .rec-actions { display: flex; justify-content: center; align-items: center; flex-wrap: wrap; gap: 10px; margin-top: 14px; }
 .rec-go { padding: 14px 26px; font-size: 1.05rem; }
