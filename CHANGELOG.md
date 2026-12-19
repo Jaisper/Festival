@@ -1,6 +1,9 @@
 # Changelog
 
 ## Ikke udgivet
+- Forsidens nyheder: navnene står i forsidens lyse skrift – Roskildes mørke tekst forsvandt på den mørkeblå baggrund
+  (festivalfarven bliver i overskriften). Alle udgaver fra den nyeste uge vises åbne, så festivaler med navne fra
+  en dag før (fx Copenhell og Smukfest) ikke gemmer sig under »Tidligere uger«. v19.
 - QR-kode til delte planer (005 FR-006): »Vis QR-kode« i del-panelet viser planens link som QR-kode med dine
   initialer stort ved siden af – venner scanner den med kameraet. Koden tegnes lokalt i `js/qr.js` (ingen ekstern
   tjeneste), følger planen, mens den er åben, og er testet bit for bit mod en uafhængig encoder. v18.
