@@ -30,7 +30,7 @@ export function buildProgram(lineup) {
       const stage = stageById.get(p.stageId) ?? null;
       const duration = p.start && p.end ? ((minutes(p.end) - minutes(p.start) + 1440) % 1440) || DEFAULT_DURATION
         : stage?.defaultDuration ?? DEFAULT_DURATION;
-      return { id: p.id, name: artists.get(p.artistId)?.name ?? p.artistId, url: p.url, day: p.day ?? null, start: p.start ?? null, stage, duration };
+      return { id: p.id, artistId: p.artistId, name: artists.get(p.artistId)?.name ?? p.artistId, url: p.url, day: p.day ?? null, start: p.start ?? null, stage, duration };
     });
 
   const dayKeys = new Set((lineup.days ?? []).map((d) => d.key));

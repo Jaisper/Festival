@@ -1,6 +1,9 @@
 # Changelog
 
 ## Ikke udgivet
+- 006 revision 1: AI-anbefalinger på festivalsiderne som i den gamle app – ♡ på navne, man kan lide, favoritgenrer fra
+  festivalens egen lineup, op til tre egne favoritkunstnere og egen Groq-nøgle (kun i browseren). Rangeret liste med
+  dag/scene og begrundelse; forslagene lyser op i programmet (top 10 i guld). Kun kunstnere fra lineup.
 - Ugentlig kørsel kan ikke længere trække ud: AI-teksten stopper, når Groq ikke har svaret for to navne i træk, og
   efter højst 12 minutter (`--minutes`); trinnet har desuden et loft på 20 minutter. Navne uden tekst prøves igen
   næste uge. Commit-trinnet henter main før push, så en merge under kørslen ikke giver afvist push.

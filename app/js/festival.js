@@ -3,6 +3,7 @@
 import { BASE, loadFestivals, applyTheme, dateRange, countdown, el, registerServiceWorker } from './core.js';
 import { installCard } from './install.js';
 import { renderProgram } from './program.js';
+import { createLikes, recommendSection } from './recommend-view.js';
 import { readFollowed, toggleFollow } from './news.js';
 
 const app = document.getElementById('app');
@@ -14,6 +15,13 @@ export function pickYear(festival, requested) {
   if (years.includes(requested)) return requested;
   if (years.includes(festival.edition.year)) return festival.edition.year;
   return years.length ? Math.max(...years) : null;
+}
+
+// Program with ♥ on every card, and the AI recommender under it (spec 006).
+function withRecommender(festival, lineup) {
+  const likes = createLikes(festival.id, lineup.year);
+  const program = renderProgram({ festival, lineup, likes });
+  return [program, recommendSection({ festival, lineup, likes, programRoot: program })];
 }
 
 async function programSection(festival) {
@@ -32,7 +40,7 @@ async function programSection(festival) {
         el('h2', { id: 'program-h', class: 'section-label' }, `Program ${year}`),
         older ? el('p', { class: 'program-note' }, `Programmet for ${festival.edition.year} er ikke annonceret endnu. Her er programmet fra ${year}.`) : null,
         officialLink),
-      renderProgram({ festival, lineup }));
+      ...withRecommender(festival, lineup));
   } catch {
     return intro('Programmet kunne ikke hentes. Prøv igen, når du har net.');
   }

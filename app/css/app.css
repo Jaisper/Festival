@@ -380,3 +380,53 @@ body[data-festival] .tl-stage { font-family: var(--display); font-weight: 400; l
 body[data-festival] .tl-hour { color: var(--time); font-weight: 700; }
 body[data-festival] .card { border-radius: 3px; border: 1px solid color-mix(in srgb, var(--text) 12%, transparent); margin-top: 28px; }
 @media (prefers-reduced-motion: reduce) { body[data-festival] .band { transition: none; } }
+
+/* AI recommender (spec 006) – after the old app: ♥ on the cards, genre chips, ranked list, top 10 marked in gold */
+.band-like {
+  appearance: none; display: grid; place-items: center; width: 30px; height: 32px; padding: 0; cursor: pointer;
+  background: none; border: 0; font: inherit; font-size: 1.15rem; line-height: 1; color: var(--muted);
+}
+.band.liked .band-like { color: var(--time); }
+.band.liked { box-shadow: inset 3px 0 0 var(--time); }
+.band.recommended { border-color: var(--pop) !important; }
+.band.recommended.top { border: 2px solid var(--time) !important; box-shadow: 0 0 10px color-mix(in srgb, var(--time) 25%, transparent); }
+.rec-badge {
+  justify-self: start; padding: 0 6px; margin-bottom: 2px; border-radius: 2px; font: 700 .68rem/1.5 var(--mono, monospace);
+  background: var(--time); color: var(--surface);
+}
+.band-like:focus-visible { outline: 3px solid var(--highlight); outline-offset: 2px; }
+
+.recommend { max-width: 860px; margin: 40px auto 8px; padding-top: 26px; text-align: center; border-top: 1px solid color-mix(in srgb, var(--text) 15%, transparent); }
+.recommend .section-label { font-size: clamp(1.4rem, 4vw, 1.9rem); }
+.rec-sub { margin: 22px 0 10px; font: 400 1.05rem var(--display, sans-serif); text-transform: uppercase; letter-spacing: .14em; }
+.rec-sub span { font: .85rem system-ui, sans-serif; letter-spacing: 0; text-transform: none; color: var(--muted); }
+.genre-grid { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; }
+.genre-chip {
+  appearance: none; min-height: 40px; padding: 6px 14px; cursor: pointer; border-radius: 3px;
+  background: var(--surface); color: var(--muted); border: 2px solid color-mix(in srgb, var(--text) 18%, transparent);
+  font: 400 .95rem var(--display, sans-serif); letter-spacing: .05em; text-transform: capitalize;
+}
+.genre-chip[aria-pressed="true"] { color: var(--text); border-color: var(--time); background: color-mix(in srgb, var(--surface) 85%, var(--time)); }
+.genre-chip:focus-visible, .rec-own:focus-visible, .rec-key:focus-visible { outline: 3px solid var(--highlight); outline-offset: 2px; }
+.rec-own, .rec-key {
+  width: 100%; max-width: 560px; min-height: 46px; padding: 10px 14px; font: inherit; text-align: center; border-radius: 3px;
+  background: var(--surface); color: var(--text); border: 1px solid color-mix(in srgb, var(--text) 20%, transparent);
+}
+.rec-own::placeholder, .rec-key::placeholder { color: var(--muted); }
+.rec-counter { margin: 16px 0 0; color: var(--muted); font-size: .95rem; }
+.rec-actions { display: flex; justify-content: center; align-items: center; flex-wrap: wrap; gap: 10px; margin-top: 14px; }
+.rec-go { padding: 14px 26px; font-size: 1.05rem; }
+.rec-status { min-height: 1.4em; margin: 12px 0 0; color: var(--muted); font-size: .9rem; }
+.rec-results { list-style: none; margin: 18px 0 0; padding: 0; text-align: left; }
+.rec-item { display: grid; grid-template-columns: 3rem 1fr; gap: 12px; padding: 14px 4px; border-bottom: 1px solid color-mix(in srgb, var(--text) 12%, transparent); }
+.rec-item.top { box-shadow: inset 3px 0 0 var(--time); padding-left: 12px; }
+.rec-rank { font: 400 2rem/1 var(--display, sans-serif); color: var(--pop); text-align: right; }
+.rec-body { display: grid; gap: 3px; }
+.rec-name { font: 400 1.3rem/1.1 var(--display, sans-serif); text-transform: uppercase; letter-spacing: .03em; color: var(--text); }
+.rec-when { font-size: .85rem; font-weight: 700; color: var(--time); }
+.rec-reason { margin: 2px 0 0; line-height: 1.55; }
+.rec-settings { margin: 26px auto 0; max-width: 560px; padding: 14px 16px; text-align: center; border-radius: 3px; background: var(--surface); border: 1px solid color-mix(in srgb, var(--text) 12%, transparent); }
+.rec-settings summary { cursor: pointer; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; font-size: .85rem; min-height: 32px; }
+.rec-key-row { display: flex; gap: 8px; justify-content: center; flex-wrap: wrap; }
+.rec-key-row .rec-key { flex: 1 1 240px; }
+.rec-key-note { margin: 8px 0 0; color: var(--muted); }
