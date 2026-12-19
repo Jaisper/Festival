@@ -1,6 +1,8 @@
 # Changelog
 
 ## Ikke udgivet
+- Workflow *Deploy AI-Worker*: deployer den fælles Groq-nøgles Worker via Cloudflare API-token (GitHub-secrets),
+  lægger nøglen som Worker-secret og skriver adressen i site.json. Vejledning i worker/README.md.
 - Programmet: kun +-knappen lægger et navn i planen – et tryk på kortet eller navnet gør ikke længere (ejerens ønske).
   Navnet åbner kunstnersiden. Service worker v11.
 - Kontrol-playliste (`lineup.check`): navne på en Spotify-playliste, som kilden mangler, vises som advarsel i den
