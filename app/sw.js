@@ -1,7 +1,7 @@
 // Offline cache – knows no festival by name (constitution I).
 // Shell: pre-cached. Everything else same-origin (festival pages, icons): stale-while-revalidate.
 // Data (data/*.json): network-first with cache fallback. Bump VERSION when shell files change.
-const VERSION = 'v11';
+const VERSION = 'v12';
 const SHELL = `shell-${VERSION}`;
 const RUNTIME = 'runtime';
 const SHELL_URLS = [
@@ -13,13 +13,18 @@ const SHELL_URLS = [
 ];
 
 self.addEventListener('install', (event) => {
-  event.waitUntil(caches.open(SHELL).then((c) => c.addAll(SHELL_URLS)).then(() => self.skipWaiting()));
+  // cache: 'reload' – never take the shell from the browser's HTTP cache (GitHub Pages keeps files 10 minutes),
+  // or a new version could be installed with yesterday's files.
+  event.waitUntil(caches.open(SHELL)
+    .then((c) => c.addAll(SHELL_URLS.map((u) => new Request(u, { cache: 'reload' }))))
+    .then(() => self.skipWaiting()));
 });
 
 self.addEventListener('activate', (event) => {
   event.waitUntil(
     caches.keys()
-      .then((keys) => Promise.all(keys.filter((k) => k.startsWith('shell-') && k !== SHELL).map((k) => caches.delete(k))))
+      // A new version also clears the runtime cache: it may hold older copies of the shell files.
+      .then((keys) => Promise.all(keys.filter((k) => k !== SHELL).map((k) => caches.delete(k))))
       .then(() => self.clients.claim()));
 });
 
@@ -36,8 +41,9 @@ self.addEventListener('fetch', (event) => {
     event.respondWith(fetch(req).then((res) => put(req, res)).catch(() => caches.match(req)));
     return;
   }
-  event.respondWith(caches.match(req).then((hit) => {
+  // The shell of this version first, then stale-while-revalidate from the runtime cache.
+  event.respondWith(caches.open(SHELL).then((c) => c.match(req)).then((shell) => shell || caches.open(RUNTIME).then((c) => c.match(req)).then((hit) => {
     const network = fetch(req).then((res) => put(req, res)).catch(() => hit);
     return hit || network;
-  }));
+  })));
 });
