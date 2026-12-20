@@ -15,7 +15,7 @@
 - [ ] T105 Metalreglen også for navne uden genrer (fx via Copenhell-profilen): Roskilde får Cryptopsy og Gwar
 
 ## Version 2 – turnédatoer
-- [ ] T201 Ejeren: gratis nøgle på developer.ticketmaster.com → GitHub-secret `TICKETMASTER_API_KEY`
+- [-] T201 Ejeren: gratis nøgle på developer.ticketmaster.com – udgår (kræver virksomhed); erstattet af version 4
 - [ ] T202 `scripts/tours.mjs` + tests mod gemte svar (sider, festival-begivenheder, kun kommende, eksklusionsliste)
 - [ ] T203 `reach.json`-cache for navne uden for appens programmer
 - [ ] T204 `tourRumours` i `rumours.js` (hul / nærhed / stil) + tests
@@ -34,3 +34,10 @@
   navne«), ikke rygter → kun overskrifter med rygteord (rygte, gæt, bud på, book de her, kan erstatte, leak, gerucht …
   eller spørgsmålstegn til sidst); gemte overskrifter filtreres også. Tilbage: 3 for Roskilde. Ingen falske træf på
   festivalnavnene.
+
+## Version 4 – andre europæiske festivaler (MusicBrainz)
+- [X] T401 Måling af MusicBrainz' dækning (koncerter: tynd; festivaler 2027: god for metal/rock)
+- [X] T402 `scripts/eu-festivals.mjs` (søgning, steder, optrædende, Wikidata-SPARQL, cache) + `tests/eu-festivals.test.mjs`
+- [X] T403 `rumours.js`: europæiske optrædener + `tourHole`; visning med by og MusicBrainz-link; tests
+- [X] T404 Ugentligt trin i `program-daily.yml` (`git add app cache`)
+- [ ] T405 Første rigtige kørsel i Actions (herfra afviste MusicBrainz den delte proxy med 503) og justering

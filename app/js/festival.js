@@ -44,7 +44,8 @@ function rumourSection(festival, festivals, lineup, site) {
       }));
     const feeds = await loadJson('data/rumours/feeds.json');
     const headlines = feeds?.festivals?.[festival.id] ?? [];
-    const list = rumoursFor(festival, festivals, lineups, { headlines });
+    const europe = (await loadJson('data/rumours/europe.json'))?.artists ?? [];
+    const list = rumoursFor(festival, festivals, lineups, { headlines, europe });
     box.replaceChildren(list.length
       ? el('ul', { class: 'rumours-ul', role: 'list' }, list.map((r) => el('li', { class: 'rumour' },
         el('div', { class: 'rumour-head' },
@@ -53,8 +54,12 @@ function rumourSection(festival, festivals, lineup, site) {
             '●'.repeat(r.strength) + '○'.repeat(3 - r.strength))),
         el('p', { class: 'rumour-why small' }, 'Spiller ',
           r.appearances.map((a, i) => [i ? ', ' : '',
-            el('a', { href: `${BASE}${a.festival.path}?year=${a.festival.edition.year}#${encodeURIComponent(a.performanceId)}` },
-              a.festival.shortName, a.date ? ` ${dayFmt.format(new Date(`${a.date}T12:00:00Z`))}` : '')]),
+            el('a', a.external
+              ? { href: a.festival.url, rel: 'noopener', target: '_blank', title: 'MusicBrainz' }
+              : { href: `${BASE}${a.festival.path}?year=${a.festival.edition.year}#${encodeURIComponent(a.performanceId)}` },
+              a.festival.shortName, a.external && a.festival.city ? ` (${a.festival.city})` : '',
+              a.date ? ` ${dayFmt.format(new Date(`${a.date}T12:00:00Z`))}` : '')]),
+          r.hole ? ' · hul i turnéen lige her' : '',
           r.fit.length ? ` · stil: ${r.fit.join(', ')}` : '',
           ` · Wikipedia på ${r.wikipedias} sprog`),
         r.mentions.length ? el('p', { class: 'rumour-why small' }, 'Nævnt af ',
@@ -64,7 +69,7 @@ function rumourSection(festival, festivals, lineup, site) {
   };
   return el('details', { class: 'card rumours', ontoggle: load },
     el('summary', {}, 'Rygtebørsen – ikke bekræftet'),
-    el('p', { class: 'small muted' }, `Store navne (Wikipedia på mindst ${BIG_NAME} sprog) fra de andre festivaler i appen, der spiller tæt på i tid – og passer i stilen, hvor vi kan se det. Et gæt ud fra programmerne, ikke annonceret af ${festival.shortName}.`),
+    el('p', { class: 'small muted' }, `Store navne (Wikipedia på mindst ${BIG_NAME} sprog), der spiller tæt på i tid – på de andre festivaler i appen eller andre europæiske festivaler (MusicBrainz) – og passer i stilen, hvor vi kan se det. Et gæt, ikke annonceret af ${festival.shortName}.`),
     box,
     rumourLinks(festival, site));
 }
