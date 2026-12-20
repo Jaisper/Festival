@@ -1,8 +1,8 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { _test } from '../scripts/adapters/roskilde.mjs';
+import { _test } from '../scripts/adapters/official.mjs';
 
-test('Roskilde adapter extracts artist links from the official programme', () => {
+test('Official programme adapter extracts artist links from the official programme', () => {
   const html = '<a href="/program/musik/tame-impala">Tame Impala</a><a href="/program/musik/adela">Adéla</a>';
   const artists = _test.collectArtists(html, 'https://www.roskilde-festival.dk/program');
   assert.equal(artists.length, 2);
