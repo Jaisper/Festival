@@ -79,7 +79,8 @@ async function main() {
             el('span', { class: 'sr-only' }, ` – officielt program hos ${festival.shortName}, åbner festivalens side`))),
         el('p', { class: 'fest-sub' }, `${dateRange(edition)} · ${festival.city}`)),
       await programSection(festival),
-      installCard(festival));
+      // null when the page already runs as an installed app – replaceChildren would print it as »null«.
+      installCard(festival) ?? '');
     document.title = `${festival.name} ${edition.year}`;
     focusFromHash();
   } catch (err) {

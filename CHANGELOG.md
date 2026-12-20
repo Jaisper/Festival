@@ -1,6 +1,7 @@
 # Changelog
 
 ## Ikke udgivet
+- Festivalsiden skrev »null« nederst, når appen var installeret på hjemmeskærmen (genvejskortet vises ikke dér). v25.
 - Ejerens rækkefølge på forsiden, i festivalvalget og i nyhederne: Copenhell, Roskilde, Smukfest, Tinderbox, NorthSide,
   Distortion (`order` i config; dato bruges kun ved lige). Den nyeste uges nyheder vises som én liste i den
   rækkefølge, uanset hvilken dag udgaverne kom. v24.
