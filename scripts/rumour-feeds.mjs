@@ -67,6 +67,11 @@ export function robotsAllows(robots, path, bot = 'festival-platform-bot') {
   return best ? best.allow : true;
 }
 
+// Only headlines that speculate (rumours, guesses, wish lists, leaks) – plain news about a festival is not a rumour.
+// Danish, English and Dutch (Festileaks), matched on the normalized title.
+export const RUMOUR_WORDS = /\b(rygte\w*|gaet\w*|gaette\w*|spekul\w*|bud pa|onske\w*|book de her|kunne|kan erstatte|erstatte|laek\w*|leak\w*|rumou?r\w*|gerucht\w*|voorspel\w*|predict\w*|speculat\w*)\b/;
+export const isRumour = (title) => RUMOUR_WORDS.test(normalize(title)) || /\?\s*$/.test(title);
+
 const padded = (s) => ` ${normalize(s)} `;
 const mentions = (title, term) => term.length > 1 && padded(title).includes(` ${term} `);
 
@@ -88,7 +93,7 @@ export function matchHeadlines(items, festivals, names) {
   const out = {};
   for (const f of festivals) {
     const terms = festivalTerms(f);
-    const hits = items.filter((i) => terms.some((t) => mentions(i.title, t)));
+    const hits = items.filter((i) => isRumour(i.title) && terms.some((t) => mentions(i.title, t)));
     if (hits.length) out[f.id] = hits.map((i) => ({ ...i, names: [...names].filter(([k]) => mentions(i.title, k)).map(([, n]) => n) }));
   }
   return out;
@@ -147,7 +152,9 @@ export async function updateFeeds({ feeds, festivals, lineups, prev = {}, today,
       log(`${feed.label}: ${err.message} – beholder de gamle overskrifter`);
     }
   }
-  return { checked: today, feeds: meta, festivals: mergeHeadlines(prev.festivals, fresh, today) };
+  // Old headlines pass the same test again, so a stricter filter also cleans what is already saved.
+  const kept = Object.fromEntries(Object.entries(prev.festivals ?? {}).map(([id, l]) => [id, l.filter((h) => isRumour(h.title))]));
+  return { checked: today, feeds: meta, festivals: mergeHeadlines(kept, fresh, today) };
 }
 
 async function main(args) {

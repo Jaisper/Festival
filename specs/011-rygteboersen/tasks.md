@@ -30,4 +30,7 @@
 - [X] T304 `scripts/rumour-feeds.mjs`: Festileaks/Soundvenue/GAFFA-feeds → overskrifter, der nævner festivalen
   (robots.txt, ETag, 180 dage, højst 20 pr. festival); dagligt i `program-daily.yml`; `tests/rumour-feeds.test.mjs`
 - [X] T305 »Nævnt af <kilde>« ved store navne i Rygtebørsen + listen »I medierne«; SW v29
-- [ ] T306 Første rigtige kørsel: tjek træf og falske træf (fx »Distortion« som ord)
+- [X] T306 Første rigtige kørsel (20/12): GAFFA gav 34 træf, men næsten alle var nyheder (»Smukfest annoncerer 17 nye
+  navne«), ikke rygter → kun overskrifter med rygteord (rygte, gæt, bud på, book de her, kan erstatte, leak, gerucht …
+  eller spørgsmålstegn til sidst); gemte overskrifter filtreres også. Tilbage: 3 for Roskilde. Ingen falske træf på
+  festivalnavnene.
