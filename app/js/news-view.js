@@ -44,7 +44,9 @@ export function issueSection({ festival: f, year, first, items }) {
 
 // The sections of one issue for the followed festivals (all when none are followed), as elements.
 export function issueSections(issue, followed, byId) {
+  const rank = new Map([...byId.keys()].map((id, i) => [id, i])); // festivals.json order (config: order)
   return sectionsFor(issue, followed)
     .filter((s) => byId.has(s.festival))
+    .sort((a, b) => rank.get(a.festival) - rank.get(b.festival))
     .map((s) => issueSection({ ...s, festival: byId.get(s.festival) }));
 }

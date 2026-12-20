@@ -29,6 +29,11 @@
       "minLength": 1,
       "maxLength": 12
     },
+    "order": {
+      "description": "Ejerens rækkefølge på forsiden og i nyhederne (1 = først)",
+      "type": "integer",
+      "minimum": 1
+    },
     "monogram": {
       "type": "string",
       "pattern": "^[A-ZÆØÅ0-9]{1,3}$"

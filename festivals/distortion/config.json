@@ -1,6 +1,7 @@
 {
   "id": "distortion",
   "name": "Distortion",
+  "order": 6,
   "shortName": "Distortion",
   "monogram": "DI",
   "city": "København (byens gader)",

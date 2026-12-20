@@ -137,9 +137,9 @@ async function newsSection(festivals, site) {
     const issues = await Promise.all(open.map((e) => loadIssue(e.date)));
     body.replaceChildren(...[
       hint ?? '',
-      open.map((e, n) => [
-        el('h3', { class: 'news-title' }, `${issueTitle(e.date)} · ${newsCount(countFor(e, followed))}`),
-        sections(issues[n], followed)]),
+      // The newest week as one list in the owner's festival order (config: order), whichever day each issue came.
+      el('h3', { class: 'news-title' }, `${open.length > 1 ? issueTitle(open[0].date).split(' · ')[0] : issueTitle(open[0].date)} · ${newsCount(open.reduce((n, e) => n + countFor(e, followed), 0))}`),
+      sections({ festivals: issues.flatMap((i) => i?.festivals ?? []) }, followed),
       earlier.length ? el('h3', { class: 'news-title muted' }, 'Tidligere uger') : '',
       earlier.slice(0, 4).map((e) => {
         const box = el('div', { class: 'news-earlier' });

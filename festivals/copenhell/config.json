@@ -1,6 +1,7 @@
 {
   "id": "copenhell",
   "name": "Copenhell",
+  "order": 1,
   "shortName": "Copenhell",
   "monogram": "CH",
   "favicon": "copenhell-favicon.svg",

@@ -14,7 +14,8 @@ export function loadFestivals() {
   return readdirSync(dir, { withFileTypes: true })
     .filter((d) => d.isDirectory() && existsSync(join(dir, d.name, 'config.json')))
     .map((d) => readJson(join(dir, d.name, 'config.json')))
-    .sort((a, b) => a.edition.start.localeCompare(b.edition.start));
+    // The owner's order (config: order) on the front page and in the news; date as tie-breaker.
+    .sort((a, b) => (a.order ?? 99) - (b.order ?? 99) || a.edition.start.localeCompare(b.edition.start));
 }
 
 // Minimal JSON-schema validator covering the keywords used in schemas/ (no dependencies).
