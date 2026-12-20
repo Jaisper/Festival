@@ -1,0 +1,70 @@
+name: Roskilde 2027 – daglig programopdatering
+
+# Holder RF27-lineup ajour via den eksisterende, officielle Spotify-kilde.
+# Eksisterende programfelter (dag, scene og start/slut) bevares ved merge.
+# Roskildes offentlige programside har endnu ikke offentliggjort fuld spilletid/scene for alle navne.
+on:
+  schedule:
+    # 05:17 UTC = 06:17 dansk vintertid / 07:17 dansk sommertid.
+    - cron: '17 5 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: roskilde-2027-program
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Hent repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Opsæt Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Valider eksisterende data og tests
+        run: npm test
+
+      - name: Hent Roskilde 2027-lineup
+        env:
+          SPOTIFY_CLIENT_ID: ${{ secrets.SPOTIFY_CLIENT_ID }}
+          SPOTIFY_CLIENT_SECRET: ${{ secrets.SPOTIFY_CLIENT_SECRET }}
+        run: node scripts/lineup.mjs --only roskilde
+
+      - name: Byg appens statiske data
+        run: npm run build
+
+      - name: Test de genererede data
+        run: npm test
+
+      - name: Gem ændringer
+        id: commit
+        run: |
+          git add app/data/roskilde app/data/festivals.json app/f/roskilde
+          if git diff --cached --quiet; then
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+            echo "Ingen ændringer i Roskilde-programmet."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Opdater Roskilde Festival 2027-program"
+          git pull --rebase origin "${GITHUB_REF_NAME}"
+          git push
+          echo "changed=true" >> "$GITHUB_OUTPUT"
+
+      - name: Udgiv opdateret app
+        if: steps.commit.outputs.changed == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run pages.yml --ref "${GITHUB_REF_NAME}"
