@@ -129,12 +129,17 @@ async function newsSection(festivals, site) {
         : `Første udgave kommer ${schedule}, når festivalerne har annonceret nye navne.`));
       return;
     }
-    const [latest, ...earlier] = mine;
-    const issue = await loadIssue(latest.date);
+    // Everything from the newest issue's week is shown open – a festival whose names came a day earlier must not
+    // hide under »Tidligere uger«. Older issues fold.
+    const weekAgo = new Date(Date.parse(`${mine[0].date}T12:00:00Z`) - 6 * 864e5).toISOString().slice(0, 10);
+    const open = mine.filter((e) => e.date >= weekAgo);
+    const earlier = mine.slice(open.length);
+    const issues = await Promise.all(open.map((e) => loadIssue(e.date)));
     body.replaceChildren(...[
       hint ?? '',
-      el('h3', { class: 'news-title' }, `${issueTitle(latest.date)} · ${newsCount(countFor(latest, followed))}`),
-      sections(issue, followed),
+      open.map((e, n) => [
+        el('h3', { class: 'news-title' }, `${issueTitle(e.date)} · ${newsCount(countFor(e, followed))}`),
+        sections(issues[n], followed)]),
       earlier.length ? el('h3', { class: 'news-title muted' }, 'Tidligere uger') : '',
       earlier.slice(0, 4).map((e) => {
         const box = el('div', { class: 'news-earlier' });
