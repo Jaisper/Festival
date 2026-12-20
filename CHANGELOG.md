@@ -1,6 +1,10 @@
 # Changelog
 
 ## Ikke udgivet
+- 011 v3 – Rygter i medierne: overskrifter fra Festileaks', Soundvenues og GAFFA's officielle RSS-feeds, der nævner
+  festivalen, vises i Rygtebørsen med kilde, dato og link (kun titlen – aldrig brødtekst). Et stort navn i en
+  overskrift får »Nævnt af <kilde>« og rykker op. Hentes dagligt (`scripts/rumour-feeds.mjs`). Constitution 1.2.0
+  (II og VII: citerede rygter og RSS-overskrifter). v29.
 - 011 v3 – »Følg rygterne« i Rygtebørsen: søgelinks til Festileaks, eFestivals-forum og Reddit med festivalens navn og
   år, Clashfinder, og festivalens egne kilder (Roskilde: r/roskildefestival). Kun links. v28.
 - 011 – Rygtebørsen (version 1): foldet sektion på festivalsiden med navne fra de andre festivaler i appen, der

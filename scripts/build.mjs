@@ -37,7 +37,7 @@ if (site.ai?.endpoint && !/^https:\/\/[^\s/]+\/\S*$/.test(site.ai.endpoint)) {
   process.exit(1);
 }
 // Rygtebørsen's links (spec 011 v3): https only; search links carry {q}.
-for (const l of [...(site.rumours?.search ?? []), ...(site.rumours?.links ?? [])]) {
+for (const l of [...(site.rumours?.search ?? []), ...(site.rumours?.links ?? []), ...(site.rumours?.feeds ?? [])]) {
   if (!/^https:\/\//.test(l.url ?? '') || !l.label) {
     console.error(`site.json: rygtelink »${l.label ?? '?'}« skal have label og en https-adresse`);
     process.exit(1);

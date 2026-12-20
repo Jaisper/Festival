@@ -41,6 +41,11 @@ jobs:
         continue-on-error: true
         run: node scripts/reach.mjs --today "$(TZ=Europe/Copenhagen date +%F)"
 
+      - name: Rygter i medierne (officielle RSS-feeds – kun titel, dato og link; spec 011 v3)
+        id: feeds
+        continue-on-error: true
+        run: node scripts/rumour-feeds.mjs --today "$(TZ=Europe/Copenhagen date +%F)"
+
       - name: Byg og test
         run: |
           npm run build

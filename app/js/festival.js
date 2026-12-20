@@ -42,7 +42,9 @@ function rumourSection(festival, festivals, lineup, site) {
         const l = await loadJson(`data/${f.id}/${f.edition.year}/lineup.json`);
         if (l) lineups.set(f.id, l);
       }));
-    const list = rumoursFor(festival, festivals, lineups);
+    const feeds = await loadJson('data/rumours/feeds.json');
+    const headlines = feeds?.festivals?.[festival.id] ?? [];
+    const list = rumoursFor(festival, festivals, lineups, { headlines });
     box.replaceChildren(list.length
       ? el('ul', { class: 'rumours-ul', role: 'list' }, list.map((r) => el('li', { class: 'rumour' },
         el('div', { class: 'rumour-head' },
@@ -54,14 +56,28 @@ function rumourSection(festival, festivals, lineup, site) {
             el('a', { href: `${BASE}${a.festival.path}?year=${a.festival.edition.year}#${encodeURIComponent(a.performanceId)}` },
               a.festival.shortName, a.date ? ` ${dayFmt.format(new Date(`${a.date}T12:00:00Z`))}` : '')]),
           r.fit.length ? ` · stil: ${r.fit.join(', ')}` : '',
-          ` · Wikipedia på ${r.wikipedias} sprog`))))
-      : el('p', { class: 'small muted' }, 'Ingen rygter lige nu – de andre festivalers programmer giver ikke noget bud.'));
+          ` · Wikipedia på ${r.wikipedias} sprog`),
+        r.mentions.length ? el('p', { class: 'rumour-why small' }, 'Nævnt af ',
+          r.mentions.map((m, i) => [i ? ', ' : '', el('a', { href: m.url, rel: 'noopener', target: '_blank' }, m.source)])) : null)))
+      : el('p', { class: 'small muted' }, 'Ingen rygter lige nu – hverken de andre festivalers programmer eller medierne giver et bud.'),
+      headlineList(headlines));
   };
   return el('details', { class: 'card rumours', ontoggle: load },
     el('summary', {}, 'Rygtebørsen – ikke bekræftet'),
     el('p', { class: 'small muted' }, `Store navne (Wikipedia på mindst ${BIG_NAME} sprog) fra de andre festivaler i appen, der spiller tæt på i tid – og passer i stilen, hvor vi kan se det. Et gæt ud fra programmerne, ikke annonceret af ${festival.shortName}.`),
     box,
     rumourLinks(festival, site));
+}
+
+// Quoted headlines about the festival from the media's own feeds (spec 011 v3, constitution II): the headline's own
+// words, source, date and link – nothing rewritten.
+function headlineList(headlines) {
+  if (!headlines.length) return null;
+  return el('div', { class: 'rumour-headlines' },
+    el('h3', { class: 'rumour-sub' }, 'I medierne – rygter, ikke bekræftet'),
+    el('ul', { class: 'rumours-ul', role: 'list' }, headlines.slice(0, 8).map((h) => el('li', { class: 'rumour' },
+      el('a', { href: h.url, rel: 'noopener', target: '_blank' }, `»${h.title}«`),
+      el('p', { class: 'rumour-why small' }, `${h.source}${h.date ? ` · ${dayFmt.format(new Date(`${h.date}T12:00:00Z`))}` : ''}`)))));
 }
 
 // Where people trade rumours (spec 011 v3): links only – nothing is fetched or quoted from them.

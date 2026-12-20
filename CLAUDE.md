@@ -36,7 +36,7 @@
 - `scripts/enrich.mjs` – AI-tekst om nye navne (specs/003 rev. 3): Groq, valideret; gemmes på kunstneren
 - `scripts/artist-sources.mjs` – gratis kilder uden nøgle: Wikidata → Wikipedia, MusicBrainz (genrer), festivalens kunstnerside
 - `.github/workflows/news.yml` – fredag kl. 17: lineup → AI-tekst → udgave → build → commit → deploy
-- `.github/workflows/program-daily.yml` – hver morgen: festivaler med programfil (`lineup.mjs --with-program`) → `reach.mjs` (Wikipedia-sprog pr. navn, specs/011) → build → commit → deploy (specs/010)
+- `.github/workflows/program-daily.yml` – hver morgen: festivaler med programfil (`lineup.mjs --with-program`) → `reach.mjs` (Wikipedia-sprog pr. navn, specs/011) → `rumour-feeds.mjs` (overskrifter fra mediernes RSS → `app/data/rumours/feeds.json`, specs/011 v3) → build → commit → deploy (specs/010)
 - `app/` – statisk PWA, udgives på GitHub Pages
   - `index.html` – festivalvælger; `f/<id>/index.html` – festivalside med eget manifest (eget hjemmeskærmsikon)
   - `js/core.js` (data og tema), `js/app.js` (vælger), `js/festival.js` (festivalside), `js/install.js` (genveje)

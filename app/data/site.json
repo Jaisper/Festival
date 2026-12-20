@@ -27,6 +27,20 @@
         "label": "Clashfinder",
         "url": "https://clashfinder.com/list/"
       }
+    ],
+    "feeds": [
+      {
+        "label": "Festileaks",
+        "url": "https://festileaks.com/feed/"
+      },
+      {
+        "label": "Soundvenue",
+        "url": "https://soundvenue.com/feed"
+      },
+      {
+        "label": "GAFFA",
+        "url": "https://gaffa.dk/rss"
+      }
     ]
   }
 }
