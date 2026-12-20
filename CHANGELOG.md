@@ -1,6 +1,7 @@
 # Changelog
 
 ## Ikke udgivet
+- »Skjul QR-kode« virker: `hidden` vinder nu altid over CSS'ens `display` (QR-boksen blev stående). v20.
 - Forsidens nyheder: navnene står i forsidens lyse skrift – Roskildes mørke tekst forsvandt på den mørkeblå baggrund
   (festivalfarven bliver i overskriften). Alle udgaver fra den nyeste uge vises åbne, så festivaler med navne fra
   en dag før (fx Copenhell og Smukfest) ikke gemmer sig under »Tidligere uger«. v19.

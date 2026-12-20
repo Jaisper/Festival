@@ -430,6 +430,8 @@ body.home .ai-home h2 { color: var(--ink-cream); }
   border: 1px solid color-mix(in srgb, var(--text) 35%, transparent); border-radius: 3px;
 }
 .plan-initials:focus-visible, .friend-remove:focus-visible { outline: 3px solid var(--highlight); outline-offset: 2px; }
+/* hidden must win over display rules such as .plan-qr {display:flex} */
+[hidden] { display: none !important; }
 .plan-qr { display: flex; justify-content: center; align-items: center; gap: 16px; margin: 12px 0 4px; }
 .plan-qr-code { width: min(200px, 52vw); height: auto; aspect-ratio: 1; image-rendering: pixelated; border-radius: 6px; background: #fff; }
 .plan-qr-side { display: flex; flex-direction: column; align-items: center; gap: 4px; max-width: 9em; }
