@@ -42,3 +42,16 @@ test('venner: egen farve pr. ven; nyt link fra samme initialer erstatter planen 
 test('initialer kan læses på hver farve (WCAG AA, 4,5:1)', () => {
   for (const c of PALETTE) assert.ok(contrast(inkOn(c), c) >= 4.5, `${c}: ${contrast(inkOn(c), c).toFixed(2)}`);
 });
+
+test('plan som fil: JSON med samme felter som linket; import af fil eller tekst med link; fremmed festival afvises', async () => {
+  const { planFile, planFileName, readPlanText, encodePlan } = await import('../app/js/plans.js');
+  const file = planFile({ initials: 'jl', festivalId: 'testfest', year: 2027, artistIds: ['alpha', 'beta'], link: 'https://example.org/#plan=x' });
+  assert.deepEqual([file.type, file.v, file.n, file.f, file.y, file.a, file.link], ['festivalsommer-plan', 1, 'JL', 'testfest', 2027, ['alpha', 'beta'], 'https://example.org/#plan=x']);
+  assert.equal(planFileName({ initials: 'jl', festivalId: 'testfest', year: 2027 }), 'plan-JL-testfest-2027.json');
+  assert.deepEqual(readPlanText(JSON.stringify(file), ctx), { initials: 'JL', artistIds: ['alpha', 'beta'] });
+  const link = `Se min plan: https://example.org/f/testfest/#plan=${encodePlan({ initials: 'ok', festivalId: 'testfest', year: 2027, artistIds: ['gamma', 'nope'] })}`;
+  assert.deepEqual(readPlanText(link, ctx), { initials: 'OK', artistIds: ['gamma'] });
+  assert.equal(readPlanText(JSON.stringify({ ...file, f: 'other' }), ctx), null);
+  assert.equal(readPlanText('hej', ctx), null);
+  assert.equal(readPlanText('', ctx), null);
+});

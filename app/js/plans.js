@@ -28,18 +28,43 @@ export function encodePlan({ initials, festivalId, year, artistIds }) {
 }
 
 // The plan in a link, or null. Only for this festival and year, only ids on its lineup (constitution II).
-export function decodePlan(data, { festivalId, year, lineup }) {
+export function decodePlan(data, ctx) {
   let p;
   try {
     p = JSON.parse(fromB64(String(data ?? '')));
   } catch {
     return null;
   }
+  return checkPlan(p, ctx);
+}
+
+function checkPlan(p, { festivalId, year, lineup }) {
   const initials = cleanInitials(p?.n);
   if (p?.v !== 1 || !initials || p.f !== festivalId || p.y !== year || !Array.isArray(p.a)) return null;
   const known = new Set(lineup.artists.map((a) => a.id));
   const artistIds = [...new Set(p.a.filter((id) => typeof id === 'string' && known.has(id)))].slice(0, MAX_IDS);
   return { initials, artistIds };
+}
+
+// A plan as a file (spec 005 rev. 2): the same fields as the link, readable JSON, plus the link itself so the file
+// also works for someone without this app's import (they can open the link).
+export const PLAN_FILE_TYPE = 'festivalsommer-plan';
+export function planFile({ initials, festivalId, year, artistIds, link }) {
+  const data = JSON.parse(fromB64(encodePlan({ initials, festivalId, year, artistIds })));
+  return { type: PLAN_FILE_TYPE, ...data, ...(link ? { link } : {}) };
+}
+export const planFileName = ({ initials, festivalId, year }) => `plan-${cleanInitials(initials) || 'x'}-${festivalId}-${year}.json`;
+
+// An imported file: our JSON, or any text with a plan link in it (#plan=…). Null if it is neither, or for another
+// festival or year.
+export function readPlanText(text, ctx) {
+  const raw = String(text ?? '').trim();
+  try {
+    const p = JSON.parse(raw);
+    if (p && typeof p === 'object' && p.v === 1) return checkPlan(p, ctx);
+  } catch { /* not JSON – look for a link */ }
+  const m = /#plan=([\w-]+)/.exec(raw);
+  return m ? decodePlan(m[1], ctx) : null;
 }
 
 export const planFromHash = (hash) => /^#plan=([\w-]+)$/.exec(hash ?? '')?.[1] ?? null;

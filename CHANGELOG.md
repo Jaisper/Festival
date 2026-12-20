@@ -1,6 +1,8 @@
 # Changelog
 
 ## Ikke udgivet
+- 005 rev. 2 – plan som fil: »Importér« ved siden af »Del plan« læser en vens plan-fil (eller en tekst med et
+  plan-link); »Del som fil« i del-panelet sender planen som JSON via delingsarket eller gemmer den. v26.
 - Festivalsiden skrev »null« nederst, når appen var installeret på hjemmeskærmen (genvejskortet vises ikke dér). v25.
 - Ejerens rækkefølge på forsiden, i festivalvalget og i nyhederne: Copenhell, Roskilde, Smukfest, Tinderbox, NorthSide,
   Distortion (`order` i config; dato bruges kun ved lige). Den nyeste uges nyheder vises som én liste i den

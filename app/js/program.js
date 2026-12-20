@@ -5,7 +5,7 @@
 import { el } from './core.js';
 import { buildProgram, timeline, planKey, planText, spotifySearch, formatDate, clock, SLOT, UNCONFIRMED } from './schedule.js';
 import { qrSvg } from './qr.js';
-import { cleanInitials, encodePlan, decodePlan, planFromHash, addFriend, inkOn, meKey, friendsKey } from './plans.js';
+import { cleanInitials, encodePlan, decodePlan, planFromHash, addFriend, inkOn, meKey, friendsKey, planFile, planFileName, readPlanText } from './plans.js';
 
 const read = (k, fallback) => { try { return JSON.parse(localStorage.getItem(k)) ?? fallback; } catch { return fallback; } };
 const write = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch { /* private mode */ } };
@@ -67,11 +67,12 @@ export function renderProgram({ festival, lineup, likes = null }) {
       el('label', {}, 'Dine initialer ', initialsInput),
       el('button', { class: 'btn btn-small', type: 'button', onclick: share }, 'Del link'),
       qrBtn,
+      el('button', { class: 'view-toggle', type: 'button', onclick: shareFile }, 'Del som fil'),
       nfcBtn),
     qrBox,
     el('p', { class: 'small muted' }, nfcBtn
-      ? 'Del via link, QR-kode eller NFC-tag – modtageren ser din plan med dine initialer, og venners planer vises her.'
-      : 'Del via link eller QR-kode – modtageren ser din plan med dine initialer, og venners planer vises her.'),
+      ? 'Del via link, QR-kode, fil eller NFC-tag – modtageren ser din plan med dine initialer, og venners planer vises her.'
+      : 'Del via link, QR-kode eller fil – modtageren ser din plan med dine initialer, og venners planer vises her.'),
     shareStatus,
     friendList);
   const shareBtn = el('button', { class: 'btn btn-small', type: 'button', 'aria-expanded': 'false', onclick: () => {
@@ -79,7 +80,10 @@ export function renderProgram({ festival, lineup, likes = null }) {
     shareBtn.setAttribute('aria-expanded', String(!panel.hidden));
     if (!panel.hidden && !initialsInput.value) initialsInput.focus();
   } }, 'Del plan');
-  const planBar = el('div', { class: 'plan-bar' }, planCount, shareBtn);
+  // Import a friend's plan file (spec 005 rev. 2): our JSON, or any text with a plan link in it.
+  const fileInput = el('input', { type: 'file', accept: '.json,application/json,text/plain', hidden: true, onchange: importFile });
+  const importBtn = el('button', { class: 'btn btn-small btn-ghost', type: 'button', onclick: () => fileInput.click() }, 'Importér');
+  const planBar = el('div', { class: 'plan-bar' }, planCount, shareBtn, importBtn, fileInput);
 
   function updatePlanBar() {
     planCount.textContent = plan.size ? `📅 Min plan: ${count(plan.size)}` : '📅 Tryk på + for at lægge et navn i din plan';
@@ -140,6 +144,47 @@ export function renderProgram({ festival, lineup, likes = null }) {
     } catch (err) {
       if (err?.name !== 'AbortError') status(`Kunne ikke dele – kopiér linket: ${link.url}`);
     }
+  }
+
+  async function shareFile() {
+    const link = planLink();
+    if (!link) return;
+    const byPerf = new Map(lineup.performances.map((p) => [p.id, p.artistId]));
+    const artistIds = [...plan].map((id) => byPerf.get(id)).filter(Boolean);
+    const name = planFileName({ initials: link.initials, festivalId: festival.id, year: lineup.year });
+    const body = JSON.stringify(planFile({ initials: link.initials, festivalId: festival.id, year: lineup.year, artistIds, link: link.url }), null, 2);
+    const file = new File([body], name, { type: 'application/json' });
+    try {
+      if (navigator.canShare?.({ files: [file] })) {
+        await navigator.share({ files: [file], title: `${link.initials}s plan – ${festival.name} ${lineup.year}` });
+        status('Delt som fil.');
+        return;
+      }
+    } catch (err) {
+      if (err?.name === 'AbortError') return;
+    }
+    // No file sharing here: save it instead.
+    const a = el('a', { href: URL.createObjectURL(file), download: name });
+    document.body.append(a);
+    a.click();
+    a.remove();
+    setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+    status(`Gemt som ${name} – send filen til dem, du deler med.`);
+  }
+
+  async function importFile() {
+    const file = fileInput.files?.[0];
+    fileInput.value = '';
+    if (!file) return;
+    panel.hidden = false;
+    shareBtn.setAttribute('aria-expanded', 'true');
+    if (file.size > 200_000) return status('Filen er for stor til at være en plan.');
+    const p = readPlanText(await file.text(), { festivalId: festival.id, year: lineup.year, lineup });
+    if (!p) return status('Filen kunne ikke læses som en plan – den hører måske til en anden festival eller et andet år.');
+    friends = addFriend(friends, p, new Date().toISOString().slice(0, 10));
+    write(fKey, friends);
+    paintFriends();
+    status(`✓ ${p.initials}s plan (${count(p.artistIds.length)}) er importeret og vises med ${p.initials} i programmet.`);
   }
 
   async function writeNfc() {
