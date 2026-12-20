@@ -4,5 +4,28 @@
   },
   "ai": {
     "endpoint": "https://festival-ai.hrxeno.workers.dev/"
+  },
+  "rumours": {
+    "_note": "Rygtebørsen (spec 011 v3): søgelinks til rygtekilder. {q} = festivalens navn og år.",
+    "search": [
+      {
+        "label": "Festileaks",
+        "url": "https://festileaks.com/?s={q}"
+      },
+      {
+        "label": "eFestivals-forum",
+        "url": "https://www.efestivals.co.uk/forums/search/?q={q}"
+      },
+      {
+        "label": "Reddit",
+        "url": "https://www.reddit.com/search/?q={q}"
+      }
+    ],
+    "links": [
+      {
+        "label": "Clashfinder",
+        "url": "https://clashfinder.com/list/"
+      }
+    ]
   }
 }

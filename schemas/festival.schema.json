@@ -166,22 +166,41 @@
         },
         "check": {
           "type": "object",
-          "required": ["url"],
+          "required": [
+            "url"
+          ],
           "additionalProperties": false,
           "description": "Spotify-playliste som kontrol: navne på den, som kilden mangler, logges som advarsel – tilføjes aldrig",
           "properties": {
-            "url": { "type": "string", "pattern": "^https://open\\.spotify\\.com/" },
-            "note": { "type": "string", "maxLength": 120 }
+            "url": {
+              "type": "string",
+              "pattern": "^https://open\\.spotify\\.com/"
+            },
+            "note": {
+              "type": "string",
+              "maxLength": 120
+            }
           }
         },
         "program": {
           "description": "Programfil i vores lineup-format fra et andet projekt: dage, scener, tider og beskrivelser (spec 010 rev. 1)",
           "type": "object",
-          "required": ["url"],
+          "required": [
+            "url"
+          ],
           "additionalProperties": false,
           "properties": {
-            "url": { "type": "string", "pattern": "^https://.+\\.json$" },
-            "aliases": { "type": "object", "additionalProperties": { "type": "string", "pattern": "^[a-z0-9-]+$" } }
+            "url": {
+              "type": "string",
+              "pattern": "^https://.+\\.json$"
+            },
+            "aliases": {
+              "type": "object",
+              "additionalProperties": {
+                "type": "string",
+                "pattern": "^[a-z0-9-]+$"
+              }
+            }
           }
         },
         "owner": {
@@ -250,7 +269,11 @@
       "minItems": 3,
       "maxItems": 14,
       "uniqueItems": true,
-      "items": { "type": "string", "minLength": 2, "maxLength": 30 },
+      "items": {
+        "type": "string",
+        "minLength": 2,
+        "maxLength": 30
+      },
       "description": "Genreknapperne i AI-anbefaleren (specs/006 FR-011) – festivalens egne brede genrer; uden dem udledes de af lineup"
     },
     "favoriteExamples": {
@@ -263,6 +286,30 @@
         "maxLength": 40
       },
       "description": "Eksempler i feltet »Egne favoritkunstnere« (AI-anbefaler, specs/006) – kunstnere, festivalens publikum typisk kan lide; ikke en påstand om lineup"
+    },
+    "rumourLinks": {
+      "description": "Rygtebørsen (spec 011 v3): festivalens egne rygtekilder, fx et forum. Kun links – intet hentes.",
+      "type": "array",
+      "maxItems": 6,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "label",
+          "url"
+        ],
+        "properties": {
+          "label": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 40
+          },
+          "url": {
+            "type": "string",
+            "pattern": "^https://"
+          }
+        }
+      }
     }
   },
   "$defs": {

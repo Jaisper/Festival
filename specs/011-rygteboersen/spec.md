@@ -80,3 +80,29 @@ Ejeren: »Søg bredt på kilder til tours og koncerter i Europa. Husk kun størr
 - FR-015: Hvert rygte viser dokumentationen – by, land og dato for koncerterne, med link – og »Kilde: Ticketmaster«.
   Rygter fra version 1 (de andre festivaler i appen) og version 2 vises i samme liste, sorteret efter styrke.
 - FR-016: Data i `app/data/rumours/<år>.json` med `checked`, kilde og kun kommende koncerter.
+
+## Version 3 – åbne rygtekilder
+Ejeren: »Vi kan godt gå mere åbent til det« – med en liste over rygtekilder (Reddit, Soundvenue, GAFFA, Undertoner,
+Clashfinder, eFestivals, Festileaks, »Festivalisten«).
+
+### Tjek af kilderne fra GitHubs servere (probe.yml, 20/12 2026)
+| Kilde | Svar | Brug |
+|---|---|---|
+| Festileaks `/feed/` og `?s=` | RSS 200; søgning 200; robots tillader | Søgelink nu; feed i punkt 2 |
+| Soundvenue `/feed` | RSS 200 (`?s=` gav forsiden) | Feed i punkt 2 |
+| GAFFA `/rss` | RSS 200 (1,1 MB); søgeadresser 404 | Feed i punkt 2 |
+| Undertoner | svarer ikke | – |
+| Clashfinder | 200; robots `Crawl-delay: 10` | Link til listen |
+| Reddit | 403, robots `Disallow: /`; RSS lukket 13/11 2026, API lukker 3/2027 | Kun links |
+| eFestivals-forum | Cloudflare-udfordring | Kun søgelink |
+| »Festivalisten« | findes ikke (ingen spor) | – |
+
+### Krav
+- FR-017 (punkt 1, bygget): »Følg rygterne« i Rygtebørsen – søgelinks med festivalens navn og år (`site.json` →
+  `rumours.search`, `{q}`), faste links (`rumours.links`) og festivalens egne (`rumourLinks` i config, fx
+  r/roskildefestival). Intet hentes eller citeres; mærket »andres gæt, ikke bekræftet«.
+- FR-018 (punkt 2, næste): overskrifter fra officielle feeds (Festileaks, Soundvenue, GAFFA), der nævner festivalen –
+  én gang om ugen i Actions, vist med kilde, dato og link og mærket »Rygte – ikke bekræftet«. Kræver tilføjelse til
+  constitution II: citerede rygter med kilde og link er tilladt; appen formulerer aldrig selv et rygte.
+- FR-019 (punkt 3, næste): et stort navn (≥ 20 Wikipedia-sprog) i en sådan overskrift får »Nævnt af <kilde>« i
+  Rygtebørsen.

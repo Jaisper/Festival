@@ -1,6 +1,8 @@
 # Changelog
 
 ## Ikke udgivet
+- 011 v3 – »Følg rygterne« i Rygtebørsen: søgelinks til Festileaks, eFestivals-forum og Reddit med festivalens navn og
+  år, Clashfinder, og festivalens egne kilder (Roskilde: r/roskildefestival). Kun links. v28.
 - 011 – Rygtebørsen (version 1): foldet sektion på festivalsiden med navne fra de andre festivaler i appen, der
   spiller tæt på i tid og passer i stilen – med festival og dag som dokumentation, mærket »ikke bekræftet«. Kun
   appens egne programmer; aldrig i plan, nyheder eller søgning. Kun store navne (Wikipedia på mindst 20 sprog,

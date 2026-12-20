@@ -29,7 +29,7 @@ async function withRecommender(festival, lineup) {
 
 // Rygtebørsen (spec 011): folded, computed when opened from the other festivals' line-ups in the app.
 const dayFmt = new Intl.DateTimeFormat('da-DK', { weekday: 'long', day: 'numeric', month: 'long', timeZone: 'UTC' });
-function rumourSection(festival, festivals, lineup) {
+function rumourSection(festival, festivals, lineup, site) {
   const box = el('div', { class: 'rumour-list' });
   const load = async (ev) => {
     if (!ev.target.open || box.dataset.done) return;
@@ -60,7 +60,22 @@ function rumourSection(festival, festivals, lineup) {
   return el('details', { class: 'card rumours', ontoggle: load },
     el('summary', {}, 'Rygtebørsen – ikke bekræftet'),
     el('p', { class: 'small muted' }, `Store navne (Wikipedia på mindst ${BIG_NAME} sprog) fra de andre festivaler i appen, der spiller tæt på i tid – og passer i stilen, hvor vi kan se det. Et gæt ud fra programmerne, ikke annonceret af ${festival.shortName}.`),
-    box);
+    box,
+    rumourLinks(festival, site));
+}
+
+// Where people trade rumours (spec 011 v3): links only – nothing is fetched or quoted from them.
+function rumourLinks(festival, site) {
+  const q = encodeURIComponent(`${festival.shortName} ${festival.edition.year}`);
+  const links = [
+    ...(festival.rumourLinks ?? []),
+    ...(site?.rumours?.search ?? []).map((l) => ({ label: l.label, url: l.url.replace('{q}', q) })),
+    ...(site?.rumours?.links ?? []),
+  ].filter((l) => /^https:\/\//.test(l.url));
+  if (!links.length) return null;
+  return el('p', { class: 'rumour-links small' }, 'Følg rygterne: ',
+    links.map((l, i) => [i ? ' · ' : '', el('a', { href: l.url, rel: 'noopener', target: '_blank' }, l.label)]),
+    el('span', { class: 'muted' }, ' – andres gæt, ikke bekræftet.'));
 }
 
 const checkedFmt = new Intl.DateTimeFormat('da-DK', { day: 'numeric', month: 'long', timeZone: 'UTC' });
@@ -83,7 +98,7 @@ async function programSection(festival, festivals = []) {
       // Last successful check of the source (spec 010 FR-005) – only when the pipeline wrote one.
       !older && lineup.checked ? el('p', { class: 'program-note program-checked' }, `Program tjekket ${checkedDate(lineup.checked)}`) : null,
       ...(await withRecommender(festival, lineup)),
-      !older && festivals.length > 1 ? rumourSection(festival, festivals, lineup) : null);
+      !older && festivals.length > 1 ? rumourSection(festival, festivals, lineup, await loadJson('data/site.json')) : null);
   } catch {
     return intro('Programmet kunne ikke hentes. Prøv igen, når du har net.');
   }

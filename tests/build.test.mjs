@@ -131,3 +131,12 @@ test('fane-ikoner: festivalens favicon findes i app/icons og bruges på festival
     assert.ok(page.includes(`<link rel="icon" href="../../icons/${f.favicon}"`), `${f.id}: favicon ikke på siden`);
   }
 });
+
+test('Rygtebørsens links (spec 011 v3): kun https, søgelinks med {q}', () => {
+  const site = readJson(join(ROOT, 'site.json'));
+  const search = site.rumours?.search ?? [];
+  assert.ok(search.length > 0);
+  for (const l of search) assert.match(l.url, /^https:\/\/.*\{q\}/, l.label);
+  for (const l of site.rumours?.links ?? []) assert.match(l.url, /^https:\/\//, l.label);
+  for (const f of festivals) for (const l of f.rumourLinks ?? []) assert.match(l.url, /^https:\/\//, `${f.id}: ${l.label}`);
+});

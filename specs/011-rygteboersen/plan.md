@@ -74,3 +74,9 @@ Turnédatoer fra en åben kilde (Bandsintown e.l.), hvis vilkårene tillader det
 ### Forudsætning
 Ejeren opretter en gratis nøgle (Consumer Key) på developer.ticketmaster.com og gemmer den som GitHub-secret
 `TICKETMASTER_API_KEY` i Jaisper/Festival. Nøglen kommer aldrig i repoet eller chatten.
+
+## Version 3 – åbne rygtekilder
+- Punkt 1: kun links (constitution II og VII uændret opfyldt – intet hentes eller gengives). Linkene valideres i
+  build (https, `{q}` i søgelinks) og testes. `rel="noopener"`, nyt vindue.
+- Punkt 2: RSS-feeds, som siderne selv udgiver; én gang om ugen; navngiven user-agent; robots.txt overholdes; kun
+  titel, dato, link og kilde gemmes (ingen brødtekst); filtreret på festivalens navn. AI bruges ikke.

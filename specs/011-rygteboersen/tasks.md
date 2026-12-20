@@ -21,3 +21,11 @@
 - [ ] T204 `tourRumours` i `rumours.js` (hul / nærhed / stil) + tests
 - [ ] T205 Visning i `festival.js`: by, land, dato, link, »Kilde: Ticketmaster«; sidefodsnote; SW-version
 - [ ] T206 Trin i `news.yml`; første rigtige kørsel og justering
+
+## Version 3 – åbne rygtekilder
+- [X] T301 Tjek af kilderne fra GitHubs servere (feeds, søgeadresser, robots) – se spec
+- [X] T302 »Følg rygterne«: `site.json` `rumours.search`/`links`, `rumourLinks` i festival-schema, Roskilde →
+  r/roskildefestival; validering i build + test; SW v28
+- [ ] T303 Constitution II: citerede rygter med kilde (v1.2.0)
+- [ ] T304 `scripts/rumour-feeds.mjs`: Festileaks/Soundvenue/GAFFA-feeds → overskrifter, der nævner festivalen
+- [ ] T305 »Nævnt af <kilde>« ved store navne i Rygtebørsen
