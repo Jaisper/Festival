@@ -40,3 +40,37 @@
 
 ## Senere (version 2)
 Turnédatoer fra en åben kilde (Bandsintown e.l.), hvis vilkårene tillader det – med kilden vist ved hvert rygte.
+
+## Version 2 – turnédatoer (Ticketmaster Discovery API)
+
+### Constitution Check
+| Princip | Opfyldt ved |
+|---|---|
+| I Festival som data | Vinduer, lande og grænser er generiske; festivalerne kommer fra config |
+| II Ingen opdigtede fakta | Kun koncerter, Ticketmaster viser; hvert rygte linker til koncerten; mærket »ikke bekræftet« |
+| III Statisk først | Hentes i Actions; appen læser en statisk JSON-fil |
+| IV Dataminimering | Intet om de besøgende; kun navn, dato, by, land, spillested og link pr. koncert |
+| V Ingen tredjeparts-scripts | Intet Ticketmaster-script eller widget i appen – kun links |
+| VII Hensynsfuld indsamling | Officielt API med nøgle, én kørsel om ugen, ≤ 2 kald/s, langt under kvoten; ingen skrabning |
+| VIII Offline | Filen caches network-first som andre data |
+| IX Testdisciplin | Adapter testet mod gemte svar; regler for hul/nærhed/stil testet |
+
+### Tekniske valg
+- `scripts/tours.mjs`: `GET https://app.ticketmaster.com/discovery/v2/events.json?classificationName=music&countryCode=<land>&startDateTime=…&endDateTime=…&size=200&page=…`
+  pr. land pr. festivalvindue (højst 5 sider; under 1000 resultater pr. søgning). Ét samlet vindue for festivaler, der
+  overlapper. Overslag: under 400 kald om ugen.
+- Kunstnere fra `_embedded.attractions`; begivenheder med flere end 6 kunstnere (festivaler) springes over.
+- Wikipedia-sprog pr. navn via `wikidataArtist` + `wikipediaCount`, gemt i `app/data/rumours/reach.json`
+  (genbruges; nyt opslag efter 30 dage).
+- Output `app/data/rumours/<år>.json`: `{ checked, source: "Ticketmaster Discovery API", artists: [{ name, wikipedias,
+  genres?, shows: [{ date, city, country, venue, url }] }] }` – kun kommende koncerter.
+- `rumours.js`: `tourRumours(target, tours, lineups)` → samme form som version 1 + `shows`, `gap: 'hole'|'near'`;
+  sammenflettes med version 1 i `festival.js`.
+- `news.yml` (fredag) får trinnet efter `lineup.mjs`; SW-version op.
+- Fjernelse på anmodning (24 timer): slet navnet i `app/data/rumours/<år>.json`, tilføj det i
+  `festivals/_rumours-exclude.json` (læses af `tours.mjs`), commit og kør `pages.yml`.
+- Sidefod: »Appen indsamler ingen data om dig. Turnédatoer i Rygtebørsen: Ticketmaster.«
+
+### Forudsætning
+Ejeren opretter en gratis nøgle (Consumer Key) på developer.ticketmaster.com og gemmer den som GitHub-secret
+`TICKETMASTER_API_KEY` i Jaisper/Festival. Nøglen kommer aldrig i repoet eller chatten.

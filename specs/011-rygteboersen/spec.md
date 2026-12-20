@@ -39,3 +39,44 @@ Ejeren: »Det kan også være store bands på tour i Europa. Små lokale navne n
 - FR-010: Da navnene nu er store, er én festival i nærheden nok (krav om to festivaler uden stilmatch udgår). Styrken
   stiger for navne med mindst 50 sprog.
 - Senere (version 2): rigtige turnédatoer i Europa for de store navne – kræver en kilde, hvis vilkår tillader det.
+
+## Version 2 – turnédatoer i Europa (Ticketmaster Discovery API)
+Ejeren: »Søg bredt på kilder til tours og koncerter i Europa. Husk kun større navne der kan overraske på festivalerne.«
+
+### Kildevalg (december 2026)
+| Kilde | Adgang | Valg |
+|---|---|---|
+| Ticketmaster Discovery API | Gratis nøgle; 5000 kald/døgn; søgning på kunstner, land og dato; dækker bl.a. DK, SE, NO, FI, DE, NL, GB, BE, PL | **Valgt** |
+| MusicBrainz events | Fri (CC0), 1 kald/s – men kommende koncerter er tyndt registreret | Måske supplement senere |
+| Bandsintown | Kræver skriftlig aftale og app-id; data må ikke gives videre | Fravalgt |
+| JamBase | 1000 kald/md., ikke-kommerciel, dækning af Europa usikker | Fravalgt |
+| Songkick | Lukket for hobbyprojekter | Fravalgt |
+| setlist.fm | Kun afholdte koncerter | Fravalgt |
+| Eventim, Resident Advisor, Live Nation-sider | Intet offentligt API; skrabning strider mod constitution VII | Fravalgt |
+| Reddit/Facebook-rygtegrupper, AI | Ikke en kilde til fakta (constitution II) | Aldrig |
+
+### Ticketmasters vilkår (General Terms of Use, opdateret 27/6 2023) – og hvordan vi overholder dem
+- Licensen er gratis, verdensomspændende og ikke-eksklusiv; den må ikke sælges, og der må ikke tjenes penge på den →
+  appen er gratis og uden reklamer.
+- »Cache or store any Event Content other than for reasonable periods in order to provide the service« → vi gemmer kun
+  kommende koncerter for den aktuelle sæson, hentes på ny hver uge, og afholdte koncerter fjernes.
+- »Remove … within 24 hours any Event Content … that the owner asks you to remove« → en enkelt fil kan rettes og
+  udgives med det samme; fremgangsmåden står i `plan.md`.
+- Privatlivserklæring i appen om, hvordan data fra besøgende indsamles → appen indsamler intet; en kort note i
+  sidefoden siger det, og at turnédatoerne kommer fra Ticketmaster.
+- Mange kald, der ikke kommer af brugerhandlinger, kan blive begrænset → én ugentlig kørsel med få hundrede kald, og
+  de besøgendes browsere kalder aldrig Ticketmaster.
+- Hver koncert linker til Ticketmasters egen side for koncerten.
+
+### Krav
+- FR-011: En ugentlig kørsel i Actions (`TICKETMASTER_API_KEY` som GitHub-secret; mangler den, springes trinnet over)
+  henter musikbegivenheder i Nordeuropa (DK, SE, NO, FI, DE, NL, BE, GB, PL) fra 14 dage før til 14 dage efter hver
+  festivals udgave.
+- FR-012: Kun store navne: mindst 20 Wikipedia-sprog (samme mål som revision 1, slået op i Wikidata og gemt). Navne,
+  der allerede står på festivalens program, springes over; festivaler som begivenheder tæller ikke som turnédatoer.
+- FR-013: »Hul i turnéen« giver det stærkeste rygte: koncerter både før og efter festivalen (højst 5 dage væk) og ingen
+  koncert i festivaldagene. Én koncert i nærheden (højst 3 dage) er et middel rygte; højst 14 dage et svagt.
+- FR-014: Stilmatch som i version 1: en festival med én dominerende stil får kun navne i den stil.
+- FR-015: Hvert rygte viser dokumentationen – by, land og dato for koncerterne, med link – og »Kilde: Ticketmaster«.
+  Rygter fra version 1 (de andre festivaler i appen) og version 2 vises i samme liste, sorteret efter styrke.
+- FR-016: Data i `app/data/rumours/<år>.json` med `checked`, kilde og kun kommende koncerter.
