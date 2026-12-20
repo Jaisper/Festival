@@ -16,7 +16,9 @@
     "verify": true,
     "program": {
       "url": "https://raw.githubusercontent.com/Jaisper/RoskildeProgram/main/data/2027/lineup.json",
-      "aliases": { "patti-smith-quartet": "patti-smith" }
+      "aliases": {
+        "patti-smith-quartet": "patti-smith"
+      }
     }
   },
   "edition": {
@@ -58,5 +60,11 @@
     "Arctic Monkeys",
     "Björk",
     "Kendrick Lamar"
+  ],
+  "rumourLinks": [
+    {
+      "label": "r/roskildefestival",
+      "url": "https://www.reddit.com/r/roskildefestival/"
+    }
   ]
 }

@@ -36,6 +36,17 @@ if (site.ai?.endpoint && !/^https:\/\/[^\s/]+\/\S*$/.test(site.ai.endpoint)) {
   console.error('site.json: ai.endpoint skal være en https-adresse (Workeren, spec 006) eller tom');
   process.exit(1);
 }
+// Rygtebørsen's links (spec 011 v3): https only; search links carry {q}.
+for (const l of [...(site.rumours?.search ?? []), ...(site.rumours?.links ?? [])]) {
+  if (!/^https:\/\//.test(l.url ?? '') || !l.label) {
+    console.error(`site.json: rygtelink »${l.label ?? '?'}« skal have label og en https-adresse`);
+    process.exit(1);
+  }
+}
+if ((site.rumours?.search ?? []).some((l) => !l.url.includes('{q}'))) {
+  console.error('site.json: rumours.search-links skal indeholde {q}');
+  process.exit(1);
+}
 files.set('data/site.json', json({ generated: 'scripts/build.mjs – rediger site.json', ...site }));
 
 // Years with a lineup in app/data/<id>/<year>/lineup.json (written by the pipeline or the 2026 conversion).
