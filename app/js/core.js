@@ -9,15 +9,18 @@ export async function loadFestivals() {
   return (await res.json()).festivals;
 }
 
-const THEME_KEYS = { brand: 'brand', onBrand: 'on-brand', bg: 'bg', surface: 'surface', text: 'text', muted: 'muted', accent: 'accent', onAccent: 'on-accent', highlight: 'highlight' };
+const THEME_KEYS = { brand: 'brand', onBrand: 'on-brand', bg: 'bg', surface: 'surface', text: 'text', muted: 'muted', accent: 'accent', onAccent: 'on-accent', highlight: 'highlight', mark: 'mark' };
 
 export function themeStyle(theme) {
   const { time, pop } = inks(theme);
-  return [...Object.entries(THEME_KEYS).map(([k, css]) => `--${css}:${theme[k]}`), `--time:${time}`, `--pop:${pop}`].join(';');
+  return [...Object.entries(THEME_KEYS).filter(([k]) => theme[k]).map(([k, css]) => `--${css}:${theme[k]}`), `--time:${time}`, `--pop:${pop}`].join(';');
 }
 
 export function applyTheme(theme) {
-  for (const [k, css] of Object.entries(THEME_KEYS)) document.documentElement.style.setProperty(`--${css}`, theme[k]);
+  for (const [k, css] of Object.entries(THEME_KEYS)) {
+    if (theme[k]) document.documentElement.style.setProperty(`--${css}`, theme[k]);
+    else document.documentElement.style.removeProperty(`--${css}`);
+  }
   const { time, pop } = inks(theme);
   document.documentElement.style.setProperty('--time', time);
   document.documentElement.style.setProperty('--pop', pop);

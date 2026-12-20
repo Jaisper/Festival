@@ -354,11 +354,11 @@ body[data-festival] .band {
   border-left-width: 1px; transition: border-color .15s, background-color .15s;
 }
 body[data-festival] .band:hover { border-color: color-mix(in srgb, var(--text) 30%, transparent); }
-body[data-festival] .band.planned { border: 2px solid var(--text); box-shadow: 0 0 8px color-mix(in srgb, var(--text) 18%, transparent); background: var(--surface); }
+body[data-festival] .band.planned { border: 2px solid var(--mark, var(--text)); box-shadow: 0 0 8px color-mix(in srgb, var(--mark, var(--text)) 18%, transparent); background: var(--surface); }
 body[data-festival] .band-name { font: 400 1.05rem/1.15 var(--display); letter-spacing: .03em; text-transform: uppercase; }
 body[data-festival] .band-time { color: var(--time); font-weight: 800; }
 body[data-festival] .band-plan { width: 32px; height: 32px; font-size: 1rem; border-color: color-mix(in srgb, var(--text) 35%, transparent); }
-body[data-festival] .band.planned .band-plan { background: var(--text); color: var(--surface); border-color: var(--text); }
+body[data-festival] .band.planned .band-plan { background: var(--mark, var(--text)); color: var(--surface); border-color: var(--mark, var(--text)); }
 body[data-festival] .view-toggle { border-radius: 3px; font: 400 .8rem var(--display); letter-spacing: .1em; text-transform: uppercase; }
 body[data-festival] .tl-stage { font-family: var(--display); font-weight: 400; letter-spacing: .15em; }
 body[data-festival] .tl-hour { color: var(--time); font-weight: 700; }

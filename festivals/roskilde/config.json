@@ -27,11 +27,12 @@
     "onBrand": "#ffffff",
     "bg": "#e8621e",
     "surface": "#f7bd94",
-    "text": "#1a1a1a",
-    "muted": "#2e2016",
-    "accent": "#1a1a1a",
+    "text": "#2b1306",
+    "muted": "#3d1c0a",
+    "accent": "#7a1c0a",
     "onAccent": "#ffffff",
     "highlight": "#ffffff",
+    "mark": "#7a1c0a",
     "source": "Jaisper/Roskilde index.html"
   },
   "genres": [
