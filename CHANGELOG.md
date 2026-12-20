@@ -1,6 +1,8 @@
 # Changelog
 
 ## Ikke udgivet
+- Rygter i medierne: kun overskrifter, der spekulerer (rygte, gæt, ønskeliste, kan erstatte, leak …) – almindelige
+  festivalnyheder vises ikke længere som rygter.
 - 011 v3 – Rygter i medierne: overskrifter fra Festileaks', Soundvenues og GAFFA's officielle RSS-feeds, der nævner
   festivalen, vises i Rygtebørsen med kilde, dato og link (kun titlen – aldrig brødtekst). Et stort navn i en
   overskrift får »Nævnt af <kilde>« og rykker op. Hentes dagligt (`scripts/rumour-feeds.mjs`). Constitution 1.2.0

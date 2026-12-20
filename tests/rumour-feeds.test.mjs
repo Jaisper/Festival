@@ -31,17 +31,18 @@ const NORD = { id: 'nord', name: 'Nordfest Festival', shortName: 'Nordfest' };
 const SYD = { id: 'syd', name: 'Sydfest', shortName: 'Sydfest' };
 const lineups = [{ artists: [{ name: 'Store Band', wikipedias: 40 }, { name: 'Lille Band', wikipedias: 3 }, { name: 'Abc', wikipedias: 90 }] }];
 
-test('overskrifter: kun dem der nævner festivalen; store navne findes, små og korte ikke', () => {
+test('overskrifter: kun rygter (ikke nyheder), der nævner festivalen; store navne findes, små og korte ikke', () => {
   const names = bigNames(lineups);
   assert.deepEqual([...names.values()], ['Store Band']);
   const items = [
-    { title: 'Store Band til Nordfest? Lille Band og Abc også', url: 'https://m/1', date: '2026-12-18', source: 'M' },
+    { title: 'Rygte: Store Band til Nordfest – Lille Band og Abc også', url: 'https://m/1', date: '2026-12-18', source: 'M' },
     { title: 'Nordfestival-rygter', url: 'https://m/2', date: '2026-12-18', source: 'M' }, // ikke hele ordet
-    { title: 'Sydfest annoncerer', url: 'https://m/3', date: '2026-12-18', source: 'M' },
+    { title: 'Sydfest annoncerer 20 nye navne', url: 'https://m/3', date: '2026-12-18', source: 'M' }, // nyhed, ikke rygte
+    { title: 'Kommer Store Band til Sydfest?', url: 'https://m/4', date: '2026-12-18', source: 'M' },
   ];
   const out = matchHeadlines(items, [NORD, SYD], names);
   assert.deepEqual(out.nord.map((h) => [h.url, h.names]), [['https://m/1', ['Store Band']]]);
-  assert.deepEqual(out.syd.map((h) => h.url), ['https://m/3']);
+  assert.deepEqual(out.syd.map((h) => h.url), ['https://m/4']);
 });
 
 test('sammenfletning: samme link én gang, nyeste først, ældre end 180 dage og ud over grænsen droppes', () => {
@@ -82,4 +83,11 @@ test('kørsel: robots-nej springes over, 304 og fejl beholder de gamle overskrif
     ['Uændret', 'https://same.example/old', []],
   ]);
   assert.ok(log.some((m) => m.startsWith('Nede: HTTP 503')));
+});
+
+test('rygteord: dansk, engelsk og hollandsk; almindelige nyheder er ikke rygter', async () => {
+  const { isRumour } = await import('../scripts/rumour-feeds.mjs');
+  for (const t of ['Kære Roskilde Festival, book de her 18 navne til 2027', 'De her musikere kan erstatte hende',
+    'Vores gæt på plakaten', 'Geruchten: grote namen', 'Line-up leak?', 'Rumours: big names']) assert.ok(isRumour(t), t);
+  for (const t of ['Smukfest annoncerer 17 nye navne til 2027', 'Marilyn Manson er fjernet fra Copenhell']) assert.ok(!isRumour(t), t);
 });
