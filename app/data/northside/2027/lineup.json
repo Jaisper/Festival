@@ -14,7 +14,8 @@
         "latin pop",
         "latin trap",
         "neoperreo"
-      ]
+      ],
+      "wikipedias": 4
     },
     {
       "description": "Angine de Poitrine er et canadisk rockduo fra Saguenay, Quebec, bestående af de anonyme medlemmer Khn de Poitrine (guitar, bass) og Klek de Poitrine (drums). De spiller komplekse mikrotonale kompositioner inden for math rock og experimental rock og optræder i store papier-mâché masker og sort-hvide polka-dot kostumer.",
@@ -26,7 +27,8 @@
         "experimental rock",
         "instrumental composition",
         "microtonal music"
-      ]
+      ],
+      "wikipedias": 25
     },
     {
       "id": "bicep",
@@ -37,12 +39,14 @@
       ],
       "description": "Bicep er et elektronisk musikproduktions- og DJ-duo fra Belfast i Nordirland bestående af Andrew Ferguson og Matthew McBriar. De arbejder inden for elektronisk musik, herunder elementer af jazz house.",
       "descriptionSource": "AI-sammenfattet fra Wikipedia (openai/gpt-oss-120b)",
-      "descriptionUrl": "https://en.wikipedia.org/wiki/Bicep_(duo)"
+      "descriptionUrl": "https://en.wikipedia.org/wiki/Bicep_(duo)",
+      "wikipedias": 8
     },
     {
       "id": "bryartz",
       "name": "Bryartz",
-      "descriptionChecked": "2026-12-19"
+      "descriptionChecked": "2026-12-19",
+      "reachChecked": "2026-12-20"
     },
     {
       "description": "Cake er et amerikansk band fra Sacramento, Californien. Bandet kombinerer elementer fra funk, pop, jazz, rap og country og er kendt for tekster med ordspil samt guitarriffs og trompetsoloer. Forsangeren John McGrea leverer sang og rap i deres musik.",
@@ -54,17 +58,20 @@
         "alternative rock",
         "experimental rock",
         "rock music"
-      ]
+      ],
+      "wikipedias": 31
     },
     {
       "id": "calvin-harris",
       "name": "Calvin Harris",
-      "descriptionChecked": "2026-12-19"
+      "descriptionChecked": "2026-12-19",
+      "reachChecked": "2026-12-20"
     },
     {
       "id": "carllo-yaboy",
       "name": "CARLLO YABOY",
-      "descriptionChecked": "2026-12-19"
+      "descriptionChecked": "2026-12-19",
+      "reachChecked": "2026-12-20"
     },
     {
       "id": "chris-lake",
@@ -74,7 +81,8 @@
       ],
       "description": "Chris Lake er en engelsk producer og DJ inden for elektronisk dansemusik. Han er medlem af Under Construction sammen med Fisher og af Anti Up med Chris Lorenzo.",
       "descriptionSource": "AI-sammenfattet fra Wikipedia (openai/gpt-oss-120b)",
-      "descriptionUrl": "https://en.wikipedia.org/wiki/Chris_Lake"
+      "descriptionUrl": "https://en.wikipedia.org/wiki/Chris_Lake",
+      "wikipedias": 13
     },
     {
       "id": "chvrches",
@@ -85,7 +93,8 @@
       ],
       "description": "Chvrches er et synth‑pop band fra Glasgow i Skotland. Bandet består af Lauren Mayberry, Iain Cook og Martin Doherty, med Jonny Scott som uofficiel medlem siden 2018. Deres musik kombinerer synth‑pop med indietronica, indie pop og elektronisk dans.",
       "descriptionSource": "AI-sammenfattet fra Wikipedia (openai/gpt-oss-120b)",
-      "descriptionUrl": "https://en.wikipedia.org/wiki/Chvrches"
+      "descriptionUrl": "https://en.wikipedia.org/wiki/Chvrches",
+      "reachChecked": "2026-12-20"
     },
     {
       "description": "Jalen Ngonda er en amerikansk musiker, der bor i England. Han er primært sanger og spiller også flere instrumenter live, og hans musik er inspireret af Motown-soul. Han blev kendt med sit debutalbum Come Around and Love Me fra 2023.",
@@ -95,7 +104,8 @@
       "name": "Jalen Ngonda",
       "genres": [
         "soul"
-      ]
+      ],
+      "wikipedias": 5
     },
     {
       "description": "Joey Valence & Brae er et amerikansk hip‑hop‑duo fra State College, Pennsylvania, bestående af rapperne Joseph Bertolino (Joey Valence) og Braedan Lugue (Brae). Duoen begyndte at lave musik sammen i 2021 og fik deres gennembrud med singlen \"Punk Tactics\", som er certificeret RIAA Gold. De har udgivet tre studiealbums: Punk Tactics, No Hands og Hyperyouth.",
@@ -105,7 +115,8 @@
       "name": "Joey Valence & Brae",
       "genres": [
         "hip-hop"
-      ]
+      ],
+      "wikipedias": 6
     },
     {
       "id": "jungle",
@@ -117,7 +128,8 @@
       ],
       "description": "Jungle er et britisk band grundlagt i begyndelsen af 2013 af de London-baserede producere Josh Lloyd‑Watson og Tom McFarland. Bandet spiller rock, pop‑rock og punk‑rock.",
       "descriptionSource": "AI-sammenfattet fra Wikipedia (openai/gpt-oss-120b)",
-      "descriptionUrl": "https://en.wikipedia.org/wiki/Jungle_(band)"
+      "descriptionUrl": "https://en.wikipedia.org/wiki/Jungle_(band)",
+      "wikipedias": 12
     },
     {
       "description": "Kind mod Kind er et dansk band med medlemmerne Mads Skogstad Boldt Rasmussen, Andreas Grønne, Julius Amdisen, Gustav Lahrmann og Mikkel Marcus Strandberg. De laver elektronisk og popmusik og udgav deres debut-EP i 2022 samt debutalbum i 2023.",
@@ -128,12 +140,14 @@
       "genres": [
         "electronic music",
         "pop music"
-      ]
+      ],
+      "wikipedias": 1
     },
     {
       "id": "marshmello",
       "name": "Marshmello",
-      "descriptionChecked": "2026-12-19"
+      "descriptionChecked": "2026-12-19",
+      "reachChecked": "2026-12-20"
     },
     {
       "description": "Klar til at dagdrømme med Mille?",
@@ -141,7 +155,8 @@
       "descriptionUrl": "https://www.northside.dk/da/acts/mille_artist",
       "id": "mille",
       "name": "Mille",
-      "descriptionChecked": "2026-12-19"
+      "descriptionChecked": "2026-12-19",
+      "wikipedias": 1
     },
     {
       "id": "milo-j",
@@ -151,12 +166,14 @@
       ],
       "description": "Milo J, født Camilo Joaquín Villarruel, er en argentinsk rapper, sanger, producer og sangskriver. Han har opnået international anerkendelse med en Bzrp Music Sessions og et samarbejds-EP i 2023. Samme år blev han nomineret til Latin Grammy for Best Rap/Hip Hop Song.",
       "descriptionSource": "AI-sammenfattet fra Wikipedia (openai/gpt-oss-120b)",
-      "descriptionUrl": "https://en.wikipedia.org/wiki/Milo_J"
+      "descriptionUrl": "https://en.wikipedia.org/wiki/Milo_J",
+      "wikipedias": 11
     },
     {
       "id": "mph",
       "name": "MPH",
-      "descriptionChecked": "2026-12-19"
+      "descriptionChecked": "2026-12-19",
+      "reachChecked": "2026-12-20"
     },
     {
       "description": "Omah Lay er en nigeriansk sanger, sangskriver og musikproducer. Han er kendt for singler som \"Bad Influence\" og \"Do Not Disturb\" og har opnået international anerkendelse. Hans musik beskrives som afrobeat, afrobeats og contemporary R&B.",
@@ -168,7 +185,8 @@
         "afrobeat",
         "afrobeats",
         "contemporary r&b"
-      ]
+      ],
+      "wikipedias": 11
     },
     {
       "description": "Phoebe Lucille Bridgers er en amerikansk singer-songwriter. Hun er medlem af supergruppen boygenius sammen med Julien Baker og Lucy Dacus og har også dannet Better Oblivion Community Center med Conor Oberst. Hun har modtaget fire Grammy‑nomineringer.",
@@ -180,7 +198,8 @@
         "indie folk",
         "indie rock",
         "indie pop"
-      ]
+      ],
+      "wikipedias": 41
     },
     {
       "description": "Klar til at grave dig ned i Pollyfromthedirts skæve univers?",
@@ -188,7 +207,8 @@
       "descriptionUrl": "https://www.northside.dk/da/acts/pollyfromthedirt",
       "id": "pollyfromthedirt",
       "name": "Pollyfromthedirt",
-      "descriptionChecked": "2026-12-19"
+      "descriptionChecked": "2026-12-19",
+      "reachChecked": "2026-12-20"
     },
     {
       "id": "sivas",
@@ -198,7 +218,8 @@
       ],
       "description": "Sivas, egentlig Siavash Memaran‑Torbati, er en dansk rapper med iranske rødder. Han er født den 16. december 1984 i Teheran, Iran.",
       "descriptionSource": "AI-sammenfattet fra Wikipedia (openai/gpt-oss-120b)",
-      "descriptionUrl": "https://da.wikipedia.org/wiki/Sivas_(musiker)"
+      "descriptionUrl": "https://da.wikipedia.org/wiki/Sivas_(musiker)",
+      "wikipedias": 3
     },
     {
       "description": "Klar til at træde ind i Smøgmænds kultiske midnatsmesse?",
@@ -206,12 +227,14 @@
       "descriptionUrl": "https://www.northside.dk/da/acts/smoegmaend",
       "id": "smogmaend",
       "name": "Smøgmænd",
-      "descriptionChecked": "2026-12-19"
+      "descriptionChecked": "2026-12-19",
+      "reachChecked": "2026-12-20"
     },
     {
       "id": "smooch",
       "name": "Smooch!",
-      "descriptionChecked": "2026-12-19"
+      "descriptionChecked": "2026-12-19",
+      "reachChecked": "2026-12-20"
     },
     {
       "description": "Klar til at putte dig ind i snuggles varme arme?",
@@ -219,7 +242,8 @@
       "descriptionUrl": "https://www.northside.dk/da/acts/snuggle",
       "id": "snuggle",
       "name": "snuggle",
-      "descriptionChecked": "2026-12-19"
+      "descriptionChecked": "2026-12-19",
+      "reachChecked": "2026-12-20"
     },
     {
       "id": "the-strokes",
@@ -231,7 +255,8 @@
       ],
       "description": "The Strokes er en amerikansk rockgruppe fra New York med fem medlemmer: Julian Casablancas (vokal), Albert Hammond Jr. (guitar), Nick Valensi (guitar), Nikolai Fraiture (bas) og Fabrizio Moretti (tromme). Gruppen spiller rock, indie rock og garage rock.",
       "descriptionSource": "AI-sammenfattet fra Wikipedia (openai/gpt-oss-120b)",
-      "descriptionUrl": "https://da.wikipedia.org/wiki/The_Strokes"
+      "descriptionUrl": "https://da.wikipedia.org/wiki/The_Strokes",
+      "wikipedias": 55
     },
     {
       "id": "the-subs",
@@ -239,7 +264,8 @@
       "genres": [
         "electro"
       ],
-      "descriptionChecked": "2026-12-19"
+      "descriptionChecked": "2026-12-19",
+      "wikipedias": 3
     },
     {
       "description": "Tinariwen er en malisk musikgruppe, der blev dannet i 1982 i Muammar Gaddafis lejre af tuaregiske oprørere. De spiller Tishoumaren og synger ofte på Tamasheq eller fransk, med tekster om ønsket om uafhængighed fra Mali. I 2000 udgav de deres første cd-album, The Radio Tisdas Sessions, som var deres første udgivelse uden for Afrika.",
@@ -250,7 +276,8 @@
       "genres": [
         "world music",
         "desert blues"
-      ]
+      ],
+      "wikipedias": 31
     },
     {
       "description": "Truman Sinclair blander rockenergi med følsom folk og americana",
@@ -258,12 +285,14 @@
       "descriptionUrl": "https://www.northside.dk/da/acts/truman-sinclair",
       "id": "truman-sinclair",
       "name": "Truman Sinclair",
-      "descriptionChecked": "2026-12-19"
+      "descriptionChecked": "2026-12-19",
+      "reachChecked": "2026-12-20"
     },
     {
       "id": "tsar-b",
       "name": "Tsar B",
-      "descriptionChecked": "2026-12-19"
+      "descriptionChecked": "2026-12-19",
+      "wikipedias": 2
     },
     {
       "description": "Turnstile er et amerikansk rockband fra Baltimore, Maryland. Bandet består af Brendan Yates (vokal), Pat McCrory og Meg Mills (guitar), Franz Lyons (bas) og Daniel Fang (trommer. De startede som et hardcore punk‑band og har udgivet albummer som Glow On og Never Enough, som har modtaget Grammy‑nomineringer og vundet Grammy for Best Metal Performance og Best Rock Album.",
@@ -273,7 +302,8 @@
       "name": "Turnstile",
       "genres": [
         "hardcore punk"
-      ]
+      ],
+      "wikipedias": 15
     },
     {
       "id": "twin-temple",
@@ -284,7 +314,8 @@
       ],
       "description": "Twin Temple er et amerikansk rockduo bestående af det gifte par Alexandra og Zachary James. De beskriver deres lyd som \"Satanic doo-wop\" og er påvirket af amerikanske rock‑and‑roll‑bands fra 1950’erne og 1960’erne.",
       "descriptionSource": "AI-sammenfattet fra Wikipedia (openai/gpt-oss-120b)",
-      "descriptionUrl": "https://en.wikipedia.org/wiki/Twin_Temple"
+      "descriptionUrl": "https://en.wikipedia.org/wiki/Twin_Temple",
+      "wikipedias": 6
     },
     {
       "description": "Von Quar er Danmarks største band (i antal)",
@@ -292,7 +323,8 @@
       "descriptionUrl": "https://www.northside.dk/da/acts/von-quar",
       "id": "von-quar",
       "name": "Von Quar",
-      "descriptionChecked": "2026-12-19"
+      "descriptionChecked": "2026-12-19",
+      "wikipedias": 0
     },
     {
       "id": "wallows",
@@ -302,7 +334,8 @@
       ],
       "description": "Wallows er et amerikansk alternativt rockband fra Los Angeles bestående af Dylan Minnette, Braeden Lemasters og Cole Preston. Bandet begyndte at udgive sange uafhængigt i april 2017 og har siden udgivet flere EP’er og albums på Atlantic Records.",
       "descriptionSource": "AI-sammenfattet fra Wikipedia (openai/gpt-oss-120b)",
-      "descriptionUrl": "https://en.wikipedia.org/wiki/Wallows"
+      "descriptionUrl": "https://en.wikipedia.org/wiki/Wallows",
+      "wikipedias": 22
     }
   ],
   "performances": [

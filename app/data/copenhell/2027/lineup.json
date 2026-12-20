@@ -49,7 +49,8 @@
       "name": "BAD BREEDING",
       "description": "BAD BREEDING er et britisk hardcore-band fra Stevenage. Deres musik beskrives som industriel anarkopunk med rå intensitet og tekster om nedskæringspolitik, afindustrialisering og udfordringer i arbejderklassen.",
       "descriptionSource": "AI-sammenfattet fra festivalens side (openai/gpt-oss-120b)",
-      "descriptionUrl": "https://copenhell.dk/artist/bad-breeding-2/"
+      "descriptionUrl": "https://copenhell.dk/artist/bad-breeding-2/",
+      "reachChecked": "2026-12-20"
     },
     {
       "id": "baest-2",
@@ -59,7 +60,8 @@
       ],
       "description": "BAEST er et dansk dødsmetalband fra Aarhus. De har spillet på festivaler som Copenhell, Roskilde Festival og Royal Metal Fest. Bandet har vundet Gaffa-prisen for \"Årets Danske Hardrock/Metal udgivelse\" flere gange.",
       "descriptionSource": "AI-sammenfattet fra Wikipedia (openai/gpt-oss-120b)",
-      "descriptionUrl": "https://da.wikipedia.org/wiki/Baest"
+      "descriptionUrl": "https://da.wikipedia.org/wiki/Baest",
+      "reachChecked": "2026-12-20"
     },
     {
       "id": "big-ass-truck-i-e",
@@ -77,14 +79,16 @@
       ],
       "description": "Bloodstain er et svensk thrash metal-band dannet i slutningen af 2023 af fire teenagere med inspiration fra tidlig Bay Area-thrash og klassisk heavy metal. De udgav selv EP'en I Am Death, spillede på Sweden Rock Festival i 2025 samt på Storsjöyran og Malmöfestivalen, og udgav deres debutalbum i 2026.",
       "descriptionSource": "AI-sammenfattet fra festivalens side (openai/gpt-oss-120b)",
-      "descriptionUrl": "https://copenhell.dk/artist/bloodstain-2/"
+      "descriptionUrl": "https://copenhell.dk/artist/bloodstain-2/",
+      "wikipedias": 5
     },
     {
       "id": "brutus-2",
       "name": "BRUTUS",
       "description": "BRUTUS er et belgisk trio fra Leuven, bestående af Stefanie Mannaerts (trommer og vokal), Stijn Vanhoegaerden (guitar) og Peter Mulders (bas). Deres musik kombinerer post‑hardcore, post‑metal og post‑rock med langsomt opbyggende sange. De har turneret med Chelsea Wolfe, Russian Circles og Thrice og har spillet på festivaler som Roadburn, Rock am Ring, Download, Pinkpop og COPENHELL.",
       "descriptionSource": "AI-sammenfattet fra festivalens side (openai/gpt-oss-120b)",
-      "descriptionUrl": "https://copenhell.dk/artist/brutus-2/"
+      "descriptionUrl": "https://copenhell.dk/artist/brutus-2/",
+      "reachChecked": "2026-12-20"
     },
     {
       "id": "clutch-2",
@@ -96,28 +100,32 @@
       ],
       "description": "Clutch er et amerikansk rockband fra Germantown, Maryland. Bandet består af Tim Sult (lead guitar), Dan Maines (bass), Jean‑Paul Gaster (drums) og Neil Fallon (vokal, rytmeguitar, keyboards). De spiller inden for hard rock, stoner rock og blues rock.",
       "descriptionSource": "AI-sammenfattet fra Wikipedia (openai/gpt-oss-120b)",
-      "descriptionUrl": "https://en.wikipedia.org/wiki/Clutch_(band)"
+      "descriptionUrl": "https://en.wikipedia.org/wiki/Clutch_(band)",
+      "wikipedias": 24
     },
     {
       "id": "coilguns-2",
       "name": "COILGUNS",
       "description": "COILGUNS er et schweizisk punk-noise-band med rød punk og ekstatisk noiserock. De kommer fra DIY-hardcorescenen, men deres lyd beskrives som sofistikeret, progressiv post-rock-metal med lag på lag og store dynamiske skift.",
       "descriptionSource": "AI-sammenfattet fra festivalens side (openai/gpt-oss-120b)",
-      "descriptionUrl": "https://copenhell.dk/artist/coilguns-2/"
+      "descriptionUrl": "https://copenhell.dk/artist/coilguns-2/",
+      "wikipedias": 0
     },
     {
       "id": "cold-culture-2",
       "name": "COLD CULTURE",
       "description": "COLD CULTURE er et dansk band, der blander post-hardcore, hård rock og elektronik i et intenst og atmosfærisk lydbillede med synths, keys og vokal, der skifter mellem melodier og skrig. De har spillet live ved Den Hårde Tone, turneret i Europa og Storbritannien, var opvarmning for Siamese i Poolen i København og optrådte på COPENHELLs mobile scene.",
       "descriptionSource": "AI-sammenfattet fra festivalens side (openai/gpt-oss-120b)",
-      "descriptionUrl": "https://copenhell.dk/artist/cold-culture-2/"
+      "descriptionUrl": "https://copenhell.dk/artist/cold-culture-2/",
+      "reachChecked": "2026-12-20"
     },
     {
       "id": "crocell-2",
       "name": "CROCELL",
       "description": "CROCELL er et dansk ekstremmetalband, der spiller sort, melodisk dødsmetal. I foråret 2026 udgav de albummet Swarm of Insects, deres første album med guitarist Mads Bertram Gath, som de selv har indspillet.",
       "descriptionSource": "AI-sammenfattet fra festivalens side (openai/gpt-oss-120b)",
-      "descriptionUrl": "https://copenhell.dk/artist/crocell-2/"
+      "descriptionUrl": "https://copenhell.dk/artist/crocell-2/",
+      "reachChecked": "2026-12-20"
     },
     {
       "id": "cryptopsy",
@@ -128,7 +136,8 @@
       ],
       "description": "Cryptopsy er et canadisk death metal-band fra Montreal. Bandet startede som Obsessive Compulsive Disorder i 1988, skiftede navn til Cryptopsy og udgav demoen Ungentle Exhumation i 1993. De var det første udenlandske metalband, der spillede live i Saudi-Arabien i december 2023.",
       "descriptionSource": "AI-sammenfattet fra Wikipedia (openai/gpt-oss-120b)",
-      "descriptionUrl": "https://en.wikipedia.org/wiki/Cryptopsy"
+      "descriptionUrl": "https://en.wikipedia.org/wiki/Cryptopsy",
+      "wikipedias": 20
     },
     {
       "id": "d-a-d-2",
@@ -138,14 +147,16 @@
       ],
       "description": "D-A-D er en dansk rockgruppe bestående af brødrene Jesper Binzer (vokal og rytmeguitar), Jacob \"Cobber\" Binzer (guitar og baggrundsvokal), Stig Pedersen (bas og baggrundsvokal) og Laust Sonne (trommer). Gruppen blev dannet i 1982 under navnet Disneyland After Dark og har udgivet flere album, herunder No Fuel Left for the Pilgrims (1989).",
       "descriptionSource": "AI-sammenfattet fra Wikipedia (openai/gpt-oss-120b)",
-      "descriptionUrl": "https://da.wikipedia.org/wiki/D-A-D"
+      "descriptionUrl": "https://da.wikipedia.org/wiki/D-A-D",
+      "wikipedias": 13
     },
     {
       "id": "dread-witch-2",
       "name": "DREAD WITCH",
       "description": "DREAD WITCH blev dannet i 2023 i Aarhus af tidligere medlemmer af Scamp, Horned Almighty, Stone Cadaver og The World State. Bandet spiller mørk og tung doom metal med inspiration fra horrorlitteratur, kultfilm og bands som Pink Floyd, Conan og Triptykon.",
       "descriptionSource": "AI-sammenfattet fra festivalens side (openai/gpt-oss-120b)",
-      "descriptionUrl": "https://copenhell.dk/artist/dread-witch-2/"
+      "descriptionUrl": "https://copenhell.dk/artist/dread-witch-2/",
+      "reachChecked": "2026-12-20"
     },
     {
       "id": "faith-no-more-2",
@@ -156,14 +167,16 @@
       ],
       "description": "Faith No More er en eksperimentel alternativ metal-gruppe fra Californien, USA. Gruppen kombinerer rock og metal med elementer fra funk, jazz, pop, rap og flere andre genrer.",
       "descriptionSource": "AI-sammenfattet fra Wikipedia (openai/gpt-oss-120b)",
-      "descriptionUrl": "https://da.wikipedia.org/wiki/Faith_No_More"
+      "descriptionUrl": "https://da.wikipedia.org/wiki/Faith_No_More",
+      "wikipedias": 48
     },
     {
       "id": "feral-nature-2",
       "name": "FERAL NATURE",
       "description": "FERAL NATURE er et kvartet fra Oslo, der spiller metallisk hardcore med korte, energifyldte sange. Bandet består af Selma Bahner (vokal), Rob Hamilton (guitar og vokal), William Morris (bas og vokal) og Mathias Myren (trommer). De arbejder med en DIY-tilgang uden presse eller pladeselskab.",
       "descriptionSource": "AI-sammenfattet fra festivalens side (openai/gpt-oss-120b)",
-      "descriptionUrl": "https://copenhell.dk/artist/feral-nature-2/"
+      "descriptionUrl": "https://copenhell.dk/artist/feral-nature-2/",
+      "reachChecked": "2026-12-20"
     },
     {
       "id": "feuerschwanz",
@@ -175,7 +188,8 @@
       ],
       "description": "Feuerschwanz er et band fra Erlangen i Tyskland. De spiller en blanding af medieval metal, folk metal og power metal med violin, drejelire og tunge metalriffs. Bandet er kendt for deres humoristiske sceneshow med middelalderinspirerede kostumer.",
       "descriptionSource": "AI-sammenfattet fra festivalens side (openai/gpt-oss-120b)",
-      "descriptionUrl": "https://copenhell.dk/artist/feuerschwanz/"
+      "descriptionUrl": "https://copenhell.dk/artist/feuerschwanz/",
+      "wikipedias": 10
     },
     {
       "id": "fu-manchu-2",
@@ -185,14 +199,16 @@
       ],
       "description": "Fu Manchu er et amerikansk stoner rock-band fra Orange County, Californien. Bandet består af Scott Hill (leadvokal og guitar), Brad Davis (bas), Bob Balch (leadguitar) og Scott Reeder (trommer).",
       "descriptionSource": "AI-sammenfattet fra Wikipedia (openai/gpt-oss-120b)",
-      "descriptionUrl": "https://en.wikipedia.org/wiki/Fu_Manchu_(band)"
+      "descriptionUrl": "https://en.wikipedia.org/wiki/Fu_Manchu_(band)",
+      "wikipedias": 16
     },
     {
       "id": "guttural-disgorge-2",
       "name": "GUTTURAL DISGORGE",
       "description": "GUTTURAL DISGORGE er et dansk death metal-band bestående af fem teenagere. De spiller ultratunge, groove-baserede riffs med dybe gutturale vokaler og eksplosive breakdowns, inspireret af brutal death metal.",
       "descriptionSource": "AI-sammenfattet fra festivalens side (openai/gpt-oss-120b)",
-      "descriptionUrl": "https://copenhell.dk/artist/guttural-disgorge-2/"
+      "descriptionUrl": "https://copenhell.dk/artist/guttural-disgorge-2/",
+      "reachChecked": "2026-12-20"
     },
     {
       "id": "gwar-2",
@@ -204,7 +220,8 @@
       ],
       "description": "GWAR er et amerikansk thrash metal/punk rock-band fra Richmond. Bandet er kendt for sine kostumer inspireret af gyserfilm og provokerende live-shows med humoristisk og grov sceneshow.",
       "descriptionSource": "AI-sammenfattet fra Wikipedia (openai/gpt-oss-120b)",
-      "descriptionUrl": "https://da.wikipedia.org/wiki/GWAR"
+      "descriptionUrl": "https://da.wikipedia.org/wiki/GWAR",
+      "wikipedias": 21
     },
     {
       "id": "haywire-2",
@@ -214,14 +231,16 @@
       ],
       "description": "Haywire er et amerikansk hardcore-band fra Boston, dannet af forsanger Austin Sparkman. Deres lyd beskrives som uforudsigelig, ufiltreret hardcore med guttural vokal, der skifter mellem knusende tungt og dynamisk.",
       "descriptionSource": "AI-sammenfattet fra festivalens side (openai/gpt-oss-120b)",
-      "descriptionUrl": "https://copenhell.dk/artist/haywire-2/"
+      "descriptionUrl": "https://copenhell.dk/artist/haywire-2/",
+      "wikipedias": 2
     },
     {
       "id": "home-front",
       "name": "Home Front",
       "description": "Home Front er et canadisk post‑punk band fra Edmonton, Alberta. Bandet blev dannet af Graeme McKinnon og Clint Frazier og udgiver musik med både punk‑ og new‑wave‑indflydelser.",
       "descriptionSource": "AI-sammenfattet fra Wikipedia (openai/gpt-oss-120b)",
-      "descriptionUrl": "https://en.wikipedia.org/wiki/Home_Front_(band)"
+      "descriptionUrl": "https://en.wikipedia.org/wiki/Home_Front_(band)",
+      "wikipedias": 2
     },
     {
       "id": "humanitys-last-breath-2",
@@ -233,7 +252,8 @@
       ],
       "description": "Humanity’s Last Breath er et svensk deathcore-band grundlagt af guitaristerne Buster Odeholm og Kristoffer Nillsson. Bandet blander deathcore, djent, doom metal og blackened death metal og beskriver deres lyd som \"thall\".",
       "descriptionSource": "AI-sammenfattet fra Wikipedia (openai/gpt-oss-120b)",
-      "descriptionUrl": "https://en.wikipedia.org/wiki/Humanity's_Last_Breath"
+      "descriptionUrl": "https://en.wikipedia.org/wiki/Humanity's_Last_Breath",
+      "wikipedias": 6
     },
     {
       "id": "i-prevail-2",
@@ -245,7 +265,8 @@
       ],
       "description": "I Prevail er et amerikansk rockband fra Southfield, Michigan. Bandet spiller inden for genrer som post-hardcore, pop-punk og metalcore. De har udgivet flere studiealbums og opnået anerkendelse på rockradio og ved Grammy-nomineringer.",
       "descriptionSource": "AI-sammenfattet fra Wikipedia (openai/gpt-oss-120b)",
-      "descriptionUrl": "https://en.wikipedia.org/wiki/I_Prevail"
+      "descriptionUrl": "https://en.wikipedia.org/wiki/I_Prevail",
+      "wikipedias": 15
     },
     {
       "id": "judas-priest-2",
@@ -256,7 +277,8 @@
       ],
       "description": "Judas Priest er et britisk heavy metal-band fra Birmingham, dannet omkring 1969/1970. Den mest kendte besætning inkluderer guitarister K. K. Downing og Glenn Tipton, bassist Ian Hill, sanger Rob Halford og trommeslager Scott Travis. Bandet har haft stor indflydelse på heavy metal-genren og har solgt over 35 millioner album worldwide.",
       "descriptionSource": "AI-sammenfattet fra Wikipedia (openai/gpt-oss-120b)",
-      "descriptionUrl": "https://da.wikipedia.org/wiki/Judas_Priest"
+      "descriptionUrl": "https://da.wikipedia.org/wiki/Judas_Priest",
+      "wikipedias": 80
     },
     {
       "id": "kanonenfieber-2",
@@ -267,7 +289,8 @@
       ],
       "description": "Kanonenfieber er et tysk black/dødsmetal-band fra Bamberg. Det er et soloprojekt af den anonyme musiker Noise, og musikken handler tematisk om 1. verdenskrig.",
       "descriptionSource": "AI-sammenfattet fra Wikipedia (openai/gpt-oss-120b)",
-      "descriptionUrl": "https://da.wikipedia.org/wiki/Kanonenfieber"
+      "descriptionUrl": "https://da.wikipedia.org/wiki/Kanonenfieber",
+      "wikipedias": 8
     },
     {
       "id": "kansas",
@@ -279,7 +302,8 @@
       ],
       "description": "Kansas er et amerikansk rockband fra Topeka, Kansas. De opnåede popularitet i 1970'erne med album-orienteret rock og senere med hits som \"Carry On Wayward Son\" og \"Dust in the Wind\". Bandet har haft flere guld- og platinalbum samt solgt millioner af singler.",
       "descriptionSource": "AI-sammenfattet fra Wikipedia (openai/gpt-oss-120b)",
-      "descriptionUrl": "https://en.wikipedia.org/wiki/Kansas_(band)"
+      "descriptionUrl": "https://en.wikipedia.org/wiki/Kansas_(band)",
+      "wikipedias": 36
     },
     {
       "id": "king-yosef-2",
@@ -289,7 +313,8 @@
       ],
       "description": "King Yosef er fra Portland og beskrives som et af de mest grænsenedbrydende navne i den tunge undergrund. Projektet, ledet af Tayves Yosef Pelletier, kombinerer industrial, metal, hardcore og hiphop til en mørk, tung lyd med elementer som 808-beats og EBM.",
       "descriptionSource": "AI-sammenfattet fra festivalens side (openai/gpt-oss-120b)",
-      "descriptionUrl": "https://copenhell.dk/artist/king-yosef-2/"
+      "descriptionUrl": "https://copenhell.dk/artist/king-yosef-2/",
+      "wikipedias": 1
     },
     {
       "id": "kroyer",
@@ -299,14 +324,16 @@
       ],
       "description": "Peder Severin Krøyer var en norsk-dansk maler, født 23. juli 1851 i Stavanger og død 20. eller 21. november 1909 i Skagen. Han voksede op hos sin moster i København, og hans onkel var den danske zoolog Henrik Nikolai Krøyer. Krøyer er kendt som en af Skagensmalerne.",
       "descriptionSource": "AI-sammenfattet fra Wikipedia (openai/gpt-oss-20b)",
-      "descriptionUrl": "https://da.wikipedia.org/wiki/P.S._Kr%C3%B8yer"
+      "descriptionUrl": "https://da.wikipedia.org/wiki/P.S._Kr%C3%B8yer",
+      "wikipedias": 39
     },
     {
       "id": "ladrones-2",
       "name": "Ladrones",
       "description": "Ladrones er et mexicansk heavy metal-band fra Guadalajara. Bandet kombinerer metal med hip‑hop og regional mexicansk musik og består af vokalisterne Zxmyr og Cirujano Resendez, guitarist José Macario og trommeslageren Diego Zornoza.",
       "descriptionSource": "AI-sammenfattet fra Wikipedia (openai/gpt-oss-120b)",
-      "descriptionUrl": "https://en.wikipedia.org/wiki/Ladrones_(band)"
+      "descriptionUrl": "https://en.wikipedia.org/wiki/Ladrones_(band)",
+      "wikipedias": 2
     },
     {
       "id": "lynyrd-skynyrd-2",
@@ -318,7 +345,8 @@
       ],
       "description": "Lynyrd Skynyrd er et amerikansk rockband, der slog igennem i sydstaterne i 1973. Efter et flystyrt i 1977, hvor forsanger Ronnie Van Zant døde, genforenedes bandet i 1987 med Johnny Van Zant som frontmand. De blev optaget i Rock and Roll Hall of Fame i 2006.",
       "descriptionSource": "AI-sammenfattet fra Wikipedia (openai/gpt-oss-120b)",
-      "descriptionUrl": "https://da.wikipedia.org/wiki/Lynyrd_Skynyrd"
+      "descriptionUrl": "https://da.wikipedia.org/wiki/Lynyrd_Skynyrd",
+      "wikipedias": 60
     },
     {
       "id": "motionless-in-white-2",
@@ -328,14 +356,16 @@
       ],
       "description": "Motionless in White er et amerikansk metalcore-band fra Scranton, Pennsylvania. Bandet består af forsanger Chris \"Motionless\" Cerulli, guitaristerne Ryan Sitkowski og Ricky \"Horror\" Olson, trommeslager Vinny Mauro og bassist Justin Morrow. Navnet stammer fra en sang af Eighteen Visions.",
       "descriptionSource": "AI-sammenfattet fra Wikipedia (openai/gpt-oss-120b)",
-      "descriptionUrl": "https://en.wikipedia.org/wiki/Motionless_in_White"
+      "descriptionUrl": "https://en.wikipedia.org/wiki/Motionless_in_White",
+      "wikipedias": 23
     },
     {
       "id": "netherwilds",
       "name": "NETHERWILDS",
       "description": "NETHERWILDS er et canadisk band, der beskriver deres musik som “Peasant Metal”. Lyden kombinerer thrash, black metal, punk og hardcore med elementer af middelalderfolk, bouzouki og korsang. Bandet har opnået en stor online‑følgerskare og spiller på COPENHELL.",
       "descriptionSource": "AI-sammenfattet fra festivalens side (openai/gpt-oss-120b)",
-      "descriptionUrl": "https://copenhell.dk/artist/netherwilds/"
+      "descriptionUrl": "https://copenhell.dk/artist/netherwilds/",
+      "reachChecked": "2026-12-20"
     },
     {
       "id": "nile",
@@ -346,14 +376,16 @@
       ],
       "description": "Nile er et teknisk death metal-band fra Greenville, South Carolina, USA. Deres musik er inspireret af gammel egyptisk kunst, historie, religion og H.P. Lovecrafts værker.",
       "descriptionSource": "AI-sammenfattet fra Wikipedia (openai/gpt-oss-120b)",
-      "descriptionUrl": "https://da.wikipedia.org/wiki/Nile"
+      "descriptionUrl": "https://da.wikipedia.org/wiki/Nile",
+      "wikipedias": 31
     },
     {
       "id": "ondt-blod-2",
       "name": "Ondt Blod",
       "description": "Ondt Blod er et samisk band fra Kirkenes i det nordøstlige Norge, der spiller melodisk hardcore med elementer af metalcore, post-metal og pop-punk. Forsanger Aslak Heika Hætta Bjørn bruger musikken som et opråb for samernes rettigheder og mod kolonisering og undertrykkelse.",
       "descriptionSource": "AI-sammenfattet fra festivalens side (openai/gpt-oss-120b)",
-      "descriptionUrl": "https://copenhell.dk/artist/ondt-blod-2/"
+      "descriptionUrl": "https://copenhell.dk/artist/ondt-blod-2/",
+      "wikipedias": 0
     },
     {
       "id": "onslaught",
@@ -363,7 +395,8 @@
       ],
       "description": "Onslaught er et britisk thrash metal-band fra Bristol, England. Bandet var aktivt fra 1982 til 1991 og igen siden 2005 og har udgivet flere studiealbum, en compilation, singler og liveoptagelser.",
       "descriptionSource": "AI-sammenfattet fra Wikipedia (openai/gpt-oss-120b)",
-      "descriptionUrl": "https://en.wikipedia.org/wiki/Onslaught_(band)"
+      "descriptionUrl": "https://en.wikipedia.org/wiki/Onslaught_(band)",
+      "wikipedias": 15
     },
     {
       "id": "orbit-culture-2",
@@ -374,7 +407,8 @@
       ],
       "description": "Orbit Culture er et svensk melodic death metal-band fra Eksjö. Bandet består af vokalist og rytmeguitarist Niklas Karlsson, leadguitarist Richard Hansson, bassist Fredrik Lennartsson og trommeslager Christopher Wallerstedt. De har udgivet fem studiealbums og fire EP'er.",
       "descriptionSource": "AI-sammenfattet fra Wikipedia (openai/gpt-oss-120b)",
-      "descriptionUrl": "https://en.wikipedia.org/wiki/Orbit_Culture"
+      "descriptionUrl": "https://en.wikipedia.org/wiki/Orbit_Culture",
+      "wikipedias": 11
     },
     {
       "id": "paradise-lost",
@@ -386,7 +420,8 @@
       ],
       "description": "Paradise Lost er et britisk rockband, der blev stiftet i 1988. Bandets navn refererer til John Miltons episke digt. De har sat standarden for moderne doom metal med deres tidlige udgivelser og været pionerer inden for gothic metal.",
       "descriptionSource": "AI-sammenfattet fra Wikipedia (openai/gpt-oss-120b)",
-      "descriptionUrl": "https://da.wikipedia.org/wiki/Paradise_Lost_(band)"
+      "descriptionUrl": "https://da.wikipedia.org/wiki/Paradise_Lost_(band)",
+      "wikipedias": 33
     },
     {
       "id": "parkway-drive",
@@ -397,7 +432,8 @@
       ],
       "description": "Parkway Drive er et australsk metalcore band fra Byron Bay, New South Wales. De har udgivet syv fulde album, to dvd'er, et split album og en bog. De seneste fire album har nået top 10 på de australske ARIA Charts, hvor Ire blev nummer 1 i oktober 2015.",
       "descriptionSource": "AI-sammenfattet fra Wikipedia (openai/gpt-oss-120b)",
-      "descriptionUrl": "https://da.wikipedia.org/wiki/Parkway_Drive"
+      "descriptionUrl": "https://da.wikipedia.org/wiki/Parkway_Drive",
+      "wikipedias": 30
     },
     {
       "id": "pierce-the-veil-2",
@@ -409,14 +445,16 @@
       ],
       "description": "Pierce the Veil er en amerikansk rockgruppe fra San Diego i Californien. Deres musik er inden for post-hardcore og progressive rock. Bandet består af Vic Fuentes, Jaime Preciado, Mike Fuentes og Tony Perry.",
       "descriptionSource": "AI-sammenfattet fra Wikipedia (openai/gpt-oss-120b)",
-      "descriptionUrl": "https://da.wikipedia.org/wiki/Pierce_the_Veil"
+      "descriptionUrl": "https://da.wikipedia.org/wiki/Pierce_the_Veil",
+      "wikipedias": 32
     },
     {
       "id": "pintglass-2",
       "name": "PINTGLASS",
       "description": "PINTGLASS er et band fra Guildford i England. De beskriver deres musik som en hård hardcore‑ og beatdown‑stil, som de selv kalder “geezercore”. På scenen optræder de i refleksveste og elefanthuer og synger om britisk pubkultur.",
       "descriptionSource": "AI-sammenfattet fra festivalens side (openai/gpt-oss-120b)",
-      "descriptionUrl": "https://copenhell.dk/artist/pintglass-2/"
+      "descriptionUrl": "https://copenhell.dk/artist/pintglass-2/",
+      "reachChecked": "2026-12-20"
     },
     {
       "id": "primus",
@@ -428,7 +466,8 @@
       ],
       "description": "Primus er et amerikansk rockband fra San Francisco, Californien. Bandet består af bassist og vokalist Les Claypool, guitarist Larry \"Ler\" LaLonde og trommeslager Tim \"Herb\" Alexander. De spiller inden for progressive rock, progressive metal og alternative rock.",
       "descriptionSource": "AI-sammenfattet fra Wikipedia (openai/gpt-oss-120b)",
-      "descriptionUrl": "https://da.wikipedia.org/wiki/Primus"
+      "descriptionUrl": "https://da.wikipedia.org/wiki/Primus",
+      "wikipedias": 32
     },
     {
       "id": "raunchy-2",
@@ -440,7 +479,8 @@
       ],
       "description": "Raunchy er et dansk metalband, der kombinerer elementer fra thrash metal, industrial metal, metalcore og melodisk dødsmetal i en stil de kalder \"futuristisk hybrid metal\". Bandet blev dannet i 1992 og udgav deres første album i 2002, da de indgik kontrakt med det internationale pladeselskab Nuclear Blast Records.",
       "descriptionSource": "AI-sammenfattet fra Wikipedia (openai/gpt-oss-120b)",
-      "descriptionUrl": "https://da.wikipedia.org/wiki/Raunchy"
+      "descriptionUrl": "https://da.wikipedia.org/wiki/Raunchy",
+      "wikipedias": 13
     },
     {
       "id": "sevendust",
@@ -451,21 +491,24 @@
       ],
       "description": "Sevendust er et amerikansk rockband. De spiller inden for genrerne alternative metal og nu metal.",
       "descriptionSource": "AI-sammenfattet fra Wikipedia (openai/gpt-oss-120b)",
-      "descriptionUrl": "https://da.wikipedia.org/wiki/Sevendust"
+      "descriptionUrl": "https://da.wikipedia.org/wiki/Sevendust",
+      "wikipedias": 30
     },
     {
       "id": "showing-teeth",
       "name": "SHOWING TEETH",
       "description": "SHOWING TEETH er projektet bag sangeren og sangskriveren Addison, født i Kentucky og bosiddende i Nashville, USA. Hun kombinerer deathcore og metalcore med skiftende vokalteknikker, og i september 2026 udgav hun debut-EP’en A Fate Worse Than Loneliness. Hun har turneret i Nordamerika med President og var support for Bring Me The Horizon i Manchester.",
       "descriptionSource": "AI-sammenfattet fra festivalens side (openai/gpt-oss-120b)",
-      "descriptionUrl": "https://copenhell.dk/artist/showing-teeth/"
+      "descriptionUrl": "https://copenhell.dk/artist/showing-teeth/",
+      "reachChecked": "2026-12-20"
     },
     {
       "id": "split-dogs",
       "name": "SPLIT DOGS",
       "description": "SPLIT DOGS er et band fra Bristol i England, grundlagt af sangerinden Harry Atkins og guitaristen Mil Martinez. Deres musik beskrives som punk med rock'n'roll i blodet, korte sange med store hooks og høj energi.",
       "descriptionSource": "AI-sammenfattet fra festivalens side (openai/gpt-oss-120b)",
-      "descriptionUrl": "https://copenhell.dk/artist/split-dogs/"
+      "descriptionUrl": "https://copenhell.dk/artist/split-dogs/",
+      "reachChecked": "2026-12-20"
     },
     {
       "id": "static-x-2",
@@ -476,56 +519,64 @@
       ],
       "description": "Static‑X er et amerikansk band inden for industrial metal og nu‑metal. Bandet blev dannet i Los Angeles af guitarist Wayne Static og trommeslager Ken Jay. De har udgivet flere album, herunder debutpladen Wisconsin Death Trip, som opnåede platin i USA.",
       "descriptionSource": "AI-sammenfattet fra Wikipedia (openai/gpt-oss-120b)",
-      "descriptionUrl": "https://da.wikipedia.org/wiki/Static-X"
+      "descriptionUrl": "https://da.wikipedia.org/wiki/Static-X",
+      "wikipedias": 35
     },
     {
       "id": "sublime",
       "name": "SUBLIME",
       "description": "SUBLIME blev dannet i Long Beach, Californien, af Bradley Nowell, Eric Wilson og Bud Gaugh. Bandet kombinerer punk, ska, reggae og hiphop og har i 2024 genforenet sig med Jakob Nowell på vokal. I 2026 udgav de albumet Until the Sun Explodes med gæster fra Bad Brains og Pennywise.",
       "descriptionSource": "AI-sammenfattet fra festivalens side (openai/gpt-oss-120b)",
-      "descriptionUrl": "https://copenhell.dk/artist/sublime/"
+      "descriptionUrl": "https://copenhell.dk/artist/sublime/",
+      "wikipedias": 27
     },
     {
       "id": "sunken-2",
       "name": "SUNKEN",
       "description": "SUNKEN er et dansk atmosfærisk black metal-band, der henter inspiration fra havet og den danske natur. Deres lyd blander blastbeats, lag på lag af riffs og stille melodiske passager. Efter fem års pause vendte de i 2025 tilbage med albummet Lykke, fire lange numre på ca. 50 minutter.",
       "descriptionSource": "AI-sammenfattet fra festivalens side (openai/gpt-oss-120b)",
-      "descriptionUrl": "https://copenhell.dk/artist/sunken-2/"
+      "descriptionUrl": "https://copenhell.dk/artist/sunken-2/",
+      "reachChecked": "2026-12-20"
     },
     {
       "id": "tear-dungeon-2",
       "name": "TEAR DUNGEON",
       "description": "TEAR DUNGEON er et band fra Austin, Texas, med medlemmer fra Sweet Spirit og A Giant Dog og forsanger Andrew Cashen. Deres musik kombinerer proto‑punk og thrash metal med højt lydniveau og aggressive tekster. På scenen optræder de i hvidt tøj og sorte gimpmasker, ofte med falsk blod og uforudsigelige, korte shows.",
       "descriptionSource": "AI-sammenfattet fra festivalens side (openai/gpt-oss-120b)",
-      "descriptionUrl": "https://copenhell.dk/artist/tear-dungeon-2/"
+      "descriptionUrl": "https://copenhell.dk/artist/tear-dungeon-2/",
+      "reachChecked": "2026-12-20"
     },
     {
       "id": "the-barbarians-of-california-2",
       "name": "The Barbarians of California",
       "description": "The Barbarians of California er et amerikansk post-hardcore band fra Los Angeles. Bandet blev startet af Aaron Bruno og er en spinoff af Awolnation.",
       "descriptionSource": "AI-sammenfattet fra Wikipedia (openai/gpt-oss-120b)",
-      "descriptionUrl": "https://en.wikipedia.org/wiki/The_Barbarians_of_California"
+      "descriptionUrl": "https://en.wikipedia.org/wiki/The_Barbarians_of_California",
+      "wikipedias": 1
     },
     {
       "id": "the-dark-fm",
       "name": "THE DARK.FM",
       "description": "THE DARK.FM er et industrielt band fra Los Angeles med Craig Johns Jr. (vokal), Alan Ashby (guitar), Nick Goins (bas) og Derek Vautrinot (trommer). De har indgået kontrakt med Arising Empire og har udgivet singler som Chemicals og Circles. Bandet spillede i april 2026 på Diablo‑scenen ved Sick New World‑arrangementet og er planlagt til ShipRocked 2027.",
       "descriptionSource": "AI-sammenfattet fra festivalens side (openai/gpt-oss-120b)",
-      "descriptionUrl": "https://copenhell.dk/artist/the-dark-fm/"
+      "descriptionUrl": "https://copenhell.dk/artist/the-dark-fm/",
+      "reachChecked": "2026-12-20"
     },
     {
       "id": "the-mainliners",
       "name": "THE MAINLINERS",
       "description": "THE MAINLINERS er et punkband fra Hollywood, der voksede op med DIY-punkkoncerter og klassiske punkplader. Bandet blev dannet under coronatiden i et kunstpunk‑kollektiv i Los Angeles og har turneret i USA, herunder på SXSW.",
       "descriptionSource": "AI-sammenfattet fra festivalens side (openai/gpt-oss-120b)",
-      "descriptionUrl": "https://copenhell.dk/artist/the-mainliners/"
+      "descriptionUrl": "https://copenhell.dk/artist/the-mainliners/",
+      "reachChecked": "2026-12-20"
     },
     {
       "id": "vidnet-2",
       "name": "VIDNET",
       "description": "VIDNET er et københavnsk duo bestående af Andreas Løvenskjold og Jamie de la Sencerie. De spiller en kombination af grindcore, sludge, dødsmetal og hardcorepunk, som beskrives som en voldsom og ugudelig blanding.",
       "descriptionSource": "AI-sammenfattet fra festivalens side (openai/gpt-oss-120b)",
-      "descriptionUrl": "https://copenhell.dk/artist/vidnet-2/"
+      "descriptionUrl": "https://copenhell.dk/artist/vidnet-2/",
+      "reachChecked": "2026-12-20"
     },
     {
       "id": "watain-2",
@@ -535,7 +586,8 @@
       ],
       "description": "Watain er et svensk black metal-band. Bandet er kendt for deres theistiske satanistiske holdninger og deres live shows med pyroteknik, lys, ritualer, dyrekroppe og blod.",
       "descriptionSource": "AI-sammenfattet fra Wikipedia (openai/gpt-oss-120b)",
-      "descriptionUrl": "https://en.wikipedia.org/wiki/Watain"
+      "descriptionUrl": "https://en.wikipedia.org/wiki/Watain",
+      "wikipedias": 17
     },
     {
       "id": "wind-rose",
@@ -546,14 +598,16 @@
       ],
       "description": "Wind Rose er et italiensk power metal-band fra Pisa, Toscana. Bandet blev dannet af sanger Francesco Cavalieri, guitarist Claudio Falconcini og keyboardspiller Federico Meranda. Indtil november 2025 har de udgivet seks studiealbummer, senest \"Trollslayer\" i oktober 2024.",
       "descriptionSource": "AI-sammenfattet fra Wikipedia (openai/gpt-oss-120b)",
-      "descriptionUrl": "https://da.wikipedia.org/wiki/Wind_Rose"
+      "descriptionUrl": "https://da.wikipedia.org/wiki/Wind_Rose",
+      "wikipedias": 13
     },
     {
       "id": "wyatt-e",
       "name": "WYATT E.",
       "description": "WYATT E. er et belgisk band, der spiller drone og doom med inspiration fra Mellemøstens oldtid. Deres musik kombinerer instrumenter som saz, viola, sitar og trompet med både analoge og digitale lag, og de har samarbejdet med vokalister, der synger på akkadisk og aramæisk.",
       "descriptionSource": "AI-sammenfattet fra festivalens side (openai/gpt-oss-120b)",
-      "descriptionUrl": "https://copenhell.dk/artist/wyatt-e/"
+      "descriptionUrl": "https://copenhell.dk/artist/wyatt-e/",
+      "reachChecked": "2026-12-20"
     },
     {
       "id": "xcomm",
@@ -564,7 +618,8 @@
       ],
       "description": "XCOMM er et amerikansk hardcore punk-band fra Venice i Los Angeles. Bandet består af Revel Young Ian (trommer), Michael Gatto (vokal og guitar), Adan Escoto (bas), Jay Vargas (guitar) og Hunter Grogan (DJ, sampler). De er signeret til Blowed Out Records og har udgivet flere singler, herunder \"Reasons\" og \"Time to Burn\".",
       "descriptionSource": "AI-sammenfattet fra Wikipedia (openai/gpt-oss-120b)",
-      "descriptionUrl": "https://en.wikipedia.org/wiki/XCOMM"
+      "descriptionUrl": "https://en.wikipedia.org/wiki/XCOMM",
+      "wikipedias": 1
     }
   ],
   "performances": [

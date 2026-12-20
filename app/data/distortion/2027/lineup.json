@@ -7,37 +7,44 @@
     {
       "id": "chris-stassy",
       "name": "CHRIS STASSY",
-      "descriptionChecked": "2026-12-19"
+      "descriptionChecked": "2026-12-19",
+      "reachChecked": "2026-12-20"
     },
     {
       "id": "cloudy",
       "name": "CLOUDY",
-      "descriptionChecked": "2026-12-19"
+      "descriptionChecked": "2026-12-19",
+      "reachChecked": "2026-12-20"
     },
     {
       "id": "dj-gigola",
       "name": "DJ Gigola",
-      "descriptionChecked": "2026-12-19"
+      "descriptionChecked": "2026-12-19",
+      "reachChecked": "2026-12-20"
     },
     {
       "id": "matisa",
       "name": "Matisa",
-      "descriptionChecked": "2026-12-19"
+      "descriptionChecked": "2026-12-19",
+      "reachChecked": "2026-12-20"
     },
     {
       "id": "silva-bumpa",
       "name": "Silva Bumpa",
-      "descriptionChecked": "2026-12-19"
+      "descriptionChecked": "2026-12-19",
+      "reachChecked": "2026-12-20"
     },
     {
       "id": "skin-on-skin",
       "name": "Skin On Skin",
-      "descriptionChecked": "2026-12-19"
+      "descriptionChecked": "2026-12-19",
+      "reachChecked": "2026-12-20"
     },
     {
       "id": "volantis",
       "name": "Volantis",
-      "descriptionChecked": "2026-12-19"
+      "descriptionChecked": "2026-12-19",
+      "reachChecked": "2026-12-20"
     },
     {
       "id": "vtss",
@@ -46,7 +53,8 @@
         "electronic",
         "techno"
       ],
-      "descriptionChecked": "2026-12-19"
+      "descriptionChecked": "2026-12-19",
+      "wikipedias": 1
     }
   ],
   "performances": [

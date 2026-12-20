@@ -14,14 +14,16 @@
         "pop music",
         "new wave",
         "contemporary r&b"
-      ]
+      ],
+      "wikipedias": 27
     },
     {
       "description": "Argy vender tilbage til Magicbox",
       "descriptionSource": "Tinderbox",
       "descriptionUrl": "https://www.tinderbox.dk/artister/argy-2/",
       "id": "argy",
-      "name": "ARGY"
+      "name": "ARGY",
+      "reachChecked": "2026-12-20"
     },
     {
       "description": "Becky G er en amerikansk sanger, der startede med at uploade cover på YouTube i 2011. Hun har udgivet både engelsksprogede og spanske singler og album inden for pop, hip‑hop og latin musik.",
@@ -33,7 +35,8 @@
         "pop music",
         "hip-hop",
         "latin music"
-      ]
+      ],
+      "wikipedias": 50
     },
     {
       "id": "benny-jamz",
@@ -43,19 +46,22 @@
       ],
       "description": "Benny Jamz, også kendt som Højer Øye, er en dansk‑jamaicansk rapper og producer, der er medlem af rapgruppen B.O.C. og har været med i Molotov Movement. I april 2026 blev han annonceret som oplægsholder på Grøn, men festivalen annullerede hans optræden kort tid efter.",
       "descriptionSource": "AI-sammenfattet fra Wikipedia (openai/gpt-oss-120b)",
-      "descriptionUrl": "https://da.wikipedia.org/wiki/Benny_Jamz"
+      "descriptionUrl": "https://da.wikipedia.org/wiki/Benny_Jamz",
+      "wikipedias": 3
     },
     {
       "description": "Fra hjembyens fester til back-to-back med Armin van Buuren",
       "descriptionSource": "Tinderbox",
       "descriptionUrl": "https://www.tinderbox.dk/artister/benwal-2/",
       "id": "benwal",
-      "name": "BENWAL"
+      "name": "BENWAL",
+      "reachChecked": "2026-12-20"
     },
     {
       "id": "boaboa",
       "name": "BOABOA",
-      "descriptionChecked": "2026-12-19"
+      "descriptionChecked": "2026-12-19",
+      "reachChecked": "2026-12-20"
     },
     {
       "description": "”Come Close” når CARLLO YABOY indtager Tusindårsskoven",
@@ -63,7 +69,8 @@
       "descriptionUrl": "https://www.tinderbox.dk/artister/carllo-yaboy-2/",
       "id": "carllo-yaboy",
       "name": "CARLLO YABOY",
-      "descriptionChecked": "2026-12-19"
+      "descriptionChecked": "2026-12-19",
+      "reachChecked": "2026-12-20"
     },
     {
       "description": "”1000 Hænder” i vejret når Elsked gæster Tusindårsskoven",
@@ -71,7 +78,8 @@
       "descriptionUrl": "https://www.tinderbox.dk/artister/elsked/",
       "id": "elsked",
       "name": "Elsked",
-      "descriptionChecked": "2026-12-19"
+      "descriptionChecked": "2026-12-19",
+      "reachChecked": "2026-12-20"
     },
     {
       "description": "Gilli, egentlig Kian \"Kiko\" Rosenberg Larsson, er en dansk sanger og rapper. Han har udgivet EP'en Ækte vare i 2014, debutalbumet Kiko i 2019 samt flere singler, og han har vundet Danish Music Awards for bedste danske album i 2020 og 2022. Gilli er også medlem af rapgrupperne B.O.C. og Molotov Movement.",
@@ -81,7 +89,8 @@
       "name": "Gilli",
       "genres": [
         "hip-hop"
-      ]
+      ],
+      "wikipedias": 5
     },
     {
       "description": "Kind mod Kind er et dansk band med medlemmerne Mads Skogstad Boldt Rasmussen, Andreas Grønne, Julius Amdisen, Gustav Lahrmann og Mikkel Marcus Strandberg. De laver musik inden for elektronisk og pop.",
@@ -92,7 +101,8 @@
       "genres": [
         "electronic music",
         "pop music"
-      ]
+      ],
+      "wikipedias": 1
     },
     {
       "description": "Kings of Leon er et amerikansk rockband fra Nashville, der spiller en energisk blanding af blues, country og garagerock. Bandet består af brødrene Caleb, Nathan og Jared Followill samt deres fætter Matthew Followill.",
@@ -102,7 +112,8 @@
       "name": "Kings of Leon",
       "genres": [
         "alternative rock"
-      ]
+      ],
+      "wikipedias": 49
     },
     {
       "description": "Bliv en del af KLIKEN på Tinderbox 2027",
@@ -110,21 +121,24 @@
       "descriptionUrl": "https://www.tinderbox.dk/artister/kliken-2/",
       "id": "kliken",
       "name": "KLIKEN",
-      "descriptionChecked": "2026-12-19"
+      "descriptionChecked": "2026-12-19",
+      "reachChecked": "2026-12-20"
     },
     {
       "description": "Lamin Nørlem Samba, født 16. maj 1995, er kendt under kunstnernavnet Lamin. Han er en dansk-gambisk rapper.",
       "descriptionSource": "AI-sammenfattet fra Wikipedia (openai/gpt-oss-120b)",
       "descriptionUrl": "https://da.wikipedia.org/wiki/Lamin",
       "id": "lamin",
-      "name": "Lamin"
+      "name": "Lamin",
+      "wikipedias": 3
     },
     {
       "description": "Lilly Palmer tager techno fra undergrunden til hovedscenen",
       "descriptionSource": "Tinderbox",
       "descriptionUrl": "https://www.tinderbox.dk/artister/lilly-palmer-2/",
       "id": "lilly-palmer",
-      "name": "LILLY PALMER"
+      "name": "LILLY PALMER",
+      "wikipedias": 4
     },
     {
       "description": "Lisa Ekdahl er en svensk sanger og sangskriver inden for pop-genren. Hendes musik blander folk og latin-jazz, og hun har også udgivet jazznumre sammen med Peter Nordahl Trio. Hun har ofte spillet koncerter i Danmark og har mange fans der.",
@@ -135,7 +149,8 @@
       "genres": [
         "jazz",
         "vispop"
-      ]
+      ],
+      "wikipedias": 22
     },
     {
       "description": "Dagdrømme bliver til virkelighed med Mille på Tinderbox 2027",
@@ -143,7 +158,8 @@
       "descriptionUrl": "https://www.tinderbox.dk/artister/mille-2/",
       "id": "mille",
       "name": "Mille",
-      "descriptionChecked": "2026-12-19"
+      "descriptionChecked": "2026-12-19",
+      "wikipedias": 1
     },
     {
       "description": "Myles Smith er en britisk sanger, der arbejder inden for folk‑pop, folk og pop. Han er kendt for singlerne \"Stargazing\" og \"Nice to Meet You\" samt sit debutalbum My Mess, My Heart, My Life.",
@@ -155,7 +171,8 @@
         "folk-pop",
         "folk music",
         "pop music"
-      ]
+      ],
+      "wikipedias": 12
     },
     {
       "description": "Dronning af Månen lander i Tusindårsskoven på Tinderbox 2027: Pil",
@@ -163,7 +180,8 @@
       "descriptionUrl": "https://www.tinderbox.dk/artister/pil-2/",
       "id": "pil",
       "name": "Pil",
-      "descriptionChecked": "2026-12-19"
+      "descriptionChecked": "2026-12-19",
+      "reachChecked": "2026-12-20"
     },
     {
       "description": "Robbie Williams er en engelsk singer-songwriter, der først blev kendt som medlem af popgruppen Take That fra 1989 til 1995 og igen fra 2010 til 2014. Han har udgivet flere soloalbum, hvoraf 11 af 12 har nået nummer 1 på UK Albums Chart. Williams har solgt omkring 75 millioner albums på verdensplan.",
@@ -175,21 +193,24 @@
         "pop music",
         "dance music",
         "britpop"
-      ]
+      ],
+      "wikipedias": 78
     },
     {
       "description": "Manden bag Suspekt-lyden har fundet et nyt hjem på dansegulvet",
       "descriptionSource": "Tinderbox",
       "descriptionUrl": "https://www.tinderbox.dk/artister/rune-rask-2/",
       "id": "rune-rask",
-      "name": "Rune Rask"
+      "name": "Rune Rask",
+      "wikipedias": 1
     },
     {
       "description": "Det svenske mafiamedlem går solo på Magicbox",
       "descriptionSource": "Tinderbox",
       "descriptionUrl": "https://www.tinderbox.dk/artister/sebastian-ingrosso-2/",
       "id": "sebastian-ingrosso",
-      "name": "Sebastian Ingrosso"
+      "name": "Sebastian Ingrosso",
+      "wikipedias": 28
     },
     {
       "description": "Siavash Memaran-Torbati, født 16. december 1984 i Teheran, Iran, er bedre kendt som Sivas eller S!vas. Han er en dansk rapper med iranske rødder.",
@@ -199,7 +220,8 @@
       "name": "Sivas",
       "genres": [
         "rapping"
-      ]
+      ],
+      "wikipedias": 3
     },
     {
       "description": "Slash, født Saul Hudson, er en engelsk el-guitarist, der er kendt som medlem af det amerikanske hard rock-band Guns N' Roses. Han har også spillet i Slash's Snakepit, Velvet Revolver og har haft en solokarriere. Hans primære guitar er en Gibson Les Paul.",
@@ -211,7 +233,8 @@
         "hard rock",
         "traditional heavy metal",
         "blues rock"
-      ]
+      ],
+      "wikipedias": 59
     },
     {
       "description": "Gemen eller genial? Smøgmænd på Tinderbox i 2027",
@@ -219,7 +242,8 @@
       "descriptionUrl": "https://www.tinderbox.dk/artister/smoegmaend-2/",
       "id": "smogmaend",
       "name": "Smøgmænd",
-      "descriptionChecked": "2026-12-19"
+      "descriptionChecked": "2026-12-19",
+      "reachChecked": "2026-12-20"
     },
     {
       "id": "take-that",
@@ -230,7 +254,8 @@
       ],
       "description": "Take That er et britisk boyband fra Manchester. Gruppen består i dag af Gary Barlow, Mark Owen og Howard Donald. De har udgivet flere albums, herunder Beautiful World, The Circus og Progress.",
       "descriptionSource": "AI-sammenfattet fra Wikipedia (openai/gpt-oss-120b)",
-      "descriptionUrl": "https://da.wikipedia.org/wiki/Take_That"
+      "descriptionUrl": "https://da.wikipedia.org/wiki/Take_That",
+      "wikipedias": 57
     },
     {
       "description": "Hooligan-klang med Von Quar til Tinderbox 2027",
@@ -238,7 +263,8 @@
       "descriptionUrl": "https://www.tinderbox.dk/artister/von-quar-2/",
       "id": "von-quar",
       "name": "Von Quar",
-      "descriptionChecked": "2026-12-19"
+      "descriptionChecked": "2026-12-19",
+      "wikipedias": 0
     }
   ],
   "performances": [

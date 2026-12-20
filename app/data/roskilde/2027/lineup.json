@@ -11,7 +11,8 @@
       "descriptionUrl": "https://www.roskilde-festival.dk/program/musik/454",
       "id": "454",
       "name": "454",
-      "descriptionChecked": "2026-12-19"
+      "descriptionChecked": "2026-12-19",
+      "reachChecked": "2026-12-20"
     },
     {
       "country": "SK",
@@ -22,7 +23,8 @@
       "name": "ADÉLA",
       "genres": [
         "pop music"
-      ]
+      ],
+      "wikipedias": 28
     },
     {
       "country": "DK",
@@ -30,7 +32,8 @@
       "descriptionSource": "AI-sammenfattet fra festivalens side (openai/gpt-oss-120b)",
       "descriptionUrl": "https://www.roskilde-festival.dk/program/musik/annika",
       "id": "annika",
-      "name": "Annika"
+      "name": "Annika",
+      "reachChecked": "2026-12-20"
     },
     {
       "country": "JP",
@@ -41,7 +44,8 @@
       "name": "Atarashii Gakko!",
       "genres": [
         "j-pop"
-      ]
+      ],
+      "wikipedias": 16
     },
     {
       "country": "JP",
@@ -49,7 +53,8 @@
       "descriptionSource": "AI-sammenfattet fra festivalens side (openai/gpt-oss-20b)",
       "descriptionUrl": "https://www.roskilde-festival.dk/program/musik/bed",
       "id": "bed",
-      "name": "bed"
+      "name": "bed",
+      "reachChecked": "2026-12-20"
     },
     {
       "country": "US",
@@ -62,7 +67,8 @@
         "electropop",
         "indie pop",
         "alternative pop"
-      ]
+      ],
+      "wikipedias": 109
     },
     {
       "country": "US",
@@ -74,7 +80,8 @@
       "genres": [
         "synth-pop",
         "indie pop"
-      ]
+      ],
+      "wikipedias": 24
     },
     {
       "id": "celso-pina",
@@ -84,11 +91,13 @@
       ],
       "description": "Celso Piña Arvizu var en mexicansk sanger, komponist og akkordeonist, primært inden for cumbia. Han var en pioner i at blande tropiske lyde og kombinerede cumbia med regional mexicansk musik, cumbia sonidera, ska, reggae, rap/hip‑hop og R&B.",
       "descriptionSource": "AI-sammenfattet fra Wikipedia (openai/gpt-oss-20b)",
-      "descriptionUrl": "https://en.wikipedia.org/wiki/Celso_Pi%C3%B1a"
+      "descriptionUrl": "https://en.wikipedia.org/wiki/Celso_Pi%C3%B1a",
+      "wikipedias": 9
     },
     {
       "id": "denzel-curry",
-      "name": "Denzel Curry"
+      "name": "Denzel Curry",
+      "wikipedias": 27
     },
     {
       "country": "US",
@@ -96,7 +105,8 @@
       "descriptionSource": "Roskilde Festival",
       "descriptionUrl": "https://www.roskilde-festival.dk/program/musik/dinosaur-jr",
       "id": "dinosaur-jr",
-      "name": "Dinosaur Jr."
+      "name": "Dinosaur Jr.",
+      "wikipedias": 34
     },
     {
       "country": "US",
@@ -104,7 +114,8 @@
       "descriptionSource": "Roskilde Festival",
       "descriptionUrl": "https://www.roskilde-festival.dk/program/musik/drain",
       "id": "drain",
-      "name": "DRAIN"
+      "name": "DRAIN",
+      "reachChecked": "2026-12-20"
     },
     {
       "country": "DK",
@@ -112,7 +123,8 @@
       "descriptionSource": "Roskilde Festival",
       "descriptionUrl": "https://www.roskilde-festival.dk/program/musik/emma-sehested-hoeeg",
       "id": "emma-sehested-hoeg",
-      "name": "Emma Sehested Høeg"
+      "name": "Emma Sehested Høeg",
+      "reachChecked": "2026-12-20"
     },
     {
       "country": "UK",
@@ -120,7 +132,8 @@
       "descriptionSource": "Roskilde Festival",
       "descriptionUrl": "https://www.roskilde-festival.dk/program/musik/ezra-collective",
       "id": "ezra-collective",
-      "name": "Ezra Collective"
+      "name": "Ezra Collective",
+      "wikipedias": 8
     },
     {
       "country": "US",
@@ -128,7 +141,8 @@
       "descriptionSource": "Roskilde Festival",
       "descriptionUrl": "https://www.roskilde-festival.dk/program/musik/feeble-little-horse",
       "id": "feeble-little-horse",
-      "name": "feeble little horse"
+      "name": "feeble little horse",
+      "wikipedias": 5
     },
     {
       "country": "US",
@@ -136,7 +150,8 @@
       "descriptionSource": "Roskilde Festival",
       "descriptionUrl": "https://www.roskilde-festival.dk/program/musik/g-jones-b2b-eprom",
       "id": "g-jones-b2b-eprom",
-      "name": "G Jones B2B Eprom"
+      "name": "G Jones B2B Eprom",
+      "reachChecked": "2026-12-20"
     },
     {
       "country": "DK",
@@ -144,7 +159,8 @@
       "descriptionSource": "Roskilde Festival",
       "descriptionUrl": "https://www.roskilde-festival.dk/program/musik/hekt",
       "id": "hekt",
-      "name": "Hekt"
+      "name": "Hekt",
+      "reachChecked": "2026-12-20"
     },
     {
       "country": "DK",
@@ -152,7 +168,8 @@
       "descriptionSource": "Roskilde Festival",
       "descriptionUrl": "https://www.roskilde-festival.dk/program/musik/icekiid",
       "id": "icekiid",
-      "name": "ICEKIID"
+      "name": "ICEKIID",
+      "wikipedias": 3
     },
     {
       "country": "US",
@@ -160,7 +177,8 @@
       "descriptionSource": "Roskilde Festival",
       "descriptionUrl": "https://www.roskilde-festival.dk/program/musik/james-k",
       "id": "james-k",
-      "name": "james K"
+      "name": "james K",
+      "reachChecked": "2026-12-20"
     },
     {
       "country": "TZ",
@@ -168,7 +186,8 @@
       "descriptionSource": "Roskilde Festival",
       "descriptionUrl": "https://www.roskilde-festival.dk/program/musik/jay-mitta",
       "id": "jay-mitta",
-      "name": "Jay Mitta"
+      "name": "Jay Mitta",
+      "reachChecked": "2026-12-20"
     },
     {
       "country": "UK",
@@ -176,7 +195,8 @@
       "descriptionSource": "Roskilde Festival",
       "descriptionUrl": "https://www.roskilde-festival.dk/program/musik/john-glacier",
       "id": "john-glacier",
-      "name": "John Glacier"
+      "name": "John Glacier",
+      "wikipedias": 0
     },
     {
       "country": "CA",
@@ -184,7 +204,8 @@
       "descriptionSource": "Roskilde Festival",
       "descriptionUrl": "https://www.roskilde-festival.dk/program/musik/jump-source",
       "id": "jump-source",
-      "name": "Jump Source"
+      "name": "Jump Source",
+      "wikipedias": 0
     },
     {
       "country": "NO",
@@ -192,7 +213,8 @@
       "descriptionSource": "Roskilde Festival",
       "descriptionUrl": "https://www.roskilde-festival.dk/program/musik/karpe",
       "id": "karpe",
-      "name": "Karpe"
+      "name": "Karpe",
+      "wikipedias": 13
     },
     {
       "country": "US",
@@ -200,7 +222,8 @@
       "descriptionSource": "Roskilde Festival",
       "descriptionUrl": "https://www.roskilde-festival.dk/program/musik/kelsey-lu",
       "id": "kelsey-lu",
-      "name": "Kelsey Lu"
+      "name": "Kelsey Lu",
+      "wikipedias": 4
     },
     {
       "country": "DK",
@@ -208,7 +231,8 @@
       "descriptionSource": "Roskilde Festival",
       "descriptionUrl": "https://www.roskilde-festival.dk/program/musik/konvent",
       "id": "konvent",
-      "name": "Konvent"
+      "name": "Konvent",
+      "wikipedias": 0
     },
     {
       "country": "DK",
@@ -216,7 +240,8 @@
       "descriptionSource": "Roskilde Festival",
       "descriptionUrl": "https://www.roskilde-festival.dk/program/musik/kundo",
       "id": "kundo",
-      "name": "Kundo"
+      "name": "Kundo",
+      "reachChecked": "2026-12-20"
     },
     {
       "country": "UK",
@@ -224,7 +249,8 @@
       "descriptionSource": "Roskilde Festival",
       "descriptionUrl": "https://www.roskilde-festival.dk/program/musik/lambrini-girls",
       "id": "lambrini-girls",
-      "name": "Lambrini Girls"
+      "name": "Lambrini Girls",
+      "wikipedias": 5
     },
     {
       "country": "US",
@@ -232,7 +258,8 @@
       "descriptionSource": "Roskilde Festival",
       "descriptionUrl": "https://www.roskilde-festival.dk/program/musik/liim",
       "id": "liim",
-      "name": "Liim"
+      "name": "Liim",
+      "reachChecked": "2026-12-20"
     },
     {
       "country": "NO",
@@ -240,7 +267,8 @@
       "descriptionSource": "Roskilde Festival",
       "descriptionUrl": "https://www.roskilde-festival.dk/program/musik/marstein",
       "id": "marstein",
-      "name": "Marstein"
+      "name": "Marstein",
+      "wikipedias": 6
     },
     {
       "country": "DK",
@@ -248,7 +276,8 @@
       "descriptionSource": "Roskilde Festival",
       "descriptionUrl": "https://www.roskilde-festival.dk/program/musik/mekdes",
       "id": "mekdes",
-      "name": "Mekdes"
+      "name": "Mekdes",
+      "wikipedias": 2
     },
     {
       "country": "US",
@@ -256,7 +285,8 @@
       "descriptionSource": "Roskilde Festival",
       "descriptionUrl": "https://www.roskilde-festival.dk/program/musik/muna",
       "id": "muna",
-      "name": "MUNA"
+      "name": "MUNA",
+      "reachChecked": "2026-12-20"
     },
     {
       "country": "US",
@@ -264,7 +294,8 @@
       "descriptionSource": "Roskilde Festival",
       "descriptionUrl": "https://www.roskilde-festival.dk/program/musik/neurosis",
       "id": "neurosis",
-      "name": "Neurosis"
+      "name": "Neurosis",
+      "reachChecked": "2026-12-20"
     },
     {
       "country": "US",
@@ -272,7 +303,8 @@
       "descriptionSource": "Roskilde Festival",
       "descriptionUrl": "https://www.roskilde-festival.dk/program/musik/nu-jazz",
       "id": "nu-jazz",
-      "name": "Nu Jazz"
+      "name": "Nu Jazz",
+      "reachChecked": "2026-12-20"
     },
     {
       "country": "US",
@@ -280,7 +312,8 @@
       "descriptionSource": "Roskilde Festival",
       "descriptionUrl": "https://www.roskilde-festival.dk/program/musik/patti-smith-quartet",
       "id": "patti-smith",
-      "name": "Patti Smith"
+      "name": "Patti Smith",
+      "wikipedias": 65
     },
     {
       "country": "DK",
@@ -288,7 +321,8 @@
       "descriptionSource": "Roskilde Festival",
       "descriptionUrl": "https://www.roskilde-festival.dk/program/musik/picture",
       "id": "picture",
-      "name": "Picture"
+      "name": "Picture",
+      "reachChecked": "2026-12-20"
     },
     {
       "country": "AU",
@@ -296,7 +330,8 @@
       "descriptionSource": "Roskilde Festival",
       "descriptionUrl": "https://www.roskilde-festival.dk/program/musik/pond",
       "id": "pond",
-      "name": "Pond"
+      "name": "Pond",
+      "reachChecked": "2026-12-20"
     },
     {
       "country": "US",
@@ -304,7 +339,8 @@
       "descriptionSource": "Roskilde Festival",
       "descriptionUrl": "https://www.roskilde-festival.dk/program/musik/portrayal-of-guilt",
       "id": "portrayal-of-guilt",
-      "name": "Portrayal of Guilt"
+      "name": "Portrayal of Guilt",
+      "wikipedias": 5
     },
     {
       "country": "US",
@@ -312,11 +348,13 @@
       "descriptionSource": "Roskilde Festival",
       "descriptionUrl": "https://www.roskilde-festival.dk/program/musik/prostitute",
       "id": "prostitute",
-      "name": "Prostitute"
+      "name": "Prostitute",
+      "reachChecked": "2026-12-20"
     },
     {
       "id": "putumayo",
-      "name": "Putumayo"
+      "name": "Putumayo",
+      "reachChecked": "2026-12-20"
     },
     {
       "country": "DK",
@@ -324,7 +362,8 @@
       "descriptionSource": "Roskilde Festival",
       "descriptionUrl": "https://www.roskilde-festival.dk/program/musik/rigmor",
       "id": "rigmor",
-      "name": "Rigmor"
+      "name": "Rigmor",
+      "reachChecked": "2026-12-20"
     },
     {
       "country": "UK",
@@ -332,7 +371,8 @@
       "descriptionSource": "Roskilde Festival",
       "descriptionUrl": "https://www.roskilde-festival.dk/program/musik/suki-waterhouse",
       "id": "suki-waterhouse",
-      "name": "Suki Waterhouse"
+      "name": "Suki Waterhouse",
+      "wikipedias": 32
     },
     {
       "country": "AU",
@@ -340,7 +380,8 @@
       "descriptionSource": "Roskilde Festival",
       "descriptionUrl": "https://www.roskilde-festival.dk/program/musik/tame-impala",
       "id": "tame-impala",
-      "name": "Tame Impala"
+      "name": "Tame Impala",
+      "wikipedias": 43
     },
     {
       "country": "AU",
@@ -348,7 +389,8 @@
       "descriptionSource": "Roskilde Festival",
       "descriptionUrl": "https://www.roskilde-festival.dk/program/musik/the-avalanches",
       "id": "the-avalanches",
-      "name": "The Avalanches"
+      "name": "The Avalanches",
+      "wikipedias": 16
     },
     {
       "country": "US",
@@ -356,7 +398,8 @@
       "descriptionSource": "Roskilde Festival",
       "descriptionUrl": "https://www.roskilde-festival.dk/program/musik/the-war-on-drugs",
       "id": "the-war-on-drugs",
-      "name": "The War On Drugs"
+      "name": "The War On Drugs",
+      "wikipedias": 19
     },
     {
       "country": "US",
@@ -364,7 +407,8 @@
       "descriptionSource": "Roskilde Festival",
       "descriptionUrl": "https://www.roskilde-festival.dk/program/musik/thundercat",
       "id": "thundercat",
-      "name": "Thundercat"
+      "name": "Thundercat",
+      "wikipedias": 16
     },
     {
       "country": "US",
@@ -372,7 +416,8 @@
       "descriptionSource": "Roskilde Festival",
       "descriptionUrl": "https://www.roskilde-festival.dk/program/musik/twisted-teens",
       "id": "twisted-teens",
-      "name": "Twisted Teens"
+      "name": "Twisted Teens",
+      "wikipedias": 1
     },
     {
       "country": "US",
@@ -380,7 +425,8 @@
       "descriptionSource": "Roskilde Festival",
       "descriptionUrl": "https://www.roskilde-festival.dk/program/musik/underscores",
       "id": "underscores",
-      "name": "underscores"
+      "name": "underscores",
+      "reachChecked": "2026-12-20"
     },
     {
       "country": "US",
@@ -388,7 +434,8 @@
       "descriptionSource": "Roskilde Festival",
       "descriptionUrl": "https://www.roskilde-festival.dk/program/musik/untitled-halo",
       "id": "untitled-halo",
-      "name": "untitled (halo)"
+      "name": "untitled (halo)",
+      "reachChecked": "2026-12-20"
     },
     {
       "country": "US",
@@ -396,7 +443,8 @@
       "descriptionSource": "Roskilde Festival",
       "descriptionUrl": "https://www.roskilde-festival.dk/program/musik/violet-grohl",
       "id": "violet-grohl",
-      "name": "Violet Grohl"
+      "name": "Violet Grohl",
+      "wikipedias": 4
     },
     {
       "country": "UK",
@@ -404,7 +452,8 @@
       "descriptionSource": "Roskilde Festival",
       "descriptionUrl": "https://www.roskilde-festival.dk/program/musik/westside-cowboy",
       "id": "westside-cowboy",
-      "name": "Westside Cowboy"
+      "name": "Westside Cowboy",
+      "wikipedias": 4
     },
     {
       "country": "CO",
@@ -412,7 +461,8 @@
       "descriptionSource": "Roskilde Festival",
       "descriptionUrl": "https://www.roskilde-festival.dk/program/musik/yeison-landero",
       "id": "yeison-landero",
-      "name": "YEISON LANDERO"
+      "name": "YEISON LANDERO",
+      "reachChecked": "2026-12-20"
     }
   ],
   "performances": [

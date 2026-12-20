@@ -38,28 +38,32 @@
       "name": "Ahadadream",
       "description": "Ahadadream er en britisk-pakistansk DJ og producer, der kombinerer elektroniske rytmer, tunge basgange og sydasiatiske percussion. Han har optrådt på Coachella og Lollapalooza og er kendt for sit virale Boiler Room-set.",
       "descriptionSource": "AI-sammenfattet fra festivalens side (openai/gpt-oss-20b)",
-      "descriptionUrl": "https://www.smukfest.dk/performers/ahadadream"
+      "descriptionUrl": "https://www.smukfest.dk/performers/ahadadream",
+      "reachChecked": "2026-12-20"
     },
     {
       "id": "ashes-of-billy",
       "name": "Ashes of Billy",
       "description": "Ashes of Billy er et dansk rockband bestående af unge drenge, der spiller energisk rock’n’roll med store guitarer. Bandet har tidligere delt scenen med Psyched Up Janis, Siamese og Ugly Kid Joe og får stigende radiospilletid samt en voksende fanskare.",
       "descriptionSource": "AI-sammenfattet fra festivalens side (openai/gpt-oss-20b)",
-      "descriptionUrl": "https://www.smukfest.dk/performers/ashes-of-billy"
+      "descriptionUrl": "https://www.smukfest.dk/performers/ashes-of-billy",
+      "reachChecked": "2026-12-20"
     },
     {
       "id": "bbyclose",
       "name": "bbyclose",
       "description": "bbyclose er en britisk kunstner, der kombinerer fængende vokaler med housebeats og klubenergi. Hun har samarbejdet med FISHER, Sub Focus og Dimension, og har udgivet solo‑numre som “ego”, “dream about u” og “temptations”.",
       "descriptionSource": "AI-sammenfattet fra festivalens side (openai/gpt-oss-120b)",
-      "descriptionUrl": "https://www.smukfest.dk/performers/bbyclose"
+      "descriptionUrl": "https://www.smukfest.dk/performers/bbyclose",
+      "reachChecked": "2026-12-20"
     },
     {
       "id": "boaboa",
       "name": "BOABOA",
       "description": "BOABOA består af Otto Høgh Carstens, Amma Raastoff og Oscar Von Lindholm Bjerrehuus. De kombinerer pulserende tech‑house, melodisk pop og kluborienteret house. I 2026 skrev de kontrakt med Spinnin’ Records og udgav singlen ‘SAVIOUR’.",
       "descriptionSource": "AI-sammenfattet fra festivalens side (openai/gpt-oss-20b)",
-      "descriptionUrl": "https://www.smukfest.dk/performers/boaboa"
+      "descriptionUrl": "https://www.smukfest.dk/performers/boaboa",
+      "reachChecked": "2026-12-20"
     },
     {
       "id": "central-cee",
@@ -71,7 +75,8 @@
       ],
       "description": "Central Cee er en britisk rapper fra Shepherd's Bush, London. Han er kendt for drill, rap og trap musik. Han har udgivet mixtapes som Wild West og 23, og hans singler \"Doja\" og \"Sprinter\" har nået høje placeringer på UK Charts.",
       "descriptionSource": "AI-sammenfattet fra Wikipedia (openai/gpt-oss-20b)",
-      "descriptionUrl": "https://en.wikipedia.org/wiki/Central_Cee"
+      "descriptionUrl": "https://en.wikipedia.org/wiki/Central_Cee",
+      "wikipedias": 39
     },
     {
       "id": "crankdat",
@@ -81,115 +86,143 @@
       ],
       "description": "Christian Smith, født 2. marts 1997, er kendt under pseudonymet Crankdat. Han er amerikansk DJ og producer inden for elektronisk dansemusik. Hans musik er klassificeret som dubstep.",
       "descriptionSource": "AI-sammenfattet fra Wikipedia (openai/gpt-oss-20b)",
-      "descriptionUrl": "https://en.wikipedia.org/wiki/Crankdat"
+      "descriptionUrl": "https://en.wikipedia.org/wiki/Crankdat",
+      "wikipedias": 3
     },
     {
       "id": "dj-sash",
-      "name": "DJ SASH!"
+      "name": "DJ SASH!",
+      "reachChecked": "2026-12-20"
     },
     {
       "id": "ella-augusta",
-      "name": "Ella Augusta"
+      "name": "Ella Augusta",
+      "wikipedias": 2
     },
     {
       "id": "eloq",
-      "name": "ELOQ"
+      "name": "ELOQ",
+      "wikipedias": 1
     },
     {
       "id": "emma-sehested-hoeg",
-      "name": "Emma Sehested Høeg"
+      "name": "Emma Sehested Høeg",
+      "reachChecked": "2026-12-20"
     },
     {
       "id": "faustix",
-      "name": "Faustix"
+      "name": "Faustix",
+      "wikipedias": 2
     },
     {
       "id": "gravagerz",
-      "name": "Gravagerz"
+      "name": "Gravagerz",
+      "reachChecked": "2026-12-20"
     },
     {
       "id": "hugorm",
-      "name": "HUGORM"
+      "name": "HUGORM",
+      "wikipedias": 1
     },
     {
       "id": "john-newman",
-      "name": "John Newman"
+      "name": "John Newman",
+      "wikipedias": 35
     },
     {
       "id": "jonah-blacksmith",
-      "name": "Jonah Blacksmith"
+      "name": "Jonah Blacksmith",
+      "wikipedias": 1
     },
     {
       "id": "juste",
-      "name": "Justė"
+      "name": "Justė",
+      "reachChecked": "2026-12-20"
     },
     {
       "id": "kato",
-      "name": "KATO"
+      "name": "KATO",
+      "wikipedias": 3
     },
     {
       "id": "kliken",
-      "name": "KLIKEN"
+      "name": "KLIKEN",
+      "reachChecked": "2026-12-20"
     },
     {
       "id": "mat-eclair",
-      "name": "Mat Eclair"
+      "name": "Mat Eclair",
+      "reachChecked": "2026-12-20"
     },
     {
       "id": "medina",
-      "name": "Medina"
+      "name": "Medina",
+      "wikipedias": 26
     },
     {
       "id": "nile-rodgers-and-chic",
-      "name": "Nile Rodgers & CHIC"
+      "name": "Nile Rodgers & CHIC",
+      "reachChecked": "2026-12-20"
     },
     {
       "id": "nova-blue",
-      "name": "Nova Blue"
+      "name": "Nova Blue",
+      "wikipedias": 0
     },
     {
       "id": "paydar",
-      "name": "Paydar"
+      "name": "Paydar",
+      "reachChecked": "2026-12-20"
     },
     {
       "id": "pitbull",
-      "name": "Pitbull"
+      "name": "Pitbull",
+      "reachChecked": "2026-12-20"
     },
     {
       "id": "rasmus-seebach",
-      "name": "Rasmus Seebach"
+      "name": "Rasmus Seebach",
+      "wikipedias": 15
     },
     {
       "id": "roya",
-      "name": "ROYA"
+      "name": "ROYA",
+      "reachChecked": "2026-12-20"
     },
     {
       "id": "skye-newman",
-      "name": "Skye Newman"
+      "name": "Skye Newman",
+      "wikipedias": 6
     },
     {
       "id": "steve-angello",
-      "name": "Steve Angello"
+      "name": "Steve Angello",
+      "wikipedias": 31
     },
     {
       "id": "sub-focus",
-      "name": "Sub Focus"
+      "name": "Sub Focus",
+      "wikipedias": 17
     },
     {
       "id": "sys-bjerre",
-      "name": "Sys Bjerre"
+      "name": "Sys Bjerre",
+      "wikipedias": 7
     },
     {
       "id": "tessa",
-      "name": "Tessa"
+      "name": "Tessa",
+      "wikipedias": 7
     },
     {
       "id": "tmple",
-      "name": "TMPLE"
+      "name": "TMPLE",
+      "reachChecked": "2026-12-20"
     },
     {
       "id": "trine-dyrholm",
-      "name": "Trine Dyrholm"
+      "name": "Trine Dyrholm",
+      "wikipedias": 25
     }
   ],
   "performances": [
