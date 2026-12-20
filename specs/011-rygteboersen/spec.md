@@ -29,3 +29,13 @@ spiller tæt på i tid – med begrundelsen ved hvert navn – så jeg kan gætt
 ## Succeskriterier
 - Copenhell får ingen popnavne; Roskilde får danske navne, der spiller to andre steder i samme periode.
 - Ingen påstande uden kilde i appens egne data.
+
+## Revision 1 – kun store navne
+Ejeren: »Det kan også være store bands på tour i Europa. Små lokale navne nok ikke så interessante.«
+- FR-008: Kun store navne bliver til rygter: kunstneren har en artikel på mindst 20 sprogudgaver af Wikipedia
+  (Wikidata). Navne med færre – eller uden entydigt match på Wikidata – er ikke rygter. Antallet vises ved rygtet.
+- FR-009: Tallet hentes uden nøgle i den daglige kørsel (`scripts/reach.mjs`) og i den ugentlige AI-tekst; navne uden
+  match prøves igen efter 30 dage.
+- FR-010: Da navnene nu er store, er én festival i nærheden nok (krav om to festivaler uden stilmatch udgår). Styrken
+  stiger for navne med mindst 50 sprog.
+- Senere (version 2): rigtige turnédatoer i Europa for de store navne – kræver en kilde, hvis vilkår tillader det.

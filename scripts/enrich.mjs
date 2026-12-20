@@ -146,6 +146,10 @@ export async function enrichLineup(lineup, { since, today, limit, older = 10, ke
       artist.name = source.name;
       changed++;
     }
+    if (source.wikipedias != null && artist.wikipedias == null) {
+      artist.wikipedias = source.wikipedias;
+      changed++;
+    }
     if (source.tags.length && !artist.genres?.length) {
       artist.genres = source.tags;
       changed++;

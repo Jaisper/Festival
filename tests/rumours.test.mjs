@@ -6,8 +6,8 @@ const fest = (id, start, end) => ({ id, shortName: id.toUpperCase(), path: `f/${
 const lineup = (acts) => ({
   year: 2027,
   days: [{ key: 'fre', date: '2027-06-18' }],
-  artists: acts.map(([name, genres], i) => ({ id: `a${i}`, name, genres })),
-  performances: acts.map(([, , extra = {}], i) => ({ id: `p${i}`, artistId: `a${i}`, day: 'fre', ...extra })),
+  artists: acts.map(([name, genres, extra = {}], i) => ({ id: `a${i}`, name, genres, wikipedias: extra.wikipedias ?? 30 })),
+  performances: acts.map(([, , { wikipedias: _w, ...extra } = {}], i) => ({ id: `p${i}`, artistId: `a${i}`, day: 'fre', ...extra })),
 });
 const filler = (n, genre) => Array.from({ length: n }, (_, i) => [`${genre} band ${i}`, [genre]]);
 
@@ -38,17 +38,24 @@ test('smal festival: kun navne i stilen; navne der allerede spiller springes ove
   assert.equal(r.appearances[0].date, '2027-06-18');
 });
 
-test('uden stilmatch kræves mindst to andre festivaler; aflyste, »?«-navne og fjerne festivaler tæller ikke', () => {
+test('kun store navne; aflyste, »?«-navne og fjerne festivaler tæller ikke; nærmeste festival først', () => {
   const lineups = new Map([
     ['aaa', lineup([['Egen', []]])],
-    ['bbb', lineup([['To Steder', []], ['Ét Sted', []], ['Aflyst', [], { status: 'cancelled' }], ['Usikker', [], { unconfirmed: true }]])],
-    ['ccc', lineup([['To Steder', []], ['Aflyst', [], { status: 'cancelled' }], ['Usikker', [], { unconfirmed: true }]])],
-    ['far', lineup([['Ét Sted', []]])],
+    ['bbb', lineup([['Stort Navn', [], { wikipedias: 64 }], ['Lokalt Navn', [], { wikipedias: 3 }], ['Ukendt', [], { wikipedias: null }],
+      ['Aflyst', [], { status: 'cancelled' }], ['Usikker', [], { unconfirmed: true }]])],
+    ['ccc', lineup([['Stort Navn', [], { wikipedias: 64 }], ['Lokalt Navn', [], { wikipedias: 3 }]])],
+    ['far', lineup([['Langt Væk', []]])],
   ]);
   const out = rumoursFor(A, [A, B, C, FAR], lineups);
-  assert.deepEqual(out.map((r) => r.name), ['To Steder']);
-  assert.deepEqual(out[0].appearances.map((a) => a.festival.id), ['ccc', 'bbb']); // nærmeste først
-  assert.ok(out[0].strength >= 1 && out[0].strength <= 3);
+  assert.deepEqual(out.map((r) => r.name), ['Stort Navn']);
+  assert.deepEqual(out[0].appearances.map((a) => a.festival.id), ['ccc', 'bbb']);
+  assert.equal(out[0].wikipedias, 64);
+  assert.equal(out[0].strength, 3);
+});
+
+test('ét stort navn på én festival i nærheden er nok', () => {
+  const lineups = new Map([['aaa', lineup([['Egen', []]])], ['ccc', lineup([['Turnénavn', []]])]]);
+  assert.deepEqual(rumoursFor(A, [A, C], lineups).map((r) => r.name), ['Turnénavn']);
 });
 
 test('ingen rygter uden eget program, og et andet års program bruges ikke', () => {

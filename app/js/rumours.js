@@ -1,5 +1,6 @@
 // Rygtebørsen (spec 011, version 1): names that could turn up at a festival, reasoned only from the other
-// festivals' own line-ups in this app – who plays close by in time, and whether the style fits.
+// festivals' own line-ups in this app – big names (Wikipedia in many languages, rev. 1) who play close by in time,
+// and whether the style fits.
 // Constitution II: nothing is invented. Every rumour carries its evidence (which festival, which date, which genre),
 // is labelled as unconfirmed and never goes into the plan, the news or the search. No DOM here (tested in Node);
 // knows no festival by name (constitution I).
@@ -58,8 +59,12 @@ export function profile(lineup) {
 
 const nearness = (gap) => (gap <= 3 ? 3 : gap <= 10 ? 2 : gap <= 45 ? 1 : 0);
 
+// Reach thresholds (Wikipedia language editions): a local name has a handful, an international touring name dozens.
+export const BIG_NAME = 20;
+const HUGE_NAME = 50;
+
 // Rumours for `target` from the other festivals. lineups: Map festivalId → lineup.json of its edition year.
-// → [{ name, score, strength: 1–3, appearances: [{ festival, performanceId, date }], fit: [labels] }]
+// → [{ name, score, strength: 1–3, appearances: [{ festival, performanceId, date }], fit: [labels], wikipedias }]
 export function rumoursFor(target, festivals, lineups, { max = 12 } = {}) {
   const own = lineups.get(target.id);
   if (!own) return [];
@@ -76,10 +81,13 @@ export function rumoursFor(target, festivals, lineups, { max = 12 } = {}) {
     if (!nearness(gap)) continue;
     for (const p of active(lineup)) {
       const a = artists.get(p.artistId);
-      if (!a?.name) continue;
+      // Only big names (on tour, worth a rumour): known on BIG_NAME language editions of Wikipedia or more.
+      // Unknown reach counts as small – small local names are not rumour material.
+      if (!a?.name || !(a.wikipedias >= BIG_NAME)) continue;
       const key = normalize(a.name);
       if (!key || taken.has(key)) continue;
-      const r = byName.get(key) ?? { name: a.name, genres: new Set(), appearances: [], score: 0 };
+      const r = byName.get(key) ?? { name: a.name, genres: new Set(), appearances: [], score: 0, wikipedias: 0 };
+      r.wikipedias = Math.max(r.wikipedias, a.wikipedias);
       for (const g of a.genres ?? []) r.genres.add(g);
       r.appearances.push({ festival: f, performanceId: p.id, date: days.get(p.day) ?? null, gap });
       r.score += nearness(gap);
@@ -93,11 +101,10 @@ export function rumoursFor(target, festivals, lineups, { max = 12 } = {}) {
     const metalOut = fam.has('metal') && !prof.strong.has('metal');
     const shared = metalOut ? [] : prof.narrow ? [...fam].filter((k) => k === prof.narrow) : [...fam].filter((k) => prof.strong.has(k));
     if (prof.narrow && !shared.length) continue; // a narrow festival needs a shown fit (no pop acts at a metal festival)
-    // A rumour needs more than »plays somewhere nearby«: a shown style fit, or two or more other festivals.
-    if (!shared.length && r.appearances.length < 2) continue;
     let score = r.score;
     if (shared.length) score += 2;
     else if (fam.size && prof.strong.size) score -= 1;
+    if (r.wikipedias >= HUGE_NAME) score += 1;
     if (score < 3) continue;
     out.push({
       name: r.name,
@@ -105,6 +112,7 @@ export function rumoursFor(target, festivals, lineups, { max = 12 } = {}) {
       strength: score >= 6 ? 3 : score >= 4 ? 2 : 1,
       appearances: r.appearances.sort((x, y) => x.gap - y.gap).map(({ festival, performanceId, date }) => ({ festival, performanceId, date })),
       fit: shared.map((k) => LABEL.get(k)),
+      wikipedias: r.wikipedias,
     });
   }
   return out.sort((x, y) => y.score - x.score || x.name.localeCompare(y.name, 'da')).slice(0, max);

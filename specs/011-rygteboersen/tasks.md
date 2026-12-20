@@ -5,3 +5,9 @@
 - [X] T004 SW v27 + navnetest (constitution I)
 - [X] T005 Tjek i browser med rigtige data (Copenhell, Roskilde, Tinderbox)
 - [ ] T006 (version 2) Vurdér turnékilde og vilkår
+
+## Revision 1 – kun store navne
+- [X] T101 `wikipediaCount` + `wikipedias` fra `artistSource`/`enrich.mjs`; schema
+- [X] T102 `scripts/reach.mjs` + trin i `program-daily.yml`; `tests/reach.test.mjs`
+- [X] T103 `rumours.js`: kun navne med ≥ 20 Wikipedia-sprog; én festival i nærheden er nok; tal vises
+- [ ] T104 Justér grænsen efter den første rigtige kørsel

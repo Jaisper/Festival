@@ -28,5 +28,15 @@
 - Tinderbox: popnavne fra Roskilde og rocknavne fra Copenhell (fx Clutch, D-A-D).
 - Smukfest: ingen.
 
+## Revision 1 – kun store navne
+- `scripts/artist-sources.mjs`: `wikipediaCount(entity)` – sprogudgaver af Wikipedia blandt Wikidatas sitelinks
+  (Commons, Wikispecies m.fl. tæller ikke). `artistSource` returnerer `wikipedias`; `enrich.mjs` gemmer det.
+- `scripts/reach.mjs`: udfylder `wikipedias` for alle aktive navne uden tal (højst 200 pr. festival pr. kørsel,
+  ét navn i sekundet, venter ved HTTP 429, stop efter 3 fejl i træk). Intet match → `reachChecked`, nyt forsøg efter 30 dage. Trin i
+  `program-daily.yml` (fejl stopper ikke programmet). Schema: `wikipedias`, `reachChecked`.
+- `rumours.js`: `BIG_NAME = 20`; ukendt tal = lille. +1 point ved ≥ 50 sprog. Én festival i nærheden er nok.
+- Constitution VII: Wikidatas API med navngiven user-agent, få forespørgsler og pause; samme kilde som AI-teksten.
+- Tests: `tests/reach.test.mjs` (tælling, udfyldning, tvetydige navne, 30 dage, stop ved fejl).
+
 ## Senere (version 2)
 Turnédatoer fra en åben kilde (Bandsintown e.l.), hvis vilkårene tillader det – med kilden vist ved hvert rygte.

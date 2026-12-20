@@ -12,7 +12,8 @@
       ],
       "description": "Amon Amarth er et svensk melodic death metal-band fra Tumba. Bandet startede som grindcore-gruppen Scum og skiftede navn til Amon Amarth i 1992, et navn inspireret af J.R.R. Tolkiens Midgård.",
       "descriptionSource": "AI-sammenfattet fra Wikipedia (openai/gpt-oss-120b)",
-      "descriptionUrl": "https://da.wikipedia.org/wiki/Amon_Amarth"
+      "descriptionUrl": "https://da.wikipedia.org/wiki/Amon_Amarth",
+      "wikipedias": 44
     },
     {
       "id": "angel-dust-2",
@@ -24,21 +25,24 @@
       ],
       "description": "Angel Dust er et tysk heavy metal-band fra Dortmund. Bandet var først aktiv fra 1984 til 1990 som speed- og thrashmetal, og skiftede til en power/progressiv metal-lyd ved genforeningen i 1998.",
       "descriptionSource": "AI-sammenfattet fra Wikipedia (openai/gpt-oss-120b)",
-      "descriptionUrl": "https://en.wikipedia.org/wiki/Angel_Dust_(German_band)"
+      "descriptionUrl": "https://en.wikipedia.org/wiki/Angel_Dust_(German_band)",
+      "wikipedias": 7
     },
     {
       "id": "ashes-of-billy-2",
       "name": "ASHES OF BILLY",
       "description": "ASHES OF BILLY er et band fra Roskilde med Daniel Aabenhus Herman (guitar/vokal), Anton Stampe (bas) og Johan Borgaa (trommer). De spiller grungy, punket heavyrock med påvirkning fra 90’ernes Seattle. Bandet har spillet koncerter i Danmark, på Summer of ’99 Festival i USA og Sweden Rock samt på COPENHELLs Gehenna-scene i 2025.",
       "descriptionSource": "AI-sammenfattet fra festivalens side (openai/gpt-oss-120b)",
-      "descriptionUrl": "https://copenhell.dk/artist/ashes-of-billy-2/"
+      "descriptionUrl": "https://copenhell.dk/artist/ashes-of-billy-2/",
+      "reachChecked": "2026-12-20"
     },
     {
       "id": "babe-haven-2",
       "name": "Babe Haven",
       "description": "Babe Haven er et band fra North Carolina, der blander 90'ernes feministiske punk med tunge riffs og kombinerer elementer fra riot grrrl, nu metal, thrash og hardcore. Teksterne omhandler sexisme, LGBT+-spørgsmål og kvinders rolle i en mandsdomineret rockverden med humor og optimisme. De har delt scene med Mannequin Pussy, Otoboke Beaver og Soft Play.",
       "descriptionSource": "AI-sammenfattet fra festivalens side (openai/gpt-oss-120b)",
-      "descriptionUrl": "https://copenhell.dk/artist/babe-haven-2/"
+      "descriptionUrl": "https://copenhell.dk/artist/babe-haven-2/",
+      "wikipedias": 0
     },
     {
       "id": "bad-breeding-2",
@@ -62,7 +66,8 @@
       "name": "BIG ASS TRUCK I.E.",
       "description": "BIG ASS TRUCK I.E. kommer fra San Bernardino i Inland Empire øst for Los Angeles. Bandet spiller tung beatdown hardcore med tunge riffs, breakdowns og en karakteristisk vokal. De har udgivet en demo, flere singler og har spillet på amerikanske festivaler som Louder Than Life, Riot Fest og Furnace Fest.",
       "descriptionSource": "AI-sammenfattet fra festivalens side (openai/gpt-oss-120b)",
-      "descriptionUrl": "https://copenhell.dk/artist/big-ass-truck-i-e/"
+      "descriptionUrl": "https://copenhell.dk/artist/big-ass-truck-i-e/",
+      "reachChecked": "2026-12-20"
     },
     {
       "id": "bloodstain-2",

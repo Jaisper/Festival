@@ -137,6 +137,14 @@
             "type": "string",
             "pattern": "^https://"
           },
+          "wikipedias": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "reachChecked": {
+            "type": "string",
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+          },
           "descriptionChecked": {
             "type": "string",
             "pattern": "^\\d{4}-\\d{2}-\\d{2}$"

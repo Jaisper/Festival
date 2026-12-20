@@ -5,7 +5,7 @@ import { installCard } from './install.js';
 import { renderProgram } from './program.js';
 import { createLikes, recommendSection } from './recommend-view.js';
 import { loadJson } from './news-view.js';
-import { rumoursFor } from './rumours.js';
+import { rumoursFor, BIG_NAME } from './rumours.js';
 
 const app = document.getElementById('app');
 const id = document.body.dataset.festival;
@@ -53,12 +53,13 @@ function rumourSection(festival, festivals, lineup) {
           r.appearances.map((a, i) => [i ? ', ' : '',
             el('a', { href: `${BASE}${a.festival.path}?year=${a.festival.edition.year}#${encodeURIComponent(a.performanceId)}` },
               a.festival.shortName, a.date ? ` ${dayFmt.format(new Date(`${a.date}T12:00:00Z`))}` : '')]),
-          r.fit.length ? ` · stil: ${r.fit.join(', ')}` : ''))))
+          r.fit.length ? ` · stil: ${r.fit.join(', ')}` : '',
+          ` · Wikipedia på ${r.wikipedias} sprog`))))
       : el('p', { class: 'small muted' }, 'Ingen rygter lige nu – de andre festivalers programmer giver ikke noget bud.'));
   };
   return el('details', { class: 'card rumours', ontoggle: load },
     el('summary', {}, 'Rygtebørsen – ikke bekræftet'),
-    el('p', { class: 'small muted' }, `Navne fra de andre festivaler i appen, der spiller tæt på i tid – og passer i stilen, hvor vi kan se det. Et gæt ud fra programmerne, ikke annonceret af ${festival.shortName}.`),
+    el('p', { class: 'small muted' }, `Store navne (Wikipedia på mindst ${BIG_NAME} sprog) fra de andre festivaler i appen, der spiller tæt på i tid – og passer i stilen, hvor vi kan se det. Et gæt ud fra programmerne, ikke annonceret af ${festival.shortName}.`),
     box);
 }
 

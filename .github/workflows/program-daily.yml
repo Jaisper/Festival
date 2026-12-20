@@ -2,7 +2,7 @@ name: Dagligt program (officiel playliste + programfil)
 
 # Spec 010 rev. 1: festivaler med lineup.program (Roskilde, NorthSide, Tinderbox) læses hver morgen: den officielle
 # playliste bestemmer hvem, programfilen (RoskildeProgram) giver dage, scener og tider; navne kun i programfilen
-# vises med »?«. Fejler en kilde, står det senest kendte program urørt (FR-006). Nyhederne er stadig ugentlige.
+# vises med »?«. Samme kørsel udfylder, hvor kendte navnene er (antal Wikipedia-sprog – spec 011 rev. 1). Fejler en kilde, står det senest kendte program urørt (FR-006). Nyhederne er stadig ugentlige.
 
 on:
   schedule:
@@ -35,6 +35,11 @@ jobs:
           SPOTIFY_CLIENT_ID: ${{ secrets.SPOTIFY_CLIENT_ID }}
           SPOTIFY_CLIENT_SECRET: ${{ secrets.SPOTIFY_CLIENT_SECRET }}
         run: node scripts/lineup.mjs --with-program --today "$(TZ=Europe/Copenhagen date +%F)"
+
+      - name: Hvor kendte er navnene (Wikipedia-sprog fra Wikidata – Rygtebørsen, spec 011)
+        id: reach
+        continue-on-error: true
+        run: node scripts/reach.mjs --today "$(TZ=Europe/Copenhagen date +%F)"
 
       - name: Byg og test
         run: |
