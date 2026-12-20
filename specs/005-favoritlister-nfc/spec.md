@@ -43,5 +43,11 @@ revision bygges først og er et øjebliksbillede, som modtageren selv åbner.
   Hver ven får sin egen farve; teksten har mindst 4,5:1 kontrast (farve er ikke eneste kendetegn).
 - **FR-015** Venners planer kan fjernes enkeltvis.
 
+## Revision 2 – plan som fil (ejerens ønske, 2026-12-20)
+- **FR-016** »Del som fil« i del-panelet: planen som læsbar JSON (`plan-<initialer>-<festival>-<år>.json`) med samme
+  felter som linket (`v, n, f, y, a`) plus selve linket. Delingsark med fil, hvor telefonen kan; ellers gemmes filen.
+- **FR-017** »Importér« på samme linje som »Del plan«: vælg en plan-fil – eller en tekstfil med et plan-link – og
+  vennens plan vises med initialer som ved et link. Kun samme festival og år, kun id'er i lineup'en (II); højst 200 kB.
+
 Begrænsning: et link er et øjebliksbillede – ændrer vennen sin plan, skal den deles igen. Automatisk opdatering og
 signatur (FR-001–008) kommer med Platform-API.
