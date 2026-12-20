@@ -1,6 +1,9 @@
 # Changelog
 
 ## Ikke udgivet
+- Ejerens rækkefølge på forsiden, i festivalvalget og i nyhederne: Copenhell, Roskilde, Smukfest, Tinderbox, NorthSide,
+  Distortion (`order` i config; dato bruges kun ved lige). Den nyeste uges nyheder vises som én liste i den
+  rækkefølge, uanset hvilken dag udgaverne kom. v24.
 - 010 – Program fra RoskildeProgram for Roskilde, NorthSide og Tinderbox: festivalernes officielle playlister er
   guldstandard for hvem; programfilerne (ny generisk adapter `json`, `lineup.program`) giver dage, scener, tider og
   officielle beskrivelser. Navne kun i programfilen vises med »?«. Kører dagligt (`program-daily.yml`); festivalsiden

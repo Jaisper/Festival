@@ -1,6 +1,7 @@
 {
   "id": "smukfest",
   "name": "Smukfest",
+  "order": 3,
   "shortName": "Smukfest",
   "monogram": "SF",
   "city": "Skanderborg (Bøgeskoven)",

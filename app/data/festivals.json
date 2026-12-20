@@ -2,102 +2,9 @@
   "generated": "scripts/build.mjs – rediger festivals/<id>/config.json, ikke denne fil",
   "festivals": [
     {
-      "id": "distortion",
-      "name": "Distortion",
-      "shortName": "Distortion",
-      "monogram": "DI",
-      "city": "København (byens gader)",
-      "website": "https://www.cphdistortion.dk/",
-      "programUrl": "https://www.cphdistortion.dk/",
-      "lineup": {
-        "adapter": "spotify",
-        "url": "https://open.spotify.com/playlist/47Y5Fpi7B1xP963KmCCTvp",
-        "owner": "distortionfestival",
-        "verify": true
-      },
-      "edition": {
-        "year": 2027,
-        "start": "2027-06-02",
-        "end": "2027-06-06",
-        "source": "manuel: ejerens oversigt over de store festivaler (skærmbillede 2026-12-18)",
-        "verify": true
-      },
-      "theme": {
-        "brand": "#1b0b1e",
-        "onBrand": "#ffffff",
-        "bg": "#1b0b1e",
-        "surface": "#2a1230",
-        "text": "#fff0f8",
-        "muted": "#e0b8d0",
-        "accent": "#ff4fa3",
-        "onAccent": "#1b0b1e",
-        "highlight": "#ffe14d",
-        "source": "Pladsholder – afventer festivalens egne farver",
-        "verify": true
-      },
-      "favoriteExamples": [
-        "Peggy Gou",
-        "Fred again..",
-        "Kölsch"
-      ],
-      "path": "f/distortion/",
-      "lineupYears": [
-        2027
-      ]
-    },
-    {
-      "id": "northside",
-      "name": "NorthSide",
-      "shortName": "NorthSide",
-      "monogram": "NS",
-      "city": "Aarhus (Eskelunden)",
-      "website": "https://www.northside.dk/",
-      "programUrl": "https://www.northside.dk/",
-      "lineup": {
-        "adapter": "spotify",
-        "url": "https://open.spotify.com/playlist/0fImJjR2llD0P6M3D1YP6o",
-        "owner": "northsidefestival",
-        "verify": true,
-        "program": {
-          "url": "https://raw.githubusercontent.com/Jaisper/RoskildeProgram/main/data/2027/northside/lineup.json",
-          "aliases": {
-            "bicep-live": "bicep"
-          }
-        }
-      },
-      "edition": {
-        "year": 2027,
-        "start": "2027-06-10",
-        "end": "2027-06-12",
-        "source": "manuel: ejerens oversigt over de store festivaler (skærmbillede 2026-12-18)",
-        "verify": true
-      },
-      "theme": {
-        "brand": "#0c3540",
-        "onBrand": "#ffffff",
-        "bg": "#0c3540",
-        "surface": "#124652",
-        "text": "#eef7f6",
-        "muted": "#b3d1cf",
-        "accent": "#4fd1c5",
-        "onAccent": "#0c3540",
-        "highlight": "#f6e05e",
-        "source": "Pladsholder – afventer festivalens egne farver",
-        "verify": true
-      },
-      "favoriteExamples": [
-        "Arctic Monkeys",
-        "Florence + The Machine",
-        "The National"
-      ],
-      "path": "f/northside/",
-      "lineupYears": [
-        2027
-      ]
-    },
-    {
       "id": "copenhell",
       "name": "Copenhell",
+      "order": 1,
       "shortName": "Copenhell",
       "monogram": "CH",
       "favicon": "copenhell-favicon.svg",
@@ -146,58 +53,9 @@
       ]
     },
     {
-      "id": "tinderbox",
-      "name": "Tinderbox",
-      "shortName": "Tinderbox",
-      "monogram": "TB",
-      "city": "Odense (Tusindårsskoven)",
-      "website": "https://www.tinderbox.dk/",
-      "programUrl": "https://www.tinderbox.dk/",
-      "lineup": {
-        "adapter": "spotify",
-        "url": "https://open.spotify.com/playlist/1rYeIvMuT6IzlgLfgvLQBE",
-        "owner": "tinderbox_dk",
-        "verify": true,
-        "program": {
-          "url": "https://raw.githubusercontent.com/Jaisper/RoskildeProgram/main/data/2027/tinderbox/lineup.json",
-          "aliases": {
-            "slash-featuring-myles-kennedy-and-the-conspirators": "slash"
-          }
-        }
-      },
-      "edition": {
-        "year": 2027,
-        "start": "2027-06-24",
-        "end": "2027-06-26",
-        "source": "manuel: ejerens oversigt over de store festivaler (skærmbillede 2026-12-18)",
-        "verify": true
-      },
-      "theme": {
-        "brand": "#24123f",
-        "onBrand": "#ffffff",
-        "bg": "#24123f",
-        "surface": "#331b57",
-        "text": "#f6f1ff",
-        "muted": "#c9bce3",
-        "accent": "#ff8a5c",
-        "onAccent": "#24123f",
-        "highlight": "#ffd166",
-        "source": "Pladsholder – afventer festivalens egne farver",
-        "verify": true
-      },
-      "favoriteExamples": [
-        "The Killers",
-        "Martin Garrix",
-        "Tove Lo"
-      ],
-      "path": "f/tinderbox/",
-      "lineupYears": [
-        2027
-      ]
-    },
-    {
       "id": "roskilde",
       "name": "Roskilde Festival",
+      "order": 2,
       "shortName": "Roskilde",
       "monogram": "RF",
       "favicon": "roskilde-favicon.png",
@@ -266,6 +124,7 @@
     {
       "id": "smukfest",
       "name": "Smukfest",
+      "order": 3,
       "shortName": "Smukfest",
       "monogram": "SF",
       "city": "Skanderborg (Bøgeskoven)",
@@ -313,6 +172,153 @@
         "Kashmir"
       ],
       "path": "f/smukfest/",
+      "lineupYears": [
+        2027
+      ]
+    },
+    {
+      "id": "tinderbox",
+      "name": "Tinderbox",
+      "order": 4,
+      "shortName": "Tinderbox",
+      "monogram": "TB",
+      "city": "Odense (Tusindårsskoven)",
+      "website": "https://www.tinderbox.dk/",
+      "programUrl": "https://www.tinderbox.dk/",
+      "lineup": {
+        "adapter": "spotify",
+        "url": "https://open.spotify.com/playlist/1rYeIvMuT6IzlgLfgvLQBE",
+        "owner": "tinderbox_dk",
+        "verify": true,
+        "program": {
+          "url": "https://raw.githubusercontent.com/Jaisper/RoskildeProgram/main/data/2027/tinderbox/lineup.json",
+          "aliases": {
+            "slash-featuring-myles-kennedy-and-the-conspirators": "slash"
+          }
+        }
+      },
+      "edition": {
+        "year": 2027,
+        "start": "2027-06-24",
+        "end": "2027-06-26",
+        "source": "manuel: ejerens oversigt over de store festivaler (skærmbillede 2026-12-18)",
+        "verify": true
+      },
+      "theme": {
+        "brand": "#24123f",
+        "onBrand": "#ffffff",
+        "bg": "#24123f",
+        "surface": "#331b57",
+        "text": "#f6f1ff",
+        "muted": "#c9bce3",
+        "accent": "#ff8a5c",
+        "onAccent": "#24123f",
+        "highlight": "#ffd166",
+        "source": "Pladsholder – afventer festivalens egne farver",
+        "verify": true
+      },
+      "favoriteExamples": [
+        "The Killers",
+        "Martin Garrix",
+        "Tove Lo"
+      ],
+      "path": "f/tinderbox/",
+      "lineupYears": [
+        2027
+      ]
+    },
+    {
+      "id": "northside",
+      "name": "NorthSide",
+      "order": 5,
+      "shortName": "NorthSide",
+      "monogram": "NS",
+      "city": "Aarhus (Eskelunden)",
+      "website": "https://www.northside.dk/",
+      "programUrl": "https://www.northside.dk/",
+      "lineup": {
+        "adapter": "spotify",
+        "url": "https://open.spotify.com/playlist/0fImJjR2llD0P6M3D1YP6o",
+        "owner": "northsidefestival",
+        "verify": true,
+        "program": {
+          "url": "https://raw.githubusercontent.com/Jaisper/RoskildeProgram/main/data/2027/northside/lineup.json",
+          "aliases": {
+            "bicep-live": "bicep"
+          }
+        }
+      },
+      "edition": {
+        "year": 2027,
+        "start": "2027-06-10",
+        "end": "2027-06-12",
+        "source": "manuel: ejerens oversigt over de store festivaler (skærmbillede 2026-12-18)",
+        "verify": true
+      },
+      "theme": {
+        "brand": "#0c3540",
+        "onBrand": "#ffffff",
+        "bg": "#0c3540",
+        "surface": "#124652",
+        "text": "#eef7f6",
+        "muted": "#b3d1cf",
+        "accent": "#4fd1c5",
+        "onAccent": "#0c3540",
+        "highlight": "#f6e05e",
+        "source": "Pladsholder – afventer festivalens egne farver",
+        "verify": true
+      },
+      "favoriteExamples": [
+        "Arctic Monkeys",
+        "Florence + The Machine",
+        "The National"
+      ],
+      "path": "f/northside/",
+      "lineupYears": [
+        2027
+      ]
+    },
+    {
+      "id": "distortion",
+      "name": "Distortion",
+      "order": 6,
+      "shortName": "Distortion",
+      "monogram": "DI",
+      "city": "København (byens gader)",
+      "website": "https://www.cphdistortion.dk/",
+      "programUrl": "https://www.cphdistortion.dk/",
+      "lineup": {
+        "adapter": "spotify",
+        "url": "https://open.spotify.com/playlist/47Y5Fpi7B1xP963KmCCTvp",
+        "owner": "distortionfestival",
+        "verify": true
+      },
+      "edition": {
+        "year": 2027,
+        "start": "2027-06-02",
+        "end": "2027-06-06",
+        "source": "manuel: ejerens oversigt over de store festivaler (skærmbillede 2026-12-18)",
+        "verify": true
+      },
+      "theme": {
+        "brand": "#1b0b1e",
+        "onBrand": "#ffffff",
+        "bg": "#1b0b1e",
+        "surface": "#2a1230",
+        "text": "#fff0f8",
+        "muted": "#e0b8d0",
+        "accent": "#ff4fa3",
+        "onAccent": "#1b0b1e",
+        "highlight": "#ffe14d",
+        "source": "Pladsholder – afventer festivalens egne farver",
+        "verify": true
+      },
+      "favoriteExamples": [
+        "Peggy Gou",
+        "Fred again..",
+        "Kölsch"
+      ],
+      "path": "f/distortion/",
       "lineupYears": [
         2027
       ]

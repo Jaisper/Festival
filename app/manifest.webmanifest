@@ -31,48 +31,12 @@
   ],
   "shortcuts": [
     {
-      "name": "Distortion 2027",
-      "short_name": "Distortion",
-      "url": "f/distortion/",
-      "icons": [
-        {
-          "src": "icons/distortion-192.png",
-          "sizes": "192x192",
-          "type": "image/png"
-        }
-      ]
-    },
-    {
-      "name": "NorthSide 2027",
-      "short_name": "NorthSide",
-      "url": "f/northside/",
-      "icons": [
-        {
-          "src": "icons/northside-192.png",
-          "sizes": "192x192",
-          "type": "image/png"
-        }
-      ]
-    },
-    {
       "name": "Copenhell 2027",
       "short_name": "Copenhell",
       "url": "f/copenhell/",
       "icons": [
         {
           "src": "icons/copenhell-192.png",
-          "sizes": "192x192",
-          "type": "image/png"
-        }
-      ]
-    },
-    {
-      "name": "Tinderbox 2027",
-      "short_name": "Tinderbox",
-      "url": "f/tinderbox/",
-      "icons": [
-        {
-          "src": "icons/tinderbox-192.png",
           "sizes": "192x192",
           "type": "image/png"
         }
@@ -97,6 +61,42 @@
       "icons": [
         {
           "src": "icons/smukfest-192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    },
+    {
+      "name": "Tinderbox 2027",
+      "short_name": "Tinderbox",
+      "url": "f/tinderbox/",
+      "icons": [
+        {
+          "src": "icons/tinderbox-192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    },
+    {
+      "name": "NorthSide 2027",
+      "short_name": "NorthSide",
+      "url": "f/northside/",
+      "icons": [
+        {
+          "src": "icons/northside-192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    },
+    {
+      "name": "Distortion 2027",
+      "short_name": "Distortion",
+      "url": "f/distortion/",
+      "icons": [
+        {
+          "src": "icons/distortion-192.png",
           "sizes": "192x192",
           "type": "image/png"
         }

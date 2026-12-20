@@ -1,6 +1,7 @@
 {
   "id": "northside",
   "name": "NorthSide",
+  "order": 5,
   "shortName": "NorthSide",
   "monogram": "NS",
   "city": "Aarhus (Eskelunden)",

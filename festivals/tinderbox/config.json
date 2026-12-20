@@ -1,6 +1,7 @@
 {
   "id": "tinderbox",
   "name": "Tinderbox",
+  "order": 4,
   "shortName": "Tinderbox",
   "monogram": "TB",
   "city": "Odense (Tusindårsskoven)",

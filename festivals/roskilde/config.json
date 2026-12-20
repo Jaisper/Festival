@@ -1,6 +1,7 @@
 {
   "id": "roskilde",
   "name": "Roskilde Festival",
+  "order": 2,
   "shortName": "Roskilde",
   "monogram": "RF",
   "favicon": "roskilde-favicon.png",
