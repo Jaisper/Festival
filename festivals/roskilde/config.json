@@ -10,13 +10,13 @@
   "lineup": {
     "adapter": "official",
     "url": "https://www.roskilde-festival.dk/program",
-    "timetableUrl": "https://www.roskilde-festival.dk/program/tidsplan",
     "artistPath": "/program/musik/([^/?#]+)",
     "file": "lineup.txt",
     "artistUrl": "https://www.roskilde-festival.dk/program/musik/{slug}",
     "verify": true,
     "check": {
-      "url": "https://open.spotify.com/playlist/3BeLkBX5h44oWg2umtoExW"
+      "url": "https://open.spotify.com/playlist/3BeLkBX5h44oWg2umtoExW",
+      "note": "Spotify bruges alene som sekundær kontrolkilde."
     }
   },
   "edition": {
