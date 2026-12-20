@@ -70,8 +70,8 @@ export function renderProgram({ festival, lineup, likes = null }) {
       nfcBtn),
     qrBox,
     el('p', { class: 'small muted' }, nfcBtn
-      ? 'Linket – eller QR-koden – viser din plan med dine initialer hos den, der åbner det. »Skriv NFC-tag«: hold telefonen mod et tomt tag – alle telefoner åbner linket, når de holdes mod tagget.'
-      : 'Linket – eller QR-koden – viser din plan med dine initialer hos den, der åbner det. NFC-tags kan skrives fra Chrome på Android; alle telefoner kan læse dem.'),
+      ? 'Del via link, QR-kode eller NFC-tag – modtageren ser din plan med dine initialer, og venners planer vises her.'
+      : 'Del via link eller QR-kode – modtageren ser din plan med dine initialer, og venners planer vises her.'),
     shareStatus,
     friendList);
   const shareBtn = el('button', { class: 'btn btn-small', type: 'button', 'aria-expanded': 'false', onclick: () => {
@@ -179,7 +179,7 @@ export function renderProgram({ festival, lineup, likes = null }) {
           write(fKey, friends);
           paintFriends();
         } }, '×')))]
-      : [el('span', { class: 'small muted' }, 'Når du åbner en vens plan-link, vises vennens initialer her og i programmet.')]));
+      : []));
   }
 
   // Arriving from a plan link: keep the friend's plan here (replaces an older one from the same initials).
