@@ -169,6 +169,16 @@
             "note": { "type": "string", "maxLength": 120 }
           }
         },
+        "program": {
+          "description": "Programfil i vores lineup-format fra et andet projekt: dage, scener, tider og beskrivelser (spec 010 rev. 1)",
+          "type": "object",
+          "required": ["url"],
+          "additionalProperties": false,
+          "properties": {
+            "url": { "type": "string", "pattern": "^https://.+\\.json$" },
+            "aliases": { "type": "object", "additionalProperties": { "type": "string", "pattern": "^[a-z0-9-]+$" } }
+          }
+        },
         "owner": {
           "type": "string",
           "pattern": "^[A-Za-z0-9._-]{1,64}$",

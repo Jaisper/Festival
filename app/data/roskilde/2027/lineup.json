@@ -1,80 +1,70 @@
 {
   "festival": "roskilde",
   "year": 2027,
-  "source": "https://raw.githubusercontent.com/Jaisper/RoskildeProgram/main/data/2027/lineup.json",
+  "source": "https://open.spotify.com/playlist/3BeLkBX5h44oWg2umtoExW",
   "baseline": "2026-12-19",
   "artists": [
     {
-      "country": "US",
-      "description": "Florida-kultrapper med pitchet vokal og beats fra sin helt egen bane",
-      "descriptionSource": "Roskilde Festival",
-      "descriptionUrl": "https://www.roskilde-festival.dk/program/musik/454",
       "id": "454",
       "name": "454",
       "descriptionChecked": "2026-12-19"
     },
     {
-      "country": "SK",
-      "description": "Adéla Jergová er en slovakisk sanger, sangskriver og danser, der startede som balletdanser og senere gik over til popmusik. Hun blev kendt efter at have deltaget i talentkonkurrencen Dream Academy i 2023 og har siden udgivet en EP og et studiealbum, som har nået hitlister i flere lande.",
-      "descriptionSource": "AI-sammenfattet fra Wikipedia (openai/gpt-oss-120b)",
-      "descriptionUrl": "https://en.wikipedia.org/wiki/Ad%C3%A9la",
       "id": "adela",
       "name": "ADÉLA",
       "genres": [
         "pop music"
-      ]
+      ],
+      "description": "Adéla Jergová er en slovakisk sanger, sangskriver og danser, der startede som balletdanser og senere gik over til popmusik. Hun blev kendt efter at have deltaget i talentkonkurrencen Dream Academy i 2023 og har siden udgivet en EP og et studiealbum, som har nået hitlister i flere lande.",
+      "descriptionSource": "AI-sammenfattet fra Wikipedia (openai/gpt-oss-120b)",
+      "descriptionUrl": "https://en.wikipedia.org/wiki/Ad%C3%A9la"
     },
     {
-      "country": "DK",
+      "id": "annika",
+      "name": "Annika",
       "description": "Annika vender tilbage til Orange Scene, hvor hun i 2025 var den yngste kunstner, der åbnede scenen. Hun er kendt for popmusik med eksperimenterende elementer og har tidligere udgivet singler som \"Livsforladt\" og \"Desperado\". På den kommende nattekoncert vil hun præsentere en mere dramatisk og elektronisk side af sin musik.",
       "descriptionSource": "AI-sammenfattet fra festivalens side (openai/gpt-oss-120b)",
-      "descriptionUrl": "https://www.roskilde-festival.dk/program/musik/annika",
-      "id": "annika",
-      "name": "Annika"
+      "descriptionUrl": "https://www.roskilde-festival.dk/program/musik/annika"
     },
     {
-      "country": "JP",
-      "description": "Atarashii Gakko! er en japansk pigegruppe, der debuterede i Japan i juni 2017 med singlen \"Dokubana\" og i verden i januar 2021 med \"Nainainai\". Gruppen har optrådt på Jimmy Kimmel Live! i december 2023 og har spillet i Nordamerika samt på Nippon Budokan i januar 2024.",
-      "descriptionSource": "AI-sammenfattet fra Wikipedia (openai/gpt-oss-120b)",
-      "descriptionUrl": "https://en.wikipedia.org/wiki/Atarashii_Gakko!",
       "id": "atarashii-gakko",
       "name": "Atarashii Gakko!",
       "genres": [
         "j-pop"
-      ]
+      ],
+      "description": "Atarashii Gakko! er en japansk pigegruppe, der debuterede i Japan i juni 2017 med singlen \"Dokubana\" og i verden i januar 2021 med \"Nainainai\". Gruppen har optrådt på Jimmy Kimmel Live! i december 2023 og har spillet i Nordamerika samt på Nippon Budokan i januar 2024.",
+      "descriptionSource": "AI-sammenfattet fra Wikipedia (openai/gpt-oss-120b)",
+      "descriptionUrl": "https://en.wikipedia.org/wiki/Atarashii_Gakko!"
     },
     {
-      "country": "JP",
+      "id": "bed",
+      "name": "bed",
       "description": "Bed er et Tokyo-band, der blander postpunk, indierock og elektroniske rave-elementer. Bandet begyndte at røre på sig i Japans undergrundsscene i 2021 og har spillet energifyldte shows, der kombinerer punkkælder og rave. De vil optræde live på Roskilde Festival i sommer.",
       "descriptionSource": "AI-sammenfattet fra festivalens side (openai/gpt-oss-20b)",
-      "descriptionUrl": "https://www.roskilde-festival.dk/program/musik/bed",
-      "id": "bed",
-      "name": "bed"
+      "descriptionUrl": "https://www.roskilde-festival.dk/program/musik/bed"
     },
     {
-      "country": "US",
-      "description": "Billie Eilish er en amerikansk sangerinde og sangskriver, født 18. december 2001. Hendes debut-EP Don't Smile at Me, udgivet i august 2017, indbragte en guldplade hos RIAA, og fem af sangene er RIAA-certificerede. Hun har modtaget ni Grammys, to AMAs, tre BRITs, tre VMAs, to Golden Globe og to Oscars for bedste sang.",
-      "descriptionSource": "AI-sammenfattet fra Wikipedia (openai/gpt-oss-20b)",
-      "descriptionUrl": "https://da.wikipedia.org/wiki/Billie_Eilish",
       "id": "billie-eilish",
       "name": "Billie Eilish",
       "genres": [
         "electropop",
         "indie pop",
         "alternative pop"
-      ]
+      ],
+      "description": "Billie Eilish er en amerikansk sangerinde og sangskriver, født 18. december 2001. Hendes debut-EP Don't Smile at Me, udgivet i august 2017, indbragte en guldplade hos RIAA, og fem af sangene er RIAA-certificerede. Hun har modtaget ni Grammys, to AMAs, tre BRITs, tre VMAs, to Golden Globe og to Oscars for bedste sang.",
+      "descriptionSource": "AI-sammenfattet fra Wikipedia (openai/gpt-oss-20b)",
+      "descriptionUrl": "https://da.wikipedia.org/wiki/Billie_Eilish"
     },
     {
-      "country": "US",
-      "description": "Caroline Polachek er en amerikansk sanger, sangskriver og producer. Hun grundlagde indie pop-bandet Chairlift og har senere udgivet soloalbum som \"Pang\" og \"Desire, I Want To Turn Into You\". Hun har samarbejdet med artister som Blood Orange, Charli XCX og Flume.",
-      "descriptionSource": "AI-sammenfattet fra Wikipedia (openai/gpt-oss-20b)",
-      "descriptionUrl": "https://en.wikipedia.org/wiki/Caroline_Polachek",
       "id": "caroline-polachek",
       "name": "Caroline Polachek",
       "genres": [
         "synth-pop",
         "indie pop"
-      ]
+      ],
+      "description": "Caroline Polachek er en amerikansk sanger, sangskriver og producer. Hun grundlagde indie pop-bandet Chairlift og har senere udgivet soloalbum som \"Pang\" og \"Desire, I Want To Turn Into You\". Hun har samarbejdet med artister som Blood Orange, Charli XCX og Flume.",
+      "descriptionSource": "AI-sammenfattet fra Wikipedia (openai/gpt-oss-20b)",
+      "descriptionUrl": "https://en.wikipedia.org/wiki/Caroline_Polachek"
     },
     {
       "id": "celso-pina",
@@ -91,226 +81,110 @@
       "name": "Denzel Curry"
     },
     {
-      "country": "US",
-      "description": "Støjende rockpionerer vender tilbage til Roskilde Festival med nyt mesterværk",
-      "descriptionSource": "Roskilde Festival",
-      "descriptionUrl": "https://www.roskilde-festival.dk/program/musik/dinosaur-jr",
       "id": "dinosaur-jr",
       "name": "Dinosaur Jr."
     },
     {
-      "country": "US",
-      "description": "Livsbekræftende fest af ren hardcore-kærlighed og energi",
-      "descriptionSource": "Roskilde Festival",
-      "descriptionUrl": "https://www.roskilde-festival.dk/program/musik/drain",
       "id": "drain",
       "name": "DRAIN"
     },
     {
-      "country": "DK",
-      "description": "En af Danmarks stærkeste performere leverer overdådigt show på Orange Scene",
-      "descriptionSource": "Roskilde Festival",
-      "descriptionUrl": "https://www.roskilde-festival.dk/program/musik/emma-sehested-hoeeg",
       "id": "emma-sehested-hoeg",
       "name": "Emma Sehested Høeg"
     },
     {
-      "country": "UK",
-      "description": "Ren musikalsk energi og guddommelige grooves i dansabelt mix af jazz, afrobeat og soul",
-      "descriptionSource": "Roskilde Festival",
-      "descriptionUrl": "https://www.roskilde-festival.dk/program/musik/ezra-collective",
       "id": "ezra-collective",
       "name": "Ezra Collective"
     },
     {
-      "country": "US",
-      "description": "Støjende udskejelser og sødmefulde melodier fra hypede shoegaze-fornyer",
-      "descriptionSource": "Roskilde Festival",
-      "descriptionUrl": "https://www.roskilde-festival.dk/program/musik/feeble-little-horse",
       "id": "feeble-little-horse",
       "name": "feeble little horse"
     },
     {
-      "country": "US",
-      "description": "Bastung lydrejse fra dunkel klubkultur til fjerne techno-galakser",
-      "descriptionSource": "Roskilde Festival",
-      "descriptionUrl": "https://www.roskilde-festival.dk/program/musik/g-jones-b2b-eprom",
-      "id": "g-jones-b2b-eprom",
-      "name": "G Jones B2B Eprom"
-    },
-    {
-      "country": "DK",
-      "description": "Hypet dansk DJ og producer leverer omsluttende kærlighedserklæring til dansegulvet",
-      "descriptionSource": "Roskilde Festival",
-      "descriptionUrl": "https://www.roskilde-festival.dk/program/musik/hekt",
       "id": "hekt",
       "name": "Hekt"
     },
     {
-      "country": "DK",
-      "description": "Dansk afrobeats-konge udfordrer sig selv med nyt stærkt materiale",
-      "descriptionSource": "Roskilde Festival",
-      "descriptionUrl": "https://www.roskilde-festival.dk/program/musik/icekiid",
       "id": "icekiid",
       "name": "ICEKIID"
     },
     {
-      "country": "US",
-      "description": "Markant dream-pop-stemme udfolder sit elektroniske univers med fuldt liveband",
-      "descriptionSource": "Roskilde Festival",
-      "descriptionUrl": "https://www.roskilde-festival.dk/program/musik/james-k",
       "id": "james-k",
       "name": "james K"
     },
     {
-      "country": "TZ",
-      "description": "Singeli-pioner byder på punket rave-energi, ultrahurtige beats og svimlende produktioner",
-      "descriptionSource": "Roskilde Festival",
-      "descriptionUrl": "https://www.roskilde-festival.dk/program/musik/jay-mitta",
       "id": "jay-mitta",
       "name": "Jay Mitta"
     },
     {
-      "country": "UK",
-      "description": "Et dragende og drømmende univers af rap, poesi og skæve lydeksperimenter",
-      "descriptionSource": "Roskilde Festival",
-      "descriptionUrl": "https://www.roskilde-festival.dk/program/musik/john-glacier",
       "id": "john-glacier",
       "name": "John Glacier"
     },
     {
-      "country": "CA",
-      "description": "Rost Montréal-duo bøjer klubmusikken i nye retninger og tænder op for en fest",
-      "descriptionSource": "Roskilde Festival",
-      "descriptionUrl": "https://www.roskilde-festival.dk/program/musik/jump-source",
       "id": "jump-source",
       "name": "Jump Source"
     },
     {
-      "country": "NO",
-      "description": "Det norske rap-fænomen leverer spektakulært afskedsshow",
-      "descriptionSource": "Roskilde Festival",
-      "descriptionUrl": "https://www.roskilde-festival.dk/program/musik/karpe",
       "id": "karpe",
       "name": "Karpe"
     },
     {
-      "country": "US",
-      "description": "Dybt original cellist og vokalist forener pop og avantgarde i sjælerystende sange",
-      "descriptionSource": "Roskilde Festival",
-      "descriptionUrl": "https://www.roskilde-festival.dk/program/musik/kelsey-lu",
       "id": "kelsey-lu",
       "name": "Kelsey Lu"
     },
     {
-      "country": "DK",
-      "description": "Et dommedagstungt soundtrack til dystre tider",
-      "descriptionSource": "Roskilde Festival",
-      "descriptionUrl": "https://www.roskilde-festival.dk/program/musik/konvent",
       "id": "konvent",
       "name": "Konvent"
     },
     {
-      "country": "DK",
-      "description": "En af dansk hiphops mest originale stemmer vender tilbage til Roskilde Festival",
-      "descriptionSource": "Roskilde Festival",
-      "descriptionUrl": "https://www.roskilde-festival.dk/program/musik/kundo",
       "id": "kundo",
       "name": "Kundo"
     },
     {
-      "country": "UK",
-      "description": "Punkduoen vender tilbage med nyt album og mere støjende medicin til en dystopisk tid",
-      "descriptionSource": "Roskilde Festival",
-      "descriptionUrl": "https://www.roskilde-festival.dk/program/musik/lambrini-girls",
       "id": "lambrini-girls",
       "name": "Lambrini Girls"
     },
     {
-      "country": "US",
-      "description": "Poetisk portræt af New York gennem et prisme af soul, jazz og hiphop",
-      "descriptionSource": "Roskilde Festival",
-      "descriptionUrl": "https://www.roskilde-festival.dk/program/musik/liim",
       "id": "liim",
       "name": "Liim"
     },
     {
-      "country": "NO",
-      "description": "Norsk stjernerapper med originale tekster og stærk stage presence indtager Roskilde Festival",
-      "descriptionSource": "Roskilde Festival",
-      "descriptionUrl": "https://www.roskilde-festival.dk/program/musik/marstein",
       "id": "marstein",
       "name": "Marstein"
     },
     {
-      "country": "DK",
-      "description": "Med personlige sange, sjælfuld lyd og mesterlig vokal vender Mekdes tilbage til Roskilde Festival",
-      "descriptionSource": "Roskilde Festival",
-      "descriptionUrl": "https://www.roskilde-festival.dk/program/musik/mekdes",
       "id": "mekdes",
       "name": "Mekdes"
     },
     {
-      "country": "US",
-      "description": "Queer poptrio kalder til fælles modstand med dansegulvet som samlingspunkt",
-      "descriptionSource": "Roskilde Festival",
-      "descriptionUrl": "https://www.roskilde-festival.dk/program/musik/muna",
       "id": "muna",
       "name": "MUNA"
     },
     {
-      "country": "US",
-      "description": "Post-metal pionererne vender tilbage til Roskilde Festival med nyt knusende mesterværk",
-      "descriptionSource": "Roskilde Festival",
-      "descriptionUrl": "https://www.roskilde-festival.dk/program/musik/neurosis",
       "id": "neurosis",
       "name": "Neurosis"
     },
     {
-      "country": "US",
-      "description": "Supergruppe leverer sublim smeltedigel af støj, progressiv metal og avant-jazz",
-      "descriptionSource": "Roskilde Festival",
-      "descriptionUrl": "https://www.roskilde-festival.dk/program/musik/nu-jazz",
       "id": "nu-jazz",
       "name": "Nu Jazz"
     },
     {
-      "country": "US",
-      "description": "Punket poesi og revolutionær glød fra en af rockens mest ikoniske stemmer",
-      "descriptionSource": "Roskilde Festival",
-      "descriptionUrl": "https://www.roskilde-festival.dk/program/musik/patti-smith-quartet",
       "id": "patti-smith",
-      "name": "Patti Smith Quartet"
+      "name": "Patti Smith"
     },
     {
-      "country": "DK",
-      "description": "Visionær DJ og producer giver en mesterlig opvisning i dubbet techno",
-      "descriptionSource": "Roskilde Festival",
-      "descriptionUrl": "https://www.roskilde-festival.dk/program/musik/picture",
       "id": "picture",
       "name": "Picture"
     },
     {
-      "country": "AU",
-      "description": "Mesterligt live-band forener melodisk fremdrift, psykedeliske stemninger og postpunk-inspiration",
-      "descriptionSource": "Roskilde Festival",
-      "descriptionUrl": "https://www.roskilde-festival.dk/program/musik/pond",
       "id": "pond",
       "name": "Pond"
     },
     {
-      "country": "US",
-      "description": "Intens og katarsisk live-oplevelse fra innovativ trio i krydsfeltet mellem black metal og hardcore",
-      "descriptionSource": "Roskilde Festival",
-      "descriptionUrl": "https://www.roskilde-festival.dk/program/musik/portrayal-of-guilt",
       "id": "portrayal-of-guilt",
       "name": "Portrayal of Guilt"
     },
     {
-      "country": "US",
-      "description": "Arabiske inspirationer, flænsende støjrock og hypnotiske rytmer fremkalder desperat energi",
-      "descriptionSource": "Roskilde Festival",
-      "descriptionUrl": "https://www.roskilde-festival.dk/program/musik/prostitute",
       "id": "prostitute",
       "name": "Prostitute"
     },
@@ -319,98 +193,50 @@
       "name": "Putumayo"
     },
     {
-      "country": "DK",
-      "description": "Himmelstræbende indiepop med poesi og gribende nærvær",
-      "descriptionSource": "Roskilde Festival",
-      "descriptionUrl": "https://www.roskilde-festival.dk/program/musik/rigmor",
       "id": "rigmor",
       "name": "Rigmor"
     },
     {
-      "country": "UK",
-      "description": "Drømmende sangskrivning og stærkt nærvær fra rost indiepop-stjerne",
-      "descriptionSource": "Roskilde Festival",
-      "descriptionUrl": "https://www.roskilde-festival.dk/program/musik/suki-waterhouse",
       "id": "suki-waterhouse",
       "name": "Suki Waterhouse"
     },
     {
-      "country": "AU",
-      "description": "Visionære Tame Impala vender tilbage til Roskilde Festival – med sin eneste festivalkoncert i Skandinavien i 2027",
-      "descriptionSource": "Roskilde Festival",
-      "descriptionUrl": "https://www.roskilde-festival.dk/program/musik/tame-impala",
       "id": "tame-impala",
       "name": "Tame Impala"
     },
     {
-      "country": "AU",
-      "description": "De australske sampler-alkymister forener lydeksperimentarium og svimlende popfest",
-      "descriptionSource": "Roskilde Festival",
-      "descriptionUrl": "https://www.roskilde-festival.dk/program/musik/the-avalanches",
       "id": "the-avalanches",
       "name": "The Avalanches"
     },
     {
-      "country": "US",
-      "description": "Episk og vidtfavnende rock-vision forløses af sublimt live band på Orange Scene",
-      "descriptionSource": "Roskilde Festival",
-      "descriptionUrl": "https://www.roskilde-festival.dk/program/musik/the-war-on-drugs",
       "id": "the-war-on-drugs",
       "name": "The War On Drugs"
     },
     {
-      "country": "US",
-      "description": "Musikalsk superhelt leverer groovy og eklektisk magi",
-      "descriptionSource": "Roskilde Festival",
-      "descriptionUrl": "https://www.roskilde-festival.dk/program/musik/thundercat",
       "id": "thundercat",
       "name": "Thundercat"
     },
     {
-      "country": "US",
-      "description": "Opsigtsvækkende rocknavn forener rå punk, smertefuld blues og absurd skabertrang",
-      "descriptionSource": "Roskilde Festival",
-      "descriptionUrl": "https://www.roskilde-festival.dk/program/musik/twisted-teens",
       "id": "twisted-teens",
       "name": "Twisted Teens"
     },
     {
-      "country": "US",
-      "description": "Overrumplende mix af innovativ pop, EDM og rå energi",
-      "descriptionSource": "Roskilde Festival",
-      "descriptionUrl": "https://www.roskilde-festival.dk/program/musik/underscores",
       "id": "underscores",
       "name": "underscores"
     },
     {
-      "country": "US",
-      "description": "Melankolske shoegaze-drømme og filmiske stemninger under den californiske sol",
-      "descriptionSource": "Roskilde Festival",
-      "descriptionUrl": "https://www.roskilde-festival.dk/program/musik/untitled-halo",
       "id": "untitled-halo",
       "name": "untitled (halo)"
     },
     {
-      "country": "US",
-      "description": "Personligt take på alternativ rock med plads til glødende guitar og mørke atmosfærer",
-      "descriptionSource": "Roskilde Festival",
-      "descriptionUrl": "https://www.roskilde-festival.dk/program/musik/violet-grohl",
       "id": "violet-grohl",
       "name": "Violet Grohl"
     },
     {
-      "country": "UK",
-      "description": "Uimodståelig blanding af alternativ slacker-rock, americana og eminent sangskrivning",
-      "descriptionSource": "Roskilde Festival",
-      "descriptionUrl": "https://www.roskilde-festival.dk/program/musik/westside-cowboy",
       "id": "westside-cowboy",
       "name": "Westside Cowboy"
     },
     {
-      "country": "CO",
-      "description": "Virtuos cumbia-musiker inviterer til dansefest med colombianske og caribiske rytmer",
-      "descriptionSource": "Roskilde Festival",
-      "descriptionUrl": "https://www.roskilde-festival.dk/program/musik/yeison-landero",
       "id": "yeison-landero",
       "name": "YEISON LANDERO"
     }
@@ -428,62 +254,54 @@
       "artistId": "adela",
       "status": "announced",
       "firstSeen": "2026-12-19",
-      "url": "https://www.roskilde-festival.dk/program/musik/adela",
-      "day": "ons"
+      "url": "https://www.roskilde-festival.dk/program/musik/adela"
     },
     {
       "id": "roskilde-2027-annika",
       "artistId": "annika",
       "status": "announced",
       "firstSeen": "2026-12-19",
-      "url": "https://www.roskilde-festival.dk/program/musik/annika",
-      "day": "tor",
-      "stageId": "orange-scene"
+      "url": "https://www.roskilde-festival.dk/program/musik/annika"
     },
     {
       "id": "roskilde-2027-atarashii-gakko",
       "artistId": "atarashii-gakko",
       "status": "announced",
       "firstSeen": "2026-12-19",
-      "url": "https://www.roskilde-festival.dk/program/musik/atarashii-gakko",
-      "day": "ons"
+      "url": "https://www.roskilde-festival.dk/program/musik/atarashii-gakko"
     },
     {
       "id": "roskilde-2027-bed",
       "artistId": "bed",
       "status": "announced",
       "firstSeen": "2026-12-19",
-      "url": "https://www.roskilde-festival.dk/program/musik/bed",
-      "day": "tor"
+      "url": "https://www.roskilde-festival.dk/program/musik/bed"
     },
     {
       "id": "roskilde-2027-billie-eilish",
       "artistId": "billie-eilish",
       "status": "announced",
       "firstSeen": "2026-12-19",
-      "url": "https://www.roskilde-festival.dk/program/musik/billie-eilish",
-      "day": "ons",
-      "stageId": "orange-scene"
+      "url": "https://www.roskilde-festival.dk/program/musik/billie-eilish"
     },
     {
       "id": "roskilde-2027-caroline-polachek",
       "artistId": "caroline-polachek",
       "status": "announced",
       "firstSeen": "2026-12-19",
-      "url": "https://www.roskilde-festival.dk/program/musik/caroline-polachek",
-      "day": "fre"
+      "url": "https://www.roskilde-festival.dk/program/musik/caroline-polachek"
     },
     {
       "id": "roskilde-2027-celso-pina",
       "artistId": "celso-pina",
-      "status": "cancelled",
+      "status": "announced",
       "firstSeen": "2026-12-19",
       "url": "https://www.roskilde-festival.dk/program/musik/celso-pina"
     },
     {
       "id": "roskilde-2027-denzel-curry",
       "artistId": "denzel-curry",
-      "status": "cancelled",
+      "status": "announced",
       "firstSeen": "2026-12-19",
       "url": "https://www.roskilde-festival.dk/program/musik/denzel-curry"
     },
@@ -492,23 +310,21 @@
       "artistId": "dinosaur-jr",
       "status": "announced",
       "firstSeen": "2026-12-19",
-      "url": "https://www.roskilde-festival.dk/program/musik/dinosaur-jr",
-      "day": "tor"
+      "url": "https://www.roskilde-festival.dk/program/musik/dinosaur-jr"
     },
     {
       "id": "roskilde-2027-drain",
       "artistId": "drain",
       "status": "announced",
       "firstSeen": "2026-12-19",
-      "url": "https://www.roskilde-festival.dk/program/musik/drain",
-      "day": "tor"
+      "url": "https://www.roskilde-festival.dk/program/musik/drain"
     },
     {
       "id": "roskilde-2027-emma-sehested-hoeg",
       "artistId": "emma-sehested-hoeg",
       "status": "announced",
       "firstSeen": "2026-12-19",
-      "url": "https://www.roskilde-festival.dk/program/musik/emma-sehested-hoeeg"
+      "url": "https://www.roskilde-festival.dk/program/musik/emma-sehested-hoeg"
     },
     {
       "id": "roskilde-2027-ezra-collective",
@@ -523,13 +339,6 @@
       "status": "announced",
       "firstSeen": "2026-12-19",
       "url": "https://www.roskilde-festival.dk/program/musik/feeble-little-horse"
-    },
-    {
-      "id": "roskilde-2027-g-jones-b2b-eprom",
-      "artistId": "g-jones-b2b-eprom",
-      "status": "announced",
-      "firstSeen": "2026-12-20",
-      "url": "https://www.roskilde-festival.dk/program/musik/g-jones-b2b-eprom"
     },
     {
       "id": "roskilde-2027-hekt",
@@ -550,8 +359,7 @@
       "artistId": "james-k",
       "status": "announced",
       "firstSeen": "2026-12-19",
-      "url": "https://www.roskilde-festival.dk/program/musik/james-k",
-      "day": "fre"
+      "url": "https://www.roskilde-festival.dk/program/musik/james-k"
     },
     {
       "id": "roskilde-2027-jay-mitta",
@@ -579,8 +387,7 @@
       "artistId": "karpe",
       "status": "announced",
       "firstSeen": "2026-12-19",
-      "url": "https://www.roskilde-festival.dk/program/musik/karpe",
-      "day": "ons"
+      "url": "https://www.roskilde-festival.dk/program/musik/karpe"
     },
     {
       "id": "roskilde-2027-kelsey-lu",
@@ -608,8 +415,7 @@
       "artistId": "lambrini-girls",
       "status": "announced",
       "firstSeen": "2026-12-19",
-      "url": "https://www.roskilde-festival.dk/program/musik/lambrini-girls",
-      "day": "ons"
+      "url": "https://www.roskilde-festival.dk/program/musik/lambrini-girls"
     },
     {
       "id": "roskilde-2027-liim",
@@ -637,16 +443,14 @@
       "artistId": "muna",
       "status": "announced",
       "firstSeen": "2026-12-19",
-      "url": "https://www.roskilde-festival.dk/program/musik/muna",
-      "day": "tor"
+      "url": "https://www.roskilde-festival.dk/program/musik/muna"
     },
     {
       "id": "roskilde-2027-neurosis",
       "artistId": "neurosis",
       "status": "announced",
       "firstSeen": "2026-12-19",
-      "url": "https://www.roskilde-festival.dk/program/musik/neurosis",
-      "day": "lor_3"
+      "url": "https://www.roskilde-festival.dk/program/musik/neurosis"
     },
     {
       "id": "roskilde-2027-nu-jazz",
@@ -660,8 +464,7 @@
       "artistId": "patti-smith",
       "status": "announced",
       "firstSeen": "2026-12-19",
-      "url": "https://www.roskilde-festival.dk/program/musik/patti-smith-quartet",
-      "day": "lor_3"
+      "url": "https://www.roskilde-festival.dk/program/musik/patti-smith"
     },
     {
       "id": "roskilde-2027-picture",
@@ -675,8 +478,7 @@
       "artistId": "pond",
       "status": "announced",
       "firstSeen": "2026-12-19",
-      "url": "https://www.roskilde-festival.dk/program/musik/pond",
-      "day": "fre"
+      "url": "https://www.roskilde-festival.dk/program/musik/pond"
     },
     {
       "id": "roskilde-2027-portrayal-of-guilt",
@@ -695,7 +497,7 @@
     {
       "id": "roskilde-2027-putumayo",
       "artistId": "putumayo",
-      "status": "cancelled",
+      "status": "announced",
       "firstSeen": "2026-12-19",
       "url": "https://www.roskilde-festival.dk/program/musik/putumayo"
     },
@@ -711,34 +513,28 @@
       "artistId": "suki-waterhouse",
       "status": "announced",
       "firstSeen": "2026-12-19",
-      "url": "https://www.roskilde-festival.dk/program/musik/suki-waterhouse",
-      "day": "tor"
+      "url": "https://www.roskilde-festival.dk/program/musik/suki-waterhouse"
     },
     {
       "id": "roskilde-2027-tame-impala",
       "artistId": "tame-impala",
       "status": "announced",
       "firstSeen": "2026-12-19",
-      "url": "https://www.roskilde-festival.dk/program/musik/tame-impala",
-      "day": "fre",
-      "stageId": "orange-scene"
+      "url": "https://www.roskilde-festival.dk/program/musik/tame-impala"
     },
     {
       "id": "roskilde-2027-the-avalanches",
       "artistId": "the-avalanches",
       "status": "announced",
       "firstSeen": "2026-12-19",
-      "url": "https://www.roskilde-festival.dk/program/musik/the-avalanches",
-      "day": "tor"
+      "url": "https://www.roskilde-festival.dk/program/musik/the-avalanches"
     },
     {
       "id": "roskilde-2027-the-war-on-drugs",
       "artistId": "the-war-on-drugs",
       "status": "announced",
       "firstSeen": "2026-12-19",
-      "url": "https://www.roskilde-festival.dk/program/musik/the-war-on-drugs",
-      "day": "tor",
-      "stageId": "orange-scene"
+      "url": "https://www.roskilde-festival.dk/program/musik/the-war-on-drugs"
     },
     {
       "id": "roskilde-2027-thundercat",
@@ -773,8 +569,7 @@
       "artistId": "violet-grohl",
       "status": "announced",
       "firstSeen": "2026-12-19",
-      "url": "https://www.roskilde-festival.dk/program/musik/violet-grohl",
-      "day": "lor_3"
+      "url": "https://www.roskilde-festival.dk/program/musik/violet-grohl"
     },
     {
       "id": "roskilde-2027-westside-cowboy",
@@ -790,36 +585,5 @@
       "firstSeen": "2026-12-19",
       "url": "https://www.roskilde-festival.dk/program/musik/yeison-landero"
     }
-  ],
-  "days": [
-    {
-      "key": "ons",
-      "label": "Onsdag",
-      "date": "2027-06-30"
-    },
-    {
-      "key": "tor",
-      "label": "Torsdag",
-      "date": "2027-07-01"
-    },
-    {
-      "key": "fre",
-      "label": "Fredag",
-      "date": "2027-07-02"
-    },
-    {
-      "key": "lor_3",
-      "label": "Lørdag 3/7",
-      "date": "2027-07-03"
-    }
-  ],
-  "stages": [
-    {
-      "id": "orange-scene",
-      "name": "Orange Scene",
-      "order": 1
-    }
-  ],
-  "checked": "2026-12-20",
-  "sourceEtag": "W/\"7aefbd435d6fd18ce116ce08cc83f5a11883bb53d14a049457da819b3d844a74\""
+  ]
 }

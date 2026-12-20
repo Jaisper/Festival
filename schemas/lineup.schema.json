@@ -165,6 +165,10 @@
             "type": "string",
             "pattern": "^[a-z0-9-]+$"
           },
+          "unconfirmed": {
+            "description": "Kun i en sekundær kilde – ikke på festivalens officielle liste (spec 010 rev. 1); vises med ?",
+            "type": "boolean"
+          },
           "stageId": {
             "type": "string",
             "pattern": "^[a-z0-9-]+$"

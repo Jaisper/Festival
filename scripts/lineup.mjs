@@ -73,6 +73,7 @@ export function mergeLineup(prev, found, { festival, today }) {
     artists.set(a.slug, { ...a.info, ...known, id: a.slug, name });
     const old = performances.get(a.slug);
     const when = schedule(a);
+    if (a.unconfirmed) when.unconfirmed = true;
     if (when.day) changes.scheduled++;
     if (!old) {
       performances.set(a.slug, { id: prefix + a.slug, artistId: a.slug, status: when.start ? 'scheduled' : 'announced', firstSeen: today, url: a.url, ...when });
@@ -80,7 +81,8 @@ export function mergeLineup(prev, found, { festival, today }) {
     } else {
       const status = old.status === 'cancelled' ? 'announced' : old.status;
       if (old.status === 'cancelled') changes.returned.push(a.slug);
-      const next = { ...old, status, url: a.url, ...when };
+      const { unconfirmed: _u, ...rest } = old;
+      const next = { ...rest, status, url: a.url, ...when };
       if (next.start && next.status === 'announced') next.status = 'scheduled';
       performances.set(a.slug, next);
     }
@@ -103,6 +105,24 @@ export function mergeLineup(prev, found, { festival, today }) {
     performances: [...performances.values()].sort(byId),
   };
   return { lineup, changes };
+}
+
+// Program file (lineup.program, spec 010 rev. 1): another project's lineup file in our format adds days, stages,
+// times and official descriptions. The official playlist is the gold standard for *who* plays: a name only in the
+// program file is kept as unconfirmed (shown with »?«), and the playlist's names are never cancelled by it.
+// Matching is by our own id (slug of the name) – the other project's ids are not used; lineup.program.aliases maps
+// a program name's slug to ours where the spelling differs (fx »Bicep (Live)« → bicep).
+export function withProgram(found, programActs, aliases = {}) {
+  const official = new Map(found.map((a) => [a.slug, a]));
+  const out = new Map(found.map((a) => [a.slug, { ...a }]));
+  for (const p of programActs) {
+    const slug = aliases[slugify(p.name)] ?? slugify(p.name);
+    if (!slug) continue;
+    const { slug: _, name, url, ...facts } = p;
+    if (official.has(slug)) out.set(slug, { ...out.get(slug), ...facts, url });
+    else if (!out.has(slug)) out.set(slug, { ...facts, slug, name, url, unconfirmed: true });
+  }
+  return [...out.values()];
 }
 
 // Names kept by hand (lineup.file) next to any source – the source wins on spelling and link (spec 002 FR-009).
@@ -137,11 +157,13 @@ async function main(args) {
   };
   const today = opt('--today') ?? new Date().toISOString().slice(0, 10);
   const only = opt('--only');
-  const onlyAdapter = opt('--adapter'); // the daily run reads only the json sources (spec 010)
+  const onlyAdapter = opt('--adapter');
+  const onlyProgram = args.includes('--with-program'); // the daily run: festivals with a program file (spec 010)
   let failed = 0;
   for (const festival of loadFestivals()) {
     if (only && festival.id !== only) continue;
     if (onlyAdapter && festival.lineup?.adapter !== onlyAdapter) continue;
+    if (onlyProgram && !festival.lineup?.program) continue;
     if (!festival.lineup) {
       console.log(`${festival.id}: ingen lineup-kilde i config – springes over`);
       continue;
@@ -161,7 +183,15 @@ async function main(args) {
         continue;
       }
       const etag = Array.isArray(result) ? null : result.etag;
-      const found = withHandList(Array.isArray(result) ? result : result.found, festival);
+      let found = withHandList(Array.isArray(result) ? result : result.found, festival);
+      if (festival.lineup.program) {
+        // Without the official list there is nothing to confirm against – write nothing (FR-006).
+        if (!found.length) throw new Error('den officielle liste kunne ikke læses (Spotify-nøgler?) – programfilen bruges ikke alene; intet skrevet');
+        const program = await json.fetchLineup(festival.lineup.program, { festival });
+        found = withProgram(found, program.found, festival.lineup.program.aliases);
+        const extra = found.filter((a) => a.unconfirmed).map((a) => a.name);
+        if (extra.length) console.log(`${festival.id}: ${extra.length} navne kun i programfilen (vises med ?): ${extra.join(', ')}`);
+      }
       try {
         const missing = await checkAgainstPlaylist(festival, found);
         if (missing.length) console.log(`::warning::${festival.id}: kontrol-playlisten har ${missing.length} navne, kilden ikke har: ${missing.join(', ')} – tjek dem, og læg de rigtige i festivals/${festival.id}/${festival.lineup.file ?? 'lineup.txt'}`);

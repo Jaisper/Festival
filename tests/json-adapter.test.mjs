@@ -78,3 +78,31 @@ test('json-kilde i pipelinen: dag, scene og sluttid gemmes; egen AI-tekst oversk
   const cancelled = mergeLineup(next, fromLineup(without, festival), { festival, today: '2026-12-22' });
   assert.deepEqual(cancelled.changes.cancelled, ['beta']);
 });
+
+test('programfil + officiel playliste: playlisten bestemmer hvem; programmet giver dag/scene; ekstra navne får ?', async () => {
+  const { withProgram } = await import('../scripts/lineup.mjs');
+  const official = [
+    { slug: 'alpha', name: 'Alpha', url: 'https://example.org/program' },
+    { slug: 'bicep', name: 'Bicep', url: 'https://example.org/program' },
+    { slug: 'only-playlist', name: 'Only Playlist', url: 'https://example.org/program' },
+  ];
+  const program = [
+    { slug: 'x1', name: 'ALPHA', url: 'https://example.org/alpha', day: '2027-06-30', stage: 'Big Stage', info: { description: 'Officiel' } },
+    { slug: 'x2', name: 'Bicep (Live)', url: 'https://example.org/bicep', day: '2027-07-01' },
+    { slug: 'x3', name: 'New Name', url: 'https://example.org/new' },
+  ];
+  const merged = withProgram(official, program, { 'bicep-live': 'bicep' });
+  const by = Object.fromEntries(merged.map((a) => [a.slug, a]));
+  assert.deepEqual(Object.keys(by).sort(), ['alpha', 'bicep', 'new-name', 'only-playlist']);
+  assert.equal(by.alpha.name, 'Alpha', 'playlistens stavning');
+  assert.deepEqual([by.alpha.day, by.alpha.stage, by.alpha.url, by.alpha.info.description], ['2027-06-30', 'Big Stage', 'https://example.org/alpha', 'Officiel']);
+  assert.equal(by.bicep.day, '2027-07-01', 'alias');
+  assert.equal(by.alpha.unconfirmed, undefined);
+  assert.equal(by['only-playlist'].unconfirmed, undefined, 'playlistens navne er bekræftede, også uden programdata');
+  assert.equal(by['new-name'].unconfirmed, true);
+  // In the pipeline: the flag lands on the performance and goes away once the playlist has the name.
+  const first = mergeLineup(null, merged, { festival, today: '2026-12-20' }).lineup;
+  assert.equal(first.performances.find((p) => p.artistId === 'new-name').unconfirmed, true);
+  const later = mergeLineup(first, withProgram([...official, { slug: 'new-name', name: 'New Name', url: 'https://example.org/program' }], program, { 'bicep-live': 'bicep' }), { festival, today: '2026-12-27' }).lineup;
+  assert.equal(later.performances.find((p) => p.artistId === 'new-name').unconfirmed, undefined);
+});

@@ -10,7 +10,11 @@
     "adapter": "spotify",
     "url": "https://open.spotify.com/playlist/1rYeIvMuT6IzlgLfgvLQBE",
     "owner": "tinderbox_dk",
-    "verify": true
+    "verify": true,
+    "program": {
+      "url": "https://raw.githubusercontent.com/Jaisper/RoskildeProgram/main/data/2027/tinderbox/lineup.json",
+      "aliases": { "slash-featuring-myles-kennedy-and-the-conspirators": "slash" }
+    }
   },
   "edition": {
     "year": 2027,

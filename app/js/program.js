@@ -3,7 +3,7 @@
 // initials (spec 005 rev. 1) – friends' plans opened from such links show as coloured initials on the cards.
 // The plan is stored locally per festival and year (constitution IV). Knows no festival by name (constitution I).
 import { el } from './core.js';
-import { buildProgram, timeline, planKey, planText, spotifySearch, formatDate, clock, SLOT } from './schedule.js';
+import { buildProgram, timeline, planKey, planText, spotifySearch, formatDate, clock, SLOT, UNCONFIRMED } from './schedule.js';
 import { qrSvg } from './qr.js';
 import { cleanInitials, encodePlan, decodePlan, planFromHash, addFriend, inkOn, meKey, friendsKey } from './plans.js';
 
@@ -220,7 +220,8 @@ export function renderProgram({ festival, lineup, likes = null }) {
     const node = el('div', { class: 'band', 'data-id': item.id, 'data-artist': item.artistId, id: item.id, style },
     el('div', { class: 'band-main' },
       item.start ? el('span', { class: 'band-time' }, item.start) : null,
-      el('a', { class: 'band-name', href: item.url, target: '_blank', rel: 'noopener' }, item.name),
+      el('a', { class: 'band-name', href: item.url, target: '_blank', rel: 'noopener' }, item.name,
+        item.unconfirmed ? el('span', { class: 'unconfirmed', title: UNCONFIRMED }, ' ?', el('span', { class: 'sr-only' }, ` (${UNCONFIRMED})`)) : null),
       el('span', { class: 'band-friends', hidden: true }),
       showStage && item.stage ? el('span', { class: 'band-stage' }, item.stage.name) : null),
     el('div', { class: 'band-actions' },

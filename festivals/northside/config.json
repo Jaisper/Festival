@@ -10,7 +10,11 @@
     "adapter": "spotify",
     "url": "https://open.spotify.com/playlist/0fImJjR2llD0P6M3D1YP6o",
     "owner": "northsidefestival",
-    "verify": true
+    "verify": true,
+    "program": {
+      "url": "https://raw.githubusercontent.com/Jaisper/RoskildeProgram/main/data/2027/northside/lineup.json",
+      "aliases": { "bicep-live": "bicep" }
+    }
   },
   "edition": {
     "year": 2027,

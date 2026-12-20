@@ -83,6 +83,10 @@ test('lineup-kilder: artistPath er gyldig regex med en gruppe til slug (links); 
     if (f.lineup.adapter === 'spotify') {
       assert.ok(playlistId(f.lineup.url), `${f.id}: lineup.url skal være en Spotify-playliste`);
       if (f.lineup.file) parseManual(readFileSync(join(ROOT, 'festivals', f.id, f.lineup.file), 'utf8'), f.lineup);
+      for (const [from, to] of Object.entries(f.lineup.program?.aliases ?? {})) {
+        assert.match(from, /^[a-z0-9-]+$/, `${f.id}: alias ${from}`);
+        assert.match(to, /^[a-z0-9-]+$/, `${f.id}: alias → ${to}`);
+      }
       continue;
     }
     if (f.lineup.adapter === 'json') {

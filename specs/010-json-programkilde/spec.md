@@ -1,42 +1,53 @@
-# Feature 010 – Program fra en ekstern lineup-fil (json-kilde)
+# Feature 010 – Program fra en ekstern lineup-fil (programfil + officiel playliste)
 
-**Status**: Implementeret · **Oprettet**: 2026-12-20 · **Constitution**: 1.1.0 (I, II, III, VII, VIII, IX)
+**Status**: Implementeret (revision 1) · **Oprettet**: 2026-12-20 · **Constitution**: 1.1.0 (I, II, III, VII, VIII, IX)
 
 ## Formål
-Roskilde Festivals side afviser vores automatiske opslag, så navnene blev hentet fra festivalens Spotify-playliste
-og en håndliste – uden dage og scener. Ejerens eget projekt RoskildeProgram læser nu det officielle program hver dag
-og udgiver det i *vores* lineup-format. Platformen skal bruge den fil som programkilde.
+Ejerens projekt RoskildeProgram læser festivalernes officielle programsider hver dag og udgiver dem i *vores*
+lineup-format – med dage, scener og (når de kommer) tider:
 
-Kilde: `https://raw.githubusercontent.com/Jaisper/RoskildeProgram/main/data/2027/lineup.json`
-(kontrol og visning: festivalens eget program, som festivalnavnet i toppen linker til).
+| Festival | Programfil |
+|---|---|
+| Roskilde | `https://raw.githubusercontent.com/Jaisper/RoskildeProgram/main/data/2027/lineup.json` |
+| NorthSide | `https://raw.githubusercontent.com/Jaisper/RoskildeProgram/main/data/2027/northside/lineup.json` |
+| Tinderbox | `https://raw.githubusercontent.com/Jaisper/RoskildeProgram/main/data/2027/tinderbox/lineup.json` |
+
+**Revision 1 (ejerens beslutning):** festivalernes egne officielle playlister er guldstandarden for, *hvem* der
+spiller. Programfilen giver dage, scener, tider og officielle beskrivelser. Navne, der kun findes i programfilen,
+vises med »?«.
 
 ## Brugerscenarier
 1. Jeg åbner Roskilde-siden og ser navnene fordelt på de dage og scener, festivalen har offentliggjort; resten står
    under »Dag annonceres senere« / »Scene annonceres senere«.
-2. Under festivalnavnet står »Program tjekket 20. december«, så jeg ved, hvor frisk programmet er.
-3. Et navn, festivalen fjerner, vises som aflyst; mine planer og venners planer bevares.
-4. Er kilden nede, ser jeg det senest kendte program.
+2. Et navn, der står på festivalens hjemmeside, men endnu ikke på den officielle playliste, vises som »G Jones b2b
+   Eprom ?« – med forklaring ved tryk/hover og for skærmlæsere.
+3. Et navn på den officielle playliste vises altid, også når programfilen mangler det.
+4. Under festivalnavnet står »Program tjekket 20. december«.
+5. Er en kilde nede, ser jeg det senest kendte program.
 
 ## Krav
 - **FR-001** Ny generisk lineup-adapter `json`: læser en https-URL til en fil i `schemas/lineup.schema.json`-formatet.
+  Den kan være festivalens kilde (`lineup.adapter: json`) eller programfil ved siden af (`lineup.program`).
   Ingen festivalnavne i koden (I).
 - **FR-002** Kun det dokumenterede format læses (festival, year, days, stages, artists, performances) – aldrig
   kildens kode. Forkert år eller form afvises, og intet skrives.
 - **FR-003** Dag, scene, start- og sluttid videregives kun, når kilden har dem; ukendt scene eller ugyldig tid gættes
-  ikke (II). Dage gøres til datoer i festivalens egne datoer (samme regel som andre adaptere).
-- **FR-004** Betinget opslag med ETag (`If-None-Match`); 304 = uændret, kun tjek-datoen opdateres.
-- **FR-005** `lineup.json` får `checked` (sidste vellykkede tjek) og `sourceEtag`. Festivalsiden viser
-  »Program tjekket <dato>«.
-- **FR-006** Fejl i kilden (netværk, HTTP-fejl, ugyldig JSON, forkert år) skriver intet – senest kendte program står.
-  Sikkerhedsnettet (højst 20 % forsvinder pr. kørsel, 002 FR-004) gælder også her.
-- **FR-007** Aflyste optrædener i kilden udelades af adapteren og markeres derfor `cancelled` af den fælles
-  sammenfletning – adskilt fra almindelige opdateringer; et navn, der kommer igen, markeres som tilbage.
-- **FR-008** Stabile id'er (`<festival>-<år>-<slug>`) og `firstSeen` bevares; egne AI-tekster og genrer overskrives
-  ikke – kildens officielle beskrivelse udfylder kun huller. Brugerdata (planer, ♥, venner) ligger i telefonen og
-  berøres ikke.
-- **FR-009** Daglig kørsel (`program-daily.yml`) for festivaler med `json`-kilde; de ugentlige nyheder er uændrede.
-  Historik over programændringer = git-historikken for `lineup.json` (én commit pr. dag med ændringer).
-- **FR-010** Roskildes Spotify-playliste bruges kun som kontrol (`lineup.check`); håndlisten `lineup.txt` udgår.
+  ikke (II). Dage gøres til datoer i festivalens egne datoer.
+- **FR-004** Som primær kilde: betinget opslag med ETag (`If-None-Match`); 304 = uændret, kun tjek-datoen opdateres.
+  Som programfil hentes den hver gang (lille statisk fil, én gang om dagen).
+- **FR-005** `lineup.json` får `checked` (sidste vellykkede kørsel). Festivalsiden viser »Program tjekket <dato>«.
+- **FR-006** Fejl i en kilde (netværk, HTTP-fejl, ugyldig JSON, forkert år, Spotify-nøgler mangler) skriver intet –
+  senest kendte program står. Sikkerhedsnettet (højst 20 % forsvinder pr. kørsel, 002 FR-004) gælder også.
+- **FR-007** Aflysning: et navn, der forsvinder fra den officielle liste og programfilen, markeres `cancelled`
+  (adskilt fra almindelige opdateringer); et navn, der kommer igen, markeres som tilbage.
+- **FR-008** Stabile id'er: vores id er slug af navnet (`<festival>-<år>-<slug>`); programfilens egne id'er bruges
+  ikke. `lineup.program.aliases` kobler afvigende stavning (fx »Bicep (Live)« → `bicep`). `firstSeen`, egne AI-tekster
+  og genrer bevares – kildens beskrivelse udfylder kun huller. Brugerdata (planer, ♥, venner) berøres ikke.
+- **FR-009** Daglig kørsel (`program-daily.yml`) for festivaler med `lineup.program`; de ugentlige nyheder er
+  uændrede. Historik over programændringer = git-historikken for `lineup.json`.
+- **FR-010** Guldstandard (rev. 1): den officielle playliste (`lineup.adapter: spotify`, kun festivalens egen konto)
+  bestemmer hvem. Navne kun i programfilen får `unconfirmed: true` og vises med »?« i programmet og nyhederne;
+  flaget forsvinder, når playlisten får navnet. Uden playliste (fx manglende nøgler) bruges programfilen ikke alene.
 
 ## Uden for scope
-- Spilletider, før kilden har dem. Push-besked ved programændringer.
+- Spilletider, før kilderne har dem. Push-besked ved programændringer. »?« i søgningen (009).

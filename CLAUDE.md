@@ -28,15 +28,15 @@
 - `scripts/news.mjs` – ugentlige nyheder i appen (specs/003): `app/data/news/<dato>.json` + `index.json`
 - `scripts/adapters/` – `links` (artistlinks på festivalens programside), `embedded` (programdata, der ligger som JSON
   i siden – hvilke objekter og felter står i config `lineup.match`/`lineup.fields`; Smukfest) og `manual` (håndholdt
-  liste i `festivals/<id>/lineup.txt`), `json` (en anden lineup-fil i vores eget format, fx Roskilde fra ejerens
-  projekt RoskildeProgram – betinget opslag med ETag, specs/010) og `spotify` (festivalens
+  liste i `festivals/<id>/lineup.txt`), `json` (en anden lineup-fil i vores eget format – som kilde eller som
+  programfil `lineup.program` ved siden af den officielle playliste: dage/scener/tider, navne uden for playlisten får »?«, specs/010) og `spotify` (festivalens
   officielle playliste via Spotifys Web API, kun fra `lineup.owner`, flettet med `lineup.file`; secrets
   `SPOTIFY_CLIENT_ID`/`SPOTIFY_CLIENT_SECRET`); `scripts/probe.mjs` + workflow
   *Diagnose en kilde* viser svar, links og data i siden, når en kilde skal undersøges
 - `scripts/enrich.mjs` – AI-tekst om nye navne (specs/003 rev. 3): Groq, valideret; gemmes på kunstneren
 - `scripts/artist-sources.mjs` – gratis kilder uden nøgle: Wikidata → Wikipedia, MusicBrainz (genrer), festivalens kunstnerside
 - `.github/workflows/news.yml` – fredag kl. 17: lineup → AI-tekst → udgave → build → commit → deploy
-- `.github/workflows/program-daily.yml` – hver morgen: json-kilder (`lineup.mjs --adapter json`) → build → commit → deploy (specs/010)
+- `.github/workflows/program-daily.yml` – hver morgen: festivaler med programfil (`lineup.mjs --with-program`) → build → commit → deploy (specs/010)
 - `app/` – statisk PWA, udgives på GitHub Pages
   - `index.html` – festivalvælger; `f/<id>/index.html` – festivalside med eget manifest (eget hjemmeskærmsikon)
   - `js/core.js` (data og tema), `js/app.js` (vælger), `js/festival.js` (festivalside), `js/install.js` (genveje)
