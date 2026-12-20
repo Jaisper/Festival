@@ -1,4 +1,4 @@
-// Official Official festival programme adapter.
+// Generic official festival programme adapter.
 // Reads the public programme and timetable pages. It deliberately accepts only explicit
 // event metadata (JSON-LD / embedded CMS JSON) for schedule fields; it never infers a stage
 // or start time from prose. If the site changes or blocks requests, the run fails closed.
