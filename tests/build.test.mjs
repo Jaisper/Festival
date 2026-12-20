@@ -45,6 +45,8 @@ for (const f of festivals) {
       ['muted på surface (spilletid, scene)', t.muted, t.surface, 4.5],
       ['text på kort i plan', t.text, mix(t.surface, t.accent, 0.08), 4.5],
       ['muted på kort i plan', t.muted, mix(t.surface, t.accent, 0.08), 4.5],
+      ['plan-knap (surface på mark/text)', t.surface, t.mark ?? t.text, 4.5],
+      ['plan-ramme (mark/text på surface, UI)', t.mark ?? t.text, t.surface, 3],
     ];
     for (const [name, fg, bg, min] of checks) {
       const ratio = contrast(fg, bg);

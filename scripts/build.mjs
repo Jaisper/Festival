@@ -86,8 +86,8 @@ for (const f of festivals) {
     icons: icons('../../', f.id),
   }));
 
-  const vars = Object.entries({ brand: t.brand, 'on-brand': t.onBrand, bg: t.bg, surface: t.surface, text: t.text, muted: t.muted, accent: t.accent, 'on-accent': t.onAccent, highlight: t.highlight })
-    .map(([k, v]) => `--${k}:${v}`).join(';');
+  const vars = Object.entries({ brand: t.brand, 'on-brand': t.onBrand, bg: t.bg, surface: t.surface, text: t.text, muted: t.muted, accent: t.accent, 'on-accent': t.onAccent, highlight: t.highlight, mark: t.mark })
+    .filter(([, v]) => v).map(([k, v]) => `--${k}:${v}`).join(';');
   files.set(`f/${f.id}/index.html`, `<!doctype html>
 <!-- Genereret af scripts/build.mjs – rediger festivals/${f.id}/config.json -->
 <html lang="da">

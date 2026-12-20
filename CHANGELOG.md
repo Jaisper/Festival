@@ -1,6 +1,9 @@
 # Changelog
 
 ## Ikke udgivet
+- Roskilde: varm palet i stedet for sort – tekst mørkebrun (#2b1306), accent rustrød (#7a1c0a) til knapper og ♥,
+  og plan-ramme/plan-knap i rustrød via det nye valgfri tema-felt `mark` (mangler det, bruges `text` som før – de
+  andre festivaler er uændrede). Kontrast-testen dækker nu også plan-knap og plan-ramme. v22.
 - Del-panelet: de to forklaringer er samlet i én kort linje. v21.
 - Roskilde: kunstnerkortene er lys fersken (#f7bd94) i stedet for næsten hvid – mindre hårdt mod den orange baggrund. Kun `surface` i config.
 - »Skjul QR-kode« virker: `hidden` vinder nu altid over CSS'ens `display` (QR-boksen blev stående). v20.
