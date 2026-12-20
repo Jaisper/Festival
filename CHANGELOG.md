@@ -1,6 +1,9 @@
 # Changelog
 
 ## Ikke udgivet
+- 011 – Rygtebørsen (version 1): foldet sektion på festivalsiden med navne fra de andre festivaler i appen, der
+  spiller tæt på i tid og passer i stilen – med festival og dag som dokumentation, mærket »ikke bekræftet«. Kun
+  appens egne programmer; aldrig i plan, nyheder eller søgning. v27.
 - Festivalsiden skrev »null« nederst, når appen var installeret på hjemmeskærmen (genvejskortet vises ikke dér). v25.
 - Ejerens rækkefølge på forsiden, i festivalvalget og i nyhederne: Copenhell, Roskilde, Smukfest, Tinderbox, NorthSide,
   Distortion (`order` i config; dato bruges kun ved lige). Den nyeste uges nyheder vises som én liste i den

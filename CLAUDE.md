@@ -43,6 +43,7 @@
   - `js/schedule.js` (programlogik uden DOM, testes i Node), `js/program.js` (dagsplan, tidslinje, Min plan – specs/008)
   - `js/plans.js` (delte planer: initialer, plan-link `#plan=`, venners farver – specs/005 rev. 1; UI i `program.js`);
   `js/qr.js` (QR-encoder uden afhængigheder til plan-linket – specs/005 FR-006);
+  `js/rumours.js` (Rygtebørsen: rygter ud fra de andre festivalers programmer, uden DOM – specs/011; UI i `festival.js`);
   - `js/recommend.js` (AI-anbefaler uden DOM) + `js/recommend-view.js` (♡, genrer) + `js/ai-key.js` (Groq-nøgle, fælles
     for sitet – specs/006); `worker/` er Cloudflare Workeren til den fælles nøgle (`site.json` → `ai.endpoint`);
     `js/colors.js` (læsbare festivalfarver `--time`/`--pop`)
