@@ -38,6 +38,7 @@ export function newItems(lineup, since) {
       ...(p.day && days.has(p.day) ? { day: days.get(p.day) } : {}),
       ...(p.start ? { start: p.start } : {}),
       ...(p.stageId && stages.has(p.stageId) ? { stage: stages.get(p.stageId) } : {}),
+      ...(p.unconfirmed ? { unconfirmed: true } : {}),
     }))
     .sort((a, b) => a.name.localeCompare(b.name, 'da'));
 }

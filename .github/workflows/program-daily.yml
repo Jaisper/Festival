@@ -1,0 +1,62 @@
+name: Dagligt program (officiel playliste + programfil)
+
+# Spec 010 rev. 1: festivaler med lineup.program (Roskilde, NorthSide, Tinderbox) læses hver morgen: den officielle
+# playliste bestemmer hvem, programfilen (RoskildeProgram) giver dage, scener og tider; navne kun i programfilen
+# vises med »?«. Fejler en kilde, står det senest kendte program urørt (FR-006). Nyhederne er stadig ugentlige.
+
+on:
+  schedule:
+    # 07:41 UTC – efter kildens egen kørsel (05:17 UTC) og uden for den travle start på timen.
+    - cron: '41 7 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: news
+  cancel-in-progress: false
+
+jobs:
+  program:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm test
+
+      - name: Hent program (playliste + programfil)
+        id: lineup
+        continue-on-error: true
+        env:
+          SPOTIFY_CLIENT_ID: ${{ secrets.SPOTIFY_CLIENT_ID }}
+          SPOTIFY_CLIENT_SECRET: ${{ secrets.SPOTIFY_CLIENT_SECRET }}
+        run: node scripts/lineup.mjs --with-program --today "$(TZ=Europe/Copenhagen date +%F)"
+
+      - name: Byg og test
+        run: |
+          npm run build
+          npm test
+
+      - name: Commit og deploy
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git add app
+          if git diff --cached --quiet; then echo "Intet at committe"; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Dagligt program $(TZ=Europe/Copenhagen date +%F) (via Actions)"
+          git pull --rebase origin "${GITHUB_REF_NAME}"
+          git push
+          # Push med GITHUB_TOKEN starter ikke andre workflows – start deploy eksplicit
+          gh workflow run pages.yml --ref "${GITHUB_REF_NAME}"
+
+      - name: Fejl, hvis kilden ikke kunne hentes
+        if: ${{ steps.lineup.outcome == 'failure' }}
+        run: |
+          echo "::error::En kilde kunne ikke hentes – det senest kendte program er bevaret; se trinnet 'Hent program'"
+          exit 1

@@ -1,6 +1,10 @@
 # Changelog
 
 ## Ikke udgivet
+- 010 – Program fra RoskildeProgram for Roskilde, NorthSide og Tinderbox: festivalernes officielle playlister er
+  guldstandard for hvem; programfilerne (ny generisk adapter `json`, `lineup.program`) giver dage, scener, tider og
+  officielle beskrivelser. Navne kun i programfilen vises med »?«. Kører dagligt (`program-daily.yml`); festivalsiden
+  viser »Program tjekket <dato>«. Roskildes tomme håndliste er slettet. v23.
 - Roskilde: varm palet i stedet for sort – tekst mørkebrun (#2b1306), accent rustrød (#7a1c0a) til knapper og ♥,
   og plan-ramme/plan-knap i rustrød via det nye valgfri tema-felt `mark` (mangler det, bruges `text` som før – de
   andre festivaler er uændrede). Kontrast-testen dækker nu også plan-knap og plan-ramme. v22.

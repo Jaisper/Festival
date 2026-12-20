@@ -13,11 +13,12 @@ import * as links from './adapters/links.mjs';
 import * as manual from './adapters/manual.mjs';
 import * as embedded from './adapters/embedded.mjs';
 import * as spotify from './adapters/spotify.mjs';
+import * as json from './adapters/json.mjs';
 import { parseManual } from './adapters/manual.mjs';
 import { readFileSync } from 'node:fs';
 import { normalize } from '../app/js/search.js';
 
-const ADAPTERS = { links, manual, embedded, spotify };
+const ADAPTERS = { links, manual, embedded, spotify, json };
 export const MAX_REMOVED_SHARE = 0.2;
 
 export const lineupPath = (festival) => join(ROOT, 'app', 'data', festival.id, String(festival.edition.year), 'lineup.json');
@@ -58,6 +59,7 @@ export function mergeLineup(prev, found, { festival, today }) {
       out.stageId = stageId;
     }
     if (a.start && out.day) out.start = a.start;
+    if (a.end && out.start) out.end = a.end;
     return out;
   };
 
@@ -66,9 +68,12 @@ export function mergeLineup(prev, found, { festival, today }) {
     // and the spelling from the source wins as long as it is the same name.
     const known = artists.get(a.slug);
     const name = known && normalize(known.name) === normalize(a.name) ? known.name : a.name;
-    artists.set(a.slug, { ...known, id: a.slug, name });
+    // Facts the source gives about the artist (spec 010: official description, genres) only fill gaps – what we
+    // already have is kept (no user data or AI text is overwritten).
+    artists.set(a.slug, { ...a.info, ...known, id: a.slug, name });
     const old = performances.get(a.slug);
     const when = schedule(a);
+    if (a.unconfirmed) when.unconfirmed = true;
     if (when.day) changes.scheduled++;
     if (!old) {
       performances.set(a.slug, { id: prefix + a.slug, artistId: a.slug, status: when.start ? 'scheduled' : 'announced', firstSeen: today, url: a.url, ...when });
@@ -76,7 +81,8 @@ export function mergeLineup(prev, found, { festival, today }) {
     } else {
       const status = old.status === 'cancelled' ? 'announced' : old.status;
       if (old.status === 'cancelled') changes.returned.push(a.slug);
-      const next = { ...old, status, url: a.url, ...when };
+      const { unconfirmed: _u, ...rest } = old;
+      const next = { ...rest, status, url: a.url, ...when };
       if (next.start && next.status === 'announced') next.status = 'scheduled';
       performances.set(a.slug, next);
     }
@@ -99,6 +105,24 @@ export function mergeLineup(prev, found, { festival, today }) {
     performances: [...performances.values()].sort(byId),
   };
   return { lineup, changes };
+}
+
+// Program file (lineup.program, spec 010 rev. 1): another project's lineup file in our format adds days, stages,
+// times and official descriptions. The official playlist is the gold standard for *who* plays: a name only in the
+// program file is kept as unconfirmed (shown with »?«), and the playlist's names are never cancelled by it.
+// Matching is by our own id (slug of the name) – the other project's ids are not used; lineup.program.aliases maps
+// a program name's slug to ours where the spelling differs (fx »Bicep (Live)« → bicep).
+export function withProgram(found, programActs, aliases = {}) {
+  const official = new Map(found.map((a) => [a.slug, a]));
+  const out = new Map(found.map((a) => [a.slug, { ...a }]));
+  for (const p of programActs) {
+    const slug = aliases[slugify(p.name)] ?? slugify(p.name);
+    if (!slug) continue;
+    const { slug: _, name, url, ...facts } = p;
+    if (official.has(slug)) out.set(slug, { ...out.get(slug), ...facts, url });
+    else if (!out.has(slug)) out.set(slug, { ...facts, slug, name, url, unconfirmed: true });
+  }
+  return [...out.values()];
 }
 
 // Names kept by hand (lineup.file) next to any source – the source wins on spelling and link (spec 002 FR-009).
@@ -133,9 +157,13 @@ async function main(args) {
   };
   const today = opt('--today') ?? new Date().toISOString().slice(0, 10);
   const only = opt('--only');
+  const onlyAdapter = opt('--adapter');
+  const onlyProgram = args.includes('--with-program'); // the daily run: festivals with a program file (spec 010)
   let failed = 0;
   for (const festival of loadFestivals()) {
     if (only && festival.id !== only) continue;
+    if (onlyAdapter && festival.lineup?.adapter !== onlyAdapter) continue;
+    if (onlyProgram && !festival.lineup?.program) continue;
     if (!festival.lineup) {
       console.log(`${festival.id}: ingen lineup-kilde i config – springes over`);
       continue;
@@ -145,7 +173,25 @@ async function main(args) {
       continue;
     }
     try {
-      const found = withHandList(await ADAPTERS[festival.lineup.adapter].fetchLineup(festival.lineup, { festival }), festival);
+      const prev = readLineup(festival);
+      const path = lineupPath(festival);
+      const result = await ADAPTERS[festival.lineup.adapter].fetchLineup(festival.lineup, { festival, prev });
+      // Adapters return the acts, or (json) { found, etag } / { unchanged } – the last successful check is kept (FR-005).
+      if (result?.unchanged && prev) {
+        writeFileSync(path, JSON.stringify({ ...prev, checked: today }, null, 2) + '\n');
+        console.log(`${festival.id}: kilden er uændret siden sidst (ETag) – tjekket ${today}`);
+        continue;
+      }
+      const etag = Array.isArray(result) ? null : result.etag;
+      let found = withHandList(Array.isArray(result) ? result : result.found, festival);
+      if (festival.lineup.program) {
+        // Without the official list there is nothing to confirm against – write nothing (FR-006).
+        if (!found.length) throw new Error('den officielle liste kunne ikke læses (Spotify-nøgler?) – programfilen bruges ikke alene; intet skrevet');
+        const program = await json.fetchLineup(festival.lineup.program, { festival });
+        found = withProgram(found, program.found, festival.lineup.program.aliases);
+        const extra = found.filter((a) => a.unconfirmed).map((a) => a.name);
+        if (extra.length) console.log(`${festival.id}: ${extra.length} navne kun i programfilen (vises med ?): ${extra.join(', ')}`);
+      }
       try {
         const missing = await checkAgainstPlaylist(festival, found);
         if (missing.length) console.log(`::warning::${festival.id}: kontrol-playlisten har ${missing.length} navne, kilden ikke har: ${missing.join(', ')} – tjek dem, og læg de rigtige i festivals/${festival.id}/${festival.lineup.file ?? 'lineup.txt'}`);
@@ -156,8 +202,10 @@ async function main(args) {
         console.log(`${festival.id}: ingen navne endnu – springes over`);
         continue;
       }
-      const { lineup, changes } = mergeLineup(readLineup(festival), found, { festival, today });
-      const path = lineupPath(festival);
+      const merged = mergeLineup(prev, found, { festival, today });
+      const { changes } = merged;
+      const lineup = { ...merged.lineup, checked: today, ...(etag ? { sourceEtag: etag } : {}) };
+      if (!etag) delete lineup.sourceEtag;
       mkdirSync(join(path, '..'), { recursive: true });
       writeFileSync(path, JSON.stringify(lineup, null, 2) + '\n');
       console.log(`${festival.id}: ${found.length} navne · nye ${changes.added.length} · aflyst ${changes.cancelled.length} · tilbage ${changes.returned.length} · med dag ${changes.scheduled}`);

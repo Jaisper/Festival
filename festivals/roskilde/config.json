@@ -11,9 +11,12 @@
     "adapter": "spotify",
     "url": "https://open.spotify.com/playlist/3BeLkBX5h44oWg2umtoExW",
     "owner": "roskildefestival14",
-    "file": "lineup.txt",
     "artistUrl": "https://www.roskilde-festival.dk/program/musik/{slug}",
-    "verify": true
+    "verify": true,
+    "program": {
+      "url": "https://raw.githubusercontent.com/Jaisper/RoskildeProgram/main/data/2027/lineup.json",
+      "aliases": { "patti-smith-quartet": "patti-smith" }
+    }
   },
   "edition": {
     "year": 2027,

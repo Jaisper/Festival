@@ -1,8 +1,0 @@
-# Roskilde Festival – navne, festivalen har annonceret (manuel liste: roskilde-festival.dk afviser automatiske opslag)
-#
-# Ét navn pr. linje, stavet som på festivalens side. Tilføj nye navne – slet kun et navn, hvis det er aflyst
-# (så markeres det aflyst i appen). Valgfrit link til kunstnersiden efter en lodret streg:
-#   Gorillaz | https://www.roskilde-festival.dk/program/musik/gorillaz
-# Uden link bruges https://www.roskilde-festival.dk/program/musik/<navn-som-slug>.
-#
-# Den ugentlige kørsel (fredag kl. 17) læser filen: nye navne kommer i nyhederne og får AI-tekst.

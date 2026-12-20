@@ -25,6 +25,15 @@
       "type": "string",
       "minLength": 1
     },
+    "checked": {
+      "description": "Sidste vellykkede tjek af kilden (spec 010 FR-005)",
+      "type": "string",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+    },
+    "sourceEtag": {
+      "description": "Kildens ETag ved sidste hentning – til betingede opslag (spec 010 FR-004)",
+      "type": "string"
+    },
     "baseline": {
       "$ref": "#/$defs/date"
     },
@@ -155,6 +164,10 @@
           "artistId": {
             "type": "string",
             "pattern": "^[a-z0-9-]+$"
+          },
+          "unconfirmed": {
+            "description": "Kun i en sekundær kilde – ikke på festivalens officielle liste (spec 010 rev. 1); vises med ?",
+            "type": "boolean"
           },
           "stageId": {
             "type": "string",

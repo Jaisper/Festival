@@ -83,6 +83,16 @@ test('lineup-kilder: artistPath er gyldig regex med en gruppe til slug (links); 
     if (f.lineup.adapter === 'spotify') {
       assert.ok(playlistId(f.lineup.url), `${f.id}: lineup.url skal være en Spotify-playliste`);
       if (f.lineup.file) parseManual(readFileSync(join(ROOT, 'festivals', f.id, f.lineup.file), 'utf8'), f.lineup);
+      for (const [from, to] of Object.entries(f.lineup.program?.aliases ?? {})) {
+        assert.match(from, /^[a-z0-9-]+$/, `${f.id}: alias ${from}`);
+        assert.match(to, /^[a-z0-9-]+$/, `${f.id}: alias → ${to}`);
+      }
+      continue;
+    }
+    if (f.lineup.adapter === 'json') {
+      // Another project's file in our lineup format (spec 010) – https, a .json file, no hand list beside it.
+      assert.match(f.lineup.url, /^https:\/\/.+\.json$/, `${f.id}: json-kilden skal være en https-URL til en .json-fil`);
+      assert.ok(!f.lineup.file, `${f.id}: json-kilden er master – ingen håndliste ved siden af`);
       continue;
     }
     assert.ok(f.lineup.url.startsWith(new URL(f.website).origin), `${f.id}: kilden skal være festivalens egen side`);

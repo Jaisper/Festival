@@ -2,7 +2,7 @@
 // The AI text is always shown with its source and a link to it (constitution II, FR-008).
 import { BASE, themeStyle, el } from './core.js';
 import { sectionsFor, newsCount, sourceParts } from './news.js';
-import { spotifySearch } from './schedule.js';
+import { spotifySearch, UNCONFIRMED } from './schedule.js';
 
 export async function loadJson(path) {
   try {
@@ -26,7 +26,8 @@ function item(f, year, it) {
   const meta = [it.day, it.start, it.stage].filter(Boolean);
   return el('li', { class: 'news-item' },
     el('div', { class: 'news-head' },
-      el('a', { class: 'news-name', href: `${BASE}${f.path}?year=${year}#${encodeURIComponent(it.performanceId)}` }, it.name),
+      el('a', { class: 'news-name', href: `${BASE}${f.path}?year=${year}#${encodeURIComponent(it.performanceId)}` }, it.name,
+        it.unconfirmed ? el('span', { class: 'unconfirmed', title: UNCONFIRMED }, ' ?', el('span', { class: 'sr-only' }, ` (${UNCONFIRMED})`)) : null),
       meta.length ? el('span', { class: 'news-meta' }, meta.join(' · ')) : null,
       el('a', { class: 'news-spotify', href: spotifySearch(it.name), target: '_blank', rel: 'noopener', 'aria-label': `Søg efter ${it.name} på Spotify`, title: 'Spotify' }, '♫')),
     it.genres?.length ? el('ul', { class: 'news-genres', role: 'list', 'aria-label': 'Genrer' }, it.genres.map((g) => el('li', {}, g))) : null,

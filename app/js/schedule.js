@@ -17,6 +17,9 @@ const sortName = (name) => name.replace(/^[()0-9\s]+/, '') || name;
 const byName = (a, b) => sortName(a.name).localeCompare(sortName(b.name), 'da');
 const byTime = (a, b) => (a.start && b.start ? minutes(a.start) - minutes(b.start) : a.start ? -1 : b.start ? 1 : 0) || byName(a, b);
 
+// »?« after a name the festival's official list does not have yet (spec 010 rev. 1).
+export const UNCONFIRMED = 'Ikke på festivalens officielle liste endnu – kun i programdata fra festivalens hjemmeside';
+
 export const spotifySearch = (name) => `https://open.spotify.com/search/${encodeURIComponent(name.replace(/[()]/g, '').trim())}`;
 
 // lineup.json → { days: [{ key, label, date, items, stages: [{ stage, items }], unstaged, timed }], undated }
@@ -30,7 +33,7 @@ export function buildProgram(lineup) {
       const stage = stageById.get(p.stageId) ?? null;
       const duration = p.start && p.end ? ((minutes(p.end) - minutes(p.start) + 1440) % 1440) || DEFAULT_DURATION
         : stage?.defaultDuration ?? DEFAULT_DURATION;
-      return { id: p.id, artistId: p.artistId, name: artists.get(p.artistId)?.name ?? p.artistId, url: p.url, day: p.day ?? null, start: p.start ?? null, stage, duration };
+      return { id: p.id, artistId: p.artistId, name: artists.get(p.artistId)?.name ?? p.artistId, url: p.url, day: p.day ?? null, start: p.start ?? null, stage, duration, unconfirmed: Boolean(p.unconfirmed) };
     });
 
   const dayKeys = new Set((lineup.days ?? []).map((d) => d.key));

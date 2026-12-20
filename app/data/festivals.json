@@ -57,7 +57,13 @@
         "adapter": "spotify",
         "url": "https://open.spotify.com/playlist/0fImJjR2llD0P6M3D1YP6o",
         "owner": "northsidefestival",
-        "verify": true
+        "verify": true,
+        "program": {
+          "url": "https://raw.githubusercontent.com/Jaisper/RoskildeProgram/main/data/2027/northside/lineup.json",
+          "aliases": {
+            "bicep-live": "bicep"
+          }
+        }
       },
       "edition": {
         "year": 2027,
@@ -151,7 +157,13 @@
         "adapter": "spotify",
         "url": "https://open.spotify.com/playlist/1rYeIvMuT6IzlgLfgvLQBE",
         "owner": "tinderbox_dk",
-        "verify": true
+        "verify": true,
+        "program": {
+          "url": "https://raw.githubusercontent.com/Jaisper/RoskildeProgram/main/data/2027/tinderbox/lineup.json",
+          "aliases": {
+            "slash-featuring-myles-kennedy-and-the-conspirators": "slash"
+          }
+        }
       },
       "edition": {
         "year": 2027,
@@ -196,9 +208,14 @@
         "adapter": "spotify",
         "url": "https://open.spotify.com/playlist/3BeLkBX5h44oWg2umtoExW",
         "owner": "roskildefestival14",
-        "file": "lineup.txt",
         "artistUrl": "https://www.roskilde-festival.dk/program/musik/{slug}",
-        "verify": true
+        "verify": true,
+        "program": {
+          "url": "https://raw.githubusercontent.com/Jaisper/RoskildeProgram/main/data/2027/lineup.json",
+          "aliases": {
+            "patti-smith-quartet": "patti-smith"
+          }
+        }
       },
       "edition": {
         "year": 2027,
