@@ -1,4 +1,4 @@
-// Roskilde adapter: schedule metadata is published on individual artist pages.
+// Festival adapter: schedule metadata is published on individual artist pages.
 import { slugify } from '../convert_cached_lineup.mjs';
 const HEADERS = {'user-agent':'FestivalProgrammeSync/1.0 (+https://github.com/Jaisper/Festival)','accept':'text/html,application/xhtml+xml,application/json;q=0.9,*/*;q=0.8','accept-language':'da-DK,da;q=0.9,en;q=0.8'};
 const MONTHS={januar:1,februar:2,marts:3,april:4,maj:5,juni:6,juli:7,august:8,september:9,oktober:10,november:11,december:12};
@@ -34,14 +34,14 @@ async function mapLimit(items,limit,fn){
 }
 export async function fetchLineup(source,{festival,fetchImpl=fetch,log=console.log}={}){
  const base=source.url||festival.programUrl,html=await getPage(base,fetchImpl),artists=collectArtists(html,base);
- if(!artists.length)throw new Error('Ingen kunstnerlinks fundet på Roskildes officielle programside.');
+ if(!artists.length)throw new Error('Ingen kunstnerlinks fundet på Festivals officielle programside.');
  let enriched=0;
  const result=await mapLimit(artists,5,async artist=>{
   try{const page=await getPage(artist.url,fetchImpl),schedule=parseArtistPage(page,Number(festival.edition.year));Object.assign(artist,schedule);if(Object.keys(schedule).length)enriched++;}
-  catch(e){log('Roskilde: '+artist.name+': '+e.message);}
+  catch(e){log('Festival: '+artist.name+': '+e.message);}
   return artist;
  });
- log('Roskilde RF'+String(festival.edition.year).slice(-2)+': '+artists.length+' kunstnersider hentet; '+enriched+' med programdata.');
+ log('Festival RF'+String(festival.edition.year).slice(-2)+': '+artists.length+' kunstnersider hentet; '+enriched+' med programdata.');
  return result;
 }
 export const _test={collectArtists,parseArtistPage,plain};
