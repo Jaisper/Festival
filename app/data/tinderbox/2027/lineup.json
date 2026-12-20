@@ -5,28 +5,35 @@
   "baseline": "2026-12-19",
   "artists": [
     {
+      "description": "Alison Moyet er en engelsk pop-sangerinde, der startede som sanger i duoen Yazoo i 1982 sammen med Vince Clarke. Efter Yazoo har hun udgivet flere solo-album og haft flere singler i de britiske top‑30.",
+      "descriptionSource": "AI-sammenfattet fra Wikipedia (openai/gpt-oss-120b)",
+      "descriptionUrl": "https://da.wikipedia.org/wiki/Alison_Moyet",
       "id": "alison-moyet",
       "name": "Alison Moyet",
       "genres": [
         "pop music",
         "new wave",
         "contemporary r&b"
-      ],
-      "description": "Alison Moyet er en engelsk pop-sangerinde, der startede som sanger i duoen Yazoo i 1982 sammen med Vince Clarke. Efter Yazoo har hun udgivet flere solo-album og haft flere singler i de britiske top‑30.",
-      "descriptionSource": "AI-sammenfattet fra Wikipedia (openai/gpt-oss-120b)",
-      "descriptionUrl": "https://da.wikipedia.org/wiki/Alison_Moyet"
+      ]
     },
     {
+      "description": "Argy vender tilbage til Magicbox",
+      "descriptionSource": "Tinderbox",
+      "descriptionUrl": "https://www.tinderbox.dk/artister/argy-2/",
+      "id": "argy",
+      "name": "ARGY"
+    },
+    {
+      "description": "Becky G er en amerikansk sanger, der startede med at uploade cover på YouTube i 2011. Hun har udgivet både engelsksprogede og spanske singler og album inden for pop, hip‑hop og latin musik.",
+      "descriptionSource": "AI-sammenfattet fra Wikipedia (openai/gpt-oss-120b)",
+      "descriptionUrl": "https://en.wikipedia.org/wiki/Becky_G",
       "id": "becky-g",
       "name": "Becky G",
       "genres": [
         "pop music",
         "hip-hop",
         "latin music"
-      ],
-      "description": "Becky G er en amerikansk sanger, der startede med at uploade cover på YouTube i 2011. Hun har udgivet både engelsksprogede og spanske singler og album inden for pop, hip‑hop og latin musik.",
-      "descriptionSource": "AI-sammenfattet fra Wikipedia (openai/gpt-oss-120b)",
-      "descriptionUrl": "https://en.wikipedia.org/wiki/Becky_G"
+      ]
     },
     {
       "id": "benny-jamz",
@@ -39,131 +46,177 @@
       "descriptionUrl": "https://da.wikipedia.org/wiki/Benny_Jamz"
     },
     {
+      "description": "Fra hjembyens fester til back-to-back med Armin van Buuren",
+      "descriptionSource": "Tinderbox",
+      "descriptionUrl": "https://www.tinderbox.dk/artister/benwal-2/",
+      "id": "benwal",
+      "name": "BENWAL"
+    },
+    {
       "id": "boaboa",
       "name": "BOABOA",
       "descriptionChecked": "2026-12-19"
     },
     {
+      "description": "”Come Close” når CARLLO YABOY indtager Tusindårsskoven",
+      "descriptionSource": "Tinderbox",
+      "descriptionUrl": "https://www.tinderbox.dk/artister/carllo-yaboy-2/",
       "id": "carllo-yaboy",
       "name": "CARLLO YABOY",
       "descriptionChecked": "2026-12-19"
     },
     {
+      "description": "”1000 Hænder” i vejret når Elsked gæster Tusindårsskoven",
+      "descriptionSource": "Tinderbox",
+      "descriptionUrl": "https://www.tinderbox.dk/artister/elsked/",
       "id": "elsked",
       "name": "Elsked",
       "descriptionChecked": "2026-12-19"
     },
     {
+      "description": "Gilli, egentlig Kian \"Kiko\" Rosenberg Larsson, er en dansk sanger og rapper. Han har udgivet EP'en Ækte vare i 2014, debutalbumet Kiko i 2019 samt flere singler, og han har vundet Danish Music Awards for bedste danske album i 2020 og 2022. Gilli er også medlem af rapgrupperne B.O.C. og Molotov Movement.",
+      "descriptionSource": "AI-sammenfattet fra Wikipedia (openai/gpt-oss-120b)",
+      "descriptionUrl": "https://da.wikipedia.org/wiki/Gilli",
       "id": "gilli",
       "name": "Gilli",
       "genres": [
         "hip-hop"
-      ],
-      "description": "Gilli, egentlig Kian \"Kiko\" Rosenberg Larsson, er en dansk sanger og rapper. Han har udgivet EP'en Ækte vare i 2014, debutalbumet Kiko i 2019 samt flere singler, og han har vundet Danish Music Awards for bedste danske album i 2020 og 2022. Gilli er også medlem af rapgrupperne B.O.C. og Molotov Movement.",
-      "descriptionSource": "AI-sammenfattet fra Wikipedia (openai/gpt-oss-120b)",
-      "descriptionUrl": "https://da.wikipedia.org/wiki/Gilli"
+      ]
     },
     {
+      "description": "Kind mod Kind er et dansk band med medlemmerne Mads Skogstad Boldt Rasmussen, Andreas Grønne, Julius Amdisen, Gustav Lahrmann og Mikkel Marcus Strandberg. De laver musik inden for elektronisk og pop.",
+      "descriptionSource": "AI-sammenfattet fra Wikipedia (openai/gpt-oss-120b)",
+      "descriptionUrl": "https://da.wikipedia.org/wiki/Kind_mod_Kind",
       "id": "kind-mod-kind",
       "name": "Kind mod Kind",
       "genres": [
         "electronic music",
         "pop music"
-      ],
-      "description": "Kind mod Kind er et dansk band med medlemmerne Mads Skogstad Boldt Rasmussen, Andreas Grønne, Julius Amdisen, Gustav Lahrmann og Mikkel Marcus Strandberg. De laver musik inden for elektronisk og pop.",
-      "descriptionSource": "AI-sammenfattet fra Wikipedia (openai/gpt-oss-120b)",
-      "descriptionUrl": "https://da.wikipedia.org/wiki/Kind_mod_Kind"
+      ]
     },
     {
+      "description": "Kings of Leon er et amerikansk rockband fra Nashville, der spiller en energisk blanding af blues, country og garagerock. Bandet består af brødrene Caleb, Nathan og Jared Followill samt deres fætter Matthew Followill.",
+      "descriptionSource": "AI-sammenfattet fra Wikipedia (openai/gpt-oss-120b)",
+      "descriptionUrl": "https://da.wikipedia.org/wiki/Kings_of_Leon",
       "id": "kings-of-leon",
       "name": "Kings of Leon",
       "genres": [
         "alternative rock"
-      ],
-      "description": "Kings of Leon er et amerikansk rockband fra Nashville, der spiller en energisk blanding af blues, country og garagerock. Bandet består af brødrene Caleb, Nathan og Jared Followill samt deres fætter Matthew Followill.",
-      "descriptionSource": "AI-sammenfattet fra Wikipedia (openai/gpt-oss-120b)",
-      "descriptionUrl": "https://da.wikipedia.org/wiki/Kings_of_Leon"
+      ]
     },
     {
+      "description": "Bliv en del af KLIKEN på Tinderbox 2027",
+      "descriptionSource": "Tinderbox",
+      "descriptionUrl": "https://www.tinderbox.dk/artister/kliken-2/",
       "id": "kliken",
       "name": "KLIKEN",
       "descriptionChecked": "2026-12-19"
     },
     {
-      "id": "lamin",
-      "name": "Lamin",
       "description": "Lamin Nørlem Samba, født 16. maj 1995, er kendt under kunstnernavnet Lamin. Han er en dansk-gambisk rapper.",
       "descriptionSource": "AI-sammenfattet fra Wikipedia (openai/gpt-oss-120b)",
-      "descriptionUrl": "https://da.wikipedia.org/wiki/Lamin"
+      "descriptionUrl": "https://da.wikipedia.org/wiki/Lamin",
+      "id": "lamin",
+      "name": "Lamin"
     },
     {
+      "description": "Lilly Palmer tager techno fra undergrunden til hovedscenen",
+      "descriptionSource": "Tinderbox",
+      "descriptionUrl": "https://www.tinderbox.dk/artister/lilly-palmer-2/",
+      "id": "lilly-palmer",
+      "name": "LILLY PALMER"
+    },
+    {
+      "description": "Lisa Ekdahl er en svensk sanger og sangskriver inden for pop-genren. Hendes musik blander folk og latin-jazz, og hun har også udgivet jazznumre sammen med Peter Nordahl Trio. Hun har ofte spillet koncerter i Danmark og har mange fans der.",
+      "descriptionSource": "AI-sammenfattet fra Wikipedia (openai/gpt-oss-120b)",
+      "descriptionUrl": "https://da.wikipedia.org/wiki/Lisa_Ekdahl",
       "id": "lisa-ekdahl",
       "name": "Lisa Ekdahl",
       "genres": [
         "jazz",
         "vispop"
-      ],
-      "description": "Lisa Ekdahl er en svensk sanger og sangskriver inden for pop-genren. Hendes musik blander folk og latin-jazz, og hun har også udgivet jazznumre sammen med Peter Nordahl Trio. Hun har ofte spillet koncerter i Danmark og har mange fans der.",
-      "descriptionSource": "AI-sammenfattet fra Wikipedia (openai/gpt-oss-120b)",
-      "descriptionUrl": "https://da.wikipedia.org/wiki/Lisa_Ekdahl"
+      ]
     },
     {
+      "description": "Dagdrømme bliver til virkelighed med Mille på Tinderbox 2027",
+      "descriptionSource": "Tinderbox",
+      "descriptionUrl": "https://www.tinderbox.dk/artister/mille-2/",
       "id": "mille",
       "name": "Mille",
       "descriptionChecked": "2026-12-19"
     },
     {
+      "description": "Myles Smith er en britisk sanger, der arbejder inden for folk‑pop, folk og pop. Han er kendt for singlerne \"Stargazing\" og \"Nice to Meet You\" samt sit debutalbum My Mess, My Heart, My Life.",
+      "descriptionSource": "AI-sammenfattet fra Wikipedia (openai/gpt-oss-120b)",
+      "descriptionUrl": "https://en.wikipedia.org/wiki/Myles_Smith",
       "id": "myles-smith",
       "name": "Myles Smith",
       "genres": [
         "folk-pop",
         "folk music",
         "pop music"
-      ],
-      "description": "Myles Smith er en britisk sanger, der arbejder inden for folk‑pop, folk og pop. Han er kendt for singlerne \"Stargazing\" og \"Nice to Meet You\" samt sit debutalbum My Mess, My Heart, My Life.",
-      "descriptionSource": "AI-sammenfattet fra Wikipedia (openai/gpt-oss-120b)",
-      "descriptionUrl": "https://en.wikipedia.org/wiki/Myles_Smith"
+      ]
     },
     {
+      "description": "Dronning af Månen lander i Tusindårsskoven på Tinderbox 2027: Pil",
+      "descriptionSource": "Tinderbox",
+      "descriptionUrl": "https://www.tinderbox.dk/artister/pil-2/",
       "id": "pil",
       "name": "Pil",
       "descriptionChecked": "2026-12-19"
     },
     {
+      "description": "Robbie Williams er en engelsk singer-songwriter, der først blev kendt som medlem af popgruppen Take That fra 1989 til 1995 og igen fra 2010 til 2014. Han har udgivet flere soloalbum, hvoraf 11 af 12 har nået nummer 1 på UK Albums Chart. Williams har solgt omkring 75 millioner albums på verdensplan.",
+      "descriptionSource": "AI-sammenfattet fra Wikipedia (openai/gpt-oss-120b)",
+      "descriptionUrl": "https://da.wikipedia.org/wiki/Robbie_Williams",
       "id": "robbie-williams",
       "name": "Robbie Williams",
       "genres": [
         "pop music",
         "dance music",
         "britpop"
-      ],
-      "description": "Robbie Williams er en engelsk singer-songwriter, der først blev kendt som medlem af popgruppen Take That fra 1989 til 1995 og igen fra 2010 til 2014. Han har udgivet flere soloalbum, hvoraf 11 af 12 har nået nummer 1 på UK Albums Chart. Williams har solgt omkring 75 millioner albums på verdensplan.",
-      "descriptionSource": "AI-sammenfattet fra Wikipedia (openai/gpt-oss-120b)",
-      "descriptionUrl": "https://da.wikipedia.org/wiki/Robbie_Williams"
+      ]
     },
     {
+      "description": "Manden bag Suspekt-lyden har fundet et nyt hjem på dansegulvet",
+      "descriptionSource": "Tinderbox",
+      "descriptionUrl": "https://www.tinderbox.dk/artister/rune-rask-2/",
+      "id": "rune-rask",
+      "name": "Rune Rask"
+    },
+    {
+      "description": "Det svenske mafiamedlem går solo på Magicbox",
+      "descriptionSource": "Tinderbox",
+      "descriptionUrl": "https://www.tinderbox.dk/artister/sebastian-ingrosso-2/",
+      "id": "sebastian-ingrosso",
+      "name": "Sebastian Ingrosso"
+    },
+    {
+      "description": "Siavash Memaran-Torbati, født 16. december 1984 i Teheran, Iran, er bedre kendt som Sivas eller S!vas. Han er en dansk rapper med iranske rødder.",
+      "descriptionSource": "AI-sammenfattet fra Wikipedia (openai/gpt-oss-120b)",
+      "descriptionUrl": "https://da.wikipedia.org/wiki/Sivas_(musiker)",
       "id": "sivas",
       "name": "Sivas",
       "genres": [
         "rapping"
-      ],
-      "description": "Siavash Memaran-Torbati, født 16. december 1984 i Teheran, Iran, er bedre kendt som Sivas eller S!vas. Han er en dansk rapper med iranske rødder.",
-      "descriptionSource": "AI-sammenfattet fra Wikipedia (openai/gpt-oss-120b)",
-      "descriptionUrl": "https://da.wikipedia.org/wiki/Sivas_(musiker)"
+      ]
     },
     {
+      "description": "Slash, født Saul Hudson, er en engelsk el-guitarist, der er kendt som medlem af det amerikanske hard rock-band Guns N' Roses. Han har også spillet i Slash's Snakepit, Velvet Revolver og har haft en solokarriere. Hans primære guitar er en Gibson Les Paul.",
+      "descriptionSource": "AI-sammenfattet fra Wikipedia (openai/gpt-oss-120b)",
+      "descriptionUrl": "https://da.wikipedia.org/wiki/Slash_(musiker)",
       "id": "slash",
       "name": "Slash",
       "genres": [
         "hard rock",
         "traditional heavy metal",
         "blues rock"
-      ],
-      "description": "Slash, født Saul Hudson, er en engelsk el-guitarist, der er kendt som medlem af det amerikanske hard rock-band Guns N' Roses. Han har også spillet i Slash's Snakepit, Velvet Revolver og har haft en solokarriere. Hans primære guitar er en Gibson Les Paul.",
-      "descriptionSource": "AI-sammenfattet fra Wikipedia (openai/gpt-oss-120b)",
-      "descriptionUrl": "https://da.wikipedia.org/wiki/Slash_(musiker)"
+      ]
     },
     {
+      "description": "Gemen eller genial? Smøgmænd på Tinderbox i 2027",
+      "descriptionSource": "Tinderbox",
+      "descriptionUrl": "https://www.tinderbox.dk/artister/smoegmaend-2/",
       "id": "smogmaend",
       "name": "Smøgmænd",
       "descriptionChecked": "2026-12-19"
@@ -180,6 +233,9 @@
       "descriptionUrl": "https://da.wikipedia.org/wiki/Take_That"
     },
     {
+      "description": "Hooligan-klang med Von Quar til Tinderbox 2027",
+      "descriptionSource": "Tinderbox",
+      "descriptionUrl": "https://www.tinderbox.dk/artister/von-quar-2/",
       "id": "von-quar",
       "name": "Von Quar",
       "descriptionChecked": "2026-12-19"
@@ -191,14 +247,23 @@
       "artistId": "alison-moyet",
       "status": "announced",
       "firstSeen": "2026-12-19",
-      "url": "https://www.tinderbox.dk/"
+      "url": "https://www.tinderbox.dk/artister/alison-moyet-2/"
+    },
+    {
+      "id": "tinderbox-2027-argy",
+      "artistId": "argy",
+      "status": "announced",
+      "firstSeen": "2026-12-20",
+      "url": "https://www.tinderbox.dk/artister/argy-2/",
+      "stageId": "magicbox",
+      "unconfirmed": true
     },
     {
       "id": "tinderbox-2027-becky-g",
       "artistId": "becky-g",
       "status": "announced",
       "firstSeen": "2026-12-19",
-      "url": "https://www.tinderbox.dk/"
+      "url": "https://www.tinderbox.dk/artister/becky-g/"
     },
     {
       "id": "tinderbox-2027-benny-jamz",
@@ -206,6 +271,15 @@
       "status": "announced",
       "firstSeen": "2026-12-19",
       "url": "https://www.tinderbox.dk/"
+    },
+    {
+      "id": "tinderbox-2027-benwal",
+      "artistId": "benwal",
+      "status": "announced",
+      "firstSeen": "2026-12-20",
+      "url": "https://www.tinderbox.dk/artister/benwal-2/",
+      "stageId": "magicbox",
+      "unconfirmed": true
     },
     {
       "id": "tinderbox-2027-boaboa",
@@ -219,119 +293,168 @@
       "artistId": "carllo-yaboy",
       "status": "announced",
       "firstSeen": "2026-12-19",
-      "url": "https://www.tinderbox.dk/"
+      "url": "https://www.tinderbox.dk/artister/carllo-yaboy-2/"
     },
     {
       "id": "tinderbox-2027-elsked",
       "artistId": "elsked",
       "status": "announced",
       "firstSeen": "2026-12-19",
-      "url": "https://www.tinderbox.dk/"
+      "url": "https://www.tinderbox.dk/artister/elsked/"
     },
     {
       "id": "tinderbox-2027-gilli",
       "artistId": "gilli",
       "status": "announced",
       "firstSeen": "2026-12-19",
-      "url": "https://www.tinderbox.dk/"
+      "url": "https://www.tinderbox.dk/artister/gilli/"
     },
     {
       "id": "tinderbox-2027-kind-mod-kind",
       "artistId": "kind-mod-kind",
       "status": "announced",
       "firstSeen": "2026-12-19",
-      "url": "https://www.tinderbox.dk/"
+      "url": "https://www.tinderbox.dk/artister/kind-mod-kind-2/"
     },
     {
       "id": "tinderbox-2027-kings-of-leon",
       "artistId": "kings-of-leon",
       "status": "announced",
       "firstSeen": "2026-12-19",
-      "url": "https://www.tinderbox.dk/"
+      "url": "https://www.tinderbox.dk/artister/kings-of-leon-2/"
     },
     {
       "id": "tinderbox-2027-kliken",
       "artistId": "kliken",
       "status": "announced",
       "firstSeen": "2026-12-19",
-      "url": "https://www.tinderbox.dk/"
+      "url": "https://www.tinderbox.dk/artister/kliken-2/"
     },
     {
       "id": "tinderbox-2027-lamin",
       "artistId": "lamin",
       "status": "announced",
       "firstSeen": "2026-12-19",
-      "url": "https://www.tinderbox.dk/"
+      "url": "https://www.tinderbox.dk/artister/lamin/"
+    },
+    {
+      "id": "tinderbox-2027-lilly-palmer",
+      "artistId": "lilly-palmer",
+      "status": "announced",
+      "firstSeen": "2026-12-20",
+      "url": "https://www.tinderbox.dk/artister/lilly-palmer-2/",
+      "stageId": "magicbox",
+      "unconfirmed": true
     },
     {
       "id": "tinderbox-2027-lisa-ekdahl",
       "artistId": "lisa-ekdahl",
       "status": "announced",
       "firstSeen": "2026-12-19",
-      "url": "https://www.tinderbox.dk/"
+      "url": "https://www.tinderbox.dk/artister/lisa-ekdahl-2/"
     },
     {
       "id": "tinderbox-2027-mille",
       "artistId": "mille",
       "status": "announced",
       "firstSeen": "2026-12-19",
-      "url": "https://www.tinderbox.dk/"
+      "url": "https://www.tinderbox.dk/artister/mille-2/"
     },
     {
       "id": "tinderbox-2027-myles-smith",
       "artistId": "myles-smith",
       "status": "announced",
       "firstSeen": "2026-12-19",
-      "url": "https://www.tinderbox.dk/"
+      "url": "https://www.tinderbox.dk/artister/myles-smith-2/"
     },
     {
       "id": "tinderbox-2027-pil",
       "artistId": "pil",
       "status": "announced",
       "firstSeen": "2026-12-19",
-      "url": "https://www.tinderbox.dk/"
+      "url": "https://www.tinderbox.dk/artister/pil-2/"
     },
     {
       "id": "tinderbox-2027-robbie-williams",
       "artistId": "robbie-williams",
       "status": "announced",
       "firstSeen": "2026-12-19",
-      "url": "https://www.tinderbox.dk/"
+      "url": "https://www.tinderbox.dk/artister/robbie-williams-2/",
+      "day": "tor"
+    },
+    {
+      "id": "tinderbox-2027-rune-rask",
+      "artistId": "rune-rask",
+      "status": "announced",
+      "firstSeen": "2026-12-20",
+      "url": "https://www.tinderbox.dk/artister/rune-rask-2/",
+      "stageId": "magicbox",
+      "unconfirmed": true
+    },
+    {
+      "id": "tinderbox-2027-sebastian-ingrosso",
+      "artistId": "sebastian-ingrosso",
+      "status": "announced",
+      "firstSeen": "2026-12-20",
+      "url": "https://www.tinderbox.dk/artister/sebastian-ingrosso-2/",
+      "stageId": "magicbox",
+      "unconfirmed": true
     },
     {
       "id": "tinderbox-2027-sivas",
       "artistId": "sivas",
       "status": "announced",
       "firstSeen": "2026-12-19",
-      "url": "https://www.tinderbox.dk/"
+      "url": "https://www.tinderbox.dk/artister/sivas/"
     },
     {
       "id": "tinderbox-2027-slash",
       "artistId": "slash",
       "status": "announced",
       "firstSeen": "2026-12-19",
-      "url": "https://www.tinderbox.dk/"
+      "url": "https://www.tinderbox.dk/artister/slash-featuring-myles-kennedy-and-the-conspirators-2/"
     },
     {
       "id": "tinderbox-2027-smogmaend",
       "artistId": "smogmaend",
       "status": "announced",
       "firstSeen": "2026-12-19",
-      "url": "https://www.tinderbox.dk/"
+      "url": "https://www.tinderbox.dk/artister/smoegmaend-2/"
     },
     {
       "id": "tinderbox-2027-take-that",
       "artistId": "take-that",
       "status": "announced",
       "firstSeen": "2026-12-19",
-      "url": "https://www.tinderbox.dk/"
+      "url": "https://www.tinderbox.dk/artister/take-that-2/",
+      "day": "fre"
     },
     {
       "id": "tinderbox-2027-von-quar",
       "artistId": "von-quar",
       "status": "announced",
       "firstSeen": "2026-12-19",
-      "url": "https://www.tinderbox.dk/"
+      "url": "https://www.tinderbox.dk/artister/von-quar-2/"
     }
-  ]
+  ],
+  "days": [
+    {
+      "key": "tor",
+      "label": "Torsdag",
+      "date": "2027-06-24"
+    },
+    {
+      "key": "fre",
+      "label": "Fredag",
+      "date": "2027-06-25"
+    }
+  ],
+  "stages": [
+    {
+      "id": "magicbox",
+      "name": "Magicbox",
+      "order": 1
+    }
+  ],
+  "checked": "2026-12-20"
 }
