@@ -13,12 +13,11 @@ import * as links from './adapters/links.mjs';
 import * as manual from './adapters/manual.mjs';
 import * as embedded from './adapters/embedded.mjs';
 import * as spotify from './adapters/spotify.mjs';
-import * as official from './adapters/official.mjs';
 import { parseManual } from './adapters/manual.mjs';
 import { readFileSync } from 'node:fs';
 import { normalize } from '../app/js/search.js';
 
-const ADAPTERS = { links, manual, embedded, spotify, official };
+const ADAPTERS = { links, manual, embedded, spotify };
 export const MAX_REMOVED_SHARE = 0.2;
 
 export const lineupPath = (festival) => join(ROOT, 'app', 'data', festival.id, String(festival.edition.year), 'lineup.json');
@@ -59,7 +58,6 @@ export function mergeLineup(prev, found, { festival, today }) {
       out.stageId = stageId;
     }
     if (a.start && out.day) out.start = a.start;
-    if (a.end && out.day) out.end = a.end;
     return out;
   };
 

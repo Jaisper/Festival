@@ -8,16 +8,12 @@
   "website": "https://www.roskilde-festival.dk/",
   "programUrl": "https://www.roskilde-festival.dk/program",
   "lineup": {
-    "adapter": "official",
-    "url": "https://www.roskilde-festival.dk/program",
-    "artistPath": "/program/musik/([^/?#]+)",
+    "adapter": "spotify",
+    "url": "https://open.spotify.com/playlist/3BeLkBX5h44oWg2umtoExW",
+    "owner": "roskildefestival14",
     "file": "lineup.txt",
     "artistUrl": "https://www.roskilde-festival.dk/program/musik/{slug}",
-    "verify": true,
-    "check": {
-      "url": "https://open.spotify.com/playlist/3BeLkBX5h44oWg2umtoExW",
-      "note": "Spotify bruges alene som sekundær kontrolkilde."
-    }
+    "verify": true
   },
   "edition": {
     "year": 2027,
