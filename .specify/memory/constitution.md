@@ -13,6 +13,8 @@ i `app/`.
 Kunstnere, spilletider og beskrivelser kommer fra navngivne kilder (festivalens side, Spotify,
 Last.fm). AI rangerer og formulerer, men appen viser kun kunstnere, der findes i lineup.
 Afvigelser testes.
+Rygter (specs/011) må vises, når de er citeret: overskriftens egen ordlyd, kilde, dato og link, tydeligt mærket
+»ikke bekræftet«. Appen formulerer aldrig selv et rygte, og AI bruges ikke til rygter.
 
 ### III. Statisk først
 Appen læser statiske filer fra GitHub Pages. Platform-API (Cloudflare Worker) bruges kun til
@@ -34,6 +36,8 @@ konfiguration og skal overholde WCAG AA: brødtekst mindst 4,5:1, store overskri
 ### VII. Hensynsfuld indsamling
 Scraping sker med lav frekvens, kun i festivalvinduet og kun af faktadata (navn, scene, tid).
 Der linkes altid tilbage til festivalens egen side. Ingen kopiering af billeder eller tekster.
+Undtagelse: overskrifter fra officielle RSS-feeds må gemmes med link til artiklen – kun titel, dato og link,
+aldrig brødtekst eller billeder – når robots.txt tillader det, med navngiven user-agent og højst én gang om dagen.
 
 ### VIII. Offline på pladsen
 Program og egen plan virker uden net, når de først er hentet. Hver festival kan lægges som sit
@@ -56,6 +60,7 @@ være ajour med konfigurationen. Adaptere testes mod gemte sider (fixtures).
 Constitution går forud for øvrige konventioner. Ændringer kræver begrundelse i PR og
 versionsbump nedenfor.
 
-**Version**: 1.1.0 | **Ratified**: 2026-12-18 | **Last Amended**: 2026-12-18
+**Version**: 1.2.0 | **Ratified**: 2026-12-18 | **Last Amended**: 2026-12-20 (II og VII: citerede rygter og
+RSS-overskrifter, specs/011 v3)
 
 - 1.1.0: scope udvidet fra tre til seks festivaler (specs/007).

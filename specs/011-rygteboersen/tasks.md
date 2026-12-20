@@ -26,6 +26,8 @@
 - [X] T301 Tjek af kilderne fra GitHubs servere (feeds, søgeadresser, robots) – se spec
 - [X] T302 »Følg rygterne«: `site.json` `rumours.search`/`links`, `rumourLinks` i festival-schema, Roskilde →
   r/roskildefestival; validering i build + test; SW v28
-- [ ] T303 Constitution II: citerede rygter med kilde (v1.2.0)
-- [ ] T304 `scripts/rumour-feeds.mjs`: Festileaks/Soundvenue/GAFFA-feeds → overskrifter, der nævner festivalen
-- [ ] T305 »Nævnt af <kilde>« ved store navne i Rygtebørsen
+- [X] T303 Constitution II og VII: citerede rygter og RSS-overskrifter (v1.2.0)
+- [X] T304 `scripts/rumour-feeds.mjs`: Festileaks/Soundvenue/GAFFA-feeds → overskrifter, der nævner festivalen
+  (robots.txt, ETag, 180 dage, højst 20 pr. festival); dagligt i `program-daily.yml`; `tests/rumour-feeds.test.mjs`
+- [X] T305 »Nævnt af <kilde>« ved store navne i Rygtebørsen + listen »I medierne«; SW v29
+- [ ] T306 Første rigtige kørsel: tjek træf og falske træf (fx »Distortion« som ord)

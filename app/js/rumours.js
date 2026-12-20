@@ -65,7 +65,9 @@ const HUGE_NAME = 50;
 
 // Rumours for `target` from the other festivals. lineups: Map festivalId → lineup.json of its edition year.
 // → [{ name, score, strength: 1–3, appearances: [{ festival, performanceId, date }], fit: [labels], wikipedias }]
-export function rumoursFor(target, festivals, lineups, { max = 12 } = {}) {
+// headlines: quoted rumours about the target from the media feeds (spec 011 v3, scripts/rumour-feeds.mjs) – a big
+// name in one counts as »Nævnt af <kilde>« and can make a rumour on its own.
+export function rumoursFor(target, festivals, lineups, { max = 12, headlines = [] } = {}) {
   const own = lineups.get(target.id);
   if (!own) return [];
   const taken = new Set((own.artists ?? []).map((a) => normalize(a.name)));
@@ -94,16 +96,32 @@ export function rumoursFor(target, festivals, lineups, { max = 12 } = {}) {
       byName.set(key, r);
     }
   }
+  // Mentions in the media: one per article; a name only mentioned (not nearby) still needs to be big.
+  const known = new Map();
+  for (const l of lineups.values()) for (const a of l?.artists ?? []) if (a.wikipedias >= BIG_NAME) known.set(normalize(a.name), a);
+  for (const h of headlines) {
+    for (const name of h.names ?? []) {
+      const key = normalize(name);
+      if (!key || taken.has(key)) continue;
+      const a = known.get(key);
+      if (!byName.has(key) && !a) continue;
+      const r = byName.get(key) ?? { name: a.name, genres: new Set(a.genres ?? []), appearances: [], score: 0, wikipedias: a.wikipedias };
+      r.mentions = [...(r.mentions ?? []), { title: h.title, url: h.url, source: h.source, date: h.date }];
+      byName.set(key, r);
+    }
+  }
   const out = [];
   for (const r of byName.values()) {
     const fam = families([...r.genres]);
     // A metal name fits only where metal is a strong family (its »rock«/»punk« tags do not make it a rock-festival act).
     const metalOut = fam.has('metal') && !prof.strong.has('metal');
     const shared = metalOut ? [] : prof.narrow ? [...fam].filter((k) => k === prof.narrow) : [...fam].filter((k) => prof.strong.has(k));
-    if (prof.narrow && !shared.length) continue; // a narrow festival needs a shown fit (no pop acts at a metal festival)
+    if (prof.narrow && !shared.length && !r.mentions) continue; // a narrow festival needs a shown fit (no pop acts at a metal festival)
     let score = r.score;
+    const mentioned = (r.mentions ?? []).length;
+    if (mentioned) score += Math.min(4, 2 * mentioned) + (r.appearances.length ? 0 : 1);
     if (shared.length) score += 2;
-    else if (fam.size && prof.strong.size) score -= 1;
+    else if (fam.size && prof.strong.size && !mentioned) score -= 1;
     if (r.wikipedias >= HUGE_NAME) score += 1;
     if (score < 3) continue;
     out.push({
@@ -113,6 +131,7 @@ export function rumoursFor(target, festivals, lineups, { max = 12 } = {}) {
       appearances: r.appearances.sort((x, y) => x.gap - y.gap).map(({ festival, performanceId, date }) => ({ festival, performanceId, date })),
       fit: shared.map((k) => LABEL.get(k)),
       wikipedias: r.wikipedias,
+      mentions: r.mentions ?? [],
     });
   }
   return out.sort((x, y) => y.score - x.score || x.name.localeCompare(y.name, 'da')).slice(0, max);

@@ -63,3 +63,16 @@ test('ingen rygter uden eget program, og et andet års program bruges ikke', () 
   const old = { ...lineup([['Gammel', []]]), year: 2026 };
   assert.deepEqual(rumoursFor(A, [A, B, C], new Map([['aaa', lineup([])], ['bbb', old], ['ccc', old]])), []);
 });
+
+test('citerede overskrifter: »Nævnt af« styrker et rygte og kan skabe et for et stort navn; eget program springes over', () => {
+  const lineups = new Map([
+    ['aaa', lineup([...filler(16, 'heavy metal'), ['Spiller Her', []]])],
+    ['far', lineup([['Popnavn', ['pop'], { wikipedias: 70 }], ['Lille', ['pop'], { wikipedias: 2 }]])],
+  ]);
+  const h = (names) => ({ title: `Rygte: ${names.join(' og ')} til AAA`, url: `https://m/${names.join('-')}`, source: 'Medie', date: '2026-12-18', names });
+  const out = rumoursFor(A, [A, FAR], lineups, { headlines: [h(['Popnavn']), h(['Lille']), h(['Spiller Her'])] });
+  assert.deepEqual(out.map((r) => r.name), ['Popnavn']); // smal metalfestival, men citeret – og fjern festival tæller ikke
+  assert.deepEqual(out[0].mentions.map((m) => m.source), ['Medie']);
+  assert.deepEqual(out[0].appearances, []);
+  assert.deepEqual(rumoursFor(A, [A, FAR], lineups), []); // uden overskrift intet rygte
+});

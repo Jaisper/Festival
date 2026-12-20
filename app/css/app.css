@@ -459,3 +459,6 @@ body.home .ai-home h2 { color: var(--ink-cream); }
 }
 .rumour-links { margin: 12px 0 0; padding-top: 10px; border-top: 1px solid color-mix(in srgb, var(--text) 12%, transparent); }
 .rumour-links a { color: inherit; }
+.rumour-headlines { margin-top: 14px; }
+.rumour-sub { font-size: .95rem; margin: 0 0 4px; }
+.rumour-headlines a { color: inherit; }
