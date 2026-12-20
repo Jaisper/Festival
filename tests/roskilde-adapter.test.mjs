@@ -2,25 +2,23 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { _test } from '../scripts/adapters/official.mjs';
 
-test('Official programme adapter extracts artist links from the official programme', () => {
-  const html = '<a href="/program/musik/tame-impala">Tame Impala</a><a href="/program/musik/adela">Adéla</a>';
-  const artists = _test.collectArtists(html, 'https://www.roskilde-festival.dk/program');
-  assert.equal(artists.length, 2);
-  assert.equal(artists.find((a) => a.slug === 'tame-impala').name, 'Tame Impala');
-  assert.match(artists[0].url, /^https:\/\/www\.roskilde-festival\.dk\/program\/musik\//);
+test('artist links are collected from Roskilde programme page',()=>{
+ const html='<a href="/program/musik/tame-impala">Tame Impala</a><a href="/program/musik/billie-eilish">Billie Eilish</a>';
+ const artists=_test.collectArtists(html,'https://www.roskilde-festival.dk/program');
+ assert.equal(artists.length,2);
+ assert.equal(artists[0].name,'Tame Impala');
 });
 
-test('Roskilde adapter extracts explicit event date, start, end and stage', () => {
-  const event = _test.eventRecord({
-    '@type': 'MusicEvent',
-    name: 'Tame Impala',
-    startDate: '2027-07-01T21:30:00+02:00',
-    endDate: '2027-07-01T23:00:00+02:00',
-    location: { name: 'Orange Scene' },
-  });
-  assert.deepEqual(event, { name: 'Tame Impala', day: '2027-07-01', start: '21:30', end: '23:00', stage: 'Orange Scene' });
+test('individual artist page yields festival date and stage',()=>{
+ const html='<h1>Tame Impala</h1><h2>FREDAG 2. JULI</h2><p>Fredag 2. juli</p><p>Orange Scene</p>';
+ assert.deepEqual(_test.parseArtistPage(html,2027),{day:'2027-07-02',stage:'Orange Scene'});
 });
 
-test('Roskilde adapter refuses incomplete event records instead of guessing', () => {
-  assert.equal(_test.eventRecord({ name: 'Unknown act', startDate: '2027-07-01' }), null);
+test('individual artist page extracts set times only when explicitly published',()=>{
+ const html='<h1>Test Artist</h1><p>Fredag 2. juli</p><p>Arena</p><p>Spilletid 21:30 - slutter kl. 22:45</p>';
+ assert.deepEqual(_test.parseArtistPage(html,2027),{day:'2027-07-02',stage:'Arena',start:'21:30',end:'22:45'});
+});
+
+test('missing schedule information is not guessed',()=>{
+ assert.deepEqual(_test.parseArtistPage('<h1>Unknown artist</h1><p>More music soon</p>',2027),{});
 });
