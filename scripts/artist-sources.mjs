@@ -33,6 +33,11 @@ const isMusicArtist = (e) => MUSIC_IDS.some((p) => claimValues(e, p).length) || 
 
 const names = (e) => [...Object.values(e.labels ?? {}), ...Object.values(e.aliases ?? {}).flat()].map((l) => l.value);
 
+// How widely known an artist is: the number of language editions of Wikipedia with an article (Wikidata sitelinks).
+// Projects that are not a language Wikipedia (Commons, Wikispecies …) do not count; Wikiquote etc. end differently.
+const NOT_WIKIPEDIA = new Set(['commonswiki', 'specieswiki', 'metawiki', 'wikidatawiki', 'mediawikiwiki', 'sourceswiki', 'outreachwiki', 'incubatorwiki', 'wikifunctionswiki']);
+export const wikipediaCount = (entity) => Object.keys(entity?.sitelinks ?? {}).filter((k) => /^[a-z_]+wiki$/.test(k) && !NOT_WIKIPEDIA.has(k)).length;
+
 // → { entity } | { ambiguous: true } | null
 export async function wikidataArtist(name, { fetchImpl = fetch } = {}) {
   const search = new URL('https://www.wikidata.org/w/api.php');
@@ -119,8 +124,9 @@ export async function artistSource(name, { pageUrl, fetchImpl = fetch, mbPause }
       if (article?.bio.length >= MIN_BIO) break;
     }
   }
-  if (article?.bio.length >= MIN_BIO) return { label: 'Wikipedia', name: canonical ?? name, url: article.url, bio: article.bio, tags };
+  const wikipedias = entity ? wikipediaCount(entity) : undefined;
+  if (article?.bio.length >= MIN_BIO) return { label: 'Wikipedia', name: canonical ?? name, url: article.url, bio: article.bio, tags, wikipedias };
   const page = await festivalPage(pageUrl, name, { fetchImpl });
-  if (page?.bio.length >= MIN_BIO) return { label: 'festivalens side', name: canonical ?? name, url: page.url, bio: page.bio, tags };
-  return { label: null, name: canonical ?? name, url: null, bio: '', tags, ambiguous: Boolean(wd?.ambiguous) };
+  if (page?.bio.length >= MIN_BIO) return { label: 'festivalens side', name: canonical ?? name, url: page.url, bio: page.bio, tags, wikipedias };
+  return { label: null, name: canonical ?? name, url: null, bio: '', tags, wikipedias, ambiguous: Boolean(wd?.ambiguous) };
 }

@@ -335,6 +335,15 @@ body[data-festival] .link { color: var(--text); }
 .program-note { margin: 0 0 4px; font-size: .9rem; color: var(--muted); }
 .program-intro { margin-bottom: 16px; }
 .unconfirmed { opacity: .75; cursor: help; }
+.rumours { max-width: 860px; margin: 28px auto 0; padding: 12px 16px; }
+.rumours > summary { cursor: pointer; font: 400 1.05rem var(--display, sans-serif); text-transform: uppercase; letter-spacing: .1em; }
+.rumours > p { margin: 8px 0; }
+.rumours-ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+.rumour { padding: 8px 0; border-top: 1px solid color-mix(in srgb, var(--text) 12%, transparent); }
+.rumour-head { display: flex; align-items: baseline; gap: 10px; }
+.rumour-strength { color: var(--time); letter-spacing: .1em; }
+.rumour-why { margin: 2px 0 0; color: var(--muted); }
+.rumour-why a { color: inherit; }
 .program-checked { text-align: center; font-size: .8rem; margin-bottom: 10px; }
 
 /* Dense program */

@@ -1,6 +1,10 @@
 # Changelog
 
 ## Ikke udgivet
+- 011 – Rygtebørsen (version 1): foldet sektion på festivalsiden med navne fra de andre festivaler i appen, der
+  spiller tæt på i tid og passer i stilen – med festival og dag som dokumentation, mærket »ikke bekræftet«. Kun
+  appens egne programmer; aldrig i plan, nyheder eller søgning. Kun store navne (Wikipedia på mindst 20 sprog,
+  hentet dagligt fra Wikidata af `scripts/reach.mjs`) – små lokale navne er ikke rygter. v27.
 - 005 rev. 2 – plan som fil: »Importér« ved siden af »Del plan« læser en vens plan-fil (eller en tekst med et
   plan-link); »Del som fil« i del-panelet sender planen som JSON via delingsarket eller gemmer den. v26.
 - Festivalsiden skrev »null« nederst, når appen var installeret på hjemmeskærmen (genvejskortet vises ikke dér). v25.

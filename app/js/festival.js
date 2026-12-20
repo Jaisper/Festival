@@ -5,6 +5,7 @@ import { installCard } from './install.js';
 import { renderProgram } from './program.js';
 import { createLikes, recommendSection } from './recommend-view.js';
 import { loadJson } from './news-view.js';
+import { rumoursFor, BIG_NAME } from './rumours.js';
 
 const app = document.getElementById('app');
 const id = document.body.dataset.festival;
@@ -26,10 +27,46 @@ async function withRecommender(festival, lineup) {
   return [program, recommendSection({ festival, lineup, likes, programRoot: program, endpoint })];
 }
 
+// Rygtebørsen (spec 011): folded, computed when opened from the other festivals' line-ups in the app.
+const dayFmt = new Intl.DateTimeFormat('da-DK', { weekday: 'long', day: 'numeric', month: 'long', timeZone: 'UTC' });
+function rumourSection(festival, festivals, lineup) {
+  const box = el('div', { class: 'rumour-list' });
+  const load = async (ev) => {
+    if (!ev.target.open || box.dataset.done) return;
+    box.dataset.done = '1';
+    box.replaceChildren(el('p', { class: 'small muted' }, 'Henter de andre festivalers programmer …'));
+    const lineups = new Map([[festival.id, lineup]]);
+    await Promise.all(festivals
+      .filter((f) => f.id !== festival.id && (f.lineupYears ?? []).includes(f.edition.year))
+      .map(async (f) => {
+        const l = await loadJson(`data/${f.id}/${f.edition.year}/lineup.json`);
+        if (l) lineups.set(f.id, l);
+      }));
+    const list = rumoursFor(festival, festivals, lineups);
+    box.replaceChildren(list.length
+      ? el('ul', { class: 'rumours-ul', role: 'list' }, list.map((r) => el('li', { class: 'rumour' },
+        el('div', { class: 'rumour-head' },
+          el('strong', { class: 'rumour-name' }, r.name),
+          el('span', { class: 'rumour-strength', title: `Styrke ${r.strength} af 3`, 'aria-label': `styrke ${r.strength} af 3` },
+            '●'.repeat(r.strength) + '○'.repeat(3 - r.strength))),
+        el('p', { class: 'rumour-why small' }, 'Spiller ',
+          r.appearances.map((a, i) => [i ? ', ' : '',
+            el('a', { href: `${BASE}${a.festival.path}?year=${a.festival.edition.year}#${encodeURIComponent(a.performanceId)}` },
+              a.festival.shortName, a.date ? ` ${dayFmt.format(new Date(`${a.date}T12:00:00Z`))}` : '')]),
+          r.fit.length ? ` · stil: ${r.fit.join(', ')}` : '',
+          ` · Wikipedia på ${r.wikipedias} sprog`))))
+      : el('p', { class: 'small muted' }, 'Ingen rygter lige nu – de andre festivalers programmer giver ikke noget bud.'));
+  };
+  return el('details', { class: 'card rumours', ontoggle: load },
+    el('summary', {}, 'Rygtebørsen – ikke bekræftet'),
+    el('p', { class: 'small muted' }, `Store navne (Wikipedia på mindst ${BIG_NAME} sprog) fra de andre festivaler i appen, der spiller tæt på i tid – og passer i stilen, hvor vi kan se det. Et gæt ud fra programmerne, ikke annonceret af ${festival.shortName}.`),
+    box);
+}
+
 const checkedFmt = new Intl.DateTimeFormat('da-DK', { day: 'numeric', month: 'long', timeZone: 'UTC' });
 const checkedDate = (iso) => checkedFmt.format(new Date(`${iso}T12:00:00Z`));
 
-async function programSection(festival) {
+async function programSection(festival, festivals = []) {
   const year = pickYear(festival, Number(new URLSearchParams(location.search).get('year')));
   const intro = (text) => el('section', { class: 'program-section', 'aria-labelledby': 'program-h' },
     el('h2', { id: 'program-h', class: 'section-label' }, 'Program'), el('p', { class: 'program-note' }, text));
@@ -45,7 +82,8 @@ async function programSection(festival) {
       older ? el('p', { class: 'program-note program-intro' }, `Programmet for ${festival.edition.year} er ikke annonceret endnu. Her er programmet fra ${year}.`) : null,
       // Last successful check of the source (spec 010 FR-005) – only when the pipeline wrote one.
       !older && lineup.checked ? el('p', { class: 'program-note program-checked' }, `Program tjekket ${checkedDate(lineup.checked)}`) : null,
-      ...(await withRecommender(festival, lineup)));
+      ...(await withRecommender(festival, lineup)),
+      !older && festivals.length > 1 ? rumourSection(festival, festivals, lineup) : null);
   } catch {
     return intro('Programmet kunne ikke hentes. Prøv igen, når du har net.');
   }
@@ -63,7 +101,8 @@ function focusFromHash() {
 
 async function main() {
   try {
-    const festival = (await loadFestivals()).find((f) => f.id === id);
+    const festivals = await loadFestivals();
+    const festival = festivals.find((f) => f.id === id);
     if (!festival) throw new Error(`Ukendt festival: ${id}`);
     applyTheme(festival.theme);
     const { edition } = festival;
@@ -78,7 +117,7 @@ async function main() {
             festival.name, el('span', { class: 'fest-ext', 'aria-hidden': 'true' }, '↗'),
             el('span', { class: 'sr-only' }, ` – officielt program hos ${festival.shortName}, åbner festivalens side`))),
         el('p', { class: 'fest-sub' }, `${dateRange(edition)} · ${festival.city}`)),
-      await programSection(festival),
+      await programSection(festival, festivals),
       // null when the page already runs as an installed app – replaceChildren would print it as »null«.
       installCard(festival) ?? '');
     document.title = `${festival.name} ${edition.year}`;
