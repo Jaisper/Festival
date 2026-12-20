@@ -333,6 +333,7 @@ body[data-festival] .link { color: var(--text); }
 .section-label { font: 400 1.05rem var(--display); letter-spacing: .2em; text-transform: uppercase; color: var(--pop); margin: 0 0 6px; }
 .program-note { margin: 0 0 4px; font-size: .9rem; color: var(--muted); }
 .program-intro { margin-bottom: 16px; }
+.program-checked { text-align: center; font-size: .8rem; margin-bottom: 10px; }
 
 /* Dense program */
 body[data-festival] .plan-bar { justify-content: center; border-bottom-color: color-mix(in srgb, var(--text) 12%, transparent); }

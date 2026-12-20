@@ -52,8 +52,9 @@ mistænkeligt, vises kun navnet (`scripts/enrich.mjs`, `scripts/artist-sources.m
 uden den udkommer nyhederne uden tekst.
 Alle udgaver ligger i arkivet `nyheder/` (eget link pr. udgave: `nyheder/?dato=ÅÅÅÅ-MM-DD`).
 
-**Roskilde** står bag Cloudflares robotværn (captcha), så dens navne holdes i hånden i `festivals/roskilde/lineup.txt`
-(ét navn pr. linje); resten af kæden – nyheder, AI-tekst, arkiv – er den samme.
+**Roskilde** læses hver morgen fra ejerens projekt RoskildeProgram, der udgiver festivalens officielle program i
+vores lineup-format (adapter `json`, `program-daily.yml`, specs/010); festivalens Spotify-playliste bruges kun som
+kontrol. Resten af kæden – nyheder, AI-tekst, arkiv – er den samme.
 
 Første hentning af en udgave er baseline: dens navne vises én gang som »annonceret indtil nu«; derefter kun nye. Push-besked, når nyhederne er klar, kræver Platform-API
 (Cloudflare Worker) – se `specs/003-ugentlig-nyhed/plan.md`, del 2.

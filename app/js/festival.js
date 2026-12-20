@@ -26,6 +26,9 @@ async function withRecommender(festival, lineup) {
   return [program, recommendSection({ festival, lineup, likes, programRoot: program, endpoint })];
 }
 
+const checkedFmt = new Intl.DateTimeFormat('da-DK', { day: 'numeric', month: 'long', timeZone: 'UTC' });
+const checkedDate = (iso) => checkedFmt.format(new Date(`${iso}T12:00:00Z`));
+
 async function programSection(festival) {
   const year = pickYear(festival, Number(new URLSearchParams(location.search).get('year')));
   const intro = (text) => el('section', { class: 'program-section', 'aria-labelledby': 'program-h' },
@@ -40,6 +43,8 @@ async function programSection(festival) {
       // Kept short (owner's wish): the heading is for screen readers; the official program is the headline's link.
       el('h2', { id: 'program-h', class: 'sr-only' }, `Program ${year}`),
       older ? el('p', { class: 'program-note program-intro' }, `Programmet for ${festival.edition.year} er ikke annonceret endnu. Her er programmet fra ${year}.`) : null,
+      // Last successful check of the source (spec 010 FR-005) – only when the pipeline wrote one.
+      !older && lineup.checked ? el('p', { class: 'program-note program-checked' }, `Program tjekket ${checkedDate(lineup.checked)}`) : null,
       ...(await withRecommender(festival, lineup)));
   } catch {
     return intro('Programmet kunne ikke hentes. Prøv igen, når du har net.');

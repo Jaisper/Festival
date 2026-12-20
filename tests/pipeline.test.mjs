@@ -85,6 +85,12 @@ test('lineup-kilder: artistPath er gyldig regex med en gruppe til slug (links); 
       if (f.lineup.file) parseManual(readFileSync(join(ROOT, 'festivals', f.id, f.lineup.file), 'utf8'), f.lineup);
       continue;
     }
+    if (f.lineup.adapter === 'json') {
+      // Another project's file in our lineup format (spec 010) – https, a .json file, no hand list beside it.
+      assert.match(f.lineup.url, /^https:\/\/.+\.json$/, `${f.id}: json-kilden skal være en https-URL til en .json-fil`);
+      assert.ok(!f.lineup.file, `${f.id}: json-kilden er master – ingen håndliste ved siden af`);
+      continue;
+    }
     assert.ok(f.lineup.url.startsWith(new URL(f.website).origin), `${f.id}: kilden skal være festivalens egen side`);
     if (f.lineup.adapter === 'embedded') {
       assert.ok(Object.keys(f.lineup.match).some((k) => !k.includes('.')), `${f.id}: match mangler nøgle uden punktum`);

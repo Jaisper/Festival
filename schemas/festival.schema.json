@@ -142,7 +142,7 @@
       "properties": {
         "adapter": {
           "type": "string",
-          "pattern": "^(links|manual|embedded|spotify)$"
+          "pattern": "^(links|manual|embedded|spotify|json)$"
         },
         "url": {
           "type": "string",

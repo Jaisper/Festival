@@ -13,11 +13,12 @@ import * as links from './adapters/links.mjs';
 import * as manual from './adapters/manual.mjs';
 import * as embedded from './adapters/embedded.mjs';
 import * as spotify from './adapters/spotify.mjs';
+import * as json from './adapters/json.mjs';
 import { parseManual } from './adapters/manual.mjs';
 import { readFileSync } from 'node:fs';
 import { normalize } from '../app/js/search.js';
 
-const ADAPTERS = { links, manual, embedded, spotify };
+const ADAPTERS = { links, manual, embedded, spotify, json };
 export const MAX_REMOVED_SHARE = 0.2;
 
 export const lineupPath = (festival) => join(ROOT, 'app', 'data', festival.id, String(festival.edition.year), 'lineup.json');
@@ -58,6 +59,7 @@ export function mergeLineup(prev, found, { festival, today }) {
       out.stageId = stageId;
     }
     if (a.start && out.day) out.start = a.start;
+    if (a.end && out.start) out.end = a.end;
     return out;
   };
 
@@ -66,7 +68,9 @@ export function mergeLineup(prev, found, { festival, today }) {
     // and the spelling from the source wins as long as it is the same name.
     const known = artists.get(a.slug);
     const name = known && normalize(known.name) === normalize(a.name) ? known.name : a.name;
-    artists.set(a.slug, { ...known, id: a.slug, name });
+    // Facts the source gives about the artist (spec 010: official description, genres) only fill gaps – what we
+    // already have is kept (no user data or AI text is overwritten).
+    artists.set(a.slug, { ...a.info, ...known, id: a.slug, name });
     const old = performances.get(a.slug);
     const when = schedule(a);
     if (when.day) changes.scheduled++;
@@ -133,9 +137,11 @@ async function main(args) {
   };
   const today = opt('--today') ?? new Date().toISOString().slice(0, 10);
   const only = opt('--only');
+  const onlyAdapter = opt('--adapter'); // the daily run reads only the json sources (spec 010)
   let failed = 0;
   for (const festival of loadFestivals()) {
     if (only && festival.id !== only) continue;
+    if (onlyAdapter && festival.lineup?.adapter !== onlyAdapter) continue;
     if (!festival.lineup) {
       console.log(`${festival.id}: ingen lineup-kilde i config – springes over`);
       continue;
@@ -145,7 +151,17 @@ async function main(args) {
       continue;
     }
     try {
-      const found = withHandList(await ADAPTERS[festival.lineup.adapter].fetchLineup(festival.lineup, { festival }), festival);
+      const prev = readLineup(festival);
+      const path = lineupPath(festival);
+      const result = await ADAPTERS[festival.lineup.adapter].fetchLineup(festival.lineup, { festival, prev });
+      // Adapters return the acts, or (json) { found, etag } / { unchanged } – the last successful check is kept (FR-005).
+      if (result?.unchanged && prev) {
+        writeFileSync(path, JSON.stringify({ ...prev, checked: today }, null, 2) + '\n');
+        console.log(`${festival.id}: kilden er uændret siden sidst (ETag) – tjekket ${today}`);
+        continue;
+      }
+      const etag = Array.isArray(result) ? null : result.etag;
+      const found = withHandList(Array.isArray(result) ? result : result.found, festival);
       try {
         const missing = await checkAgainstPlaylist(festival, found);
         if (missing.length) console.log(`::warning::${festival.id}: kontrol-playlisten har ${missing.length} navne, kilden ikke har: ${missing.join(', ')} – tjek dem, og læg de rigtige i festivals/${festival.id}/${festival.lineup.file ?? 'lineup.txt'}`);
@@ -156,8 +172,10 @@ async function main(args) {
         console.log(`${festival.id}: ingen navne endnu – springes over`);
         continue;
       }
-      const { lineup, changes } = mergeLineup(readLineup(festival), found, { festival, today });
-      const path = lineupPath(festival);
+      const merged = mergeLineup(prev, found, { festival, today });
+      const { changes } = merged;
+      const lineup = { ...merged.lineup, checked: today, ...(etag ? { sourceEtag: etag } : {}) };
+      if (!etag) delete lineup.sourceEtag;
       mkdirSync(join(path, '..'), { recursive: true });
       writeFileSync(path, JSON.stringify(lineup, null, 2) + '\n');
       console.log(`${festival.id}: ${found.length} navne · nye ${changes.added.length} · aflyst ${changes.cancelled.length} · tilbage ${changes.returned.length} · med dag ${changes.scheduled}`);
