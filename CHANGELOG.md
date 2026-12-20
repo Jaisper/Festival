@@ -1,6 +1,7 @@
 # Changelog
 
 ## Ikke udgivet
+- Roskilde: kunstnerkortene er lys fersken (#f7bd94) i stedet for næsten hvid – mindre hårdt mod den orange baggrund. Kun `surface` i config.
 - »Skjul QR-kode« virker: `hidden` vinder nu altid over CSS'ens `display` (QR-boksen blev stående). v20.
 - Forsidens nyheder: navnene står i forsidens lyse skrift – Roskildes mørke tekst forsvandt på den mørkeblå baggrund
   (festivalfarven bliver i overskriften). Alle udgaver fra den nyeste uge vises åbne, så festivaler med navne fra
