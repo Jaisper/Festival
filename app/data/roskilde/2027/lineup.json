@@ -1,8 +1,8 @@
 {
   "festival": "roskilde",
   "year": 2027,
-  "source": "https://open.spotify.com/playlist/3BeLkBX5h44oWg2umtoExW",
-  "baseline": "2026-12-19",
+  "source": "https://www.roskilde-festival.dk/program",
+  "baseline": "2026-12-20",
   "artists": [
     {
       "id": "454",
@@ -254,42 +254,50 @@
       "artistId": "adela",
       "status": "announced",
       "firstSeen": "2026-12-19",
-      "url": "https://www.roskilde-festival.dk/program/musik/adela"
+      "url": "https://www.roskilde-festival.dk/program/musik/adela",
+      "day": "ons"
     },
     {
       "id": "roskilde-2027-annika",
       "artistId": "annika",
       "status": "announced",
       "firstSeen": "2026-12-19",
-      "url": "https://www.roskilde-festival.dk/program/musik/annika"
+      "url": "https://www.roskilde-festival.dk/program/musik/annika",
+      "day": "tor",
+      "stageId": "orange-scene"
     },
     {
       "id": "roskilde-2027-atarashii-gakko",
       "artistId": "atarashii-gakko",
       "status": "announced",
       "firstSeen": "2026-12-19",
-      "url": "https://www.roskilde-festival.dk/program/musik/atarashii-gakko"
+      "url": "https://www.roskilde-festival.dk/program/musik/atarashii-gakko",
+      "day": "ons"
     },
     {
       "id": "roskilde-2027-bed",
       "artistId": "bed",
       "status": "announced",
       "firstSeen": "2026-12-19",
-      "url": "https://www.roskilde-festival.dk/program/musik/bed"
+      "url": "https://www.roskilde-festival.dk/program/musik/bed",
+      "day": "tor"
     },
     {
       "id": "roskilde-2027-billie-eilish",
       "artistId": "billie-eilish",
       "status": "announced",
       "firstSeen": "2026-12-19",
-      "url": "https://www.roskilde-festival.dk/program/musik/billie-eilish"
+      "url": "https://www.roskilde-festival.dk/program/musik/billie-eilish",
+      "day": "ons",
+      "stageId": "orange-scene"
     },
     {
       "id": "roskilde-2027-caroline-polachek",
       "artistId": "caroline-polachek",
       "status": "announced",
       "firstSeen": "2026-12-19",
-      "url": "https://www.roskilde-festival.dk/program/musik/caroline-polachek"
+      "url": "https://www.roskilde-festival.dk/program/musik/caroline-polachek",
+      "day": "fre"
     },
     {
       "id": "roskilde-2027-celso-pina",
@@ -310,14 +318,16 @@
       "artistId": "dinosaur-jr",
       "status": "announced",
       "firstSeen": "2026-12-19",
-      "url": "https://www.roskilde-festival.dk/program/musik/dinosaur-jr"
+      "url": "https://www.roskilde-festival.dk/program/musik/dinosaur-jr",
+      "day": "tor"
     },
     {
       "id": "roskilde-2027-drain",
       "artistId": "drain",
       "status": "announced",
       "firstSeen": "2026-12-19",
-      "url": "https://www.roskilde-festival.dk/program/musik/drain"
+      "url": "https://www.roskilde-festival.dk/program/musik/drain",
+      "day": "tor"
     },
     {
       "id": "roskilde-2027-emma-sehested-hoeg",
@@ -338,7 +348,8 @@
       "artistId": "feeble-little-horse",
       "status": "announced",
       "firstSeen": "2026-12-19",
-      "url": "https://www.roskilde-festival.dk/program/musik/feeble-little-horse"
+      "url": "https://www.roskilde-festival.dk/program/musik/feeble-little-horse",
+      "day": "lor"
     },
     {
       "id": "roskilde-2027-hekt",
@@ -359,7 +370,8 @@
       "artistId": "james-k",
       "status": "announced",
       "firstSeen": "2026-12-19",
-      "url": "https://www.roskilde-festival.dk/program/musik/james-k"
+      "url": "https://www.roskilde-festival.dk/program/musik/james-k",
+      "day": "fre"
     },
     {
       "id": "roskilde-2027-jay-mitta",
@@ -380,14 +392,16 @@
       "artistId": "jump-source",
       "status": "announced",
       "firstSeen": "2026-12-19",
-      "url": "https://www.roskilde-festival.dk/program/musik/jump-source"
+      "url": "https://www.roskilde-festival.dk/program/musik/jump-source",
+      "day": "tor"
     },
     {
       "id": "roskilde-2027-karpe",
       "artistId": "karpe",
       "status": "announced",
       "firstSeen": "2026-12-19",
-      "url": "https://www.roskilde-festival.dk/program/musik/karpe"
+      "url": "https://www.roskilde-festival.dk/program/musik/karpe",
+      "day": "ons"
     },
     {
       "id": "roskilde-2027-kelsey-lu",
@@ -415,7 +429,8 @@
       "artistId": "lambrini-girls",
       "status": "announced",
       "firstSeen": "2026-12-19",
-      "url": "https://www.roskilde-festival.dk/program/musik/lambrini-girls"
+      "url": "https://www.roskilde-festival.dk/program/musik/lambrini-girls",
+      "day": "ons"
     },
     {
       "id": "roskilde-2027-liim",
@@ -429,7 +444,8 @@
       "artistId": "marstein",
       "status": "announced",
       "firstSeen": "2026-12-19",
-      "url": "https://www.roskilde-festival.dk/program/musik/marstein"
+      "url": "https://www.roskilde-festival.dk/program/musik/marstein",
+      "day": "tor"
     },
     {
       "id": "roskilde-2027-mekdes",
@@ -443,14 +459,16 @@
       "artistId": "muna",
       "status": "announced",
       "firstSeen": "2026-12-19",
-      "url": "https://www.roskilde-festival.dk/program/musik/muna"
+      "url": "https://www.roskilde-festival.dk/program/musik/muna",
+      "day": "tor"
     },
     {
       "id": "roskilde-2027-neurosis",
       "artistId": "neurosis",
       "status": "announced",
       "firstSeen": "2026-12-19",
-      "url": "https://www.roskilde-festival.dk/program/musik/neurosis"
+      "url": "https://www.roskilde-festival.dk/program/musik/neurosis",
+      "day": "lor"
     },
     {
       "id": "roskilde-2027-nu-jazz",
@@ -464,7 +482,8 @@
       "artistId": "patti-smith",
       "status": "announced",
       "firstSeen": "2026-12-19",
-      "url": "https://www.roskilde-festival.dk/program/musik/patti-smith"
+      "url": "https://www.roskilde-festival.dk/program/musik/patti-smith",
+      "day": "lor"
     },
     {
       "id": "roskilde-2027-picture",
@@ -478,7 +497,8 @@
       "artistId": "pond",
       "status": "announced",
       "firstSeen": "2026-12-19",
-      "url": "https://www.roskilde-festival.dk/program/musik/pond"
+      "url": "https://www.roskilde-festival.dk/program/musik/pond",
+      "day": "fre"
     },
     {
       "id": "roskilde-2027-portrayal-of-guilt",
@@ -513,35 +533,42 @@
       "artistId": "suki-waterhouse",
       "status": "announced",
       "firstSeen": "2026-12-19",
-      "url": "https://www.roskilde-festival.dk/program/musik/suki-waterhouse"
+      "url": "https://www.roskilde-festival.dk/program/musik/suki-waterhouse",
+      "day": "tor"
     },
     {
       "id": "roskilde-2027-tame-impala",
       "artistId": "tame-impala",
       "status": "announced",
       "firstSeen": "2026-12-19",
-      "url": "https://www.roskilde-festival.dk/program/musik/tame-impala"
+      "url": "https://www.roskilde-festival.dk/program/musik/tame-impala",
+      "day": "fre",
+      "stageId": "orange-scene"
     },
     {
       "id": "roskilde-2027-the-avalanches",
       "artistId": "the-avalanches",
       "status": "announced",
       "firstSeen": "2026-12-19",
-      "url": "https://www.roskilde-festival.dk/program/musik/the-avalanches"
+      "url": "https://www.roskilde-festival.dk/program/musik/the-avalanches",
+      "day": "tor"
     },
     {
       "id": "roskilde-2027-the-war-on-drugs",
       "artistId": "the-war-on-drugs",
       "status": "announced",
       "firstSeen": "2026-12-19",
-      "url": "https://www.roskilde-festival.dk/program/musik/the-war-on-drugs"
+      "url": "https://www.roskilde-festival.dk/program/musik/the-war-on-drugs",
+      "day": "tor",
+      "stageId": "orange-scene"
     },
     {
       "id": "roskilde-2027-thundercat",
       "artistId": "thundercat",
       "status": "announced",
       "firstSeen": "2026-12-19",
-      "url": "https://www.roskilde-festival.dk/program/musik/thundercat"
+      "url": "https://www.roskilde-festival.dk/program/musik/thundercat",
+      "day": "lor"
     },
     {
       "id": "roskilde-2027-twisted-teens",
@@ -569,14 +596,16 @@
       "artistId": "violet-grohl",
       "status": "announced",
       "firstSeen": "2026-12-19",
-      "url": "https://www.roskilde-festival.dk/program/musik/violet-grohl"
+      "url": "https://www.roskilde-festival.dk/program/musik/violet-grohl",
+      "day": "lor"
     },
     {
       "id": "roskilde-2027-westside-cowboy",
       "artistId": "westside-cowboy",
       "status": "announced",
       "firstSeen": "2026-12-19",
-      "url": "https://www.roskilde-festival.dk/program/musik/westside-cowboy"
+      "url": "https://www.roskilde-festival.dk/program/musik/westside-cowboy",
+      "day": "tor"
     },
     {
       "id": "roskilde-2027-yeison-landero",
@@ -584,6 +613,35 @@
       "status": "announced",
       "firstSeen": "2026-12-19",
       "url": "https://www.roskilde-festival.dk/program/musik/yeison-landero"
+    }
+  ],
+  "days": [
+    {
+      "key": "ons",
+      "label": "Onsdag",
+      "date": "2027-06-30"
+    },
+    {
+      "key": "tor",
+      "label": "Torsdag",
+      "date": "2027-07-01"
+    },
+    {
+      "key": "fre",
+      "label": "Fredag",
+      "date": "2027-07-02"
+    },
+    {
+      "key": "lor",
+      "label": "Lørdag",
+      "date": "2027-07-03"
+    }
+  ],
+  "stages": [
+    {
+      "id": "orange-scene",
+      "name": "Orange Scene",
+      "order": 1
     }
   ]
 }
