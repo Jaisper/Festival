@@ -1,8 +1,8 @@
 name: Roskilde 2027 – daglig programopdatering
 
-# Holder RF27-lineup ajour via den eksisterende, officielle Spotify-kilde.
+# Holder RF27-lineup ajour via Roskildes officielle program- og tidsplansider. Spotify bruges kun som kontrolkilde.
 # Eksisterende programfelter (dag, scene og start/slut) bevares ved merge.
-# Roskildes offentlige programside har endnu ikke offentliggjort fuld spilletid/scene for alle navne.
+# Adapteren udfylder kun dato, scene og tider, når de findes eksplicit i officielle eventdata.
 on:
   schedule:
     # 05:17 UTC = 06:17 dansk vintertid / 07:17 dansk sommertid.
@@ -35,7 +35,7 @@ jobs:
       - name: Valider eksisterende data og tests
         run: npm test
 
-      - name: Hent Roskilde 2027-lineup
+      - name: Hent Roskilde 2027-program fra officiel kilde
         env:
           SPOTIFY_CLIENT_ID: ${{ secrets.SPOTIFY_CLIENT_ID }}
           SPOTIFY_CLIENT_SECRET: ${{ secrets.SPOTIFY_CLIENT_SECRET }}
