@@ -131,6 +131,13 @@
           "maxItems": 4,
           "items": { "$ref": "#/$defs/hex" }
         },
+        "plasma": {
+          "description": "Valgfri: 2–4 farver, der flyder langsomt rundt som bløde former bag festivalsiden på baggrunden (bg) – i stedet for sky. Står stille ved »reducér bevægelse«. Teksten skal kunne læses på hver af dem.",
+          "type": "array",
+          "minItems": 2,
+          "maxItems": 4,
+          "items": { "$ref": "#/$defs/hex" }
+        },
         "skyGlow": {
           "description": "Valgfri: farven på lysskæret øverst, når der er sky (standard varm gul).",
           "$ref": "#/$defs/hex"

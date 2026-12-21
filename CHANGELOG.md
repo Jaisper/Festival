@@ -1,6 +1,10 @@
 # Changelog
 
 ## Ikke udgivet
+- Heartland i egne farver fra heartlandfestival.dk: sort/hvid med Heartlands grønne #2cea8b, sorte kort med hvid
+  skrift og grå plasma, der flyder langsomt rundt i baggrunden. Ny valgfri temanøgle `plasma` (2–4 farver, bløde
+  former på bg; står stille ved »reducér bevægelse«; teksten testes mod hver farve). Rettet: »AI-indstillinger« brugte
+  sidens tekstfarve på kortfarven (usynlig på sorte kort). SW v39.
 - Rettet: på iPad/iPhone (Safari) stoppede farvespillet halvvejs nede, når man scrollede – baggrundslaget får nu sit
   eget lag i den store viewport-højde og ligger bag siden uden negativt z-index. SW v38.
 - 013 – Vis min plan: knappen »Vis min plan« (`#min-plan`) viser kun din plan dag for dag med start–slut og
