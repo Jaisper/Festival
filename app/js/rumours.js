@@ -59,6 +59,15 @@ export function profile(lineup) {
 
 const nearness = (gap) => (gap <= 3 ? 3 : gap <= 10 ? 2 : gap <= 45 ? 1 : 0);
 
+// »Hole in the tour«: dated shows both just before (≤ 5 days) and just after the festival, and none during it.
+export function tourHole(appearances, edition) {
+  const dated = appearances.filter((a) => a.date);
+  const before = dated.some((a) => a.date < edition.start && gapDays({ start: a.date, end: a.date }, edition) <= 5);
+  const after = dated.some((a) => a.date > edition.end && gapDays({ start: a.date, end: a.date }, edition) <= 5);
+  const during = dated.some((a) => a.date >= edition.start && a.date <= edition.end);
+  return before && after && !during;
+}
+
 // Reach thresholds (Wikipedia language editions): a local name has a handful, an international touring name dozens.
 export const BIG_NAME = 20;
 const HUGE_NAME = 50;
@@ -67,7 +76,8 @@ const HUGE_NAME = 50;
 // → [{ name, score, strength: 1–3, appearances: [{ festival, performanceId, date }], fit: [labels], wikipedias }]
 // headlines: quoted rumours about the target from the media feeds (spec 011 v3, scripts/rumour-feeds.mjs) – a big
 // name in one counts as »Nævnt af <kilde>« and can make a rumour on its own.
-export function rumoursFor(target, festivals, lineups, { max = 12, headlines = [] } = {}) {
+// europe: big names on other European festivals (MusicBrainz, spec 011 v4, scripts/eu-festivals.mjs → europe.json).
+export function rumoursFor(target, festivals, lineups, { max = 12, headlines = [], europe = [] } = {}) {
   const own = lineups.get(target.id);
   if (!own) return [];
   const taken = new Set((own.artists ?? []).map((a) => normalize(a.name)));
@@ -92,6 +102,21 @@ export function rumoursFor(target, festivals, lineups, { max = 12, headlines = [
       r.wikipedias = Math.max(r.wikipedias, a.wikipedias);
       for (const g of a.genres ?? []) r.genres.add(g);
       r.appearances.push({ festival: f, performanceId: p.id, date: days.get(p.day) ?? null, gap });
+      r.score += nearness(gap);
+      byName.set(key, r);
+    }
+  }
+  // Other European festivals: a big name playing close to the target's dates – the evidence links to MusicBrainz.
+  for (const a of europe) {
+    const key = normalize(a.name);
+    if (!key || taken.has(key) || !(a.wikipedias >= BIG_NAME)) continue;
+    for (const s of a.shows ?? []) {
+      const gap = gapDays({ start: s.date, end: s.date }, target.edition);
+      if (!nearness(gap)) continue;
+      const r = byName.get(key) ?? { name: a.name, genres: new Set(), appearances: [], score: 0, wikipedias: 0 };
+      r.wikipedias = Math.max(r.wikipedias, a.wikipedias);
+      for (const g of a.genres ?? []) r.genres.add(g);
+      r.appearances.push({ festival: { shortName: s.festival, city: s.city, url: s.url }, performanceId: null, date: s.date, gap, external: true });
       r.score += nearness(gap);
       byName.set(key, r);
     }
@@ -123,15 +148,18 @@ export function rumoursFor(target, festivals, lineups, { max = 12, headlines = [
     if (shared.length) score += 2;
     else if (fam.size && prof.strong.size && !mentioned) score -= 1;
     if (r.wikipedias >= HUGE_NAME) score += 1;
+    const hole = tourHole(r.appearances, target.edition);
+    if (hole) score += 2;
     if (score < 3) continue;
     out.push({
       name: r.name,
       score,
       strength: score >= 6 ? 3 : score >= 4 ? 2 : 1,
-      appearances: r.appearances.sort((x, y) => x.gap - y.gap).map(({ festival, performanceId, date }) => ({ festival, performanceId, date })),
+      appearances: r.appearances.sort((x, y) => x.gap - y.gap).map(({ festival, performanceId, date, external }) => ({ festival, performanceId, date, ...(external ? { external } : {}) })),
       fit: shared.map((k) => LABEL.get(k)),
       wikipedias: r.wikipedias,
       mentions: r.mentions ?? [],
+      hole,
     });
   }
   return out.sort((x, y) => y.score - x.score || x.name.localeCompare(y.name, 'da')).slice(0, max);

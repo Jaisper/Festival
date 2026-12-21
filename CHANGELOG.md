@@ -1,6 +1,9 @@
 # Changelog
 
 ## Ikke udgivet
+- 011 v4 – Rygtebørsen kender andre europæiske festivaler: store navne fra MusicBrainz' festivalprogrammer (Hellfest,
+  Graspop, Rock am Ring, Hurricane, Pinkpop, Sweden Rock …) inden for 1500 km, der spiller tæt på – med by, dato og
+  link. »Hul i turnéen« vises. Ugentligt (`scripts/eu-festivals.mjs`). Ticketmaster udgår. v30.
 - Rygter i medierne: kun overskrifter, der spekulerer (rygte, gæt, ønskeliste, kan erstatte, leak …) – almindelige
   festivalnyheder vises ikke længere som rygter.
 - 011 v3 – Rygter i medierne: overskrifter fra Festileaks', Soundvenues og GAFFA's officielle RSS-feeds, der nævner
