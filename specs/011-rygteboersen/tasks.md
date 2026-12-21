@@ -45,4 +45,6 @@
 ## Version 5 – stilen skal passe
 - [X] T501 `entityGenres` + genrer i `reach.mjs` (`genresChecked`, schema, timeout i `program-daily.yml`); tests
 - [X] T502 Stilreglen i `rumours.js` (FR-025–028); tests; tekst i Rygtebørsen; SW v32
+- [X] T504 Første kørsel (21/12) stoppede ved HTTP 429 under genre-opslaget → venter og prøver igen; fejl stopper
+  ikke resten (rækkevidden gemmes, genrerne prøves næste dag)
 - [ ] T503 Efter første daglige kørsel med genrer: tjek rygterne for hver festival (især Distortion og Heartland)
