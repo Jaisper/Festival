@@ -48,6 +48,20 @@
         "highlight": "#d4a843",
         "source": "Jaisper/CopenHell index.html"
       },
+      "genres": [
+        "Heavy Metal (Trad)",
+        "Hard Rock",
+        "Thrash Metal",
+        "Dødsmetal",
+        "Black Metal",
+        "Doom Metal",
+        "Power Metal",
+        "Glam Metal",
+        "Gothic Metal",
+        "Alternativ Metal",
+        "Progressiv Metal",
+        "Speed Metal"
+      ],
       "favoriteExamples": [
         "Metallica",
         "Slayer",
