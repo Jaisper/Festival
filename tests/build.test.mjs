@@ -51,6 +51,7 @@ for (const f of festivals) {
       ['plan-ramme (mark/text på surface, UI)', t.mark ?? on, t.surface, 3],
       // The sky (colour play behind the page text): every colour must hold the page text
       ...(t.sky ?? []).flatMap((c, i) => [[`text på sky ${i + 1}`, t.text, c, 4.5], [`muted på sky ${i + 1}`, t.muted, c, 4.5]]),
+      ...(t.plasma ?? []).flatMap((c, i) => [[`text på plasma ${i + 1}`, t.text, c, 4.5], [`muted på plasma ${i + 1}`, t.muted, c, 4.5]]),
     ];
     // Constitution VI 1.4.0: the owner may choose the festival's own colours below AA – documented, and never below 2.5:1.
     const floor = t.contrastException ? 2.5 : null;

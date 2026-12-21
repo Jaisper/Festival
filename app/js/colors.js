@@ -31,7 +31,17 @@ export const gloss = (theme) => `radial-gradient(90% 55% at 20% -5%, ${rgba(them
   + 'radial-gradient(150% 110% at 50% 35%, transparent 55%, rgba(25, 0, 45, .28) 100%)';
 // With a sky the cards get a soft sheen at the top.
 export const CARD_GLOSS = 'linear-gradient(180deg, rgba(255, 255, 255, .16), rgba(255, 255, 255, 0) 60%)';
-export const hasSky = (theme) => theme.sky?.length >= 2;
-export const skyCss = (theme) => (hasSky(theme) ? `${gloss(theme)}, linear-gradient(165deg, ${theme.sky.join(', ')})` : 'none');
+// Plasma (theme.plasma, 2–4 colours): soft shapes drifting slowly around behind the page on its own background (bg) –
+// each colour one shape, moved by the CSS animation »plasma« (still for prefers-reduced-motion).
+export const hasPlasma = (theme) => theme.plasma?.length >= 2;
+const PLASMA_SIZES = ['75vmax 60vmax', '60vmax 75vmax', '85vmax 55vmax', '55vmax 70vmax'];
+export const plasmaCss = (theme) => [...theme.plasma.map((c) => `radial-gradient(closest-side, ${c}, ${c} 78%, ${rgba(c, 0)})`),
+  `linear-gradient(${theme.bg}, ${theme.bg})`].join(', ');
+export const plasmaSize = (theme) => [...theme.plasma.map((_, i) => PLASMA_SIZES[i]), '100% 100%'].join(', ');
+export const hasSky = (theme) => theme.sky?.length >= 2 || hasPlasma(theme);
+export const skyCss = (theme) => (hasPlasma(theme) ? plasmaCss(theme)
+  : theme.sky?.length >= 2 ? `${gloss(theme)}, linear-gradient(165deg, ${theme.sky.join(', ')})` : 'none');
+// CSS variables that start the drift (none without plasma).
+export const motionVars = (theme) => (hasPlasma(theme) ? { 'sky-motion': 'plasma', 'sky-size': plasmaSize(theme) } : {});
 // With a sky, the sticky plan bar is see-through (blurred) instead of a solid block of --bg.
 export const barBg = (theme) => `color-mix(in srgb, ${theme.bg} 45%, transparent)`;

@@ -325,7 +325,17 @@ body[data-festival]::before {
 body[data-festival]::after {
   content: ''; position: fixed; top: 0; left: 0; width: 100%; height: 100vh; height: 100lvh; pointer-events: none;
   z-index: 0; background: var(--sky); transform: translateZ(0); will-change: transform;
+  background-size: var(--sky-size, auto); background-repeat: no-repeat;
+  animation: var(--sky-motion, none) 48s ease-in-out infinite alternate;
 }
+/* Plasma (theme.plasma): each shape drifts on its own path; layers beyond the shapes (the background) ignore it. */
+@keyframes plasma {
+  0% { background-position: 5% 10%, 95% 15%, 20% 95%, 85% 80%, 0 0; }
+  33% { background-position: 60% 0%, 30% 45%, 90% 70%, 10% 40%, 0 0; }
+  66% { background-position: 100% 60%, 5% 90%, 45% 20%, 70% 5%, 0 0; }
+  100% { background-position: 30% 100%, 70% 30%, 0% 40%, 100% 100%, 0 0; }
+}
+@media (prefers-reduced-motion: reduce) { body[data-festival]::after { animation: none; } }
 body[data-festival] > main { position: relative; z-index: 1; }
 body[data-festival] .topbar { padding: 6px 0 0; }
 body[data-festival] .back { font: 700 .75rem var(--mono); text-transform: uppercase; letter-spacing: .12em; color: var(--muted); }
@@ -478,7 +488,7 @@ body.home .ai-home h2 { color: var(--ink-cream); }
 /* Cards, stage labels and fields sit on --surface: their text uses the festival's on-surface colours (fx white on
    cobalt cards against an orange page). Without theme.onSurface they are the same as --text/--muted. */
 .card, .band, .result, .stage-name:not(.tba), .genre-chip, .rec-settings, .search-input, .rec-own, .rec-key, .plan-initials {
-  --text: var(--on-surface); --muted: var(--on-surface-muted);
+  --text: var(--on-surface); --muted: var(--on-surface-muted); color: var(--on-surface);
 }
 
 /* Gloss on cards when the festival has a sky (theme.sky): a soft sheen at the top, like the app icon. */
