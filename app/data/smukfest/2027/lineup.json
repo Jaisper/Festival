@@ -251,7 +251,10 @@
     {
       "id": "tessa",
       "name": "Tessa",
-      "wikipedias": 7
+      "wikipedias": 7,
+      "genres": [
+        "hip-hop"
+      ]
     },
     {
       "id": "tmple",
