@@ -1,6 +1,9 @@
 # Changelog
 
 ## Ikke udgivet
+- Roskilde: farvespil som i app-ikonet – baggrunden glider fra orange over rød til lilla (`theme.sky`, 2–4 farver;
+  teksten testes mod hver farve) med glans: varmt lysskær øverst, lilla glød i bunden, blødt mørkt hjørne og et
+  skær på kortene. Plan-bjælken er halvgennemsigtig, så farverne skinner igennem. SW v34.
 - Roskilde i festivalens egne farver fra roskilde-festival.dk: orange #ff7300, kort i bundfarven #d66501, hvid skrift
   og hvid »Del plan« med orange skrift. Ejerens valg, under WCAG AA (2,7:1) – constitution 1.4.0 (VI) giver en
   dokumenteret undtagelse (`contrastException`, mindst 2,5:1). Nye valgfrie temafarver `onSurface`/`mutedOnSurface`.

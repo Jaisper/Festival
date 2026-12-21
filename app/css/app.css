@@ -3,6 +3,7 @@
   /* App colours (front page, archive) from the app icon: night blue and sunset orange. Festival pages override. */
   --brand: #0b0c36; --on-brand: #ffffff; --bg: #0b0c36; --surface: #171a52;
   --text: #f4f2ff; --muted: #b3b2d9; --accent: #ffa31a; --on-accent: #0b0c36; --highlight: #ffc54d;
+  --sky: none; /* colour play behind festival pages – a festival may set theme.sky */
   --on-surface: #f4f2ff; --on-surface-muted: #b3b2d9; /* text on cards – a festival may set its own (theme.onSurface) */
   --radius: 14px; --gap: 16px;
   color-scheme: dark light;
@@ -160,8 +161,9 @@ body[data-festival] main { max-width: 1100px; }
 .program { --slot-h: 1.6rem; }
 .plan-bar {
   position: sticky; top: 0; z-index: 5; display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px;
-  background: var(--bg); padding: 10px 0; margin-bottom: 8px;
+  background: var(--bar-bg, var(--bg)); padding: 10px 0; margin-bottom: 8px;
   border-bottom: 1px solid color-mix(in srgb, var(--text) 15%, transparent);
+  -webkit-backdrop-filter: blur(14px); backdrop-filter: blur(14px); /* lets the sky show through (theme.sky) */
 }
 .plan-count { font-weight: 700; margin-right: auto; }
 .btn-small { min-height: 36px; padding: 6px 16px; font-size: .9rem; }
@@ -316,6 +318,9 @@ body[data-festival]::before {
   content: ''; position: fixed; inset: 0; pointer-events: none; z-index: 20; opacity: .05;
   background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
 }
+/* Sky (theme.sky): the festival's colours flowing into each other across the page, fixed behind it – like the colour
+   play in the app icon. Without it only --bg shows. */
+body[data-festival]::after { content: ''; position: fixed; inset: 0; pointer-events: none; z-index: -1; background: var(--sky); }
 body[data-festival] .topbar { padding: 6px 0 0; }
 body[data-festival] .back { font: 700 .75rem var(--mono); text-transform: uppercase; letter-spacing: .12em; color: var(--muted); }
 .fest-head { text-align: center; padding: 22px 0 20px; margin-bottom: 18px; border-bottom: 1px solid color-mix(in srgb, var(--text) 15%, transparent); }
@@ -469,3 +474,7 @@ body.home .ai-home h2 { color: var(--ink-cream); }
 .card, .band, .result, .stage-name:not(.tba), .genre-chip, .rec-settings, .search-input, .rec-own, .rec-key, .plan-initials {
   --text: var(--on-surface); --muted: var(--on-surface-muted);
 }
+
+/* Gloss on cards when the festival has a sky (theme.sky): a soft sheen at the top, like the app icon. */
+body[data-festival] .band, body[data-festival] .stage-name:not(.tba), body[data-festival] .card,
+body[data-festival] .band.planned { background-image: var(--card-gloss, none); }

@@ -124,6 +124,13 @@
         "highlight": {
           "$ref": "#/$defs/hex"
         },
+        "sky": {
+          "description": "Valgfri: 2–4 farver, der glider over i hinanden hen over festivalsiden (farvespil som i app-ikonet). Teksten skal kunne læses på hver af dem.",
+          "type": "array",
+          "minItems": 2,
+          "maxItems": 4,
+          "items": { "$ref": "#/$defs/hex" }
+        },
         "contrastException": {
           "description": "Constitution VI: festivalens egne farver er valgt af ejeren, selv om de ikke når WCAG AA – begrundelse. Kontrasten skal stadig være mindst 2,5:1.",
           "type": "string",

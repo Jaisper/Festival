@@ -1,5 +1,5 @@
 // Shared core: data loading, theming, dates, service worker.
-import { inks } from './colors.js';
+import { inks, skyCss, barBg, CARD_GLOSS } from './colors.js';
 
 export const BASE = document.body.dataset.base ?? './';
 
@@ -13,10 +13,11 @@ const THEME_KEYS = { brand: 'brand', onBrand: 'on-brand', bg: 'bg', surface: 'su
 
 const withDefaults = (theme) => ({ ...theme, onSurface: theme.onSurface ?? theme.text, mutedOnSurface: theme.mutedOnSurface ?? theme.muted });
 
+// theme.sky: 2–4 colours flowing across the page (schema: hex only).
 export function themeStyle(theme) {
   theme = withDefaults(theme);
   const { time, pop } = inks(theme);
-  return [...Object.entries(THEME_KEYS).filter(([k]) => theme[k]).map(([k, css]) => `--${css}:${theme[k]}`), `--time:${time}`, `--pop:${pop}`].join(';');
+  return [`--sky:${skyCss(theme)}`, ...Object.entries(THEME_KEYS).filter(([k]) => theme[k]).map(([k, css]) => `--${css}:${theme[k]}`), `--time:${time}`, `--pop:${pop}`].join(';');
 }
 
 export function applyTheme(theme) {
@@ -28,6 +29,11 @@ export function applyTheme(theme) {
   const { time, pop } = inks(theme);
   document.documentElement.style.setProperty('--time', time);
   document.documentElement.style.setProperty('--pop', pop);
+  document.documentElement.style.setProperty('--sky', skyCss(theme));
+  for (const [k, v] of [['--bar-bg', barBg(theme)], ['--card-gloss', CARD_GLOSS]]) {
+    if (theme.sky?.length >= 2) document.documentElement.style.setProperty(k, v);
+    else document.documentElement.style.removeProperty(k);
+  }
   document.querySelector('meta[name="theme-color"]')?.setAttribute('content', theme.brand);
 }
 
