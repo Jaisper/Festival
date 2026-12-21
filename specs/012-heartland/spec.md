@@ -14,9 +14,10 @@ Ejeren (ønske fra en ven): Heartland på listen som nr. 4, efter Smukfest. Cons
   Distortion 7 – forside, festivalvalg og nyheder.
 - **FR-004** Farver: pladsholder (slotspark-grøn og messing), `theme.verify: true`, indtil Heartlands egne farver er
   fundet. Kontrast testes som for de øvrige. Ikoner, festivalside, manifest og genvej genereres (004).
-- **FR-005** Program: programsiden har endnu ingen kunstnerlinks (december 2026). Kilde vælges, når den findes:
-  officiel Spotify-playliste (guldstandard, spec 010) eller programsiden. Indtil da vises festivalen uden program.
-- **FR-006** Ingen favoriteksempler (AI-anbefaler) før vi ved, hvad Heartlands publikum hører – opfindes ikke.
+- **FR-005** Program: festivalens officielle Spotify-playliste »Heartland 2027« (ejer `heartlandfestivaldk`, fundet med
+  `spotify-find` 2026-12-21: 15 kunstnere, bl.a. Jennifer Lopez, Massive Attack, Thomas Helmig) – guldstandard som for
+  de øvrige (spec 010). Programsiden har endnu ingen kunstnerlinks; RoskildeProgram har ingen Heartland-fil.
+- **FR-006** Favoriteksempler fra playlisten (Massive Attack, Thomas Helmig, Jennifer Lopez).
 
 ## Bemærk
 Heartland ligger samme dage som NorthSide (10.–12. juni), så de to deler navne i Rygtebørsen, når programmerne kommer.

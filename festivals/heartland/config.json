@@ -7,6 +7,12 @@
   "city": "Egeskov, Fyn",
   "website": "https://heartlandfestival.dk/",
   "programUrl": "https://heartlandfestival.dk/program/",
+  "lineup": {
+    "adapter": "spotify",
+    "url": "https://open.spotify.com/playlist/6NTSn40fA1VNjlHyvGD3ei",
+    "owner": "heartlandfestivaldk",
+    "verify": true
+  },
   "edition": {
     "year": 2027,
     "start": "2027-06-10",
@@ -26,5 +32,10 @@
     "highlight": "#e3a857",
     "source": "Pladsholder (slotspark-grøn og messing) – afventer Heartlands egne farver",
     "verify": true
-  }
+  },
+  "favoriteExamples": [
+    "Massive Attack",
+    "Thomas Helmig",
+    "Jennifer Lopez"
+  ]
 }
