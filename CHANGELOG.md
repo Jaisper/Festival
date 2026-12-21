@@ -1,6 +1,9 @@
 # Changelog
 
 ## Ikke udgivet
+- Roskilde i festivalens egne farver fra roskilde-festival.dk: orange #ff7300, kort i bundfarven #d66501, hvid skrift
+  og hvid »Del plan« med orange skrift. Ejerens valg, under WCAG AA (2,7:1) – constitution 1.4.0 (VI) giver en
+  dokumenteret undtagelse (`contrastException`, mindst 2,5:1). Nye valgfrie temafarver `onSurface`/`mutedOnSurface`.
 - 011 v5 – Rygtebørsen: stilen skal passe. Den daglige kørsel henter genrer (Wikidata, ellers MusicBrainz) til navne
   uden; kendt stil kræver fælles stilfamilie, metal kun hvor metal er stærk, og europæiske navne kun med vist match.
 - Forsiden viser festivalernes korte navn ("Roskilde", "Heartland") uden "Festival"; det fulde navn bruges stadig

@@ -124,6 +124,19 @@
         "highlight": {
           "$ref": "#/$defs/hex"
         },
+        "contrastException": {
+          "description": "Constitution VI: festivalens egne farver er valgt af ejeren, selv om de ikke når WCAG AA – begrundelse. Kontrasten skal stadig være mindst 2,5:1.",
+          "type": "string",
+          "minLength": 10
+        },
+        "onSurface": {
+          "description": "Valgfri: tekst på kortene (surface), når den skal være en anden end text – fx hvid på koboltblå kort på en orange side.",
+          "$ref": "#/$defs/hex"
+        },
+        "mutedOnSurface": {
+          "description": "Valgfri: dæmpet tekst og ikoner på kortene. Mangler den, bruges muted.",
+          "$ref": "#/$defs/hex"
+        },
         "mark": {
           "description": "Valgfri: farve for markeringer på kortene (plan-ramme og plan-knap). Mangler den, bruges text.",
           "$ref": "#/$defs/hex"

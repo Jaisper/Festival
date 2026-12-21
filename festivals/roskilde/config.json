@@ -29,17 +29,20 @@
     "verify": false
   },
   "theme": {
-    "brand": "#e8621e",
+    "brand": "#ff7300",
     "onBrand": "#ffffff",
-    "bg": "#e8621e",
-    "surface": "#f7bd94",
-    "text": "#2b1306",
-    "muted": "#3d1c0a",
-    "accent": "#7a1c0a",
-    "onAccent": "#ffffff",
+    "bg": "#ff7300",
+    "surface": "#d66501",
+    "onSurface": "#ffffff",
+    "mutedOnSurface": "#ffffff",
+    "text": "#ffffff",
+    "muted": "#ffffff",
+    "accent": "#ffffff",
+    "onAccent": "#ff7300",
     "highlight": "#ffffff",
-    "mark": "#7a1c0a",
-    "source": "Jaisper/Roskilde index.html"
+    "mark": "#ffffff",
+    "contrastException": "Ejerens valg 21/12 2026: Roskildes egne farver fra roskilde-festival.dk (hvid på #ff7300, 2,7:1)",
+    "source": "roskilde-festival.dk (skærmbillede 21/12 2026)"
   },
   "genres": [
     "Pop",

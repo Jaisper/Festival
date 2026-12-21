@@ -32,6 +32,9 @@ appen viser navn og fingeraftryk.
 Hver festival vises i sine egne farver (fx Copenhell sort, Roskilde orange). Farverne er
 konfiguration og skal overholde WCAG AA: brødtekst mindst 4,5:1, store overskrifter mindst 3:1
 (testes).
+Undtagelse: ejeren kan vælge festivalens egne, officielle farver, selv om de ikke når AA. Det skrives
+i festivalens tema (`contrastException` med begrundelse), og kontrasten skal stadig være mindst 2,5:1
+(testes). Alle andre festivaler følger AA.
 
 ### VII. Hensynsfuld indsamling
 Scraping sker med lav frekvens, kun i festivalvinduet og kun af faktadata (navn, scene, tid).
@@ -60,7 +63,8 @@ være ajour med konfigurationen. Adaptere testes mod gemte sider (fixtures).
 Constitution går forud for øvrige konventioner. Ændringer kræver begrundelse i PR og
 versionsbump nedenfor.
 
-**Version**: 1.3.0 | **Ratified**: 2026-12-18 | **Last Amended**: 2026-12-21 (scope: Heartland, specs/012; 1.2.0: II og VII,
+**Version**: 1.4.0 | **Ratified**: 2026-12-18 | **Last Amended**: 2026-12-21 (1.4.0: VI, undtagelse for festivalens egne
+farver – Roskilde; 1.3.0: scope: Heartland, specs/012; 1.2.0: II og VII,
 citerede rygter og RSS-overskrifter, specs/011 v3)
 
 - 1.1.0: scope udvidet fra tre til seks festivaler (specs/007).

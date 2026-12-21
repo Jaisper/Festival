@@ -34,23 +34,27 @@ for (const f of festivals) {
 
   test(`${f.id}: kontrast (WCAG AA)`, () => {
     const t = f.theme;
+    const on = t.onSurface ?? t.text; // text on the cards
+    const dim = t.mutedOnSurface ?? t.muted;
     const checks = [
       ['text på bg', t.text, t.bg, 4.5],
-      ['text på surface', t.text, t.surface, 4.5],
+      ['text på surface', on, t.surface, 4.5],
       ['text på brand', t.text, t.brand, 4.5],
       ['muted på bg', t.muted, t.bg, 4.5],
       ['onBrand på brand (stor tekst)', t.onBrand, t.brand, 3],
       ['onAccent på accent (knap)', t.onAccent, t.accent, 4.5],
       // Program cards (spec 008): text and times on cards, also when the card is in the plan
-      ['muted på surface (spilletid, scene)', t.muted, t.surface, 4.5],
-      ['text på kort i plan', t.text, mix(t.surface, t.accent, 0.08), 4.5],
-      ['muted på kort i plan', t.muted, mix(t.surface, t.accent, 0.08), 4.5],
-      ['plan-knap (surface på mark/text)', t.surface, t.mark ?? t.text, 4.5],
-      ['plan-ramme (mark/text på surface, UI)', t.mark ?? t.text, t.surface, 3],
+      ['muted på surface (spilletid, scene)', dim, t.surface, 4.5],
+      ['text på kort i plan', on, mix(t.surface, t.accent, 0.08), 4.5],
+      ['muted på kort i plan', dim, mix(t.surface, t.accent, 0.08), 4.5],
+      ['plan-knap (surface på mark/text)', t.surface, t.mark ?? on, 4.5],
+      ['plan-ramme (mark/text på surface, UI)', t.mark ?? on, t.surface, 3],
     ];
+    // Constitution VI 1.4.0: the owner may choose the festival's own colours below AA – documented, and never below 2.5:1.
+    const floor = t.contrastException ? 2.5 : null;
     for (const [name, fg, bg, min] of checks) {
       const ratio = contrast(fg, bg);
-      assert.ok(ratio >= min, `${name}: ${ratio.toFixed(2)} < ${min}`);
+      assert.ok(ratio >= (floor ?? min), `${name}: ${ratio.toFixed(2)} < ${floor ?? min}`);
     }
   });
 
@@ -100,6 +104,13 @@ test('app-ikonet er bygget fra ejerens ikon (assets/app-icon.png)', () => {
   }
 });
 
+test('kontrast-undtagelse (constitution VI 1.4.0): kun med begrundelse, og aldrig under 2,5:1', () => {
+  for (const f of loadFestivals()) {
+    if (!('contrastException' in f.theme)) continue;
+    assert.ok(f.theme.contrastException.length >= 10, `${f.id}: begrundelse mangler`);
+  }
+});
+
 test('appens egne farver (forside, arkiv) fra app-ikonet: WCAG AA og samme farve i manifest og theme-color', () => {
   const css = readFileSync(join(ROOT, 'app', 'css', 'app.css'), 'utf8');
   const root = Object.fromEntries([...css.match(/:root\s*{([^}]*)}/)[1].matchAll(/--([a-z-]+):\s*(#[0-9a-f]{6})/gi)].map((m) => [m[1], m[2]]));
@@ -118,8 +129,9 @@ test('festivalsider: tider og accenttekst i festivalens egen farve – kun når 
   const { inks, contrast } = await import('../app/js/colors.js');
   for (const f of loadFestivals()) {
     const { time, pop } = inks(f.theme);
-    assert.ok(contrast(time, f.theme.surface) >= 4.5, `${f.id}: --time ${time} på surface`);
-    assert.ok(contrast(pop, f.theme.bg) >= 4.5, `${f.id}: --pop ${pop} på bg`);
+    const min = f.theme.contrastException ? 2.5 : 4.5; // constitution VI 1.4.0
+    assert.ok(contrast(time, f.theme.surface) >= min, `${f.id}: --time ${time} på surface`);
+    assert.ok(contrast(pop, f.theme.bg) >= min, `${f.id}: --pop ${pop} på bg`);
   }
   assert.equal(inks({ surface: '#fff4ec', bg: '#e8621e', highlight: '#ffffff', accent: '#1a1a1a', text: '#1a1a1a' }).time, '#1a1a1a');
 });

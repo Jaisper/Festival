@@ -3,6 +3,7 @@
   /* App colours (front page, archive) from the app icon: night blue and sunset orange. Festival pages override. */
   --brand: #0b0c36; --on-brand: #ffffff; --bg: #0b0c36; --surface: #171a52;
   --text: #f4f2ff; --muted: #b3b2d9; --accent: #ffa31a; --on-accent: #0b0c36; --highlight: #ffc54d;
+  --on-surface: #f4f2ff; --on-surface-muted: #b3b2d9; /* text on cards – a festival may set its own (theme.onSurface) */
   --radius: 14px; --gap: 16px;
   color-scheme: dark light;
 }
@@ -462,3 +463,9 @@ body.home .ai-home h2 { color: var(--ink-cream); }
 .rumour-headlines { margin-top: 14px; }
 .rumour-sub { font-size: .95rem; margin: 0 0 4px; }
 .rumour-headlines a { color: inherit; }
+
+/* Cards, stage labels and fields sit on --surface: their text uses the festival's on-surface colours (fx white on
+   cobalt cards against an orange page). Without theme.onSurface they are the same as --text/--muted. */
+.card, .band, .result, .stage-name:not(.tba), .genre-chip, .rec-settings, .search-input, .rec-own, .rec-key, .plan-initials {
+  --text: var(--on-surface); --muted: var(--on-surface-muted);
+}

@@ -7,8 +7,8 @@
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
-  "background_color": "#e8621e",
-  "theme_color": "#e8621e",
+  "background_color": "#ff7300",
+  "theme_color": "#ff7300",
   "icons": [
     {
       "src": "../../icons/roskilde-192.png",
