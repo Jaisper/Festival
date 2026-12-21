@@ -1,7 +1,7 @@
 {
   "id": "northside",
   "name": "NorthSide",
-  "order": 5,
+  "order": 6,
   "shortName": "NorthSide",
   "monogram": "NS",
   "city": "Aarhus (Eskelunden)",
@@ -14,7 +14,9 @@
     "verify": true,
     "program": {
       "url": "https://raw.githubusercontent.com/Jaisper/RoskildeProgram/main/data/2027/northside/lineup.json",
-      "aliases": { "bicep-live": "bicep" }
+      "aliases": {
+        "bicep-live": "bicep"
+      }
     }
   },
   "edition": {

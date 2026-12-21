@@ -1,0 +1,44 @@
+{
+  "id": "heartland",
+  "name": "Heartland Festival",
+  "order": 4,
+  "shortName": "Heartland",
+  "monogram": "HL",
+  "city": "Egeskov, Fyn",
+  "website": "https://heartlandfestival.dk/",
+  "programUrl": "https://heartlandfestival.dk/program/",
+  "lineup": {
+    "adapter": "spotify",
+    "url": "https://open.spotify.com/playlist/6NTSn40fA1VNjlHyvGD3ei",
+    "owner": "heartlandfestivaldk",
+    "verify": true,
+    "program": {
+      "url": "https://raw.githubusercontent.com/Jaisper/RoskildeProgram/main/data/2027/heartland/lineup.json"
+    }
+  },
+  "edition": {
+    "year": 2027,
+    "start": "2027-06-10",
+    "end": "2027-06-12",
+    "source": "https://heartlandfestival.dk/",
+    "verify": false
+  },
+  "theme": {
+    "brand": "#24301f",
+    "onBrand": "#f6f1e4",
+    "bg": "#24301f",
+    "surface": "#2f3d29",
+    "text": "#f6f1e4",
+    "muted": "#c9cdb8",
+    "accent": "#e3a857",
+    "onAccent": "#24301f",
+    "highlight": "#e3a857",
+    "source": "Pladsholder (slotspark-grøn og messing) – afventer Heartlands egne farver",
+    "verify": true
+  },
+  "favoriteExamples": [
+    "Massive Attack",
+    "Thomas Helmig",
+    "Jennifer Lopez"
+  ]
+}

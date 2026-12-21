@@ -57,6 +57,12 @@ test('json-kilde: ETag sendes, og 304 betyder uændret', async () => {
   await assert.rejects(fetchLineup(festival.lineup, { festival, fetchImpl: fetch500 }), /HTTP 500/);
 });
 
+test('programfil, der ikke er udgivet endnu: 404 er »mangler« (kun playlisten), ellers en fejl', async () => {
+  const fetch404 = async () => ({ status: 404, ok: false });
+  assert.deepEqual(await fetchLineup(festival.lineup, { festival, fetchImpl: fetch404, missingOk: true }), { missing: true, found: [] });
+  await assert.rejects(fetchLineup(festival.lineup, { festival, fetchImpl: fetch404 }), /HTTP 404/);
+});
+
 test('json-kilde i pipelinen: dag, scene og sluttid gemmes; egen AI-tekst overskrives ikke; forsvundne bliver aflyst', () => {
   const extra = ['e1', 'e2', 'e3', 'e4'];
   const big = {

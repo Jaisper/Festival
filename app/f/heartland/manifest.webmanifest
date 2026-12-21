@@ -1,0 +1,32 @@
+{
+  "id": "festival-heartland",
+  "name": "Heartland Festival 2027",
+  "short_name": "Heartland",
+  "description": "Heartland Festival 2027 – program, plan og nyheder",
+  "lang": "da",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#24301f",
+  "theme_color": "#24301f",
+  "icons": [
+    {
+      "src": "../../icons/heartland-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "../../icons/heartland-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "../../icons/heartland-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

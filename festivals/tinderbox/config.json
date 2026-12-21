@@ -1,7 +1,7 @@
 {
   "id": "tinderbox",
   "name": "Tinderbox",
-  "order": 4,
+  "order": 5,
   "shortName": "Tinderbox",
   "monogram": "TB",
   "city": "Odense (Tusindårsskoven)",
@@ -14,7 +14,9 @@
     "verify": true,
     "program": {
       "url": "https://raw.githubusercontent.com/Jaisper/RoskildeProgram/main/data/2027/tinderbox/lineup.json",
-      "aliases": { "slash-featuring-myles-kennedy-and-the-conspirators": "slash" }
+      "aliases": {
+        "slash-featuring-myles-kennedy-and-the-conspirators": "slash"
+      }
     }
   },
   "edition": {
