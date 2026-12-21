@@ -17,11 +17,11 @@ const daysBetween = (a, b) => Math.round((Date.parse(b) - Date.parse(a)) / 864e5
 // → { checked, changed, failed }
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
-// Wikidata answers 429 when asked too fast: wait and try the same name again (twice), then count it as a failure.
-async function lookup(name, { fetchImpl, wait }) {
+// Wikidata answers 429 when asked too fast: wait and try the same call again (twice), then count it as a failure.
+async function retry(call, wait) {
   for (let attempt = 0; ; attempt++) {
     try {
-      return await wikidataArtist(name, { fetchImpl });
+      return await call();
     } catch (err) {
       if (!/HTTP 429/.test(err.message) || attempt >= 2) throw err;
       await wait(30000 * (attempt + 1));
@@ -43,7 +43,7 @@ export async function reachLineup(lineup, { today, limit = 200, fetchImpl = fetc
   for (const artist of todo) {
     let wd;
     try {
-      wd = await lookup(artist.name, { fetchImpl, wait });
+      wd = await retry(() => wikidataArtist(artist.name, { fetchImpl }), wait);
       failures = 0;
     } catch (err) {
       log(`${artist.name}: ${err.message}`);
@@ -54,7 +54,17 @@ export async function reachLineup(lineup, { today, limit = 200, fetchImpl = fetc
       artist.wikipedias = wikipediaCount(wd.entity);
       delete artist.reachChecked;
       if (!artist.genres?.length) {
-        const genres = await entityGenres(wd.entity, { fetchImpl, mbPause });
+        if (pause) await sleep(pause); // a second Wikidata call for the same name
+        let genres;
+        try {
+          genres = await retry(() => entityGenres(wd.entity, { fetchImpl, mbPause }), wait);
+        } catch (err) {
+          // The reach is kept; the genres are tried again on the next run (no genresChecked).
+          log(`${artist.name} (genrer): ${err.message}`);
+          changed++;
+          if (++failures >= 3) return { checked: todo.length, changed, failed: true };
+          continue;
+        }
         if (genres.length) {
           artist.genres = genres;
           delete artist.genresChecked;

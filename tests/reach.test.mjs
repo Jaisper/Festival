@@ -99,3 +99,32 @@ test('reach: henter genrer (Wikidata P136, ellers MusicBrainz) til navne uden; b
   assert.equal(by.p.wikipedias, 1);
   assert.deepEqual(by.g.genres, ['folk']);
 });
+
+test('reach: 429 under genre-opslaget venter og prøver igen; vedvarende fejl stopper ikke det hele', async () => {
+  const all = { Q1: entity('Q1', 'Stort Band', { enwiki: {} }) };
+  all.Q1.claims.P136 = [{ mainsnak: { datavalue: { value: { id: 'Q11' } } } }];
+  all.Q11 = { labels: { en: { value: 'Pop' } } };
+  let genreCalls = 0;
+  const make = (failGenres) => async (url) => {
+    const u = new URL(url);
+    const json = (body) => ({ ok: true, status: 200, json: async () => body });
+    if (u.searchParams.get('action') === 'wbsearchentities') return json({ search: [{ id: 'Q1' }] });
+    const ids = u.searchParams.get('ids').split('|');
+    if (ids.includes('Q11') && genreCalls++ < failGenres) return { ok: false, status: 429 };
+    return json({ entities: Object.fromEntries(ids.map((id) => [id, all[id]])) });
+  };
+  const one = () => ({ artists: [{ id: 'a', name: 'Stort Band' }], performances: [{ id: 'a', artistId: 'a' }] });
+  const waits = [];
+  const l1 = one();
+  const r1 = await reachLineup(l1, { today: '2026-12-21', fetchImpl: make(1), pause: 0, wait: async (ms) => waits.push(ms) });
+  assert.equal(r1.failed, false);
+  assert.deepEqual(l1.artists[0].genres, ['pop']);
+  assert.deepEqual(waits, [30000]);
+  genreCalls = 0;
+  const l2 = one();
+  const r2 = await reachLineup(l2, { today: '2026-12-21', fetchImpl: make(9), pause: 0, wait: async () => {} });
+  assert.equal(r2.failed, false);
+  assert.equal(l2.artists[0].wikipedias, 1); // rækkevidden gemmes
+  assert.equal(l2.artists[0].genres, undefined);
+  assert.equal(l2.artists[0].genresChecked, undefined); // prøves igen i morgen
+});
