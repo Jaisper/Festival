@@ -1,6 +1,9 @@
 # Changelog
 
 ## Ikke udgivet
+- Copenhell: ejerens kuraterede genreknapper fra den gamle Copenhell-app (12 metal- og rockgenrer, fx Heavy Metal
+  (Trad), Dødsmetal, Doom, Glam, Gothic og Speed Metal) via `genres` i config – før var det de 14 mest brugte genrer
+  i programmet.
 - Copenhell: farvespil fra sort til midnatsblå med køligt blåt glansskær. Glansens farver kan nu vælges pr. festival
   (`skyGlow` øverst, `skyDepth` i bunden); Roskilde beholder det varme gule skær. SW v35.
 - Roskilde: farvespil som i app-ikonet – baggrunden glider fra orange over rød til lilla (`theme.sky`, 2–4 farver;
