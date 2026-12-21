@@ -32,6 +32,12 @@
     "brand": "#ff7300",
     "onBrand": "#ffffff",
     "bg": "#ff7300",
+    "sky": [
+      "#ff7d00",
+      "#f25a14",
+      "#d42a3c",
+      "#a8176e"
+    ],
     "surface": "#d66501",
     "onSurface": "#ffffff",
     "mutedOnSurface": "#ffffff",

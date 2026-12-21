@@ -13,10 +13,16 @@ const THEME_KEYS = { brand: 'brand', onBrand: 'on-brand', bg: 'bg', surface: 'su
 
 const withDefaults = (theme) => ({ ...theme, onSurface: theme.onSurface ?? theme.text, mutedOnSurface: theme.mutedOnSurface ?? theme.muted });
 
+// theme.sky: 2–4 colours flowing across the page (schema: hex only).
+export const skyCss = (theme) => (theme.sky?.length >= 2 ? `linear-gradient(165deg, ${theme.sky.join(', ')})` : 'none');
+
+// With a sky, the sticky plan bar is see-through (blurred) instead of a solid block of --bg.
+export const barBg = (theme) => `color-mix(in srgb, ${theme.bg} 45%, transparent)`;
+
 export function themeStyle(theme) {
   theme = withDefaults(theme);
   const { time, pop } = inks(theme);
-  return [...Object.entries(THEME_KEYS).filter(([k]) => theme[k]).map(([k, css]) => `--${css}:${theme[k]}`), `--time:${time}`, `--pop:${pop}`].join(';');
+  return [`--sky:${skyCss(theme)}`, ...Object.entries(THEME_KEYS).filter(([k]) => theme[k]).map(([k, css]) => `--${css}:${theme[k]}`), `--time:${time}`, `--pop:${pop}`].join(';');
 }
 
 export function applyTheme(theme) {
@@ -28,6 +34,9 @@ export function applyTheme(theme) {
   const { time, pop } = inks(theme);
   document.documentElement.style.setProperty('--time', time);
   document.documentElement.style.setProperty('--pop', pop);
+  document.documentElement.style.setProperty('--sky', skyCss(theme));
+  if (theme.sky?.length >= 2) document.documentElement.style.setProperty('--bar-bg', barBg(theme));
+  else document.documentElement.style.removeProperty('--bar-bg');
   document.querySelector('meta[name="theme-color"]')?.setAttribute('content', theme.brand);
 }
 
