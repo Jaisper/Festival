@@ -12,7 +12,7 @@
 - [X] T103 `rumours.js`: kun navne med ≥ 20 Wikipedia-sprog; én festival i nærheden er nok; tal vises
 - [X] T104 Justér grænsen efter den første rigtige kørsel (20 sprog holder: Copenhell → Slash; Roskilde → Robbie
   Williams, Take That, Judas Priest m.fl.; ingen lokale navne)
-- [ ] T105 Metalreglen også for navne uden genrer (fx via Copenhell-profilen): Roskilde får Cryptopsy og Gwar
+- [X] T105 Metalreglen også for navne uden genrer → løst i version 5 (genrer hentes; metal kun hvor metal er stærk)
 
 ## Version 2 – turnédatoer
 - [-] T201 Ejeren: gratis nøgle på developer.ticketmaster.com – udgår (kræver virksomhed); erstattet af version 4
@@ -40,4 +40,9 @@
 - [X] T402 `scripts/eu-festivals.mjs` (søgning, steder, optrædende, Wikidata-SPARQL, cache) + `tests/eu-festivals.test.mjs`
 - [X] T403 `rumours.js`: europæiske optrædener + `tourHole`; visning med by og MusicBrainz-link; tests
 - [X] T404 Ugentligt trin i `program-daily.yml` (`git add app cache`)
-- [ ] T405 Første rigtige kørsel i Actions (herfra afviste MusicBrainz den delte proxy med 503) og justering
+- [X] T405 Første rigtige kørsel i Actions (21/12): 205 store navne – men metal overalt → version 5
+
+## Version 5 – stilen skal passe
+- [X] T501 `entityGenres` + genrer i `reach.mjs` (`genresChecked`, schema, timeout i `program-daily.yml`); tests
+- [X] T502 Stilreglen i `rumours.js` (FR-025–028); tests; tekst i Rygtebørsen; SW v32
+- [ ] T503 Efter første daglige kørsel med genrer: tjek rygterne for hver festival (især Distortion og Heartland)

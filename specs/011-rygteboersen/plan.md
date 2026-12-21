@@ -80,3 +80,12 @@ Ejeren opretter en gratis nøgle (Consumer Key) på developer.ticketmaster.com o
   build (https, `{q}` i søgelinks) og testes. `rel="noopener"`, nyt vindue.
 - Punkt 2: RSS-feeds, som siderne selv udgiver; én gang om ugen; navngiven user-agent; robots.txt overholdes; kun
   titel, dato, link og kilde gemmes (ingen brødtekst); filtreret på festivalens navn. AI bruges ikke.
+
+## Version 5 – stilen skal passe
+- `scripts/artist-sources.mjs`: `entityGenres(entity)` (P136, ellers MusicBrainz) – deles af `artistSource` og
+  `reach.mjs`.
+- `scripts/reach.mjs`: slår også navne op, der har `wikipedias` men ingen genrer; `genresChecked` (30 dage). Første
+  kørsel ≈ 200 navne (ca. 10 min) – trinnet får `timeout-minutes: 20`; schema: `genresChecked`.
+- `app/js/rumours.js`: stilreglen samlet ét sted (FR-025–028); `−1` for manglende stilmatch udgår.
+- Tests: `tests/rumours.test.mjs` (pop/elektronisk festival, ukendt stil, metal som stærk familie),
+  `tests/reach.test.mjs` (genrer fra Wikidata og MusicBrainz).

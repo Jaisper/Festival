@@ -121,3 +121,18 @@ almindelige koncerter. Stærkest for metal og rock.
   +2 og vises.
 - FR-023: MusicBrainz højst ét kald i sekundet, navngiven user-agent, venter ved 503/429; Wikidata i samlede SPARQL-
   kald (150 navne pr. kald). Caches i `cache/musicbrainz.json` (steder for altid, optrædende 7 dage, rækkevidde 30).
+
+## Version 5 – stilen skal passe
+Ejeren: »Ret rygterne så de passer til stilen.« Første rigtige kørsel af version 4 (21/12) gav metal overalt:
+Distortion fik Arch Enemy og Amon Amarth, Heartland og NorthSide mest metal og punk. To årsager: MusicBrainz' data er
+tungest på metalfestivaler, og stilen blev kun tjekket på smalle festivaler. Samtidig havde de fleste programmer
+næsten ingen genrer (Heartland 0 af 15, Roskilde 5 af 50), så stilen kunne ikke måles.
+- FR-024: Den daglige kørsel (`scripts/reach.mjs`) henter også genrer til navne uden: Wikidata (P136), ellers
+  MusicBrainz – samme kilder som AI-teksten. Intet fundet → `genresChecked`, nyt forsøg efter 30 dage.
+- FR-025: En festivals stil er kendt, når mindst 8 af dens navne har genrer (stærke familier ≥ 15 %, som i FR-003).
+  Når stilen er kendt, skal et navn med kendt stil dele en stærk familie – ellers er det ikke et rygte (erstatter
+  minuspointet fra version 1).
+- FR-026: Metalnavne er kun rygter, hvor metal er en stærk familie – også når festivalens stil er ukendt (T105).
+- FR-027: Et navn, der kun spiller andre europæiske festivaler, kræver et vist stilmatch; er festivalens stil ukendt,
+  bruges de europæiske data ikke.
+- FR-028: Et citat i medierne (»Nævnt af«) går forud for stilreglerne, som før.

@@ -36,9 +36,10 @@ jobs:
           SPOTIFY_CLIENT_SECRET: ${{ secrets.SPOTIFY_CLIENT_SECRET }}
         run: node scripts/lineup.mjs --with-program --today "$(TZ=Europe/Copenhagen date +%F)"
 
-      - name: Hvor kendte er navnene (Wikipedia-sprog fra Wikidata – Rygtebørsen, spec 011)
+      - name: Hvor kendte er navnene og deres genrer (Wikidata/MusicBrainz – Rygtebørsen, spec 011)
         id: reach
         continue-on-error: true
+        timeout-minutes: 20
         run: node scripts/reach.mjs --today "$(TZ=Europe/Copenhagen date +%F)"
 
       - name: Rygter i medierne (officielle RSS-feeds – kun titel, dato og link; spec 011 v3)

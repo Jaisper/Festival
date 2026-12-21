@@ -122,31 +122,36 @@ export function rumoursFor(target, festivals, lineups, { max = 12, headlines = [
     }
   }
   // Mentions in the media: one per article; a name only mentioned (not nearby) still needs to be big.
-  const known = new Map();
-  for (const l of lineups.values()) for (const a of l?.artists ?? []) if (a.wikipedias >= BIG_NAME) known.set(normalize(a.name), a);
+  const bigNames = new Map();
+  for (const l of lineups.values()) for (const a of l?.artists ?? []) if (a.wikipedias >= BIG_NAME) bigNames.set(normalize(a.name), a);
   for (const h of headlines) {
     for (const name of h.names ?? []) {
       const key = normalize(name);
       if (!key || taken.has(key)) continue;
-      const a = known.get(key);
+      const a = bigNames.get(key);
       if (!byName.has(key) && !a) continue;
       const r = byName.get(key) ?? { name: a.name, genres: new Set(a.genres ?? []), appearances: [], score: 0, wikipedias: a.wikipedias };
       r.mentions = [...(r.mentions ?? []), { title: h.title, url: h.url, source: h.source, date: h.date }];
       byName.set(key, r);
     }
   }
+  // Style (spec 011 v5): the festival's style is known when enough of its names have genres (profile().strong).
+  //  · A name whose style is known must share a strong family – else it is not a rumour (no metal at a pop festival).
+  //  · A metal name fits only where metal is a strong family (its »rock«/»punk« tags do not make it a rock act).
+  //  · A name seen only at other European festivals needs a shown fit: without a known style there is no rumour.
+  //  · A narrow festival needs a shown fit from everyone. A mention in the media overrules all of this.
+  const known = prof.strong.size > 0;
   const out = [];
   for (const r of byName.values()) {
     const fam = families([...r.genres]);
-    // A metal name fits only where metal is a strong family (its »rock«/»punk« tags do not make it a rock-festival act).
+    const mentioned = (r.mentions ?? []).length;
     const metalOut = fam.has('metal') && !prof.strong.has('metal');
     const shared = metalOut ? [] : prof.narrow ? [...fam].filter((k) => k === prof.narrow) : [...fam].filter((k) => prof.strong.has(k));
-    if (prof.narrow && !shared.length && !r.mentions) continue; // a narrow festival needs a shown fit (no pop acts at a metal festival)
+    const onlyEurope = r.appearances.length > 0 && r.appearances.every((a) => a.external);
+    if (!mentioned && !shared.length && (metalOut || prof.narrow || onlyEurope || (known && fam.size))) continue;
     let score = r.score;
-    const mentioned = (r.mentions ?? []).length;
     if (mentioned) score += Math.min(4, 2 * mentioned) + (r.appearances.length ? 0 : 1);
     if (shared.length) score += 2;
-    else if (fam.size && prof.strong.size && !mentioned) score -= 1;
     if (r.wikipedias >= HUGE_NAME) score += 1;
     const hole = tourHole(r.appearances, target.edition);
     if (hole) score += 2;

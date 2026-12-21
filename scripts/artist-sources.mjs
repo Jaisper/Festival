@@ -54,6 +54,15 @@ export async function wikidataArtist(name, { fetchImpl = fetch } = {}) {
   return matches.length ? { entity: matches[0] } : null;
 }
 
+// An entity's genres: Wikidata P136, else MusicBrainz (via its MusicBrainz ID). Genres are a bonus: MusicBrainz
+// throttles with 503, and then the artist simply gets none from it. → ['rock music', …] (at most 3)
+export async function entityGenres(entity, { fetchImpl = fetch, mbPause } = {}) {
+  const tags = await genreLabels(claimValues(entity, 'P136'), fetchImpl);
+  const mbid = claimValues(entity, 'P434')[0];
+  if (!tags.length && mbid) return musicbrainzGenres(mbid, { fetchImpl, pause: mbPause }).catch(() => []);
+  return tags;
+}
+
 async function genreLabels(ids, fetchImpl) {
   if (!ids.length) return [];
   const get = new URL('https://www.wikidata.org/w/api.php');
@@ -113,10 +122,7 @@ export async function artistSource(name, { pageUrl, fetchImpl = fetch, mbPause }
   let article = null;
   if (entity) {
     canonical = entity.labels?.en?.value ?? entity.labels?.da?.value ?? null;
-    tags = await genreLabels(claimValues(entity, 'P136'), fetchImpl);
-    const mbid = claimValues(entity, 'P434')[0];
-    // Genres are a bonus: MusicBrainz throttles with 503, and then the artist simply gets none from it.
-    if (!tags.length && mbid) tags = await musicbrainzGenres(mbid, { fetchImpl, pause: mbPause }).catch(() => []);
+    tags = await entityGenres(entity, { fetchImpl, mbPause });
     for (const lang of ['da', 'en']) {
       const title = entity.sitelinks?.[`${lang}wiki`]?.title;
       if (!title) continue;
