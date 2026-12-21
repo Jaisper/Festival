@@ -1,6 +1,8 @@
 # Changelog
 
 ## Ikke udgivet
+- Copenhell: farvespil fra sort til midnatsblå med køligt blåt glansskær. Glansens farver kan nu vælges pr. festival
+  (`skyGlow` øverst, `skyDepth` i bunden); Roskilde beholder det varme gule skær. SW v35.
 - Roskilde: farvespil som i app-ikonet – baggrunden glider fra orange over rød til lilla (`theme.sky`, 2–4 farver;
   teksten testes mod hver farve) med glans: varmt lysskær øverst, lilla glød i bunden, blødt mørkt hjørne og et
   skær på kortene. Plan-bjælken er halvgennemsigtig, så farverne skinner igennem. SW v34.

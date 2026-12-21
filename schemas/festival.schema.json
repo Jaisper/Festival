@@ -131,6 +131,14 @@
           "maxItems": 4,
           "items": { "$ref": "#/$defs/hex" }
         },
+        "skyGlow": {
+          "description": "Valgfri: farven på lysskæret øverst, når der er sky (standard varm gul).",
+          "$ref": "#/$defs/hex"
+        },
+        "skyDepth": {
+          "description": "Valgfri: farven på gløden i bunden, når der er sky (standard lilla).",
+          "$ref": "#/$defs/hex"
+        },
         "contrastException": {
           "description": "Constitution VI: festivalens egne farver er valgt af ejeren, selv om de ikke når WCAG AA – begrundelse. Kontrasten skal stadig være mindst 2,5:1.",
           "type": "string",
