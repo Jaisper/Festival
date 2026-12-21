@@ -474,3 +474,7 @@ body.home .ai-home h2 { color: var(--ink-cream); }
 .card, .band, .result, .stage-name:not(.tba), .genre-chip, .rec-settings, .search-input, .rec-own, .rec-key, .plan-initials {
   --text: var(--on-surface); --muted: var(--on-surface-muted);
 }
+
+/* Gloss on cards when the festival has a sky (theme.sky): a soft sheen at the top, like the app icon. */
+body[data-festival] .band, body[data-festival] .stage-name:not(.tba), body[data-festival] .card,
+body[data-festival] .band.planned { background-image: var(--card-gloss, none); }

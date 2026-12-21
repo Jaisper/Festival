@@ -1,5 +1,5 @@
 // Shared core: data loading, theming, dates, service worker.
-import { inks } from './colors.js';
+import { inks, skyCss, barBg, CARD_GLOSS } from './colors.js';
 
 export const BASE = document.body.dataset.base ?? './';
 
@@ -14,11 +14,6 @@ const THEME_KEYS = { brand: 'brand', onBrand: 'on-brand', bg: 'bg', surface: 'su
 const withDefaults = (theme) => ({ ...theme, onSurface: theme.onSurface ?? theme.text, mutedOnSurface: theme.mutedOnSurface ?? theme.muted });
 
 // theme.sky: 2–4 colours flowing across the page (schema: hex only).
-export const skyCss = (theme) => (theme.sky?.length >= 2 ? `linear-gradient(165deg, ${theme.sky.join(', ')})` : 'none');
-
-// With a sky, the sticky plan bar is see-through (blurred) instead of a solid block of --bg.
-export const barBg = (theme) => `color-mix(in srgb, ${theme.bg} 45%, transparent)`;
-
 export function themeStyle(theme) {
   theme = withDefaults(theme);
   const { time, pop } = inks(theme);
@@ -35,8 +30,10 @@ export function applyTheme(theme) {
   document.documentElement.style.setProperty('--time', time);
   document.documentElement.style.setProperty('--pop', pop);
   document.documentElement.style.setProperty('--sky', skyCss(theme));
-  if (theme.sky?.length >= 2) document.documentElement.style.setProperty('--bar-bg', barBg(theme));
-  else document.documentElement.style.removeProperty('--bar-bg');
+  for (const [k, v] of [['--bar-bg', barBg(theme)], ['--card-gloss', CARD_GLOSS]]) {
+    if (theme.sky?.length >= 2) document.documentElement.style.setProperty(k, v);
+    else document.documentElement.style.removeProperty(k);
+  }
   document.querySelector('meta[name="theme-color"]')?.setAttribute('content', theme.brand);
 }
 
