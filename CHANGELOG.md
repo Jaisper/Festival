@@ -1,6 +1,8 @@
 # Changelog
 
 ## Ikke udgivet
+- Forsiden viser festivalernes korte navn ("Roskilde", "Heartland") uden "Festival"; det fulde navn bruges stadig
+  på festivalsiden og til skærmlæsere.
 - 012 – Heartland Festival (Egeskov, 10.–12. juni 2027) er med som nr. 4 efter Smukfest. Datoer fra festivalens egen
   side; program fra festivalens officielle Spotify-playliste og RoskildeProgram (når filen udkommer); farver er en
   pladsholder. Constitution 1.3.0 (scope).
