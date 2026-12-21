@@ -11,7 +11,10 @@
     "adapter": "spotify",
     "url": "https://open.spotify.com/playlist/6NTSn40fA1VNjlHyvGD3ei",
     "owner": "heartlandfestivaldk",
-    "verify": true
+    "verify": true,
+    "program": {
+      "url": "https://raw.githubusercontent.com/Jaisper/RoskildeProgram/main/data/2027/heartland/lineup.json"
+    }
   },
   "edition": {
     "year": 2027,

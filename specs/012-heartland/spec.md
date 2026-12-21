@@ -16,7 +16,10 @@ Ejeren (ønske fra en ven): Heartland på listen som nr. 4, efter Smukfest. Cons
   fundet. Kontrast testes som for de øvrige. Ikoner, festivalside, manifest og genvej genereres (004).
 - **FR-005** Program: festivalens officielle Spotify-playliste »Heartland 2027« (ejer `heartlandfestivaldk`, fundet med
   `spotify-find` 2026-12-21: 15 kunstnere, bl.a. Jennifer Lopez, Massive Attack, Thomas Helmig) – guldstandard som for
-  de øvrige (spec 010). Programsiden har endnu ingen kunstnerlinks; RoskildeProgram har ingen Heartland-fil.
+  de øvrige (spec 010). Programsiden har endnu ingen kunstnerlinks.
+- **FR-007** Programfil fra RoskildeProgram (`data/2027/heartland/lineup.json`, ejerens besked 2026-12-21) giver dage,
+  scener og tider som for NorthSide og Tinderbox (spec 010). Den daglige kørsel tager Heartland med. Indtil filen er
+  udgivet (HTTP 404), bruges kun playlisten – uden fejl.
 - **FR-006** Favoriteksempler fra playlisten (Massive Attack, Thomas Helmig, Jennifer Lopez).
 
 ## Bemærk

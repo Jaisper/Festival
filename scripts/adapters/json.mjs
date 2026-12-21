@@ -43,12 +43,14 @@ export function fromLineup(data, festival) {
   return [...out.values()];
 }
 
-// { unchanged: true } when the source answers 304, else { found, etag }.
-export async function fetchLineup(cfg, { festival, prev = null, fetchImpl = fetch }) {
+// { unchanged: true } when the source answers 304, else { found, etag }. With missingOk, a 404 is { missing: true }:
+// a program file that is announced but not published yet (spec 012) – not an error.
+export async function fetchLineup(cfg, { festival, prev = null, fetchImpl = fetch, missingOk = false }) {
   const headers = { Accept: 'application/json' };
   if (prev?.sourceEtag) headers['If-None-Match'] = prev.sourceEtag;
   const res = await fetchImpl(cfg.url, { headers, signal: AbortSignal.timeout(20000) });
   if (res.status === 304) return { unchanged: true, etag: prev?.sourceEtag ?? null };
+  if (res.status === 404 && missingOk) return { missing: true, found: [] };
   if (!res.ok) throw new Error(`kilden svarede HTTP ${res.status}`);
   let data;
   try {

@@ -187,10 +187,14 @@ async function main(args) {
       if (festival.lineup.program) {
         // Without the official list there is nothing to confirm against – write nothing (FR-006).
         if (!found.length) throw new Error('den officielle liste kunne ikke læses (Spotify-nøgler?) – programfilen bruges ikke alene; intet skrevet');
-        const program = await json.fetchLineup(festival.lineup.program, { festival });
-        found = withProgram(found, program.found, festival.lineup.program.aliases);
-        const extra = found.filter((a) => a.unconfirmed).map((a) => a.name);
-        if (extra.length) console.log(`${festival.id}: ${extra.length} navne kun i programfilen (vises med ?): ${extra.join(', ')}`);
+        const program = await json.fetchLineup(festival.lineup.program, { festival, missingOk: true });
+        if (program.missing) {
+          console.log(`${festival.id}: programfilen findes ikke endnu (HTTP 404) – kun den officielle liste`);
+        } else {
+          found = withProgram(found, program.found, festival.lineup.program.aliases);
+          const extra = found.filter((a) => a.unconfirmed).map((a) => a.name);
+          if (extra.length) console.log(`${festival.id}: ${extra.length} navne kun i programfilen (vises med ?): ${extra.join(', ')}`);
+        }
       }
       try {
         const missing = await checkAgainstPlaylist(festival, found);
