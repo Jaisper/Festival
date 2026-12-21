@@ -100,3 +100,82 @@ export function formatDate(iso) {
   const [, m, d] = iso.split('-').map(Number);
   return `${d}. ${MONTHS[m - 1]}`;
 }
+
+// ---- My plan with countdown (spec 013) ----
+// Times in the program are the festival's local clock (site.json timeZone); the countdown runs against the phone's
+// clock, whatever zone the phone is in. 01:00 on »Friday« is the night to Saturday (NIGHT_UNTIL).
+
+// The zone's offset from UTC in minutes at a given moment (DST included), via Intl – no time zone data of our own.
+export function offsetAt(ms, timeZone) {
+  const name = new Intl.DateTimeFormat('en-US', { timeZone, timeZoneName: 'longOffset' })
+    .formatToParts(new Date(ms)).find((p) => p.type === 'timeZoneName')?.value ?? 'GMT';
+  const m = /GMT([+-])(\d{2}):?(\d{2})?/.exec(name);
+  return m ? (m[1] === '-' ? -1 : 1) * (Number(m[2]) * 60 + Number(m[3] ?? 0)) : 0;
+}
+
+// A festival day's date + a clock time → milliseconds since 1970 (UTC).
+export function instant(date, time, timeZone) {
+  const [y, mo, d] = date.split('-').map(Number);
+  const [h, mi] = time.split(':').map(Number);
+  const local = Date.UTC(y, mo - 1, d + (h < NIGHT_UNTIL ? 1 : 0), h, mi);
+  const first = local - offsetAt(local, timeZone) * 60000;
+  return local - offsetAt(first, timeZone) * 60000; // second pass: right across a DST change
+}
+
+// The plan's performances, day by day: timed ones by start, then those without a time; and those without a day.
+export function myPlan(program, planned) {
+  const days = program.days.map((day) => {
+    const mine = day.items.filter((i) => planned.has(i.id));
+    return { ...day, timed: mine.filter((i) => i.start).sort(byTime), untimed: mine.filter((i) => !i.start).sort(byName) };
+  }).filter((d) => d.timed.length || d.untimed.length);
+  return { days, undated: program.undated.filter((i) => planned.has(i.id)) };
+}
+
+// Timed performances in the plan as moments: [{ item, day, start, end }] sorted by start.
+export function planSlots(program, planned, timeZone) {
+  return program.days.flatMap((day) => (day.date ? day.items
+    .filter((i) => planned.has(i.id) && i.start)
+    .map((i) => {
+      const start = instant(day.date, i.start, timeZone);
+      return { item: i, day, start, end: start + i.duration * 60000 };
+    }) : [])).sort((a, b) => a.start - b.start || byName(a.item, b.item));
+}
+
+// What is on now and next. edition: { start, end } (the festival's dates) for plans without times.
+// → { state: 'no-times' | 'live' | 'upcoming' | 'no-more' (nothing timed left, festival not over) | 'done', live: [slot], next: [slot], at, festivalStart }
+export function upNext(slots, now, { timeZone, edition }) {
+  const festivalStart = edition ? instant(edition.start, '12:00', timeZone) : null;
+  const festivalEnd = edition ? instant(edition.end, '23:59', timeZone) + NIGHT_UNTIL * 3600000 : null;
+  if (!slots.length) return { state: festivalEnd != null && now > festivalEnd ? 'done' : 'no-times', live: [], next: [], at: null, festivalStart };
+  const live = slots.filter((s) => s.start <= now && now < s.end);
+  const future = slots.filter((s) => s.start > now);
+  const at = future.length ? future[0].start : null;
+  const next = future.filter((s) => s.start === at);
+  const over = festivalEnd == null || now > festivalEnd;
+  return { state: live.length ? 'live' : next.length ? 'upcoming' : over ? 'done' : 'no-more', live, next, at, festivalStart };
+}
+
+// Performances in the plan that play at the same time: id → [names of the others].
+export function overlaps(slots) {
+  const out = new Map();
+  for (const a of slots) for (const b of slots) {
+    if (a === b || !(a.start < b.end && b.start < a.end)) continue;
+    out.set(a.item.id, [...(out.get(a.item.id) ?? []), b.item.name]);
+  }
+  return out;
+}
+
+// »om 2 t 14 min«, »om 14 min«, »om 3 dage«, »starter nu«.
+export function countdownText(ms) {
+  if (ms < 60000) return 'starter nu';
+  const min = Math.ceil(ms / 60000);
+  if (min < 60) return `om ${min} min`;
+  if (min < 48 * 60) {
+    const h = Math.floor(min / 60), m = min % 60;
+    return `om ${h} t${m ? ` ${m} min` : ''}`;
+  }
+  const d = Math.floor(min / 1440);
+  return `om ${d} ${d === 1 ? 'dag' : 'dage'}`;
+}
+
+export const endClock = (item) => (item.start ? clock(minutes(item.start) + item.duration) : null);

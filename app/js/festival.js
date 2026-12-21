@@ -22,8 +22,9 @@ export function pickYear(festival, requested) {
 // `endpoint`: the shared key's Worker from site.json (empty until it is deployed).
 async function withRecommender(festival, lineup) {
   const likes = createLikes(festival.id, lineup.year);
-  const program = renderProgram({ festival, lineup, likes });
-  const endpoint = (await loadJson('data/site.json'))?.ai?.endpoint ?? '';
+  const site = await loadJson('data/site.json');
+  const program = renderProgram({ festival, lineup, likes, timeZone: site?.timeZone });
+  const endpoint = site?.ai?.endpoint ?? '';
   return [program, recommendSection({ festival, lineup, likes, programRoot: program, endpoint })];
 }
 

@@ -1,6 +1,11 @@
 # Changelog
 
 ## Ikke udgivet
+- 013 – Vis min plan: knappen »Vis min plan« (`#min-plan`) viser kun din plan dag for dag med start–slut og
+  overlap-advarsler, og øverst en nedtællingsbar: hvem der spiller nu (og hvornår de slutter), og hvem der er næste –
+  scene, tid og »om 1 t 55 min«. Natten hører til dagen før (fx 04:00 fredag = natten til lørdag), tiderne er
+  festivalens lokale tid (`site.json` `timeZone`), også på en telefon i en anden tidszone. Uden spilletider siger
+  baren det ærligt og tæller ned til festivalen. Virker offline; intet sendes. SW v37.
 - Smukfest: farvespil fra mørk til lysere grøn med guldskær (sol gennem bøgeskoven); dæmpet tekst lidt lysere
   (#dde6df), så den kan læses på den lyse grønne. SW v36.
 - Copenhell: ejerens kuraterede genreknapper fra den gamle Copenhell-app (12 metal- og rockgenrer, fx Heavy Metal

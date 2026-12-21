@@ -1,5 +1,6 @@
 {
   "generated": "scripts/build.mjs – rediger site.json",
+  "timeZone": "Europe/Copenhagen",
   "news": {
     "schedule": "fredag kl. 17"
   },

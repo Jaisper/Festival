@@ -478,3 +478,19 @@ body.home .ai-home h2 { color: var(--ink-cream); }
 /* Gloss on cards when the festival has a sky (theme.sky): a soft sheen at the top, like the app icon. */
 body[data-festival] .band, body[data-festival] .stage-name:not(.tba), body[data-festival] .card,
 body[data-festival] .band.planned { background-image: var(--card-gloss, none); }
+
+/* »Min plan« (spec 013): the countdown in the sticky plan bar, and notes on clashing performances. */
+.plan-bar .countdown {
+  flex-basis: 100%; display: grid; gap: 2px; padding: 10px 12px; border-radius: 3px; text-align: left;
+  background: var(--surface); color: var(--on-surface); background-image: var(--card-gloss, none);
+  border: 1px solid color-mix(in srgb, var(--on-surface) 18%, transparent);
+}
+.plan-bar .countdown[hidden] { display: none; }
+.cd-line { margin: 0; line-height: 1.35; overflow-wrap: anywhere; }
+.cd-live { color: var(--on-surface-muted); }
+.cd-label { font: 700 .72rem var(--mono, monospace); text-transform: uppercase; letter-spacing: .12em; margin-right: 6px; color: var(--time); }
+.cd-line strong { font: 400 1.15rem/1.1 var(--display, sans-serif); letter-spacing: .03em; text-transform: uppercase; }
+.cd-time { font-weight: 800; color: var(--time); white-space: nowrap; }
+.cd-sep { opacity: .6; }
+.mine-list { grid-template-columns: 1fr; }
+.overlap-note { margin: -1px 0 4px; padding: 4px 10px; font-size: .85rem; color: var(--text); }
