@@ -24,7 +24,7 @@ function festivalCard(f) {
   return el('li', { 'data-festival-card': f.id },
     el('a', { class: 'bill-row', href: f.path, style: themeStyle(f.theme), 'aria-label': `${f.name}, ${dateRange(f.edition)}, ${f.city}, ${text}` },
       el('span', { class: 'bill-date', 'aria-hidden': 'true' }, stamp(f.edition)),
-      el('span', { class: 'bill-name', 'aria-hidden': 'true' }, f.name),
+      el('span', { class: 'bill-name', 'aria-hidden': 'true' }, f.shortName),
       el('span', { class: 'bill-city', 'aria-hidden': 'true' }, f.city),
       el('span', { class: 'bill-count', 'aria-hidden': 'true' }, days ? [el('b', {}, days), ` ${unit}`] : text)));
 }
