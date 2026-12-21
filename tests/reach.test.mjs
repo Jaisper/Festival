@@ -41,13 +41,14 @@ test('reach: udfylder antal sprog, markerer navne uden entydigt match og venter 
   };
   const calls = [];
   const r = await reachLineup(lineup, { today: '2026-12-20', fetchImpl: fakeWikidata(calls), pause: 0 });
-  assert.deepEqual(r, { checked: 3, changed: 3, failed: false });
+  assert.deepEqual(r, { checked: 4, changed: 4, failed: false }); // »Kendt« mangler genrer og slås også op
   const by = Object.fromEntries(lineup.artists.map((a) => [a.id, a]));
   assert.equal(by.a.wikipedias, 42);
   assert.equal(by.b.wikipedias, undefined);
   assert.equal(by.b.reachChecked, '2026-12-20');
   assert.equal(by.c.reachChecked, '2026-12-20');
   assert.equal(by.d.wikipedias, 5);
+  assert.equal(by.d.genresChecked, '2026-12-20'); // ikke fundet: prøv igen om 30 dage
   assert.equal(by.e.reachChecked, undefined);
   assert.equal(by.f.reachChecked, '2026-12-10');
 });
@@ -71,4 +72,30 @@ test('reach: venter og prøver igen ved HTTP 429', async () => {
   assert.equal(r.failed, false);
   assert.equal(lineup.artists[0].wikipedias, 42);
   assert.deepEqual(waits, [30000]);
+});
+
+test('reach: henter genrer (Wikidata P136, ellers MusicBrainz) til navne uden; bevarer eksisterende', async () => {
+  const withGenre = { ...entity('Q1', 'Rockband', { enwiki: {} }), claims: { ...entity('Q1', '', {}).claims, P136: [{ mainsnak: { datavalue: { value: { id: 'Q11' } } } }] } };
+  const viaMb = entity('Q2', 'Popband', { enwiki: {} });
+  const all = { Q1: withGenre, Q2: viaMb, Q11: { labels: { en: { value: 'Rock Music' } } } };
+  const seen = [];
+  const fetchImpl = async (url) => {
+    const u = new URL(url);
+    seen.push(u.hostname);
+    const json = (body) => ({ ok: true, status: 200, json: async () => body });
+    if (u.hostname === 'musicbrainz.org') return json({ genres: [{ name: 'Synth-Pop', count: 3 }, { name: 'Pop', count: 9 }] });
+    if (u.searchParams.get('action') === 'wbsearchentities') return json({ search: [{ id: u.searchParams.get('search') === 'Rockband' ? 'Q1' : 'Q2' }] });
+    return json({ entities: Object.fromEntries(u.searchParams.get('ids').split('|').map((id) => [id, all[id]])) });
+  };
+  const lineup = {
+    artists: [{ id: 'r', name: 'Rockband' }, { id: 'p', name: 'Popband', wikipedias: 30 }, { id: 'g', name: 'Har Genre', wikipedias: 30, genres: ['folk'] }],
+    performances: ['r', 'p', 'g'].map((id) => ({ id, artistId: id })),
+  };
+  const r = await reachLineup(lineup, { today: '2026-12-21', fetchImpl, pause: 0, mbPause: 0 });
+  assert.equal(r.checked, 2); // »Har Genre« slås ikke op
+  const by = Object.fromEntries(lineup.artists.map((a) => [a.id, a]));
+  assert.deepEqual(by.r.genres, ['rock music']);
+  assert.deepEqual(by.p.genres, ['pop', 'synth-pop']);
+  assert.equal(by.p.wikipedias, 1);
+  assert.deepEqual(by.g.genres, ['folk']);
 });

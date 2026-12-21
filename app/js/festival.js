@@ -69,7 +69,7 @@ function rumourSection(festival, festivals, lineup, site) {
   };
   return el('details', { class: 'card rumours', ontoggle: load },
     el('summary', {}, 'Rygtebørsen – ikke bekræftet'),
-    el('p', { class: 'small muted' }, `Store navne (Wikipedia på mindst ${BIG_NAME} sprog), der spiller tæt på i tid – på de andre festivaler i appen eller andre europæiske festivaler (MusicBrainz) – og passer i stilen, hvor vi kan se det. Et gæt, ikke annonceret af ${festival.shortName}.`),
+    el('p', { class: 'small muted' }, `Store navne (Wikipedia på mindst ${BIG_NAME} sprog), der spiller tæt på i tid – på de andre festivaler i appen eller andre europæiske festivaler (MusicBrainz) – og passer i festivalens stil ud fra genrerne i programmet (metal kun, hvor metal er en stærk stil). Et gæt, ikke annonceret af ${festival.shortName}.`),
     box,
     rumourLinks(festival, site));
 }

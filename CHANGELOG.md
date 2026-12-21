@@ -1,6 +1,8 @@
 # Changelog
 
 ## Ikke udgivet
+- 011 v5 – Rygtebørsen: stilen skal passe. Den daglige kørsel henter genrer (Wikidata, ellers MusicBrainz) til navne
+  uden; kendt stil kræver fælles stilfamilie, metal kun hvor metal er stærk, og europæiske navne kun med vist match.
 - Forsiden viser festivalernes korte navn ("Roskilde", "Heartland") uden "Festival"; det fulde navn bruges stadig
   på festivalsiden og til skærmlæsere.
 - 012 – Heartland Festival (Egeskov, 10.–12. juni 2027) er med som nr. 4 efter Smukfest. Datoer fra festivalens egen
