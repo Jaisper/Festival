@@ -1,6 +1,8 @@
 # Changelog
 
 ## Ikke udgivet
+- Rettet: på iPad/iPhone (Safari) stoppede farvespillet halvvejs nede, når man scrollede – baggrundslaget får nu sit
+  eget lag i den store viewport-højde og ligger bag siden uden negativt z-index. SW v38.
 - 013 – Vis min plan: knappen »Vis min plan« (`#min-plan`) viser kun din plan dag for dag med start–slut og
   overlap-advarsler, og øverst en nedtællingsbar: hvem der spiller nu (og hvornår de slutter), og hvem der er næste –
   scene, tid og »om 1 t 55 min«. Natten hører til dagen før (fx 04:00 fredag = natten til lørdag), tiderne er

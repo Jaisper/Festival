@@ -319,8 +319,14 @@ body[data-festival]::before {
   background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
 }
 /* Sky (theme.sky): the festival's colours flowing into each other across the page, fixed behind it – like the colour
-   play in the app icon. Without it only --bg shows. */
-body[data-festival]::after { content: ''; position: fixed; inset: 0; pointer-events: none; z-index: -1; background: var(--sky); }
+   play in the app icon. Without it only --bg shows. Safari on iPad/iPhone painted a fixed layer with a negative
+   z-index into the scrolling page, so the colours stopped halfway down while scrolling: the layer gets its own
+   compositing layer (translateZ), the large viewport's height and z-index 0, with the page above it. */
+body[data-festival]::after {
+  content: ''; position: fixed; top: 0; left: 0; width: 100%; height: 100vh; height: 100lvh; pointer-events: none;
+  z-index: 0; background: var(--sky); transform: translateZ(0); will-change: transform;
+}
+body[data-festival] > main { position: relative; z-index: 1; }
 body[data-festival] .topbar { padding: 6px 0 0; }
 body[data-festival] .back { font: 700 .75rem var(--mono); text-transform: uppercase; letter-spacing: .12em; color: var(--muted); }
 .fest-head { text-align: center; padding: 22px 0 20px; margin-bottom: 18px; border-bottom: 1px solid color-mix(in srgb, var(--text) 15%, transparent); }
