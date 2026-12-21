@@ -41,6 +41,15 @@
         "label": "GAFFA",
         "url": "https://gaffa.dk/rss"
       }
-    ]
+    ],
+    "europe": {
+      "_note": "Andre europæiske festivaler i MusicBrainz (spec 011 v4): midtpunkt (Danmark), radius og dage før/efter vores festivaler.",
+      "center": {
+        "lat": 56,
+        "lon": 10.5
+      },
+      "km": 1500,
+      "daysAround": 14
+    }
   }
 }

@@ -46,6 +46,12 @@ jobs:
         continue-on-error: true
         run: node scripts/rumour-feeds.mjs --today "$(TZ=Europe/Copenhagen date +%F)"
 
+      - name: Store navne på andre europæiske festivaler (MusicBrainz + Wikidata, én gang om ugen; spec 011 v4)
+        id: europe
+        continue-on-error: true
+        timeout-minutes: 25
+        run: node scripts/eu-festivals.mjs --today "$(TZ=Europe/Copenhagen date +%F)"
+
       - name: Byg og test
         run: |
           npm run build
@@ -55,7 +61,7 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          git add app
+          git add app cache
           if git diff --cached --quiet; then echo "Intet at committe"; exit 0; fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"

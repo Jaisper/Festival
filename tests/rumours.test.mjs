@@ -76,3 +76,22 @@ test('citerede overskrifter: »Nævnt af« styrker et rygte og kan skabe et for 
   assert.deepEqual(out[0].appearances, []);
   assert.deepEqual(rumoursFor(A, [A, FAR], lineups), []); // uden overskrift intet rygte
 });
+
+test('europæiske festivaler (MusicBrainz): store navne tæt på; hul i turnéen giver mest', async () => {
+  const { tourHole } = await import('../app/js/rumours.js');
+  const lineups = new Map([['aaa', lineup([['Egen', []]])]]);
+  const europe = [
+    { name: 'Turnéband', wikipedias: 40, genres: ['rock'], shows: [
+      { festival: 'Fest Før 2027', city: 'Før', date: '2027-06-15', url: 'https://musicbrainz.org/event/1' },
+      { festival: 'Fest Efter 2027', city: 'Efter', date: '2027-06-23', url: 'https://musicbrainz.org/event/2' }] },
+    { name: 'Én Gang', wikipedias: 30, genres: [], shows: [{ festival: 'Fjern Fest', city: 'X', date: '2027-06-10', url: 'https://musicbrainz.org/event/3' }] },
+    { name: 'Lille Band', wikipedias: 4, shows: [{ festival: 'Fest Før 2027', date: '2027-06-15', url: 'https://musicbrainz.org/event/1' }] },
+    { name: 'Egen', wikipedias: 90, shows: [{ festival: 'Fest Før 2027', date: '2027-06-15', url: 'https://musicbrainz.org/event/1' }] },
+  ];
+  const out = rumoursFor(A, [A], lineups, { europe });
+  assert.deepEqual(out.map((r) => [r.name, r.hole]), [['Turnéband', true]]); // én koncert en uge væk er ikke nok
+  assert.equal(out[0].strength, 3);
+  assert.equal(out[0].appearances[0].festival.url, 'https://musicbrainz.org/event/1');
+  assert.equal(out[0].appearances[0].external, true); // visningen skal vide, at linket er eksternt
+  assert.equal(tourHole([{ date: '2027-06-15' }, { date: '2027-06-18' }, { date: '2027-06-23' }], A.edition), false); // spiller under festivalen
+});

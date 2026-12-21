@@ -106,3 +106,18 @@ Clashfinder, eFestivals, Festileaks, »Festivalisten«).
   constitution II: citerede rygter med kilde og link er tilladt; appen formulerer aldrig selv et rygte.
 - FR-019 (punkt 3, næste): et stort navn (≥ 20 Wikipedia-sprog) i en sådan overskrift får »Nævnt af <kilde>« i
   Rygtebørsen.
+
+## Version 4 – andre europæiske festivaler (MusicBrainz)
+Ticketmaster kræver en virksomhedskonto (ejeren kunne ikke oprette sig som privat) → udgår. MusicBrainz' åbne data
+(CC0, uden nøgle) har 2027-programmer for mange europæiske festivaler (målt 20/12: Hellfest, Graspop, Rock am Ring/
+im Park, Hurricane, Southside, Pinkpop, Tons of Rock, Sweden Rock, BST Hyde Park, Primavera m.fl.), men næsten ingen
+almindelige koncerter. Stærkest for metal og rock.
+- FR-020: Én gang om ugen hentes festivalbegivenheder fra 14 dage før vores første til 14 dage efter vores sidste
+  festival, inden for 1500 km fra Danmark (`site.json` → `rumours.europe`). Vores egne festivaler springes over.
+- FR-021: Optrædende hentes fra dag- og scenebegivenhederne og samles under festivalens navn. Kun store navne
+  (≥ 20 Wikipedia-sprog fra Wikidata – samme mål som revision 1); genrer fra Wikidata bruges til stilmatch.
+- FR-022: Et navn, der spiller en europæisk festival tæt på (samme point for nærhed som version 1), bliver et rygte
+  med festival, by, dato og link til MusicBrainz. »Hul i turnéen« (koncert ≤ 5 dage før og efter, ingen under) giver
+  +2 og vises.
+- FR-023: MusicBrainz højst ét kald i sekundet, navngiven user-agent, venter ved 503/429; Wikidata i samlede SPARQL-
+  kald (150 navne pr. kald). Caches i `cache/musicbrainz.json` (steder for altid, optrædende 7 dage, rækkevidde 30).
