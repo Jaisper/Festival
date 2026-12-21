@@ -1,6 +1,8 @@
 # Changelog
 
 ## Ikke udgivet
+- Smukfest: farvespil fra mørk til lysere grøn med guldskær (sol gennem bøgeskoven); dæmpet tekst lidt lysere
+  (#dde6df), så den kan læses på den lyse grønne. SW v36.
 - Copenhell: ejerens kuraterede genreknapper fra den gamle Copenhell-app (12 metal- og rockgenrer, fx Heavy Metal
   (Trad), Dødsmetal, Doom, Glam, Gothic og Speed Metal) via `genres` i config – før var det de 14 mest brugte genrer
   i programmet.

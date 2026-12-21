@@ -34,9 +34,16 @@
     "brand": "#0f3d2e",
     "onBrand": "#f3efe6",
     "bg": "#0f3d2e",
+    "sky": [
+      "#0a2a1f",
+      "#0f3d2e",
+      "#2a7048"
+    ],
+    "skyGlow": "#f2c94c",
+    "skyDepth": "#3fa36b",
     "surface": "#16503d",
     "text": "#f3efe6",
-    "muted": "#b9c7bd",
+    "muted": "#dde6df",
     "accent": "#f2c94c",
     "onAccent": "#0f3d2e",
     "highlight": "#f2c94c",
