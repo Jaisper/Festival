@@ -1,6 +1,8 @@
 # Changelog
 
 ## Ikke udgivet
+- Roskilde: koboltblå kort og knapper med hvid skrift på den orange side (før lys fersken). Nye valgfrie temafarver
+  `onSurface`/`mutedOnSurface` til tekst på kortene; kontrasten testes (WCAG AA).
 - 011 v5 – Rygtebørsen: stilen skal passe. Den daglige kørsel henter genrer (Wikidata, ellers MusicBrainz) til navne
   uden; kendt stil kræver fælles stilfamilie, metal kun hvor metal er stærk, og europæiske navne kun med vist match.
 - Forsiden viser festivalernes korte navn ("Roskilde", "Heartland") uden "Festival"; det fulde navn bruges stadig

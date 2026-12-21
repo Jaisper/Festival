@@ -34,19 +34,21 @@ for (const f of festivals) {
 
   test(`${f.id}: kontrast (WCAG AA)`, () => {
     const t = f.theme;
+    const on = t.onSurface ?? t.text; // text on the cards
+    const dim = t.mutedOnSurface ?? t.muted;
     const checks = [
       ['text på bg', t.text, t.bg, 4.5],
-      ['text på surface', t.text, t.surface, 4.5],
+      ['text på surface', on, t.surface, 4.5],
       ['text på brand', t.text, t.brand, 4.5],
       ['muted på bg', t.muted, t.bg, 4.5],
       ['onBrand på brand (stor tekst)', t.onBrand, t.brand, 3],
       ['onAccent på accent (knap)', t.onAccent, t.accent, 4.5],
       // Program cards (spec 008): text and times on cards, also when the card is in the plan
-      ['muted på surface (spilletid, scene)', t.muted, t.surface, 4.5],
-      ['text på kort i plan', t.text, mix(t.surface, t.accent, 0.08), 4.5],
-      ['muted på kort i plan', t.muted, mix(t.surface, t.accent, 0.08), 4.5],
-      ['plan-knap (surface på mark/text)', t.surface, t.mark ?? t.text, 4.5],
-      ['plan-ramme (mark/text på surface, UI)', t.mark ?? t.text, t.surface, 3],
+      ['muted på surface (spilletid, scene)', dim, t.surface, 4.5],
+      ['text på kort i plan', on, mix(t.surface, t.accent, 0.08), 4.5],
+      ['muted på kort i plan', dim, mix(t.surface, t.accent, 0.08), 4.5],
+      ['plan-knap (surface på mark/text)', t.surface, t.mark ?? on, 4.5],
+      ['plan-ramme (mark/text på surface, UI)', t.mark ?? on, t.surface, 3],
     ];
     for (const [name, fg, bg, min] of checks) {
       const ratio = contrast(fg, bg);

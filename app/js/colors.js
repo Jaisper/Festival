@@ -17,7 +17,7 @@ export const firstReadable = (on, candidates, min = 4.5) => candidates.find((c) 
 // --time: play times and small highlights on cards; --pop: accent text on the page background.
 export function inks(theme) {
   return {
-    time: firstReadable(theme.surface, [theme.highlight, theme.accent, theme.text]),
+    time: firstReadable(theme.surface, [theme.highlight, theme.accent, theme.onSurface ?? theme.text]),
     pop: firstReadable(theme.bg, [theme.accent, theme.highlight, theme.text]),
   };
 }
