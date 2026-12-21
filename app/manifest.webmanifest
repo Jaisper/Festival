@@ -67,6 +67,18 @@
       ]
     },
     {
+      "name": "Heartland Festival 2027",
+      "short_name": "Heartland",
+      "url": "f/heartland/",
+      "icons": [
+        {
+          "src": "icons/heartland-192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    },
+    {
       "name": "Tinderbox 2027",
       "short_name": "Tinderbox",
       "url": "f/tinderbox/",

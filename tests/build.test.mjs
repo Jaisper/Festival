@@ -11,8 +11,8 @@ const festivals = loadFestivals();
 const mix = (a, b, w) => '#' + [1, 3, 5].map((i) => Math.round(parseInt(a.slice(i, i + 2), 16) * (1 - w) + parseInt(b.slice(i, i + 2), 16) * w).toString(16).padStart(2, '0')).join('');
 const schema = readJson(join(ROOT, 'schemas', 'festival.schema.json'));
 
-test('scope: de seks store festivaler (constitution 1.1.0)', () => {
-  assert.deepEqual(festivals.map((f) => f.id).sort(), ['copenhell', 'distortion', 'northside', 'roskilde', 'smukfest', 'tinderbox']);
+test('scope: de syv festivaler (constitution 1.3.0)', () => {
+  assert.deepEqual(festivals.map((f) => f.id).sort(), ['copenhell', 'distortion', 'heartland', 'northside', 'roskilde', 'smukfest', 'tinderbox']);
 });
 
 for (const f of festivals) {

@@ -183,9 +183,41 @@
       ]
     },
     {
+      "id": "heartland",
+      "name": "Heartland Festival",
+      "order": 4,
+      "shortName": "Heartland",
+      "monogram": "HL",
+      "city": "Egeskov, Fyn",
+      "website": "https://heartlandfestival.dk/",
+      "programUrl": "https://heartlandfestival.dk/program/",
+      "edition": {
+        "year": 2027,
+        "start": "2027-06-10",
+        "end": "2027-06-12",
+        "source": "https://heartlandfestival.dk/",
+        "verify": false
+      },
+      "theme": {
+        "brand": "#24301f",
+        "onBrand": "#f6f1e4",
+        "bg": "#24301f",
+        "surface": "#2f3d29",
+        "text": "#f6f1e4",
+        "muted": "#c9cdb8",
+        "accent": "#e3a857",
+        "onAccent": "#24301f",
+        "highlight": "#e3a857",
+        "source": "Pladsholder (slotspark-grøn og messing) – afventer Heartlands egne farver",
+        "verify": true
+      },
+      "path": "f/heartland/",
+      "lineupYears": []
+    },
+    {
       "id": "tinderbox",
       "name": "Tinderbox",
-      "order": 4,
+      "order": 5,
       "shortName": "Tinderbox",
       "monogram": "TB",
       "city": "Odense (Tusindårsskoven)",
@@ -236,7 +268,7 @@
     {
       "id": "northside",
       "name": "NorthSide",
-      "order": 5,
+      "order": 6,
       "shortName": "NorthSide",
       "monogram": "NS",
       "city": "Aarhus (Eskelunden)",
@@ -287,7 +319,7 @@
     {
       "id": "distortion",
       "name": "Distortion",
-      "order": 6,
+      "order": 7,
       "shortName": "Distortion",
       "monogram": "DI",
       "city": "København (byens gader)",

@@ -1,6 +1,8 @@
 # Changelog
 
 ## Ikke udgivet
+- 012 – Heartland Festival (Egeskov, 10.–12. juni 2027) er med som nr. 4 efter Smukfest. Datoer fra festivalens egen
+  side; farver er en pladsholder; programmet kommer, når en kilde er fundet. Constitution 1.3.0 (scope).
 - Rygter i medierne: kun overskrifter, der spekulerer (rygte, gæt, ønskeliste, kan erstatte, leak …) – almindelige
   festivalnyheder vises ikke længere som rygter.
 - 011 v3 – Rygter i medierne: overskrifter fra Festileaks', Soundvenues og GAFFA's officielle RSS-feeds, der nævner
