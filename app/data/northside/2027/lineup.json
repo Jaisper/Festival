@@ -156,7 +156,8 @@
       "id": "mille",
       "name": "Mille",
       "descriptionChecked": "2026-12-19",
-      "wikipedias": 1
+      "wikipedias": 1,
+      "genresChecked": "2026-12-21"
     },
     {
       "id": "milo-j",
@@ -292,7 +293,8 @@
       "id": "tsar-b",
       "name": "Tsar B",
       "descriptionChecked": "2026-12-19",
-      "wikipedias": 2
+      "wikipedias": 2,
+      "genresChecked": "2026-12-21"
     },
     {
       "description": "Turnstile er et amerikansk rockband fra Baltimore, Maryland. Bandet består af Brendan Yates (vokal), Pat McCrory og Meg Mills (guitar), Franz Lyons (bas) og Daniel Fang (trommer. De startede som et hardcore punk‑band og har udgivet albummer som Glow On og Never Enough, som har modtaget Grammy‑nomineringer og vundet Grammy for Best Metal Performance og Best Rock Album.",
@@ -324,7 +326,8 @@
       "id": "von-quar",
       "name": "Von Quar",
       "descriptionChecked": "2026-12-19",
-      "wikipedias": 0
+      "wikipedias": 0,
+      "genresChecked": "2026-12-21"
     },
     {
       "id": "wallows",

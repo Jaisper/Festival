@@ -97,12 +97,18 @@
     {
       "id": "ella-augusta",
       "name": "Ella Augusta",
-      "wikipedias": 2
+      "wikipedias": 2,
+      "genresChecked": "2026-12-21"
     },
     {
       "id": "eloq",
       "name": "ELOQ",
-      "wikipedias": 1
+      "wikipedias": 1,
+      "genres": [
+        "electronic music",
+        "hip-hop",
+        "electronic dance music"
+      ]
     },
     {
       "id": "emma-sehested-hoeg",
@@ -112,7 +118,8 @@
     {
       "id": "faustix",
       "name": "Faustix",
-      "wikipedias": 2
+      "wikipedias": 2,
+      "genresChecked": "2026-12-21"
     },
     {
       "id": "gravagerz",
@@ -122,17 +129,27 @@
     {
       "id": "hugorm",
       "name": "HUGORM",
-      "wikipedias": 1
+      "wikipedias": 1,
+      "genres": [
+        "electropop"
+      ]
     },
     {
       "id": "john-newman",
       "name": "John Newman",
-      "wikipedias": 35
+      "wikipedias": 35,
+      "genres": [
+        "soul",
+        "pop rock"
+      ]
     },
     {
       "id": "jonah-blacksmith",
       "name": "Jonah Blacksmith",
-      "wikipedias": 1
+      "wikipedias": 1,
+      "genres": [
+        "folk rock"
+      ]
     },
     {
       "id": "juste",
@@ -142,7 +159,12 @@
     {
       "id": "kato",
       "name": "KATO",
-      "wikipedias": 3
+      "wikipedias": 3,
+      "genres": [
+        "pop rap",
+        "rap rock",
+        "rap metal"
+      ]
     },
     {
       "id": "kliken",
@@ -157,7 +179,12 @@
     {
       "id": "medina",
       "name": "Medina",
-      "wikipedias": 26
+      "wikipedias": 26,
+      "genres": [
+        "pop music",
+        "electropop",
+        "electronic dance music"
+      ]
     },
     {
       "id": "nile-rodgers-and-chic",
@@ -167,7 +194,8 @@
     {
       "id": "nova-blue",
       "name": "Nova Blue",
-      "wikipedias": 0
+      "wikipedias": 0,
+      "genresChecked": "2026-12-21"
     },
     {
       "id": "paydar",
@@ -182,7 +210,10 @@
     {
       "id": "rasmus-seebach",
       "name": "Rasmus Seebach",
-      "wikipedias": 15
+      "wikipedias": 15,
+      "genres": [
+        "pop music"
+      ]
     },
     {
       "id": "roya",
@@ -192,22 +223,30 @@
     {
       "id": "skye-newman",
       "name": "Skye Newman",
-      "wikipedias": 6
+      "wikipedias": 6,
+      "genresChecked": "2026-12-21"
     },
     {
       "id": "steve-angello",
       "name": "Steve Angello",
-      "wikipedias": 31
+      "wikipedias": 31,
+      "genres": [
+        "house music"
+      ]
     },
     {
       "id": "sub-focus",
       "name": "Sub Focus",
-      "wikipedias": 17
+      "wikipedias": 17,
+      "genres": [
+        "drum and bass"
+      ]
     },
     {
       "id": "sys-bjerre",
       "name": "Sys Bjerre",
-      "wikipedias": 7
+      "wikipedias": 7,
+      "genresChecked": "2026-12-21"
     },
     {
       "id": "tessa",
@@ -222,7 +261,8 @@
     {
       "id": "trine-dyrholm",
       "name": "Trine Dyrholm",
-      "wikipedias": 25
+      "wikipedias": 25,
+      "genresChecked": "2026-12-21"
     }
   ],
   "performances": [

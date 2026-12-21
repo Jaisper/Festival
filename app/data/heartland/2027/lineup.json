@@ -7,12 +7,16 @@
     {
       "id": "alex-warren",
       "name": "Alex Warren",
-      "wikipedias": 23
+      "wikipedias": 23,
+      "genres": [
+        "pop music"
+      ]
     },
     {
       "id": "artigeardit",
       "name": "Artigeardit",
-      "wikipedias": 4
+      "wikipedias": 4,
+      "genresChecked": "2026-12-21"
     },
     {
       "id": "buena-vista-all-stars",
@@ -22,7 +26,8 @@
     {
       "id": "cara-delevingne",
       "name": "Cara Delevingne",
-      "wikipedias": 55
+      "wikipedias": 55,
+      "genresChecked": "2026-12-21"
     },
     {
       "id": "christopher",
@@ -47,37 +52,61 @@
     {
       "id": "jennifer-lopez",
       "name": "Jennifer Lopez",
-      "wikipedias": 123
+      "wikipedias": 123,
+      "genres": [
+        "electronic dance music",
+        "rhythm and blues",
+        "pop music"
+      ]
     },
     {
       "id": "massive-attack",
       "name": "Massive Attack",
-      "wikipedias": 45
+      "wikipedias": 45,
+      "genres": [
+        "trip hop",
+        "electronica"
+      ]
     },
     {
       "id": "public-enemy",
       "name": "Public Enemy",
-      "wikipedias": 52
+      "wikipedias": 52,
+      "genres": [
+        "east coast hip-hop",
+        "political hip-hop",
+        "hardcore hip-hop"
+      ]
     },
     {
       "id": "soren-huss",
       "name": "Søren Huss",
-      "wikipedias": 2
+      "wikipedias": 2,
+      "genresChecked": "2026-12-21"
     },
     {
       "id": "thee-sacred-souls",
       "name": "Thee Sacred Souls",
-      "wikipedias": 3
+      "wikipedias": 3,
+      "genresChecked": "2026-12-21"
     },
     {
       "id": "thomas-helmig",
       "name": "Thomas Helmig",
-      "wikipedias": 6
+      "wikipedias": 6,
+      "genres": [
+        "pop rock"
+      ]
     },
     {
       "id": "zar-paulo",
       "name": "Zar Paulo",
-      "wikipedias": 1
+      "wikipedias": 1,
+      "genres": [
+        "pop music",
+        "rock music",
+        "alternative pop"
+      ]
     }
   ],
   "performances": [

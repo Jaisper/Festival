@@ -97,7 +97,12 @@
     {
       "id": "denzel-curry",
       "name": "Denzel Curry",
-      "wikipedias": 27
+      "wikipedias": 27,
+      "genres": [
+        "hip-hop",
+        "soundcloud rap",
+        "trap music"
+      ]
     },
     {
       "country": "US",
@@ -106,7 +111,10 @@
       "descriptionUrl": "https://www.roskilde-festival.dk/program/musik/dinosaur-jr",
       "id": "dinosaur-jr",
       "name": "Dinosaur Jr.",
-      "wikipedias": 34
+      "wikipedias": 34,
+      "genres": [
+        "alternative rock"
+      ]
     },
     {
       "country": "US",
@@ -133,7 +141,8 @@
       "descriptionUrl": "https://www.roskilde-festival.dk/program/musik/ezra-collective",
       "id": "ezra-collective",
       "name": "Ezra Collective",
-      "wikipedias": 8
+      "wikipedias": 8,
+      "genresChecked": "2026-12-21"
     },
     {
       "country": "US",
@@ -142,7 +151,10 @@
       "descriptionUrl": "https://www.roskilde-festival.dk/program/musik/feeble-little-horse",
       "id": "feeble-little-horse",
       "name": "feeble little horse",
-      "wikipedias": 5
+      "wikipedias": 5,
+      "genres": [
+        "indie rock"
+      ]
     },
     {
       "country": "US",
@@ -169,7 +181,8 @@
       "descriptionUrl": "https://www.roskilde-festival.dk/program/musik/icekiid",
       "id": "icekiid",
       "name": "ICEKIID",
-      "wikipedias": 3
+      "wikipedias": 3,
+      "genresChecked": "2026-12-21"
     },
     {
       "country": "US",
@@ -196,7 +209,12 @@
       "descriptionUrl": "https://www.roskilde-festival.dk/program/musik/john-glacier",
       "id": "john-glacier",
       "name": "John Glacier",
-      "wikipedias": 0
+      "wikipedias": 0,
+      "genres": [
+        "uk rap",
+        "experimental hip-hop",
+        "trap music"
+      ]
     },
     {
       "country": "CA",
@@ -205,7 +223,8 @@
       "descriptionUrl": "https://www.roskilde-festival.dk/program/musik/jump-source",
       "id": "jump-source",
       "name": "Jump Source",
-      "wikipedias": 0
+      "wikipedias": 0,
+      "genresChecked": "2026-12-21"
     },
     {
       "country": "NO",
@@ -214,7 +233,10 @@
       "descriptionUrl": "https://www.roskilde-festival.dk/program/musik/karpe",
       "id": "karpe",
       "name": "Karpe",
-      "wikipedias": 13
+      "wikipedias": 13,
+      "genres": [
+        "hip-hop"
+      ]
     },
     {
       "country": "US",
@@ -223,7 +245,8 @@
       "descriptionUrl": "https://www.roskilde-festival.dk/program/musik/kelsey-lu",
       "id": "kelsey-lu",
       "name": "Kelsey Lu",
-      "wikipedias": 4
+      "wikipedias": 4,
+      "genresChecked": "2026-12-21"
     },
     {
       "country": "DK",
@@ -232,7 +255,11 @@
       "descriptionUrl": "https://www.roskilde-festival.dk/program/musik/konvent",
       "id": "konvent",
       "name": "Konvent",
-      "wikipedias": 0
+      "wikipedias": 0,
+      "genres": [
+        "doom metal",
+        "death metal"
+      ]
     },
     {
       "country": "DK",
@@ -250,7 +277,11 @@
       "descriptionUrl": "https://www.roskilde-festival.dk/program/musik/lambrini-girls",
       "id": "lambrini-girls",
       "name": "Lambrini Girls",
-      "wikipedias": 5
+      "wikipedias": 5,
+      "genres": [
+        "punk-rock",
+        "riot grrrl"
+      ]
     },
     {
       "country": "US",
@@ -268,7 +299,10 @@
       "descriptionUrl": "https://www.roskilde-festival.dk/program/musik/marstein",
       "id": "marstein",
       "name": "Marstein",
-      "wikipedias": 6
+      "wikipedias": 6,
+      "genres": [
+        "pop rap"
+      ]
     },
     {
       "country": "DK",
@@ -277,7 +311,8 @@
       "descriptionUrl": "https://www.roskilde-festival.dk/program/musik/mekdes",
       "id": "mekdes",
       "name": "Mekdes",
-      "wikipedias": 2
+      "wikipedias": 2,
+      "genresChecked": "2026-12-21"
     },
     {
       "country": "US",
@@ -313,7 +348,12 @@
       "descriptionUrl": "https://www.roskilde-festival.dk/program/musik/patti-smith-quartet",
       "id": "patti-smith",
       "name": "Patti Smith",
-      "wikipedias": 65
+      "wikipedias": 65,
+      "genres": [
+        "rock music",
+        "proto-punk",
+        "post-punk"
+      ]
     },
     {
       "country": "DK",
@@ -340,7 +380,8 @@
       "descriptionUrl": "https://www.roskilde-festival.dk/program/musik/portrayal-of-guilt",
       "id": "portrayal-of-guilt",
       "name": "Portrayal of Guilt",
-      "wikipedias": 5
+      "wikipedias": 5,
+      "genresChecked": "2026-12-21"
     },
     {
       "country": "US",
@@ -372,7 +413,8 @@
       "descriptionUrl": "https://www.roskilde-festival.dk/program/musik/suki-waterhouse",
       "id": "suki-waterhouse",
       "name": "Suki Waterhouse",
-      "wikipedias": 32
+      "wikipedias": 32,
+      "genresChecked": "2026-12-21"
     },
     {
       "country": "AU",
@@ -381,7 +423,12 @@
       "descriptionUrl": "https://www.roskilde-festival.dk/program/musik/tame-impala",
       "id": "tame-impala",
       "name": "Tame Impala",
-      "wikipedias": 43
+      "wikipedias": 43,
+      "genres": [
+        "psychedelic rock",
+        "alternative rock",
+        "psychedelic pop"
+      ]
     },
     {
       "country": "AU",
@@ -390,7 +437,12 @@
       "descriptionUrl": "https://www.roskilde-festival.dk/program/musik/the-avalanches",
       "id": "the-avalanches",
       "name": "The Avalanches",
-      "wikipedias": 16
+      "wikipedias": 16,
+      "genres": [
+        "electronic music",
+        "sampledelia",
+        "dance music"
+      ]
     },
     {
       "country": "US",
@@ -399,7 +451,10 @@
       "descriptionUrl": "https://www.roskilde-festival.dk/program/musik/the-war-on-drugs",
       "id": "the-war-on-drugs",
       "name": "The War On Drugs",
-      "wikipedias": 19
+      "wikipedias": 19,
+      "genres": [
+        "alternative rock"
+      ]
     },
     {
       "country": "US",
@@ -408,7 +463,11 @@
       "descriptionUrl": "https://www.roskilde-festival.dk/program/musik/thundercat",
       "id": "thundercat",
       "name": "Thundercat",
-      "wikipedias": 16
+      "wikipedias": 16,
+      "genres": [
+        "electronic music",
+        "neo soul"
+      ]
     },
     {
       "country": "US",
@@ -417,7 +476,8 @@
       "descriptionUrl": "https://www.roskilde-festival.dk/program/musik/twisted-teens",
       "id": "twisted-teens",
       "name": "Twisted Teens",
-      "wikipedias": 1
+      "wikipedias": 1,
+      "genresChecked": "2026-12-21"
     },
     {
       "country": "US",
@@ -444,7 +504,8 @@
       "descriptionUrl": "https://www.roskilde-festival.dk/program/musik/violet-grohl",
       "id": "violet-grohl",
       "name": "Violet Grohl",
-      "wikipedias": 4
+      "wikipedias": 4,
+      "genresChecked": "2026-12-21"
     },
     {
       "country": "UK",
@@ -453,7 +514,12 @@
       "descriptionUrl": "https://www.roskilde-festival.dk/program/musik/westside-cowboy",
       "id": "westside-cowboy",
       "name": "Westside Cowboy",
-      "wikipedias": 4
+      "wikipedias": 4,
+      "genres": [
+        "indie rock",
+        "alternative country",
+        "americana"
+      ]
     },
     {
       "country": "CO",

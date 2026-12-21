@@ -130,7 +130,8 @@
       "descriptionUrl": "https://da.wikipedia.org/wiki/Lamin",
       "id": "lamin",
       "name": "Lamin",
-      "wikipedias": 3
+      "wikipedias": 3,
+      "genresChecked": "2026-12-21"
     },
     {
       "description": "Lilly Palmer tager techno fra undergrunden til hovedscenen",
@@ -138,7 +139,8 @@
       "descriptionUrl": "https://www.tinderbox.dk/artister/lilly-palmer-2/",
       "id": "lilly-palmer",
       "name": "LILLY PALMER",
-      "wikipedias": 4
+      "wikipedias": 4,
+      "genresChecked": "2026-12-21"
     },
     {
       "description": "Lisa Ekdahl er en svensk sanger og sangskriver inden for pop-genren. Hendes musik blander folk og latin-jazz, og hun har også udgivet jazznumre sammen med Peter Nordahl Trio. Hun har ofte spillet koncerter i Danmark og har mange fans der.",
@@ -159,7 +161,8 @@
       "id": "mille",
       "name": "Mille",
       "descriptionChecked": "2026-12-19",
-      "wikipedias": 1
+      "wikipedias": 1,
+      "genresChecked": "2026-12-21"
     },
     {
       "description": "Myles Smith er en britisk sanger, der arbejder inden for folk‑pop, folk og pop. Han er kendt for singlerne \"Stargazing\" og \"Nice to Meet You\" samt sit debutalbum My Mess, My Heart, My Life.",
@@ -202,7 +205,8 @@
       "descriptionUrl": "https://www.tinderbox.dk/artister/rune-rask-2/",
       "id": "rune-rask",
       "name": "Rune Rask",
-      "wikipedias": 1
+      "wikipedias": 1,
+      "genresChecked": "2026-12-21"
     },
     {
       "description": "Det svenske mafiamedlem går solo på Magicbox",
@@ -210,7 +214,10 @@
       "descriptionUrl": "https://www.tinderbox.dk/artister/sebastian-ingrosso-2/",
       "id": "sebastian-ingrosso",
       "name": "Sebastian Ingrosso",
-      "wikipedias": 28
+      "wikipedias": 28,
+      "genres": [
+        "house music"
+      ]
     },
     {
       "description": "Siavash Memaran-Torbati, født 16. december 1984 i Teheran, Iran, er bedre kendt som Sivas eller S!vas. Han er en dansk rapper med iranske rødder.",
@@ -264,7 +271,8 @@
       "id": "von-quar",
       "name": "Von Quar",
       "descriptionChecked": "2026-12-19",
-      "wikipedias": 0
+      "wikipedias": 0,
+      "genresChecked": "2026-12-21"
     }
   ],
   "performances": [
