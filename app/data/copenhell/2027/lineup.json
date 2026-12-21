@@ -42,7 +42,8 @@
       "description": "Babe Haven er et band fra North Carolina, der blander 90'ernes feministiske punk med tunge riffs og kombinerer elementer fra riot grrrl, nu metal, thrash og hardcore. Teksterne omhandler sexisme, LGBT+-spørgsmål og kvinders rolle i en mandsdomineret rockverden med humor og optimisme. De har delt scene med Mannequin Pussy, Otoboke Beaver og Soft Play.",
       "descriptionSource": "AI-sammenfattet fra festivalens side (openai/gpt-oss-120b)",
       "descriptionUrl": "https://copenhell.dk/artist/babe-haven-2/",
-      "wikipedias": 0
+      "wikipedias": 0,
+      "genresChecked": "2026-12-21"
     },
     {
       "id": "bad-breeding-2",
@@ -109,7 +110,8 @@
       "description": "COILGUNS er et schweizisk punk-noise-band med rød punk og ekstatisk noiserock. De kommer fra DIY-hardcorescenen, men deres lyd beskrives som sofistikeret, progressiv post-rock-metal med lag på lag og store dynamiske skift.",
       "descriptionSource": "AI-sammenfattet fra festivalens side (openai/gpt-oss-120b)",
       "descriptionUrl": "https://copenhell.dk/artist/coilguns-2/",
-      "wikipedias": 0
+      "wikipedias": 0,
+      "genresChecked": "2026-12-21"
     },
     {
       "id": "cold-culture-2",
@@ -240,7 +242,8 @@
       "description": "Home Front er et canadisk post‑punk band fra Edmonton, Alberta. Bandet blev dannet af Graeme McKinnon og Clint Frazier og udgiver musik med både punk‑ og new‑wave‑indflydelser.",
       "descriptionSource": "AI-sammenfattet fra Wikipedia (openai/gpt-oss-120b)",
       "descriptionUrl": "https://en.wikipedia.org/wiki/Home_Front_(band)",
-      "wikipedias": 2
+      "wikipedias": 2,
+      "genresChecked": "2026-12-21"
     },
     {
       "id": "humanitys-last-breath-2",
@@ -333,7 +336,8 @@
       "description": "Ladrones er et mexicansk heavy metal-band fra Guadalajara. Bandet kombinerer metal med hip‑hop og regional mexicansk musik og består af vokalisterne Zxmyr og Cirujano Resendez, guitarist José Macario og trommeslageren Diego Zornoza.",
       "descriptionSource": "AI-sammenfattet fra Wikipedia (openai/gpt-oss-120b)",
       "descriptionUrl": "https://en.wikipedia.org/wiki/Ladrones_(band)",
-      "wikipedias": 2
+      "wikipedias": 2,
+      "genresChecked": "2026-12-21"
     },
     {
       "id": "lynyrd-skynyrd-2",
@@ -385,7 +389,8 @@
       "description": "Ondt Blod er et samisk band fra Kirkenes i det nordøstlige Norge, der spiller melodisk hardcore med elementer af metalcore, post-metal og pop-punk. Forsanger Aslak Heika Hætta Bjørn bruger musikken som et opråb for samernes rettigheder og mod kolonisering og undertrykkelse.",
       "descriptionSource": "AI-sammenfattet fra festivalens side (openai/gpt-oss-120b)",
       "descriptionUrl": "https://copenhell.dk/artist/ondt-blod-2/",
-      "wikipedias": 0
+      "wikipedias": 0,
+      "genresChecked": "2026-12-21"
     },
     {
       "id": "onslaught",
@@ -528,7 +533,11 @@
       "description": "SUBLIME blev dannet i Long Beach, Californien, af Bradley Nowell, Eric Wilson og Bud Gaugh. Bandet kombinerer punk, ska, reggae og hiphop og har i 2024 genforenet sig med Jakob Nowell på vokal. I 2026 udgav de albumet Until the Sun Explodes med gæster fra Bad Brains og Pennywise.",
       "descriptionSource": "AI-sammenfattet fra festivalens side (openai/gpt-oss-120b)",
       "descriptionUrl": "https://copenhell.dk/artist/sublime/",
-      "wikipedias": 27
+      "wikipedias": 27,
+      "genres": [
+        "ska punk",
+        "reggae rock"
+      ]
     },
     {
       "id": "sunken-2",
@@ -552,7 +561,8 @@
       "description": "The Barbarians of California er et amerikansk post-hardcore band fra Los Angeles. Bandet blev startet af Aaron Bruno og er en spinoff af Awolnation.",
       "descriptionSource": "AI-sammenfattet fra Wikipedia (openai/gpt-oss-120b)",
       "descriptionUrl": "https://en.wikipedia.org/wiki/The_Barbarians_of_California",
-      "wikipedias": 1
+      "wikipedias": 1,
+      "genresChecked": "2026-12-21"
     },
     {
       "id": "the-dark-fm",
