@@ -18,7 +18,8 @@
 
 ## Struktur
 - `festivals/<id>/config.json` – én pr. festival (schema: `schemas/festival.schema.json`)
-- `site.json` – fælles indstillinger (fx tidspunkt for nyheder; ingen persondata); bygges til `app/data/site.json`
+- `site.json` – fælles indstillinger (fx tidspunkt for nyheder, `timeZone` for festivalernes lokale tid – valideres
+  i build; ingen persondata); bygges til `app/data/site.json`
 - `schemas/` – JSON-schemas for config og genererede data
 - `scripts/build.mjs` – genererer data, manifester og festivalsider fra configs
 - `scripts/build_icons.py` – genererer PNG-ikoner (192/512/180) pr. festival (monogram) og til appen (fra
@@ -40,7 +41,8 @@
 - `app/` – statisk PWA, udgives på GitHub Pages
   - `index.html` – festivalvælger; `f/<id>/index.html` – festivalside med eget manifest (eget hjemmeskærmsikon)
   - `js/core.js` (data og tema), `js/app.js` (vælger), `js/festival.js` (festivalside), `js/install.js` (genveje)
-  - `js/schedule.js` (programlogik uden DOM, testes i Node), `js/program.js` (dagsplan, tidslinje, Min plan – specs/008)
+  - `js/schedule.js` (programlogik uden DOM, testes i Node), `js/program.js` (dagsplan, tidslinje, Min plan – specs/008;
+    »Vis min plan« `#min-plan` – specs/013), `js/countdown.js` (nedtællingsbaren nu/næste – specs/013)
   - `js/plans.js` (delte planer: initialer, plan-link `#plan=`, venners farver – specs/005 rev. 1; UI i `program.js`);
   `js/qr.js` (QR-encoder uden afhængigheder til plan-linket – specs/005 FR-006);
   `js/rumours.js` (Rygtebørsen: store navne fra de andre festivalers programmer, uden DOM – specs/011; UI i `festival.js`);

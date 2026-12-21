@@ -33,6 +33,11 @@ if (JSON.stringify(site).includes('@')) {
   console.error('site.json: ingen e-mailadresser (constitution IV)');
   process.exit(1);
 }
+// The festivals' local clock for »Min plan« (spec 013) – an IANA zone the browser knows.
+if (!site.timeZone || !Intl.supportedValuesOf('timeZone').includes(site.timeZone)) {
+  console.error('site.json: timeZone skal være en IANA-tidszone, fx Europe/Copenhagen (spec 013)');
+  process.exit(1);
+}
 if (site.ai?.endpoint && !/^https:\/\/[^\s/]+\/\S*$/.test(site.ai.endpoint)) {
   console.error('site.json: ai.endpoint skal være en https-adresse (Workeren, spec 006) eller tom');
   process.exit(1);

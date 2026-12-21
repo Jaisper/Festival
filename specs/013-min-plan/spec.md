@@ -26,9 +26,11 @@ Som festivalgænger med en plan vil jeg trykke »Vis min plan« og kun se mine e
   - flere koncerter samme tid (overlap) vises som »Næste: A · Orange / B · Arena« med samme nedtælling.
 - **FR-004** Før festivalen: baren tæller ned til planens første tidsatte koncert (»om 187 dage«). Er der ingen tider
   endnu, tæller den ned til festivalens første dag og siger, at spilletiderne ikke er ude (constitution II – ingen
-  gættede tider). Efter planens sidste koncert: »Din plan er slut – tak for i år.«
-- **FR-005** Tider er festivalens lokale tid (Danmark): en koncert kl. 01:00 på »fredag« er natten til lørdag (samme
-  regel som programmet, spec 008). Nedtællingen regnes mod telefonens ur, også hvis telefonen står i en anden tidszone.
+  gættede tider). Er alt med tid i planen spillet, men festivalen ikke slut: »Ikke flere koncerter med tid i din plan
+  lige nu.« Først efter festivalens sidste nat: »Din plan er slut – tak for i år.«
+- **FR-005** Tider er festivalens lokale tid (Danmark). Natten hører til festivaldagen før – ejeren: »nat – samme dag –
+  helt frem til 04:00« (programmets regel fra spec 008 går til 05:59, så den dækker): en koncert kl. 01:00 eller 04:00
+  på »fredag« er natten til lørdag. Nedtællingen regnes mod telefonens ur, også hvis telefonen står i en anden tidszone.
 - **FR-006** Nedtællingen opdateres hvert 30. sekund (hvert sekund det sidste minut) og når siden bliver synlig igen.
   Den kører kun, mens Min plan vises (sparer strøm).
 - **FR-007** Overlap: to koncerter i planen, der spiller samtidig, markeres i listen med »Overlapper med …«, så man kan

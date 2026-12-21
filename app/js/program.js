@@ -3,7 +3,8 @@
 // initials (spec 005 rev. 1) – friends' plans opened from such links show as coloured initials on the cards.
 // The plan is stored locally per festival and year (constitution IV). Knows no festival by name (constitution I).
 import { el } from './core.js';
-import { buildProgram, timeline, planKey, planText, spotifySearch, formatDate, clock, SLOT, UNCONFIRMED } from './schedule.js';
+import { buildProgram, timeline, planKey, planText, spotifySearch, formatDate, clock, SLOT, UNCONFIRMED, myPlan, planSlots, overlaps, endClock } from './schedule.js';
+import { countdownBar } from './countdown.js';
 import { qrSvg } from './qr.js';
 import { cleanInitials, encodePlan, decodePlan, planFromHash, addFriend, inkOn, meKey, friendsKey, planFile, planFileName, readPlanText } from './plans.js';
 
@@ -29,7 +30,8 @@ function savePlan(key, plan) {
 const count = (n) => (n === 1 ? '1 navn' : `${n} navne`);
 
 // likes (optional): { has(artistId), toggle(artistId) } – the ♥ that feeds the AI recommender (spec 006).
-export function renderProgram({ festival, lineup, likes = null }) {
+// timeZone: the festival's local clock (site.json), for »Min plan« and its countdown (spec 013).
+export function renderProgram({ festival, lineup, likes = null, timeZone = 'Europe/Copenhagen' }) {
   const program = buildProgram(lineup);
   const key = planKey(festival.id, lineup.year);
   const plan = loadPlan(key);
@@ -83,10 +85,59 @@ export function renderProgram({ festival, lineup, likes = null }) {
   // Import a friend's plan file (spec 005 rev. 2): our JSON, or any text with a plan link in it.
   const fileInput = el('input', { type: 'file', accept: '.json,application/json,text/plain', hidden: true, onchange: importFile });
   const importBtn = el('button', { class: 'btn btn-small btn-ghost', type: 'button', onclick: () => fileInput.click() }, 'Importér');
-  const planBar = el('div', { class: 'plan-bar' }, planCount, shareBtn, importBtn, fileInput);
+  // »Min plan« (spec 013): only the plan's performances, with a countdown to the next one at the top.
+  const PLAN_HASH = '#min-plan';
+  const fullView = el('div', { class: 'program-full' });
+  const planView = el('div', { class: 'program-mine', hidden: true });
+  const countdown = countdownBar({ getSlots: () => planSlots(program, plan, timeZone), timeZone, edition: festival.edition });
+  countdown.node.hidden = true;
+  const mineBtn = el('button', { class: 'btn btn-small btn-ghost mine-toggle', type: 'button', 'aria-pressed': 'false', onclick: () => showMine(planView.hidden) });
+  const planBar = el('div', { class: 'plan-bar' }, planCount, mineBtn, shareBtn, importBtn, fileInput, countdown.node);
+
+  function showMine(on) {
+    on = on && plan.size > 0;
+    planView.hidden = !on;
+    fullView.hidden = on;
+    countdown.node.hidden = !on;
+    mineBtn.setAttribute('aria-pressed', String(on));
+    mineBtn.textContent = on ? 'Vis hele programmet' : 'Vis min plan';
+    if (on) {
+      drawMine();
+      countdown.start();
+    } else countdown.stop();
+    const hash = on ? PLAN_HASH : '';
+    if ((location.hash === PLAN_HASH) !== on) history.replaceState(null, '', location.pathname + location.search + hash);
+  }
+
+  function drawMine() {
+    const mine = myPlan(program, plan);
+    const clash = overlaps(planSlots(program, plan, timeZone));
+    const note = (i) => (clash.has(i.id) ? el('p', { class: 'overlap-note' }, `⚠ Overlapper med ${clash.get(i.id).join(' og ')}`) : null);
+    const cards = (items) => el('div', { class: 'band-list mine-list' }, items.map((i) => [card(i, { showStage: true, until: true }), note(i)]));
+    planView.replaceChildren(
+      ...mine.days.map((day) => el('section', { class: 'day', 'aria-label': day.label },
+        el('header', { class: 'day-header' },
+          el('h2', { class: 'day-name' }, day.label),
+          day.date ? el('span', { class: 'day-date' }, formatDate(day.date)) : null,
+          el('span', { class: 'day-count' }, count(day.timed.length + day.untimed.length))),
+        day.timed.length ? cards(day.timed) : null,
+        day.untimed.length ? [el('h3', { class: 'stage-name tba' }, 'Tid kommer senere'), cards(day.untimed)] : null)),
+      mine.undated.length
+        ? el('section', { class: 'day', 'aria-label': 'Dag annonceres senere' },
+          el('header', { class: 'day-header' }, el('h2', { class: 'day-name' }, 'Dag annonceres senere'),
+            el('span', { class: 'day-count' }, count(mine.undated.length))),
+          cards(mine.undated))
+        : [],
+    );
+    countdown.refresh();
+  }
 
   function updatePlanBar() {
     planCount.textContent = plan.size ? `📅 Min plan: ${count(plan.size)}` : '📅 Tryk på + for at lægge et navn i din plan';
+    mineBtn.hidden = !plan.size;
+    if (!plan.size && !planView.hidden) showMine(false);
+    else if (!planView.hidden) drawMine();
+    else mineBtn.textContent = 'Vis min plan';
     if (!qrBox.hidden) showQr(true, { quiet: true });
   }
 
@@ -260,11 +311,11 @@ export function renderProgram({ festival, lineup, likes = null }) {
     btn.textContent = on ? '📅' : '+';
   }
 
-  function card(item, { showStage = false, style } = {}) {
+  function card(item, { showStage = false, style, until = false } = {}) {
     // Only the + button adds to the plan (owner's wish): a tap on the card or the name never does.
     const node = el('div', { class: 'band', 'data-id': item.id, 'data-artist': item.artistId, id: item.id, style },
     el('div', { class: 'band-main' },
-      item.start ? el('span', { class: 'band-time' }, item.start) : null,
+      item.start ? el('span', { class: 'band-time' }, until ? `${item.start}–${endClock(item)}` : item.start) : null,
       el('a', { class: 'band-name', href: item.url, target: '_blank', rel: 'noopener' }, item.name,
         item.unconfirmed ? el('span', { class: 'unconfirmed', title: UNCONFIRMED }, ' ?', el('span', { class: 'sr-only' }, ` (${UNCONFIRMED})`)) : null),
       el('span', { class: 'band-friends', hidden: true }),
@@ -348,10 +399,7 @@ export function renderProgram({ festival, lineup, likes = null }) {
       body);
   }
 
-  updatePlanBar();
-  root.append(
-    planBar,
-    panel,
+  fullView.append(
     ...program.days.map(daySection),
     program.undated.length
       ? el('section', { class: 'day', 'aria-label': 'Dag annonceres senere' },
@@ -360,6 +408,9 @@ export function renderProgram({ festival, lineup, likes = null }) {
           el('span', { class: 'day-count' }, count(program.undated.length))),
         el('div', { class: 'band-list' }, program.undated.map((i) => card(i, { showStage: true }))))
       : '');
+  updatePlanBar();
+  root.append(planBar, panel, planView, fullView);
+  if (location.hash === PLAN_HASH) showMine(true);
   importFromLink();
   paintFriends();
   return root;
