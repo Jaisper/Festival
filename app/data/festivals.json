@@ -33,6 +33,13 @@
         "brand": "#0a0a0a",
         "onBrand": "#f0ebe4",
         "bg": "#0a0a0a",
+        "sky": [
+          "#0a0a0a",
+          "#0b1026",
+          "#121a4a"
+        ],
+        "skyGlow": "#3d5bff",
+        "skyDepth": "#1d2a8a",
         "surface": "#161616",
         "text": "#f0ebe4",
         "muted": "#a39e97",

@@ -24,12 +24,14 @@ export function inks(theme) {
 
 // Sky (theme.sky, 2–4 colours flowing across a festival page) with gloss: a warm highlight at the top, a deep glow at
 // the bottom edge and a soft vignette – like the glowing sun in the app icon. Shared with scripts/build.mjs.
-export const GLOSS = 'radial-gradient(90% 55% at 20% -5%, rgba(255, 214, 90, .42), transparent 60%), '
-  + 'radial-gradient(120% 70% at 100% 110%, rgba(70, 10, 110, .45), transparent 65%), '
+const rgba = (hex, a) => `rgba(${[0, 2, 4].map((i) => parseInt(hex.slice(1 + i, 3 + i), 16)).join(', ')}, ${a})`;
+// theme.skyGlow: the highlight's colour (default warm sun yellow); theme.skyDepth: the glow at the bottom edge (default violet).
+export const gloss = (theme) => `radial-gradient(90% 55% at 20% -5%, ${rgba(theme.skyGlow ?? '#ffd65a', 0.42)}, transparent 60%), `
+  + `radial-gradient(120% 70% at 100% 110%, ${rgba(theme.skyDepth ?? '#460a6e', 0.45)}, transparent 65%), `
   + 'radial-gradient(150% 110% at 50% 35%, transparent 55%, rgba(25, 0, 45, .28) 100%)';
 // With a sky the cards get a soft sheen at the top.
 export const CARD_GLOSS = 'linear-gradient(180deg, rgba(255, 255, 255, .16), rgba(255, 255, 255, 0) 60%)';
 export const hasSky = (theme) => theme.sky?.length >= 2;
-export const skyCss = (theme) => (hasSky(theme) ? `${GLOSS}, linear-gradient(165deg, ${theme.sky.join(', ')})` : 'none');
+export const skyCss = (theme) => (hasSky(theme) ? `${gloss(theme)}, linear-gradient(165deg, ${theme.sky.join(', ')})` : 'none');
 // With a sky, the sticky plan bar is see-through (blurred) instead of a solid block of --bg.
 export const barBg = (theme) => `color-mix(in srgb, ${theme.bg} 45%, transparent)`;
