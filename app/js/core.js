@@ -9,14 +9,18 @@ export async function loadFestivals() {
   return (await res.json()).festivals;
 }
 
-const THEME_KEYS = { brand: 'brand', onBrand: 'on-brand', bg: 'bg', surface: 'surface', text: 'text', muted: 'muted', accent: 'accent', onAccent: 'on-accent', highlight: 'highlight', mark: 'mark' };
+const THEME_KEYS = { brand: 'brand', onBrand: 'on-brand', bg: 'bg', surface: 'surface', text: 'text', muted: 'muted', accent: 'accent', onAccent: 'on-accent', highlight: 'highlight', mark: 'mark', onSurface: 'on-surface', mutedOnSurface: 'on-surface-muted' };
+
+const withDefaults = (theme) => ({ ...theme, onSurface: theme.onSurface ?? theme.text, mutedOnSurface: theme.mutedOnSurface ?? theme.muted });
 
 export function themeStyle(theme) {
+  theme = withDefaults(theme);
   const { time, pop } = inks(theme);
   return [...Object.entries(THEME_KEYS).filter(([k]) => theme[k]).map(([k, css]) => `--${css}:${theme[k]}`), `--time:${time}`, `--pop:${pop}`].join(';');
 }
 
 export function applyTheme(theme) {
+  theme = withDefaults(theme);
   for (const [k, css] of Object.entries(THEME_KEYS)) {
     if (theme[k]) document.documentElement.style.setProperty(`--${css}`, theme[k]);
     else document.documentElement.style.removeProperty(`--${css}`);
