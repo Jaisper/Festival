@@ -1,0 +1,191 @@
+{
+  "festival": "heartland",
+  "year": 2027,
+  "source": "https://open.spotify.com/playlist/6NTSn40fA1VNjlHyvGD3ei",
+  "baseline": "2026-12-21",
+  "artists": [
+    {
+      "id": "alex-warren",
+      "name": "Alex Warren",
+      "wikipedias": 23
+    },
+    {
+      "id": "artigeardit",
+      "name": "Artigeardit",
+      "wikipedias": 4
+    },
+    {
+      "id": "buena-vista-all-stars",
+      "name": "Buena Vista All Stars",
+      "reachChecked": "2026-12-21"
+    },
+    {
+      "id": "cara-delevingne",
+      "name": "Cara Delevingne",
+      "wikipedias": 55
+    },
+    {
+      "id": "christopher",
+      "name": "Christopher",
+      "reachChecked": "2026-12-21"
+    },
+    {
+      "id": "emma-sehested-hoeg",
+      "name": "Emma Sehested Høeg",
+      "reachChecked": "2026-12-21"
+    },
+    {
+      "id": "jada",
+      "name": "Jada",
+      "reachChecked": "2026-12-21"
+    },
+    {
+      "id": "jamie-miller",
+      "name": "Jamie Miller",
+      "reachChecked": "2026-12-21"
+    },
+    {
+      "id": "jennifer-lopez",
+      "name": "Jennifer Lopez",
+      "wikipedias": 123
+    },
+    {
+      "id": "massive-attack",
+      "name": "Massive Attack",
+      "wikipedias": 45
+    },
+    {
+      "id": "public-enemy",
+      "name": "Public Enemy",
+      "wikipedias": 52
+    },
+    {
+      "id": "soren-huss",
+      "name": "Søren Huss",
+      "wikipedias": 2
+    },
+    {
+      "id": "thee-sacred-souls",
+      "name": "Thee Sacred Souls",
+      "wikipedias": 3
+    },
+    {
+      "id": "thomas-helmig",
+      "name": "Thomas Helmig",
+      "wikipedias": 6
+    },
+    {
+      "id": "zar-paulo",
+      "name": "Zar Paulo",
+      "wikipedias": 1
+    }
+  ],
+  "performances": [
+    {
+      "id": "heartland-2027-alex-warren",
+      "artistId": "alex-warren",
+      "status": "announced",
+      "firstSeen": "2026-12-21",
+      "url": "https://heartlandfestival.dk/program/"
+    },
+    {
+      "id": "heartland-2027-artigeardit",
+      "artistId": "artigeardit",
+      "status": "announced",
+      "firstSeen": "2026-12-21",
+      "url": "https://heartlandfestival.dk/program/"
+    },
+    {
+      "id": "heartland-2027-buena-vista-all-stars",
+      "artistId": "buena-vista-all-stars",
+      "status": "announced",
+      "firstSeen": "2026-12-21",
+      "url": "https://heartlandfestival.dk/program/"
+    },
+    {
+      "id": "heartland-2027-cara-delevingne",
+      "artistId": "cara-delevingne",
+      "status": "announced",
+      "firstSeen": "2026-12-21",
+      "url": "https://heartlandfestival.dk/program/"
+    },
+    {
+      "id": "heartland-2027-christopher",
+      "artistId": "christopher",
+      "status": "announced",
+      "firstSeen": "2026-12-21",
+      "url": "https://heartlandfestival.dk/program/"
+    },
+    {
+      "id": "heartland-2027-emma-sehested-hoeg",
+      "artistId": "emma-sehested-hoeg",
+      "status": "announced",
+      "firstSeen": "2026-12-21",
+      "url": "https://heartlandfestival.dk/program/"
+    },
+    {
+      "id": "heartland-2027-jada",
+      "artistId": "jada",
+      "status": "announced",
+      "firstSeen": "2026-12-21",
+      "url": "https://heartlandfestival.dk/program/"
+    },
+    {
+      "id": "heartland-2027-jamie-miller",
+      "artistId": "jamie-miller",
+      "status": "announced",
+      "firstSeen": "2026-12-21",
+      "url": "https://heartlandfestival.dk/program/"
+    },
+    {
+      "id": "heartland-2027-jennifer-lopez",
+      "artistId": "jennifer-lopez",
+      "status": "announced",
+      "firstSeen": "2026-12-21",
+      "url": "https://heartlandfestival.dk/program/"
+    },
+    {
+      "id": "heartland-2027-massive-attack",
+      "artistId": "massive-attack",
+      "status": "announced",
+      "firstSeen": "2026-12-21",
+      "url": "https://heartlandfestival.dk/program/"
+    },
+    {
+      "id": "heartland-2027-public-enemy",
+      "artistId": "public-enemy",
+      "status": "announced",
+      "firstSeen": "2026-12-21",
+      "url": "https://heartlandfestival.dk/program/"
+    },
+    {
+      "id": "heartland-2027-soren-huss",
+      "artistId": "soren-huss",
+      "status": "announced",
+      "firstSeen": "2026-12-21",
+      "url": "https://heartlandfestival.dk/program/"
+    },
+    {
+      "id": "heartland-2027-thee-sacred-souls",
+      "artistId": "thee-sacred-souls",
+      "status": "announced",
+      "firstSeen": "2026-12-21",
+      "url": "https://heartlandfestival.dk/program/"
+    },
+    {
+      "id": "heartland-2027-thomas-helmig",
+      "artistId": "thomas-helmig",
+      "status": "announced",
+      "firstSeen": "2026-12-21",
+      "url": "https://heartlandfestival.dk/program/"
+    },
+    {
+      "id": "heartland-2027-zar-paulo",
+      "artistId": "zar-paulo",
+      "status": "announced",
+      "firstSeen": "2026-12-21",
+      "url": "https://heartlandfestival.dk/program/"
+    }
+  ],
+  "checked": "2026-12-21"
+}

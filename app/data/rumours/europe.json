@@ -1,0 +1,4622 @@
+{
+  "checked": "2026-12-21",
+  "source": "MusicBrainz",
+  "window": {
+    "from": "2027-05-19",
+    "to": "2027-08-22"
+  },
+  "artists": [
+    {
+      "name": "Lordi",
+      "mbid": "b5b4ba6e-6e34-4669-a33b-0d813b4c3d83",
+      "wikipedias": 142,
+      "genres": [
+        "heavy metal music",
+        "shock rock",
+        "pop metal",
+        "hard rock"
+      ],
+      "shows": [
+        {
+          "festival": "Sweden Rock Festival 2027",
+          "date": "2027-06-09",
+          "city": "Norje",
+          "url": "https://musicbrainz.org/event/88ab09ed-c01d-447f-b6f9-53e2ded67def"
+        }
+      ]
+    },
+    {
+      "name": "Judas Priest",
+      "mbid": "6b335658-22c8-485d-93de-0bc29a1d0349",
+      "wikipedias": 80,
+      "genres": [
+        "heavy metal music",
+        "traditional heavy metal"
+      ],
+      "shows": [
+        {
+          "festival": "Hellfest 2027",
+          "date": "2027-06-19",
+          "city": "Clisson",
+          "url": "https://musicbrainz.org/event/7402c945-738c-4de8-b6f3-96c4f27b5486"
+        },
+        {
+          "festival": "Tons of Rock 2027",
+          "date": "2027-06-23",
+          "city": "Halden",
+          "url": "https://musicbrainz.org/event/55003fc3-fdc9-4077-84b7-073024411b88"
+        },
+        {
+          "festival": "Masters of Rock 2027",
+          "date": "2027-07-08",
+          "city": "Vizovice",
+          "url": "https://musicbrainz.org/event/f6d5da07-6426-4a12-8eb9-5697ef970a14"
+        }
+      ]
+    },
+    {
+      "name": "Sting",
+      "mbid": "7944ed53-2a58-4035-9b93-140a71e41c34",
+      "wikipedias": 80,
+      "genres": [
+        "jazz",
+        "reggae",
+        "rock music",
+        "pop music"
+      ],
+      "shows": [
+        {
+          "festival": "Pinkpop Festival 2027",
+          "date": "2027-06-19",
+          "city": "Schaesberg",
+          "url": "https://musicbrainz.org/event/e473e171-f9de-486b-a8aa-f2c468e84512"
+        }
+      ]
+    },
+    {
+      "name": "Muse",
+      "mbid": "9c9f1380-2516-4fc9-a3e6-f9f61941d090",
+      "wikipedias": 76,
+      "genres": [
+        "alternative rock",
+        "rock music",
+        "alternative metal",
+        "progressive rock"
+      ],
+      "shows": [
+        {
+          "festival": "Hurricane Festival 2027",
+          "date": "2027-06-18",
+          "city": "Scheeßel",
+          "url": "https://musicbrainz.org/event/3e5626e2-8e28-4126-8a5c-9637f8c10e28"
+        },
+        {
+          "festival": "Southside 2027",
+          "date": "2027-06-18",
+          "city": "Neuhausen ob Eck",
+          "url": "https://musicbrainz.org/event/675127cc-2c4d-49df-bb4b-159687733f88"
+        }
+      ]
+    },
+    {
+      "name": "Scorpions",
+      "mbid": "c3cceeed-3332-4cf0-8c4c-bbde425147b6",
+      "wikipedias": 75,
+      "genres": [
+        "hard rock",
+        "heavy metal music"
+      ],
+      "shows": [
+        {
+          "festival": "Tons of Rock 2027",
+          "date": "2027-06-23",
+          "city": "Halden",
+          "url": "https://musicbrainz.org/event/55003fc3-fdc9-4077-84b7-073024411b88"
+        }
+      ]
+    },
+    {
+      "name": "Alice Cooper",
+      "mbid": "ee58c59f-8e7f-4430-b8ca-236c4d3745ae",
+      "wikipedias": 74,
+      "genres": [
+        "rock music",
+        "heavy metal music",
+        "hard rock",
+        "glam rock"
+      ],
+      "shows": [
+        {
+          "festival": "Sweden Rock Festival 2027",
+          "date": "2027-06-09",
+          "city": "Norje",
+          "url": "https://musicbrainz.org/event/88ab09ed-c01d-447f-b6f9-53e2ded67def"
+        }
+      ]
+    },
+    {
+      "name": "Evanescence",
+      "mbid": "f4a31f0a-51dd-4fa7-986d-3095c40c5ed9",
+      "wikipedias": 72,
+      "genres": [
+        "alternative rock",
+        "alternative metal",
+        "gothic metal",
+        "hard rock"
+      ],
+      "shows": [
+        {
+          "festival": "Greenfield Festival 2027",
+          "date": "2027-06-10",
+          "city": "Interlaken",
+          "url": "https://musicbrainz.org/event/c04c0026-2dfb-4fe4-b136-f98e688f9025"
+        },
+        {
+          "festival": "Nova Rock 2027",
+          "date": "2027-06-10",
+          "city": "Nickelsdorf",
+          "url": "https://musicbrainz.org/event/bb3f79a3-35ea-434f-a5fa-6f121405a8fe"
+        },
+        {
+          "festival": "Hellfest 2027",
+          "date": "2027-06-20",
+          "city": "Clisson",
+          "url": "https://musicbrainz.org/event/8471ea79-19f9-4b70-9202-c96de9f8edfd"
+        }
+      ]
+    },
+    {
+      "name": "The Prodigy",
+      "mbid": "4a4ee089-93b1-4470-af9a-6ff575d32704",
+      "wikipedias": 71,
+      "genres": [
+        "alternative rock",
+        "techno",
+        "electronic rock",
+        "electronica"
+      ],
+      "shows": [
+        {
+          "festival": "Pinkpop Festival 2027",
+          "date": "2027-06-18",
+          "city": "Schaesberg",
+          "url": "https://musicbrainz.org/event/47aef2de-1016-428a-8954-1f2354a19205"
+        },
+        {
+          "festival": "Hellfest 2027",
+          "date": "2027-06-19",
+          "city": "Clisson",
+          "url": "https://musicbrainz.org/event/7402c945-738c-4de8-b6f3-96c4f27b5486"
+        }
+      ]
+    },
+    {
+      "name": "blink‐182",
+      "mbid": "0743b15a-3c32-48c8-ad58-cb325350befa",
+      "wikipedias": 67,
+      "genres": [
+        "alternative rock",
+        "pop-punk"
+      ],
+      "shows": [
+        {
+          "festival": "Hellfest 2027",
+          "date": "2027-06-17",
+          "city": "Clisson",
+          "url": "https://musicbrainz.org/event/7cf7f03b-5de1-482f-a06d-4365d62dd03c"
+        },
+        {
+          "festival": "Pinkpop Festival 2027",
+          "date": "2027-06-20",
+          "city": "Schaesberg",
+          "url": "https://musicbrainz.org/event/33a5c3e0-e762-4a49-8cd4-c2f3827edfbe"
+        }
+      ]
+    },
+    {
+      "name": "Bruce Dickinson",
+      "mbid": "50698127-f6f4-4c0c-8010-db98c21100e1",
+      "wikipedias": 63,
+      "genres": [
+        "heavy metal music",
+        "traditional heavy metal"
+      ],
+      "shows": [
+        {
+          "festival": "Hellfest 2027",
+          "date": "2027-06-19",
+          "city": "Clisson",
+          "url": "https://musicbrainz.org/event/7402c945-738c-4de8-b6f3-96c4f27b5486"
+        },
+        {
+          "festival": "Rockharz Open Air 2027",
+          "date": "2027-07-07",
+          "city": "Ballenstedt",
+          "url": "https://musicbrainz.org/event/39aa7c23-a621-4a07-86b0-7c12d692ac97"
+        },
+        {
+          "festival": "Masters of Rock 2027",
+          "date": "2027-07-08",
+          "city": "Vizovice",
+          "url": "https://musicbrainz.org/event/f6d5da07-6426-4a12-8eb9-5697ef970a14"
+        }
+      ]
+    },
+    {
+      "name": "Limp Bizkit",
+      "mbid": "8f9d6bb2-dba4-4cca-9967-cc02b9f4820c",
+      "wikipedias": 63,
+      "genres": [
+        "nu metal",
+        "rapcore"
+      ],
+      "shows": [
+        {
+          "festival": "Wacken Open Air 2027",
+          "date": "2027-07-28",
+          "city": "Wacken",
+          "url": "https://musicbrainz.org/event/a5a0dae4-e035-4558-9687-b8d50e2d1740"
+        }
+      ]
+    },
+    {
+      "name": "Uriah Heep",
+      "mbid": "f1548c5b-329e-4036-921c-02213a04b525",
+      "wikipedias": 61,
+      "genres": [
+        "progressive rock",
+        "hard rock"
+      ],
+      "shows": [
+        {
+          "festival": "Sweden Rock Festival 2027",
+          "date": "2027-06-09",
+          "city": "Norje",
+          "url": "https://musicbrainz.org/event/88ab09ed-c01d-447f-b6f9-53e2ded67def"
+        }
+      ]
+    },
+    {
+      "name": "Lynyrd Skynyrd",
+      "mbid": "c544ed4d-2390-4442-a83e-1ea2883b09c8",
+      "wikipedias": 60,
+      "genres": [
+        "hard rock",
+        "southern rock",
+        "blues rock"
+      ],
+      "shows": [
+        {
+          "festival": "Tons of Rock 2027",
+          "date": "2027-06-23",
+          "city": "Halden",
+          "url": "https://musicbrainz.org/event/55003fc3-fdc9-4077-84b7-073024411b88"
+        }
+      ]
+    },
+    {
+      "name": "Dimmu Borgir",
+      "mbid": "17167af8-c1da-45cc-bba2-9d23f068b7a3",
+      "wikipedias": 59,
+      "genres": [
+        "symphonic black metal",
+        "melodic black metal"
+      ],
+      "shows": [
+        {
+          "festival": "Hellfest 2027",
+          "date": "2027-06-17",
+          "city": "Clisson",
+          "url": "https://musicbrainz.org/event/7cf7f03b-5de1-482f-a06d-4365d62dd03c"
+        }
+      ]
+    },
+    {
+      "name": "Europe",
+      "mbid": "ccfe7a3c-1a45-4984-a8d0-644549cefe61",
+      "wikipedias": 59,
+      "genres": [
+        "heavy metal music",
+        "hard rock",
+        "glam metal",
+        "speed metal"
+      ],
+      "shows": [
+        {
+          "festival": "Sweden Rock Festival 2027",
+          "date": "2027-06-09",
+          "city": "Norje",
+          "url": "https://musicbrainz.org/event/88ab09ed-c01d-447f-b6f9-53e2ded67def"
+        },
+        {
+          "festival": "Hellfest 2027",
+          "date": "2027-06-17",
+          "city": "Clisson",
+          "url": "https://musicbrainz.org/event/7cf7f03b-5de1-482f-a06d-4365d62dd03c"
+        }
+      ]
+    },
+    {
+      "name": "Slash",
+      "mbid": "5e7a7026-dfc5-4aba-8496-95140716f3db",
+      "wikipedias": 59,
+      "genres": [
+        "hard rock",
+        "traditional heavy metal",
+        "glam metal",
+        "blues rock"
+      ],
+      "shows": [
+        {
+          "festival": "Hellfest 2027",
+          "date": "2027-06-19",
+          "city": "Clisson",
+          "url": "https://musicbrainz.org/event/7402c945-738c-4de8-b6f3-96c4f27b5486"
+        },
+        {
+          "festival": "Tons of Rock 2027",
+          "date": "2027-06-23",
+          "city": "Halden",
+          "url": "https://musicbrainz.org/event/55003fc3-fdc9-4077-84b7-073024411b88"
+        },
+        {
+          "festival": "Masters of Rock 2027",
+          "date": "2027-07-08",
+          "city": "Vizovice",
+          "url": "https://musicbrainz.org/event/f6d5da07-6426-4a12-8eb9-5697ef970a14"
+        },
+        {
+          "festival": "Wacken Open Air 2027",
+          "date": "2027-07-28",
+          "city": "Wacken",
+          "url": "https://musicbrainz.org/event/a5a0dae4-e035-4558-9687-b8d50e2d1740"
+        }
+      ]
+    },
+    {
+      "name": "Amy Macdonald",
+      "mbid": "6aa40207-fec8-43a7-991d-b872a42def05",
+      "wikipedias": 58,
+      "genres": [
+        "indie pop",
+        "folk rock",
+        "soft rock"
+      ],
+      "shows": [
+        {
+          "festival": "Deichbrand Festival 2027",
+          "date": "2027-07-15",
+          "city": "Nordholz",
+          "url": "https://musicbrainz.org/event/9dbd9a41-de08-441d-9545-55f5cb459074"
+        }
+      ]
+    },
+    {
+      "name": "Children of Bodom",
+      "mbid": "f57e14e4-b030-467c-b202-539453f504ec",
+      "wikipedias": 58,
+      "genres": [
+        "melodic death metal"
+      ],
+      "shows": [
+        {
+          "festival": "Sweden Rock Festival 2027",
+          "date": "2027-06-09",
+          "city": "Norje",
+          "url": "https://musicbrainz.org/event/88ab09ed-c01d-447f-b6f9-53e2ded67def"
+        },
+        {
+          "festival": "Hellfest 2027",
+          "date": "2027-06-19",
+          "city": "Clisson",
+          "url": "https://musicbrainz.org/event/7402c945-738c-4de8-b6f3-96c4f27b5486"
+        },
+        {
+          "festival": "Wacken Open Air 2027",
+          "date": "2027-07-28",
+          "city": "Wacken",
+          "url": "https://musicbrainz.org/event/a5a0dae4-e035-4558-9687-b8d50e2d1740"
+        },
+        {
+          "festival": "Brutal Assault 30th Edition",
+          "date": "2027-08-04",
+          "city": "Jaroměř",
+          "url": "https://musicbrainz.org/event/d259358e-a891-4e54-880a-06c20bfdfbb8"
+        },
+        {
+          "festival": "Bloodstock Open Air 2027",
+          "date": "2027-08-08",
+          "city": "Walton-on-Trent",
+          "url": "https://musicbrainz.org/event/3703f8a1-d0b9-47b9-9fec-7c961d71bf86"
+        },
+        {
+          "festival": "Reload Festival 2027",
+          "date": "2027-08-12",
+          "city": "Sulingen",
+          "url": "https://musicbrainz.org/event/3bff058e-19a0-431f-ace9-b02d1c21a4a6"
+        },
+        {
+          "festival": "Summer Breeze Open Air 2027",
+          "date": "2027-08-18",
+          "city": "Dinkelsbühl",
+          "url": "https://musicbrainz.org/event/56c6398f-53a4-4aff-8ddf-42464f07e3b2"
+        },
+        {
+          "festival": "Rock the Lakes 2027",
+          "date": "2027-08-20",
+          "city": "Cudrefin",
+          "url": "https://musicbrainz.org/event/2ce9210f-977b-40ab-9f7e-0b3566a5df83"
+        }
+      ]
+    },
+    {
+      "name": "The Smashing Pumpkins",
+      "mbid": "ba0d6274-db14-4ef5-b28d-657ebde1a396",
+      "wikipedias": 58,
+      "genres": [
+        "alternative rock"
+      ],
+      "shows": [
+        {
+          "festival": "Nova Rock 2027",
+          "date": "2027-06-10",
+          "city": "Nickelsdorf",
+          "url": "https://musicbrainz.org/event/bb3f79a3-35ea-434f-a5fa-6f121405a8fe"
+        }
+      ]
+    },
+    {
+      "name": "Placebo",
+      "mbid": "847e8284-8582-4b0e-9c26-b042a4f49e57",
+      "wikipedias": 56,
+      "genres": [
+        "alternative rock",
+        "indie rock",
+        "britpop",
+        "electronic rock"
+      ],
+      "shows": [
+        {
+          "festival": "Nova Rock 2027",
+          "date": "2027-06-10",
+          "city": "Nickelsdorf",
+          "url": "https://musicbrainz.org/event/bb3f79a3-35ea-434f-a5fa-6f121405a8fe"
+        },
+        {
+          "festival": "Hurricane Festival 2027",
+          "date": "2027-06-18",
+          "city": "Scheeßel",
+          "url": "https://musicbrainz.org/event/3e5626e2-8e28-4126-8a5c-9637f8c10e28"
+        },
+        {
+          "festival": "Southside 2027",
+          "date": "2027-06-18",
+          "city": "Neuhausen ob Eck",
+          "url": "https://musicbrainz.org/event/675127cc-2c4d-49df-bb4b-159687733f88"
+        }
+      ]
+    },
+    {
+      "name": "Bullet for My Valentine",
+      "mbid": "d530dbf9-69b1-404f-98f2-0431104f5a1e",
+      "wikipedias": 53,
+      "genres": [
+        "emo",
+        "screamo",
+        "heavy metal music",
+        "hard rock"
+      ],
+      "shows": [
+        {
+          "festival": "Nova Rock 2027",
+          "date": "2027-06-10",
+          "city": "Nickelsdorf",
+          "url": "https://musicbrainz.org/event/bb3f79a3-35ea-434f-a5fa-6f121405a8fe"
+        },
+        {
+          "festival": "Hellfest 2027",
+          "date": "2027-06-20",
+          "city": "Clisson",
+          "url": "https://musicbrainz.org/event/8471ea79-19f9-4b70-9202-c96de9f8edfd"
+        }
+      ]
+    },
+    {
+      "name": "Helloween",
+      "mbid": "765774a0-2060-469b-8b7d-612eea48579b",
+      "wikipedias": 53,
+      "genres": [
+        "power metal"
+      ],
+      "shows": [
+        {
+          "festival": "Tons of Rock 2027",
+          "date": "2027-06-23",
+          "city": "Halden",
+          "url": "https://musicbrainz.org/event/55003fc3-fdc9-4077-84b7-073024411b88"
+        },
+        {
+          "festival": "Wacken Open Air 2027",
+          "date": "2027-07-28",
+          "city": "Wacken",
+          "url": "https://musicbrainz.org/event/a5a0dae4-e035-4558-9687-b8d50e2d1740"
+        },
+        {
+          "festival": "Rock the Lakes 2027",
+          "date": "2027-08-20",
+          "city": "Cudrefin",
+          "url": "https://musicbrainz.org/event/2ce9210f-977b-40ab-9f7e-0b3566a5df83"
+        }
+      ]
+    },
+    {
+      "name": "The Mars Volta",
+      "mbid": "20883363-1ea4-4d72-ad72-c0e767038f3e",
+      "wikipedias": 53,
+      "genres": [
+        "progressive rock"
+      ],
+      "shows": [
+        {
+          "festival": "Hellfest 2027",
+          "date": "2027-06-17",
+          "city": "Clisson",
+          "url": "https://musicbrainz.org/event/7cf7f03b-5de1-482f-a06d-4365d62dd03c"
+        }
+      ]
+    },
+    {
+      "name": "Tarja",
+      "mbid": "1fd8c24b-eaf3-4ee2-9931-b8130099d789",
+      "wikipedias": 52,
+      "genres": [
+        "classical music",
+        "power metal",
+        "glam metal",
+        "traditional heavy metal"
+      ],
+      "shows": [
+        {
+          "festival": "Time to Rock Festival 2027",
+          "date": "2027-07-09",
+          "city": "Skåne",
+          "url": "https://musicbrainz.org/event/ada216d7-48d6-43a5-89f2-b0f6afe2f562"
+        }
+      ]
+    },
+    {
+      "name": "Mötley Crüe",
+      "mbid": "26f07661-e115-471d-a930-206f5c89d17c",
+      "wikipedias": 51,
+      "genres": [
+        "hard rock",
+        "heavy metal music",
+        "glam metal",
+        "sleaze rock"
+      ],
+      "shows": [
+        {
+          "festival": "Sweden Rock Festival 2027",
+          "date": "2027-06-09",
+          "city": "Norje",
+          "url": "https://musicbrainz.org/event/88ab09ed-c01d-447f-b6f9-53e2ded67def"
+        },
+        {
+          "festival": "Hellfest 2027",
+          "date": "2027-06-17",
+          "city": "Clisson",
+          "url": "https://musicbrainz.org/event/7cf7f03b-5de1-482f-a06d-4365d62dd03c"
+        },
+        {
+          "festival": "Tons of Rock 2027",
+          "date": "2027-06-23",
+          "city": "Halden",
+          "url": "https://musicbrainz.org/event/55003fc3-fdc9-4077-84b7-073024411b88"
+        }
+      ]
+    },
+    {
+      "name": "5 Seconds of Summer",
+      "mbid": "830e5c4e-6b7d-431d-86ab-00c751281dc5",
+      "wikipedias": 50,
+      "genres": [
+        "pop-punk",
+        "pop rock"
+      ],
+      "shows": [
+        {
+          "festival": "Pinkpop Festival 2027",
+          "date": "2027-06-20",
+          "city": "Schaesberg",
+          "url": "https://musicbrainz.org/event/33a5c3e0-e762-4a49-8cd4-c2f3827edfbe"
+        }
+      ]
+    },
+    {
+      "name": "Arch Enemy",
+      "mbid": "e631bb92-3e2b-43e3-a2cb-b605e2fb53bd",
+      "wikipedias": 50,
+      "genres": [
+        "melodic death metal"
+      ],
+      "shows": [
+        {
+          "festival": "Sweden Rock Festival 2027",
+          "date": "2027-06-09",
+          "city": "Norje",
+          "url": "https://musicbrainz.org/event/88ab09ed-c01d-447f-b6f9-53e2ded67def"
+        },
+        {
+          "festival": "Greenfield Festival 2027",
+          "date": "2027-06-10",
+          "city": "Interlaken",
+          "url": "https://musicbrainz.org/event/c04c0026-2dfb-4fe4-b136-f98e688f9025"
+        },
+        {
+          "festival": "Nova Rock 2027",
+          "date": "2027-06-10",
+          "city": "Nickelsdorf",
+          "url": "https://musicbrainz.org/event/bb3f79a3-35ea-434f-a5fa-6f121405a8fe"
+        },
+        {
+          "festival": "Hellfest 2027",
+          "date": "2027-06-19",
+          "city": "Clisson",
+          "url": "https://musicbrainz.org/event/7402c945-738c-4de8-b6f3-96c4f27b5486"
+        },
+        {
+          "festival": "Rockharz Open Air 2027",
+          "date": "2027-07-07",
+          "city": "Ballenstedt",
+          "url": "https://musicbrainz.org/event/39aa7c23-a621-4a07-86b0-7c12d692ac97"
+        }
+      ]
+    },
+    {
+      "name": "Billy Idol",
+      "mbid": "47c8f88b-987a-4b64-9175-2b1b57809727",
+      "wikipedias": 50,
+      "genres": [
+        "hard rock",
+        "new wave",
+        "dance-rock"
+      ],
+      "shows": [
+        {
+          "festival": "Sweden Rock Festival 2027",
+          "date": "2027-06-09",
+          "city": "Norje",
+          "url": "https://musicbrainz.org/event/88ab09ed-c01d-447f-b6f9-53e2ded67def"
+        }
+      ]
+    },
+    {
+      "name": "Venom",
+      "mbid": "d2ad8774-9173-4970-8427-06b04df201c1",
+      "wikipedias": 50,
+      "genres": [
+        "heavy metal music",
+        "black metal",
+        "thrash metal",
+        "speed metal"
+      ],
+      "shows": [
+        {
+          "festival": "Hellfest 2027",
+          "date": "2027-06-19",
+          "city": "Clisson",
+          "url": "https://musicbrainz.org/event/7402c945-738c-4de8-b6f3-96c4f27b5486"
+        }
+      ]
+    },
+    {
+      "name": "Simple Plan",
+      "mbid": "b345af35-205e-4eca-8006-029e5c20127e",
+      "wikipedias": 49,
+      "genres": [
+        "pop-punk"
+      ],
+      "shows": [
+        {
+          "festival": "Nova Rock 2027",
+          "date": "2027-06-10",
+          "city": "Nickelsdorf",
+          "url": "https://musicbrainz.org/event/bb3f79a3-35ea-434f-a5fa-6f121405a8fe"
+        },
+        {
+          "festival": "Hellfest 2027",
+          "date": "2027-06-17",
+          "city": "Clisson",
+          "url": "https://musicbrainz.org/event/7cf7f03b-5de1-482f-a06d-4365d62dd03c"
+        },
+        {
+          "festival": "Hurricane Festival 2027",
+          "date": "2027-06-18",
+          "city": "Scheeßel",
+          "url": "https://musicbrainz.org/event/3e5626e2-8e28-4126-8a5c-9637f8c10e28"
+        },
+        {
+          "festival": "Southside 2027",
+          "date": "2027-06-18",
+          "city": "Neuhausen ob Eck",
+          "url": "https://musicbrainz.org/event/675127cc-2c4d-49df-bb4b-159687733f88"
+        },
+        {
+          "festival": "Tons of Rock 2027",
+          "date": "2027-06-23",
+          "city": "Halden",
+          "url": "https://musicbrainz.org/event/55003fc3-fdc9-4077-84b7-073024411b88"
+        },
+        {
+          "festival": "Jera On Air 2027",
+          "date": "2027-06-24",
+          "city": "Ysselsteyn",
+          "url": "https://musicbrainz.org/event/839d658f-63c4-494a-89a4-4112207fad19"
+        }
+      ]
+    },
+    {
+      "name": "Faith No More",
+      "mbid": "b15ebd71-a252-417d-9e1c-3e6863da68f8",
+      "wikipedias": 48,
+      "genres": [
+        "alternative metal",
+        "alternative rock"
+      ],
+      "shows": [
+        {
+          "festival": "Nova Rock 2027",
+          "date": "2027-06-10",
+          "city": "Nickelsdorf",
+          "url": "https://musicbrainz.org/event/bb3f79a3-35ea-434f-a5fa-6f121405a8fe"
+        },
+        {
+          "festival": "Hellfest 2027",
+          "date": "2027-06-19",
+          "city": "Clisson",
+          "url": "https://musicbrainz.org/event/7402c945-738c-4de8-b6f3-96c4f27b5486"
+        },
+        {
+          "festival": "Tons of Rock 2027",
+          "date": "2027-06-23",
+          "city": "Halden",
+          "url": "https://musicbrainz.org/event/55003fc3-fdc9-4077-84b7-073024411b88"
+        }
+      ]
+    },
+    {
+      "name": "Korpiklaani",
+      "mbid": "50eec634-7c42-41ee-9b1f-b41d9ca28b26",
+      "wikipedias": 48,
+      "genres": [
+        "folk metal"
+      ],
+      "shows": [
+        {
+          "festival": "Rockharz Open Air 2027",
+          "date": "2027-07-07",
+          "city": "Ballenstedt",
+          "url": "https://musicbrainz.org/event/39aa7c23-a621-4a07-86b0-7c12d692ac97"
+        },
+        {
+          "festival": "Rock Castle Open Air 2027",
+          "date": "2027-08-12",
+          "city": "Jihomoravský kraj",
+          "url": "https://musicbrainz.org/event/b853ee32-c4b9-4410-a44a-b917f8bdf475"
+        }
+      ]
+    },
+    {
+      "name": "Marilyn Manson",
+      "mbid": "5dfdca28-9ddc-4853-933c-8bc97d87beec",
+      "wikipedias": 48,
+      "genres": [
+        "industrial metal",
+        "shock rock"
+      ],
+      "shows": [
+        {
+          "festival": "Hellfest 2027",
+          "date": "2027-06-18",
+          "city": "Clisson",
+          "url": "https://musicbrainz.org/event/f25761af-44e0-4dc7-b8bd-59e2433ff109"
+        }
+      ]
+    },
+    {
+      "name": "Queens of the Stone Age",
+      "mbid": "7dc8f5bd-9d0b-4087-9f73-dc164950bbd8",
+      "wikipedias": 48,
+      "genres": [
+        "alternative rock",
+        "hard rock",
+        "stoner rock"
+      ],
+      "shows": [
+        {
+          "festival": "Sweden Rock Festival 2027",
+          "date": "2027-06-09",
+          "city": "Norje",
+          "url": "https://musicbrainz.org/event/88ab09ed-c01d-447f-b6f9-53e2ded67def"
+        }
+      ]
+    },
+    {
+      "name": "Dark Tranquillity",
+      "mbid": "9d30e408-1559-448b-b491-2f8de1583ccf",
+      "wikipedias": 46,
+      "genres": [
+        "melodic death metal"
+      ],
+      "shows": [
+        {
+          "festival": "Hellfest 2027",
+          "date": "2027-06-20",
+          "city": "Clisson",
+          "url": "https://musicbrainz.org/event/8471ea79-19f9-4b70-9202-c96de9f8edfd"
+        },
+        {
+          "festival": "Wacken Open Air 2027",
+          "date": "2027-07-28",
+          "city": "Wacken",
+          "url": "https://musicbrainz.org/event/a5a0dae4-e035-4558-9687-b8d50e2d1740"
+        }
+      ]
+    },
+    {
+      "name": "Floor Jansen",
+      "mbid": "1dc9f1ab-3748-46c5-ac64-4a1311680da5",
+      "wikipedias": 46,
+      "genres": [
+        "symphonic metal"
+      ],
+      "shows": [
+        {
+          "festival": "Rock the Lakes 2027",
+          "date": "2027-08-20",
+          "city": "Cudrefin",
+          "url": "https://musicbrainz.org/event/2ce9210f-977b-40ab-9f7e-0b3566a5df83"
+        }
+      ]
+    },
+    {
+      "name": "Kreator",
+      "mbid": "39822e8d-f24e-4f07-b51b-28b22e59fbdb",
+      "wikipedias": 46,
+      "genres": [
+        "thrash metal"
+      ],
+      "shows": [
+        {
+          "festival": "Greenfield Festival 2027",
+          "date": "2027-06-10",
+          "city": "Interlaken",
+          "url": "https://musicbrainz.org/event/c04c0026-2dfb-4fe4-b136-f98e688f9025"
+        },
+        {
+          "festival": "Hellfest 2027",
+          "date": "2027-06-20",
+          "city": "Clisson",
+          "url": "https://musicbrainz.org/event/8471ea79-19f9-4b70-9202-c96de9f8edfd"
+        },
+        {
+          "festival": "Tons of Rock 2027",
+          "date": "2027-06-23",
+          "city": "Halden",
+          "url": "https://musicbrainz.org/event/55003fc3-fdc9-4077-84b7-073024411b88"
+        },
+        {
+          "festival": "Reload Festival 2027",
+          "date": "2027-08-12",
+          "city": "Sulingen",
+          "url": "https://musicbrainz.org/event/3bff058e-19a0-431f-ace9-b02d1c21a4a6"
+        }
+      ]
+    },
+    {
+      "name": "mgk",
+      "mbid": "f6af669a-56ea-448a-a044-de76181ada33",
+      "wikipedias": 46,
+      "genres": [
+        "alternative rock",
+        "hip-hop",
+        "alternative hip-hop",
+        "rap rock"
+      ],
+      "shows": [
+        {
+          "festival": "Hurricane Festival 2027",
+          "date": "2027-06-18",
+          "city": "Scheeßel",
+          "url": "https://musicbrainz.org/event/3e5626e2-8e28-4126-8a5c-9637f8c10e28"
+        },
+        {
+          "festival": "Southside 2027",
+          "date": "2027-06-18",
+          "city": "Neuhausen ob Eck",
+          "url": "https://musicbrainz.org/event/675127cc-2c4d-49df-bb4b-159687733f88"
+        }
+      ]
+    },
+    {
+      "name": "Bad Religion",
+      "mbid": "149e6720-4e4a-41a4-afca-6d29083fc091",
+      "wikipedias": 45,
+      "genres": [
+        "melodic hardcore"
+      ],
+      "shows": [
+        {
+          "festival": "Sweden Rock Festival 2027",
+          "date": "2027-06-09",
+          "city": "Norje",
+          "url": "https://musicbrainz.org/event/88ab09ed-c01d-447f-b6f9-53e2ded67def"
+        },
+        {
+          "festival": "Hellfest 2027",
+          "date": "2027-06-18",
+          "city": "Clisson",
+          "url": "https://musicbrainz.org/event/f25761af-44e0-4dc7-b8bd-59e2433ff109"
+        }
+      ]
+    },
+    {
+      "name": "Gojira",
+      "mbid": "1c5efd53-d6b6-4d63-9d22-a15025cf5f07",
+      "wikipedias": 45,
+      "genres": [
+        "technical death metal",
+        "groove metal",
+        "progressive metal"
+      ],
+      "shows": [
+        {
+          "festival": "Hellfest 2027",
+          "date": "2027-06-20",
+          "city": "Clisson",
+          "url": "https://musicbrainz.org/event/8471ea79-19f9-4b70-9202-c96de9f8edfd"
+        }
+      ]
+    },
+    {
+      "name": "Accept",
+      "mbid": "41f4d85a-0bd7-4602-a3e3-8c47f36efb0a",
+      "wikipedias": 44,
+      "genres": [
+        "heavy metal music"
+      ],
+      "shows": [
+        {
+          "festival": "Sweden Rock Festival 2027",
+          "date": "2027-06-09",
+          "city": "Norje",
+          "url": "https://musicbrainz.org/event/88ab09ed-c01d-447f-b6f9-53e2ded67def"
+        },
+        {
+          "festival": "Nova Rock 2027",
+          "date": "2027-06-10",
+          "city": "Nickelsdorf",
+          "url": "https://musicbrainz.org/event/bb3f79a3-35ea-434f-a5fa-6f121405a8fe"
+        },
+        {
+          "festival": "Rockharz Open Air 2027",
+          "date": "2027-07-07",
+          "city": "Ballenstedt",
+          "url": "https://musicbrainz.org/event/39aa7c23-a621-4a07-86b0-7c12d692ac97"
+        }
+      ]
+    },
+    {
+      "name": "Amon Amarth",
+      "mbid": "5b687684-ad34-4a9f-b425-0e7aa81fbd38",
+      "wikipedias": 44,
+      "genres": [
+        "melodic death metal"
+      ],
+      "shows": [
+        {
+          "festival": "Sweden Rock Festival 2027",
+          "date": "2027-06-09",
+          "city": "Norje",
+          "url": "https://musicbrainz.org/event/88ab09ed-c01d-447f-b6f9-53e2ded67def"
+        },
+        {
+          "festival": "Nova Rock 2027",
+          "date": "2027-06-10",
+          "city": "Nickelsdorf",
+          "url": "https://musicbrainz.org/event/bb3f79a3-35ea-434f-a5fa-6f121405a8fe"
+        },
+        {
+          "festival": "Tons of Rock 2027",
+          "date": "2027-06-23",
+          "city": "Halden",
+          "url": "https://musicbrainz.org/event/55003fc3-fdc9-4077-84b7-073024411b88"
+        },
+        {
+          "festival": "Rockharz Open Air 2027",
+          "date": "2027-07-07",
+          "city": "Ballenstedt",
+          "url": "https://musicbrainz.org/event/39aa7c23-a621-4a07-86b0-7c12d692ac97"
+        },
+        {
+          "festival": "Masters of Rock 2027",
+          "date": "2027-07-08",
+          "city": "Vizovice",
+          "url": "https://musicbrainz.org/event/f6d5da07-6426-4a12-8eb9-5697ef970a14"
+        }
+      ]
+    },
+    {
+      "name": "Cradle of Filth",
+      "mbid": "7e26cbe1-b8f5-4215-af82-e43d5f8ff308",
+      "wikipedias": 44,
+      "genres": [
+        "gothic metal",
+        "extreme metal"
+      ],
+      "shows": [
+        {
+          "festival": "Hellfest 2027",
+          "date": "2027-06-17",
+          "city": "Clisson",
+          "url": "https://musicbrainz.org/event/7cf7f03b-5de1-482f-a06d-4365d62dd03c"
+        }
+      ]
+    },
+    {
+      "name": "DragonForce",
+      "mbid": "ef58d4c9-0d40-42ba-bfab-9186c1483edd",
+      "wikipedias": 44,
+      "genres": [
+        "power metal",
+        "speed metal"
+      ],
+      "shows": [
+        {
+          "festival": "Wacken Open Air 2027",
+          "date": "2027-07-28",
+          "city": "Wacken",
+          "url": "https://musicbrainz.org/event/a5a0dae4-e035-4558-9687-b8d50e2d1740"
+        }
+      ]
+    },
+    {
+      "name": "RAYE",
+      "mbid": "8be564c3-dfba-440b-af8c-4ffbceeef45e",
+      "wikipedias": 43,
+      "genres": [
+        "contemporary r&b"
+      ],
+      "shows": [
+        {
+          "festival": "Pinkpop Festival 2027",
+          "date": "2027-06-18",
+          "city": "Schaesberg",
+          "url": "https://musicbrainz.org/event/47aef2de-1016-428a-8954-1f2354a19205"
+        }
+      ]
+    },
+    {
+      "name": "Mumford & Sons",
+      "mbid": "c44e9c22-ef82-4a77-9bcd-af6c958446d6",
+      "wikipedias": 42,
+      "genres": [
+        "rock music",
+        "folk music",
+        "country music",
+        "folk rock"
+      ],
+      "shows": [
+        {
+          "festival": "Pinkpop Festival 2027",
+          "date": "2027-06-19",
+          "city": "Schaesberg",
+          "url": "https://musicbrainz.org/event/e473e171-f9de-486b-a8aa-f2c468e84512"
+        }
+      ]
+    },
+    {
+      "name": "Napalm Death",
+      "mbid": "ce7bba8b-026b-4aa6-bddb-f98ed6d595e4",
+      "wikipedias": 42,
+      "genres": [
+        "hardcore punk",
+        "grindcore",
+        "death metal"
+      ],
+      "shows": [
+        {
+          "festival": "Hellfest 2027",
+          "date": "2027-06-18",
+          "city": "Clisson",
+          "url": "https://musicbrainz.org/event/f25761af-44e0-4dc7-b8bd-59e2433ff109"
+        },
+        {
+          "festival": "Wacken Open Air 2027",
+          "date": "2027-07-28",
+          "city": "Wacken",
+          "url": "https://musicbrainz.org/event/a5a0dae4-e035-4558-9687-b8d50e2d1740"
+        }
+      ]
+    },
+    {
+      "name": "HammerFall",
+      "mbid": "abf5f674-dbad-4219-b3ad-dbd6fb163c8e",
+      "wikipedias": 41,
+      "genres": [
+        "power metal",
+        "epic metal"
+      ],
+      "shows": [
+        {
+          "festival": "Dong Open Air 2027",
+          "date": "2027-07-15",
+          "city": "Neukirchen-Vluyn",
+          "url": "https://musicbrainz.org/event/e89c94f2-b500-4f27-b375-11ee5333da6b"
+        },
+        {
+          "festival": "Wacken Open Air 2027",
+          "date": "2027-07-28",
+          "city": "Wacken",
+          "url": "https://musicbrainz.org/event/a5a0dae4-e035-4558-9687-b8d50e2d1740"
+        },
+        {
+          "festival": "Bloodstock Open Air 2027",
+          "date": "2027-08-06",
+          "city": "Walton-on-Trent",
+          "url": "https://musicbrainz.org/event/7e0ac8f2-bcf1-46fd-bdf3-623522423420"
+        },
+        {
+          "festival": "Reload Festival 2027",
+          "date": "2027-08-12",
+          "city": "Sulingen",
+          "url": "https://musicbrainz.org/event/3bff058e-19a0-431f-ace9-b02d1c21a4a6"
+        },
+        {
+          "festival": "Rock Castle Open Air 2027",
+          "date": "2027-08-12",
+          "city": "Jihomoravský kraj",
+          "url": "https://musicbrainz.org/event/b853ee32-c4b9-4410-a44a-b917f8bdf475"
+        },
+        {
+          "festival": "Summer Breeze Open Air 2027",
+          "date": "2027-08-18",
+          "city": "Dinkelsbühl",
+          "url": "https://musicbrainz.org/event/56c6398f-53a4-4aff-8ddf-42464f07e3b2"
+        },
+        {
+          "festival": "Rock the Lakes 2027",
+          "date": "2027-08-20",
+          "city": "Cudrefin",
+          "url": "https://musicbrainz.org/event/2ce9210f-977b-40ab-9f7e-0b3566a5df83"
+        }
+      ]
+    },
+    {
+      "name": "Phoebe Bridgers",
+      "mbid": "96855c21-b832-4366-ba12-0d2330c36a86",
+      "wikipedias": 41,
+      "genres": [
+        "indie rock",
+        "indie pop",
+        "pop rock",
+        "indie folk"
+      ],
+      "shows": [
+        {
+          "festival": "Hurricane Festival 2027",
+          "date": "2027-06-18",
+          "city": "Scheeßel",
+          "url": "https://musicbrainz.org/event/3e5626e2-8e28-4126-8a5c-9637f8c10e28"
+        },
+        {
+          "festival": "Southside 2027",
+          "date": "2027-06-18",
+          "city": "Neuhausen ob Eck",
+          "url": "https://musicbrainz.org/event/675127cc-2c4d-49df-bb4b-159687733f88"
+        }
+      ]
+    },
+    {
+      "name": "Skillet",
+      "mbid": "16a43d5e-c52d-4eaa-9c3b-00b2c1d8e816",
+      "wikipedias": 41,
+      "genres": [
+        "alternative rock",
+        "alternative metal",
+        "industrial metal",
+        "hard rock"
+      ],
+      "shows": [
+        {
+          "festival": "Masters of Rock 2027",
+          "date": "2027-07-08",
+          "city": "Vizovice",
+          "url": "https://musicbrainz.org/event/f6d5da07-6426-4a12-8eb9-5697ef970a14"
+        }
+      ]
+    },
+    {
+      "name": "Billy Talent",
+      "mbid": "fd429857-5ace-4609-ae54-1502c3bdac11",
+      "wikipedias": 40,
+      "genres": [
+        "alternative rock",
+        "post-hardcore"
+      ],
+      "shows": [
+        {
+          "festival": "Greenfield Festival 2027",
+          "date": "2027-06-10",
+          "city": "Interlaken",
+          "url": "https://musicbrainz.org/event/c04c0026-2dfb-4fe4-b136-f98e688f9025"
+        },
+        {
+          "festival": "Nova Rock 2027",
+          "date": "2027-06-10",
+          "city": "Nickelsdorf",
+          "url": "https://musicbrainz.org/event/bb3f79a3-35ea-434f-a5fa-6f121405a8fe"
+        },
+        {
+          "festival": "Hellfest 2027",
+          "date": "2027-06-17",
+          "city": "Clisson",
+          "url": "https://musicbrainz.org/event/7cf7f03b-5de1-482f-a06d-4365d62dd03c"
+        }
+      ]
+    },
+    {
+      "name": "Blue Öyster Cult",
+      "mbid": "c7423e0c-ab3e-4ab4-be10-cdff5a9d3062",
+      "wikipedias": 40,
+      "genres": [
+        "hard rock",
+        "heavy metal music",
+        "progressive rock",
+        "psychedelic rock"
+      ],
+      "shows": [
+        {
+          "festival": "Sweden Rock Festival 2027",
+          "date": "2027-06-09",
+          "city": "Norje",
+          "url": "https://musicbrainz.org/event/88ab09ed-c01d-447f-b6f9-53e2ded67def"
+        },
+        {
+          "festival": "Hellfest 2027",
+          "date": "2027-06-18",
+          "city": "Clisson",
+          "url": "https://musicbrainz.org/event/f25761af-44e0-4dc7-b8bd-59e2433ff109"
+        }
+      ]
+    },
+    {
+      "name": "Ensiferum",
+      "mbid": "6e64cbfa-1a60-450e-81f4-c044c868ab24",
+      "wikipedias": 40,
+      "genres": [
+        "power metal",
+        "melodic death metal",
+        "viking metal",
+        "folk metal"
+      ],
+      "shows": [
+        {
+          "festival": "Hellfest 2027",
+          "date": "2027-06-18",
+          "city": "Clisson",
+          "url": "https://musicbrainz.org/event/f25761af-44e0-4dc7-b8bd-59e2433ff109"
+        }
+      ]
+    },
+    {
+      "name": "Rhapsody of Fire",
+      "mbid": "4e0dffde-ad2d-45b7-9c75-d57ce55de061",
+      "wikipedias": 40,
+      "genres": [
+        "power metal",
+        "symphonic metal"
+      ],
+      "shows": [
+        {
+          "festival": "Sweden Rock Festival 2027",
+          "date": "2027-06-09",
+          "city": "Norje",
+          "url": "https://musicbrainz.org/event/88ab09ed-c01d-447f-b6f9-53e2ded67def"
+        }
+      ]
+    },
+    {
+      "name": "Steve Aoki",
+      "mbid": "a39acc4a-985e-4173-a9ed-f325f2d3bc1c",
+      "wikipedias": 40,
+      "genres": [
+        "electronica"
+      ],
+      "shows": [
+        {
+          "festival": "Deichbrand Festival 2027",
+          "date": "2027-07-15",
+          "city": "Nordholz",
+          "url": "https://musicbrainz.org/event/9dbd9a41-de08-441d-9545-55f5cb459074"
+        },
+        {
+          "festival": "Parookaville 2027",
+          "date": "2027-07-16",
+          "city": "Weeze",
+          "url": "https://musicbrainz.org/event/419fb78f-8dae-47d1-ba05-1273ee7cd381"
+        }
+      ]
+    },
+    {
+      "name": "Tom Morello",
+      "mbid": "42a636a0-dbe4-4d0c-abe2-1590fad9531b",
+      "wikipedias": 40,
+      "genres": [
+        "hardcore punk",
+        "alternative metal",
+        "folk music",
+        "hard rock"
+      ],
+      "shows": [
+        {
+          "festival": "Hellfest 2027",
+          "date": "2027-06-19",
+          "city": "Clisson",
+          "url": "https://musicbrainz.org/event/7402c945-738c-4de8-b6f3-96c4f27b5486"
+        }
+      ]
+    },
+    {
+      "name": "Carcass",
+      "mbid": "d50a4b89-ff1f-4659-9fde-f76f8d5b3c89",
+      "wikipedias": 39,
+      "genres": [
+        "grindcore",
+        "melodic death metal",
+        "death metal",
+        "goregrind"
+      ],
+      "shows": [
+        {
+          "festival": "Brutal Assault 30th Edition",
+          "date": "2027-08-04",
+          "city": "Jaroměř",
+          "url": "https://musicbrainz.org/event/d259358e-a891-4e54-880a-06c20bfdfbb8"
+        }
+      ]
+    },
+    {
+      "name": "Die Toten Hosen",
+      "mbid": "c3bc80a6-1f4a-4e17-8cf0-6b1efe8302f1",
+      "wikipedias": 39,
+      "genres": [],
+      "shows": [
+        {
+          "festival": "Nova Rock 2027",
+          "date": "2027-06-10",
+          "city": "Nickelsdorf",
+          "url": "https://musicbrainz.org/event/bb3f79a3-35ea-434f-a5fa-6f121405a8fe"
+        }
+      ]
+    },
+    {
+      "name": "Eluveitie",
+      "mbid": "8000598a-5edb-401c-8e6d-36b167feaf38",
+      "wikipedias": 39,
+      "genres": [
+        "melodic death metal",
+        "folk metal",
+        "celtic metal"
+      ],
+      "shows": [
+        {
+          "festival": "Rockharz Open Air 2027",
+          "date": "2027-07-07",
+          "city": "Ballenstedt",
+          "url": "https://musicbrainz.org/event/39aa7c23-a621-4a07-86b0-7c12d692ac97"
+        },
+        {
+          "festival": "Summer Breeze Open Air 2027",
+          "date": "2027-08-18",
+          "city": "Dinkelsbühl",
+          "url": "https://musicbrainz.org/event/56c6398f-53a4-4aff-8ddf-42464f07e3b2"
+        }
+      ]
+    },
+    {
+      "name": "Die Ärzte",
+      "mbid": "f2fb0ff0-5679-42ec-a55c-15109ce6e320",
+      "wikipedias": 38,
+      "genres": [
+        "german punk",
+        "pop rock"
+      ],
+      "shows": [
+        {
+          "festival": "Nova Rock 2027",
+          "date": "2027-06-10",
+          "city": "Nickelsdorf",
+          "url": "https://musicbrainz.org/event/bb3f79a3-35ea-434f-a5fa-6f121405a8fe"
+        },
+        {
+          "festival": "Open Flair Festival 2027",
+          "date": "2027-08-04",
+          "city": "Eschwege",
+          "url": "https://musicbrainz.org/event/25cb4c3b-4a5a-4150-815e-d272fb93c41b"
+        },
+        {
+          "festival": "Taubertal-Festival 2027",
+          "date": "2027-08-05",
+          "city": "Rothenburg ob der Tauber",
+          "url": "https://musicbrainz.org/event/359a8fb2-6aae-42af-82fd-fe11740858c0"
+        }
+      ]
+    },
+    {
+      "name": "Emperor",
+      "mbid": "d9951785-7906-4daf-9a60-21753bf64aa9",
+      "wikipedias": 38,
+      "genres": [
+        "black metal"
+      ],
+      "shows": [
+        {
+          "festival": "Hellfest 2027",
+          "date": "2027-06-19",
+          "city": "Clisson",
+          "url": "https://musicbrainz.org/event/7402c945-738c-4de8-b6f3-96c4f27b5486"
+        },
+        {
+          "festival": "Brutal Assault 30th Edition",
+          "date": "2027-08-04",
+          "city": "Jaroměř",
+          "url": "https://musicbrainz.org/event/d259358e-a891-4e54-880a-06c20bfdfbb8"
+        }
+      ]
+    },
+    {
+      "name": "Kacey Musgraves",
+      "mbid": "d1393ecb-431b-4fde-a6ea-d769f2f040cb",
+      "wikipedias": 38,
+      "genres": [
+        "country music",
+        "folk music"
+      ],
+      "shows": [
+        {
+          "festival": "Pinkpop Festival 2027",
+          "date": "2027-06-19",
+          "city": "Schaesberg",
+          "url": "https://musicbrainz.org/event/e473e171-f9de-486b-a8aa-f2c468e84512"
+        }
+      ]
+    },
+    {
+      "name": "Scooter",
+      "mbid": "83e59f23-3b0b-4304-834d-5bcafd5df6d2",
+      "wikipedias": 38,
+      "genres": [
+        "house music",
+        "techno",
+        "acid trance",
+        "rave music"
+      ],
+      "shows": [
+        {
+          "festival": "Nova Rock 2027",
+          "date": "2027-06-10",
+          "city": "Nickelsdorf",
+          "url": "https://musicbrainz.org/event/bb3f79a3-35ea-434f-a5fa-6f121405a8fe"
+        }
+      ]
+    },
+    {
+      "name": "Therion",
+      "mbid": "c6b0db5a-d750-4ed8-9caa-ddcfb75dcb0a",
+      "wikipedias": 38,
+      "genres": [
+        "symphonic metal"
+      ],
+      "shows": [
+        {
+          "festival": "Hellfest 2027",
+          "date": "2027-06-17",
+          "city": "Clisson",
+          "url": "https://musicbrainz.org/event/7cf7f03b-5de1-482f-a06d-4365d62dd03c"
+        },
+        {
+          "festival": "Masters of Rock 2027",
+          "date": "2027-07-08",
+          "city": "Vizovice",
+          "url": "https://musicbrainz.org/event/f6d5da07-6426-4a12-8eb9-5697ef970a14"
+        },
+        {
+          "festival": "Time to Rock Festival 2027",
+          "date": "2027-07-09",
+          "city": "Skåne",
+          "url": "https://musicbrainz.org/event/ada216d7-48d6-43a5-89f2-b0f6afe2f562"
+        }
+      ]
+    },
+    {
+      "name": "Vader",
+      "mbid": "db859a53-b7ca-4892-bcda-5ef78d2c891f",
+      "wikipedias": 38,
+      "genres": [
+        "death metal"
+      ],
+      "shows": [
+        {
+          "festival": "Party.San Metal Open Air 2027",
+          "date": "2027-08-05",
+          "city": "Thüringen",
+          "url": "https://musicbrainz.org/event/7bed9ea8-de21-41ae-b943-24ce60538b2f"
+        }
+      ]
+    },
+    {
+      "name": "Black Flag",
+      "mbid": "9941a936-196a-4a62-ae53-a69cbc33f20e",
+      "wikipedias": 37,
+      "genres": [
+        "hardcore punk",
+        "post-hardcore"
+      ],
+      "shows": [
+        {
+          "festival": "Sweden Rock Festival 2027",
+          "date": "2027-06-09",
+          "city": "Norje",
+          "url": "https://musicbrainz.org/event/88ab09ed-c01d-447f-b6f9-53e2ded67def"
+        }
+      ]
+    },
+    {
+      "name": "Five Finger Death Punch",
+      "mbid": "7e8571b1-7c5a-4739-bc51-73d422ee9d74",
+      "wikipedias": 37,
+      "genres": [
+        "alternative metal",
+        "groove metal"
+      ],
+      "shows": [
+        {
+          "festival": "Wacken Open Air 2027",
+          "date": "2027-07-28",
+          "city": "Wacken",
+          "url": "https://musicbrainz.org/event/a5a0dae4-e035-4558-9687-b8d50e2d1740"
+        }
+      ]
+    },
+    {
+      "name": "Marduk",
+      "mbid": "b7dc7c76-53f1-49ac-8dc2-d469ed7f8e65",
+      "wikipedias": 37,
+      "genres": [
+        "black metal"
+      ],
+      "shows": [
+        {
+          "festival": "Rockharz Open Air 2027",
+          "date": "2027-07-07",
+          "city": "Ballenstedt",
+          "url": "https://musicbrainz.org/event/39aa7c23-a621-4a07-86b0-7c12d692ac97"
+        }
+      ]
+    },
+    {
+      "name": "Marko Hietala",
+      "mbid": "7244f99c-e056-412c-836d-b3933bb51229",
+      "wikipedias": 37,
+      "genres": [
+        "heavy metal music",
+        "symphonic metal"
+      ],
+      "shows": [
+        {
+          "festival": "Time to Rock Festival 2027",
+          "date": "2027-07-09",
+          "city": "Skåne",
+          "url": "https://musicbrainz.org/event/ada216d7-48d6-43a5-89f2-b0f6afe2f562"
+        }
+      ]
+    },
+    {
+      "name": "The Neighbourhood",
+      "mbid": "97b8d224-5660-419c-8dff-4b3bf0c33983",
+      "wikipedias": 37,
+      "genres": [
+        "alternative rock"
+      ],
+      "shows": [
+        {
+          "festival": "Pinkpop Festival 2027",
+          "date": "2027-06-20",
+          "city": "Schaesberg",
+          "url": "https://musicbrainz.org/event/33a5c3e0-e762-4a49-8cd4-c2f3827edfbe"
+        }
+      ]
+    },
+    {
+      "name": "Bastille",
+      "mbid": "7808accb-6395-4b25-858c-678bbb73896b",
+      "wikipedias": 36,
+      "genres": [
+        "synth-pop"
+      ],
+      "shows": [
+        {
+          "festival": "Pinkpop Festival 2027",
+          "date": "2027-06-18",
+          "city": "Schaesberg",
+          "url": "https://musicbrainz.org/event/47aef2de-1016-428a-8954-1f2354a19205"
+        }
+      ]
+    },
+    {
+      "name": "Finntroll",
+      "mbid": "14962b84-c46a-490b-b6a0-ee69c78b2291",
+      "wikipedias": 36,
+      "genres": [
+        "folk metal"
+      ],
+      "shows": [
+        {
+          "festival": "Sweden Rock Festival 2027",
+          "date": "2027-06-09",
+          "city": "Norje",
+          "url": "https://musicbrainz.org/event/88ab09ed-c01d-447f-b6f9-53e2ded67def"
+        },
+        {
+          "festival": "Hellfest 2027",
+          "date": "2027-06-18",
+          "city": "Clisson",
+          "url": "https://musicbrainz.org/event/f25761af-44e0-4dc7-b8bd-59e2433ff109"
+        },
+        {
+          "festival": "Wacken Open Air 2027",
+          "date": "2027-07-28",
+          "city": "Wacken",
+          "url": "https://musicbrainz.org/event/a5a0dae4-e035-4558-9687-b8d50e2d1740"
+        },
+        {
+          "festival": "Summer Breeze Open Air 2027",
+          "date": "2027-08-18",
+          "city": "Dinkelsbühl",
+          "url": "https://musicbrainz.org/event/56c6398f-53a4-4aff-8ddf-42464f07e3b2"
+        }
+      ]
+    },
+    {
+      "name": "Kansas",
+      "mbid": "69689acf-d9cd-4d20-a972-47db4ed51b1a",
+      "wikipedias": 36,
+      "genres": [
+        "progressive rock",
+        "hard rock",
+        "art rock",
+        "album-oriented rock"
+      ],
+      "shows": [
+        {
+          "festival": "Sweden Rock Festival 2027",
+          "date": "2027-06-09",
+          "city": "Norje",
+          "url": "https://musicbrainz.org/event/88ab09ed-c01d-447f-b6f9-53e2ded67def"
+        }
+      ]
+    },
+    {
+      "name": "Killswitch Engage",
+      "mbid": "8295ee00-0096-461d-95c7-c2263d2a4c6d",
+      "wikipedias": 36,
+      "genres": [
+        "melodic metalcore"
+      ],
+      "shows": [
+        {
+          "festival": "Sweden Rock Festival 2027",
+          "date": "2027-06-09",
+          "city": "Norje",
+          "url": "https://musicbrainz.org/event/88ab09ed-c01d-447f-b6f9-53e2ded67def"
+        },
+        {
+          "festival": "Nova Rock 2027",
+          "date": "2027-06-10",
+          "city": "Nickelsdorf",
+          "url": "https://musicbrainz.org/event/bb3f79a3-35ea-434f-a5fa-6f121405a8fe"
+        },
+        {
+          "festival": "Hellfest 2027",
+          "date": "2027-06-18",
+          "city": "Clisson",
+          "url": "https://musicbrainz.org/event/f25761af-44e0-4dc7-b8bd-59e2433ff109"
+        },
+        {
+          "festival": "Wacken Open Air 2027",
+          "date": "2027-07-28",
+          "city": "Wacken",
+          "url": "https://musicbrainz.org/event/a5a0dae4-e035-4558-9687-b8d50e2d1740"
+        }
+      ]
+    },
+    {
+      "name": "The Hives",
+      "mbid": "487bfd74-71bf-46dd-b89c-80b7a0f06f2f",
+      "wikipedias": 36,
+      "genres": [
+        "garage rock"
+      ],
+      "shows": [
+        {
+          "festival": "Open Flair Festival 2027",
+          "date": "2027-08-04",
+          "city": "Eschwege",
+          "url": "https://musicbrainz.org/event/25cb4c3b-4a5a-4150-815e-d272fb93c41b"
+        }
+      ]
+    },
+    {
+      "name": "Mercyful Fate",
+      "mbid": "9b137ab6-5987-4606-989b-183cdb2d3e50",
+      "wikipedias": 35,
+      "genres": [
+        "heavy metal music"
+      ],
+      "shows": [
+        {
+          "festival": "Brutal Assault 30th Edition",
+          "date": "2027-08-04",
+          "city": "Jaroměř",
+          "url": "https://musicbrainz.org/event/d259358e-a891-4e54-880a-06c20bfdfbb8"
+        },
+        {
+          "festival": "Bloodstock Open Air 2027",
+          "date": "2027-08-06",
+          "city": "Walton-on-Trent",
+          "url": "https://musicbrainz.org/event/7e0ac8f2-bcf1-46fd-bdf3-623522423420"
+        }
+      ]
+    },
+    {
+      "name": "Satyricon",
+      "mbid": "8eed05a5-e9a1-4dda-8b33-e354c4ecc8b6",
+      "wikipedias": 35,
+      "genres": [
+        "black metal"
+      ],
+      "shows": [
+        {
+          "festival": "Tons of Rock 2027",
+          "date": "2027-06-23",
+          "city": "Halden",
+          "url": "https://musicbrainz.org/event/55003fc3-fdc9-4077-84b7-073024411b88"
+        }
+      ]
+    },
+    {
+      "name": "Staind",
+      "mbid": "777a21a8-0d0f-4cf3-86b4-65bc0eba5649",
+      "wikipedias": 35,
+      "genres": [
+        "heavy metal music",
+        "alternative metal",
+        "nu metal",
+        "post-grunge"
+      ],
+      "shows": [
+        {
+          "festival": "Hellfest 2027",
+          "date": "2027-06-20",
+          "city": "Clisson",
+          "url": "https://musicbrainz.org/event/8471ea79-19f9-4b70-9202-c96de9f8edfd"
+        }
+      ]
+    },
+    {
+      "name": "Static‐X",
+      "mbid": "8ac9e35c-e92d-4030-99ef-ba4127b1555c",
+      "wikipedias": 35,
+      "genres": [
+        "nu metal",
+        "industrial metal"
+      ],
+      "shows": [
+        {
+          "festival": "Nova Rock 2027",
+          "date": "2027-06-10",
+          "city": "Nickelsdorf",
+          "url": "https://musicbrainz.org/event/bb3f79a3-35ea-434f-a5fa-6f121405a8fe"
+        },
+        {
+          "festival": "Hellfest 2027",
+          "date": "2027-06-18",
+          "city": "Clisson",
+          "url": "https://musicbrainz.org/event/f25761af-44e0-4dc7-b8bd-59e2433ff109"
+        },
+        {
+          "festival": "Jera On Air 2027",
+          "date": "2027-06-24",
+          "city": "Ysselsteyn",
+          "url": "https://musicbrainz.org/event/839d658f-63c4-494a-89a4-4112207fad19"
+        }
+      ]
+    },
+    {
+      "name": "Symphony X",
+      "mbid": "b669c53e-5a1f-4adc-80be-755e64e8115e",
+      "wikipedias": 35,
+      "genres": [
+        "progressive metal",
+        "neo-classical metal"
+      ],
+      "shows": [
+        {
+          "festival": "Hellfest 2027",
+          "date": "2027-06-17",
+          "city": "Clisson",
+          "url": "https://musicbrainz.org/event/7cf7f03b-5de1-482f-a06d-4365d62dd03c"
+        }
+      ]
+    },
+    {
+      "name": "Destruction",
+      "mbid": "371f152d-1643-4b54-b32b-dd13d4c23442",
+      "wikipedias": 34,
+      "genres": [
+        "thrash metal"
+      ],
+      "shows": [
+        {
+          "festival": "Sweden Rock Festival 2027",
+          "date": "2027-06-09",
+          "city": "Norje",
+          "url": "https://musicbrainz.org/event/88ab09ed-c01d-447f-b6f9-53e2ded67def"
+        },
+        {
+          "festival": "Hellfest 2027",
+          "date": "2027-06-20",
+          "city": "Clisson",
+          "url": "https://musicbrainz.org/event/8471ea79-19f9-4b70-9202-c96de9f8edfd"
+        },
+        {
+          "festival": "Brutal Assault 30th Edition",
+          "date": "2027-08-04",
+          "city": "Jaroměř",
+          "url": "https://musicbrainz.org/event/d259358e-a891-4e54-880a-06c20bfdfbb8"
+        }
+      ]
+    },
+    {
+      "name": "Dinosaur Jr.",
+      "mbid": "77c167d2-4965-4421-830a-9815e4956475",
+      "wikipedias": 34,
+      "genres": [
+        "alternative rock"
+      ],
+      "shows": [
+        {
+          "festival": "Hellfest 2027",
+          "date": "2027-06-17",
+          "city": "Clisson",
+          "url": "https://musicbrainz.org/event/7cf7f03b-5de1-482f-a06d-4365d62dd03c"
+        }
+      ]
+    },
+    {
+      "name": "Fear Factory",
+      "mbid": "c17f08f4-2542-46fb-97f3-3202d60c225a",
+      "wikipedias": 34,
+      "genres": [
+        "industrial metal",
+        "groove metal",
+        "death metal"
+      ],
+      "shows": [
+        {
+          "festival": "Rockharz Open Air 2027",
+          "date": "2027-07-07",
+          "city": "Ballenstedt",
+          "url": "https://musicbrainz.org/event/39aa7c23-a621-4a07-86b0-7c12d692ac97"
+        },
+        {
+          "festival": "Dong Open Air 2027",
+          "date": "2027-07-15",
+          "city": "Neukirchen-Vluyn",
+          "url": "https://musicbrainz.org/event/e89c94f2-b500-4f27-b375-11ee5333da6b"
+        }
+      ]
+    },
+    {
+      "name": "Amorphis",
+      "mbid": "efaefde1-e09b-4d49-9d8e-b1304d2ece8d",
+      "wikipedias": 33,
+      "genres": [
+        "melodic death metal",
+        "folk metal",
+        "progressive metal",
+        "death-doom"
+      ],
+      "shows": [
+        {
+          "festival": "Rock am Härtsfeldsee 2027",
+          "date": "2027-06-25",
+          "city": "Dischingen",
+          "url": "https://musicbrainz.org/event/0f779c53-af36-4ba8-9f9d-7b8514adc36a"
+        }
+      ]
+    },
+    {
+      "name": "Dropkick Murphys",
+      "mbid": "e8374874-4178-4869-b92e-fef6bf30dc04",
+      "wikipedias": 33,
+      "genres": [
+        "celtic punk"
+      ],
+      "shows": [
+        {
+          "festival": "Greenfield Festival 2027",
+          "date": "2027-06-10",
+          "city": "Interlaken",
+          "url": "https://musicbrainz.org/event/c04c0026-2dfb-4fe4-b136-f98e688f9025"
+        },
+        {
+          "festival": "Nova Rock 2027",
+          "date": "2027-06-10",
+          "city": "Nickelsdorf",
+          "url": "https://musicbrainz.org/event/bb3f79a3-35ea-434f-a5fa-6f121405a8fe"
+        },
+        {
+          "festival": "Hurricane Festival 2027",
+          "date": "2027-06-18",
+          "city": "Scheeßel",
+          "url": "https://musicbrainz.org/event/3e5626e2-8e28-4126-8a5c-9637f8c10e28"
+        },
+        {
+          "festival": "Southside 2027",
+          "date": "2027-06-18",
+          "city": "Neuhausen ob Eck",
+          "url": "https://musicbrainz.org/event/675127cc-2c4d-49df-bb4b-159687733f88"
+        },
+        {
+          "festival": "Jera On Air 2027",
+          "date": "2027-06-24",
+          "city": "Ysselsteyn",
+          "url": "https://musicbrainz.org/event/839d658f-63c4-494a-89a4-4112207fad19"
+        },
+        {
+          "festival": "Vainstream Rockfest 2027",
+          "date": "2027-06-25",
+          "city": "Münster",
+          "url": "https://musicbrainz.org/event/ab890c49-0a6c-455b-af5a-20831b6a80bc"
+        },
+        {
+          "festival": "Rockharz Open Air 2027",
+          "date": "2027-07-07",
+          "city": "Ballenstedt",
+          "url": "https://musicbrainz.org/event/39aa7c23-a621-4a07-86b0-7c12d692ac97"
+        }
+      ]
+    },
+    {
+      "name": "Enslaved",
+      "mbid": "29bb04d6-5602-464c-8577-f55a27511b27",
+      "wikipedias": 33,
+      "genres": [
+        "black metal",
+        "progressive metal"
+      ],
+      "shows": [
+        {
+          "festival": "Hellfest 2027",
+          "date": "2027-06-18",
+          "city": "Clisson",
+          "url": "https://musicbrainz.org/event/f25761af-44e0-4dc7-b8bd-59e2433ff109"
+        }
+      ]
+    },
+    {
+      "name": "Oomph!",
+      "mbid": "d82ba5f4-da09-479a-ab18-4b1a122c4345",
+      "wikipedias": 33,
+      "genres": [
+        "neue deutsche härte",
+        "industrial metal"
+      ],
+      "shows": [
+        {
+          "festival": "M’era Luna Festival 2027",
+          "date": "2027-08-07",
+          "city": "Hildesheim",
+          "url": "https://musicbrainz.org/event/f9c1959b-cbde-4480-a4c8-91ea5d323dd5"
+        }
+      ]
+    },
+    {
+      "name": "Overkill",
+      "mbid": "97fa7dd1-4706-4fad-b6ff-e099a37837fc",
+      "wikipedias": 33,
+      "genres": [
+        "thrash metal"
+      ],
+      "shows": [
+        {
+          "festival": "Hellfest 2027",
+          "date": "2027-06-20",
+          "city": "Clisson",
+          "url": "https://musicbrainz.org/event/8471ea79-19f9-4b70-9202-c96de9f8edfd"
+        },
+        {
+          "festival": "Tons of Rock 2027",
+          "date": "2027-06-23",
+          "city": "Halden",
+          "url": "https://musicbrainz.org/event/55003fc3-fdc9-4077-84b7-073024411b88"
+        },
+        {
+          "festival": "Wacken Open Air 2027",
+          "date": "2027-07-28",
+          "city": "Wacken",
+          "url": "https://musicbrainz.org/event/a5a0dae4-e035-4558-9687-b8d50e2d1740"
+        }
+      ]
+    },
+    {
+      "name": "Paradise Lost",
+      "mbid": "10bf95b6-30e3-44f1-817f-45762cdc0de0",
+      "wikipedias": 33,
+      "genres": [
+        "gothic metal",
+        "doom metal",
+        "death-doom"
+      ],
+      "shows": [
+        {
+          "festival": "Sweden Rock Festival 2027",
+          "date": "2027-06-09",
+          "city": "Norje",
+          "url": "https://musicbrainz.org/event/88ab09ed-c01d-447f-b6f9-53e2ded67def"
+        },
+        {
+          "festival": "Hellfest 2027",
+          "date": "2027-06-17",
+          "city": "Clisson",
+          "url": "https://musicbrainz.org/event/7cf7f03b-5de1-482f-a06d-4365d62dd03c"
+        }
+      ]
+    },
+    {
+      "name": "Suicidal Tendencies",
+      "mbid": "e9e2a634-984f-4c10-bf7b-7970179e1ef1",
+      "wikipedias": 33,
+      "genres": [
+        "hardcore punk",
+        "thrash metal",
+        "crossover thrash"
+      ],
+      "shows": [
+        {
+          "festival": "Vainstream Rockfest 2027",
+          "date": "2027-06-25",
+          "city": "Münster",
+          "url": "https://musicbrainz.org/event/ab890c49-0a6c-455b-af5a-20831b6a80bc"
+        }
+      ]
+    },
+    {
+      "name": "The HU",
+      "mbid": "8601a656-4830-457c-a3f1-f25b105d1629",
+      "wikipedias": 33,
+      "genres": [
+        "hard rock",
+        "folk rock",
+        "traditional heavy metal",
+        "folk metal"
+      ],
+      "shows": [
+        {
+          "festival": "M’era Luna Festival 2027",
+          "date": "2027-08-07",
+          "city": "Hildesheim",
+          "url": "https://musicbrainz.org/event/f9c1959b-cbde-4480-a4c8-91ea5d323dd5"
+        }
+      ]
+    },
+    {
+      "name": "alt‐J",
+      "mbid": "fc7bbf00-fbaa-4736-986b-b3ac0266ca9b",
+      "wikipedias": 32,
+      "genres": [
+        "indie rock",
+        "indie pop",
+        "art rock",
+        "folktronica"
+      ],
+      "shows": [
+        {
+          "festival": "Hurricane Festival 2027",
+          "date": "2027-06-18",
+          "city": "Scheeßel",
+          "url": "https://musicbrainz.org/event/3e5626e2-8e28-4126-8a5c-9637f8c10e28"
+        },
+        {
+          "festival": "Southside 2027",
+          "date": "2027-06-18",
+          "city": "Neuhausen ob Eck",
+          "url": "https://musicbrainz.org/event/675127cc-2c4d-49df-bb4b-159687733f88"
+        }
+      ]
+    },
+    {
+      "name": "Blind Channel",
+      "mbid": "84cae50d-bdab-4597-89a3-0ebb06ca2247",
+      "wikipedias": 32,
+      "genres": [
+        "alternative rock",
+        "nu metal"
+      ],
+      "shows": [
+        {
+          "festival": "Sweden Rock Festival 2027",
+          "date": "2027-06-09",
+          "city": "Norje",
+          "url": "https://musicbrainz.org/event/88ab09ed-c01d-447f-b6f9-53e2ded67def"
+        }
+      ]
+    },
+    {
+      "name": "Moonspell",
+      "mbid": "386b19c6-a3d2-414a-bef2-c178572b1cbe",
+      "wikipedias": 32,
+      "genres": [
+        "gothic metal"
+      ],
+      "shows": [
+        {
+          "festival": "Hellfest 2027",
+          "date": "2027-06-17",
+          "city": "Clisson",
+          "url": "https://musicbrainz.org/event/7cf7f03b-5de1-482f-a06d-4365d62dd03c"
+        },
+        {
+          "festival": "M’era Luna Festival 2027",
+          "date": "2027-08-07",
+          "city": "Hildesheim",
+          "url": "https://musicbrainz.org/event/f9c1959b-cbde-4480-a4c8-91ea5d323dd5"
+        }
+      ]
+    },
+    {
+      "name": "Pierce the Veil",
+      "mbid": "8ed919fb-eaee-45a1-ba99-b3ede9ca5f1d",
+      "wikipedias": 32,
+      "genres": [
+        "hardcore punk",
+        "emo",
+        "alternative rock",
+        "progressive rock"
+      ],
+      "shows": [
+        {
+          "festival": "Hurricane Festival 2027",
+          "date": "2027-06-18",
+          "city": "Scheeßel",
+          "url": "https://musicbrainz.org/event/3e5626e2-8e28-4126-8a5c-9637f8c10e28"
+        },
+        {
+          "festival": "Southside 2027",
+          "date": "2027-06-18",
+          "city": "Neuhausen ob Eck",
+          "url": "https://musicbrainz.org/event/675127cc-2c4d-49df-bb4b-159687733f88"
+        },
+        {
+          "festival": "Tons of Rock 2027",
+          "date": "2027-06-23",
+          "city": "Halden",
+          "url": "https://musicbrainz.org/event/55003fc3-fdc9-4077-84b7-073024411b88"
+        }
+      ]
+    },
+    {
+      "name": "Primus",
+      "mbid": "84dc4f23-c0b8-4fe1-bbca-a3993ddc8fc2",
+      "wikipedias": 32,
+      "genres": [
+        "alternative rock",
+        "alternative metal",
+        "progressive rock",
+        "progressive metal"
+      ],
+      "shows": [
+        {
+          "festival": "Hellfest 2027",
+          "date": "2027-06-19",
+          "city": "Clisson",
+          "url": "https://musicbrainz.org/event/7402c945-738c-4de8-b6f3-96c4f27b5486"
+        }
+      ]
+    },
+    {
+      "name": "Rotting Christ",
+      "mbid": "2d576cfe-7669-4af0-a66a-86c8362f47c5",
+      "wikipedias": 32,
+      "genres": [
+        "black metal",
+        "dark metal",
+        "gothic metal"
+      ],
+      "shows": [
+        {
+          "festival": "Dong Open Air 2027",
+          "date": "2027-07-15",
+          "city": "Neukirchen-Vluyn",
+          "url": "https://musicbrainz.org/event/e89c94f2-b500-4f27-b375-11ee5333da6b"
+        }
+      ]
+    },
+    {
+      "name": "Foals",
+      "mbid": "6a65d878-fcd0-42cf-aff9-ca1d636a8bcc",
+      "wikipedias": 31,
+      "genres": [
+        "alternative rock",
+        "indie rock",
+        "post-rock",
+        "art rock"
+      ],
+      "shows": [
+        {
+          "festival": "Pinkpop Festival 2027",
+          "date": "2027-06-19",
+          "city": "Schaesberg",
+          "url": "https://musicbrainz.org/event/e473e171-f9de-486b-a8aa-f2c468e84512"
+        }
+      ]
+    },
+    {
+      "name": "Nile",
+      "mbid": "adc68a50-38ee-456d-927e-715cbf74c0d5",
+      "wikipedias": 31,
+      "genres": [
+        "death metal",
+        "technical death metal"
+      ],
+      "shows": [
+        {
+          "festival": "Hellfest 2027",
+          "date": "2027-06-20",
+          "city": "Clisson",
+          "url": "https://musicbrainz.org/event/8471ea79-19f9-4b70-9202-c96de9f8edfd"
+        },
+        {
+          "festival": "Party.San Metal Open Air 2027",
+          "date": "2027-08-05",
+          "city": "Thüringen",
+          "url": "https://musicbrainz.org/event/7bed9ea8-de21-41ae-b943-24ce60538b2f"
+        }
+      ]
+    },
+    {
+      "name": "Six Feet Under",
+      "mbid": "5a8688d2-696f-4060-9dd0-f772886ff95b",
+      "wikipedias": 31,
+      "genres": [
+        "groove metal",
+        "death metal"
+      ],
+      "shows": [
+        {
+          "festival": "Brutal Assault 30th Edition",
+          "date": "2027-08-04",
+          "city": "Jaroměř",
+          "url": "https://musicbrainz.org/event/d259358e-a891-4e54-880a-06c20bfdfbb8"
+        }
+      ]
+    },
+    {
+      "name": "Entombed",
+      "mbid": "61b99cc4-06cd-4ad5-9bac-950b2daef9cc",
+      "wikipedias": 30,
+      "genres": [
+        "death metal"
+      ],
+      "shows": [
+        {
+          "festival": "Sweden Rock Festival 2027",
+          "date": "2027-06-09",
+          "city": "Norje",
+          "url": "https://musicbrainz.org/event/88ab09ed-c01d-447f-b6f9-53e2ded67def"
+        }
+      ]
+    },
+    {
+      "name": "Heaven Shall Burn",
+      "mbid": "d044577e-aa22-43b7-ab29-cabee5f6643c",
+      "wikipedias": 30,
+      "genres": [
+        "metalcore",
+        "melodic death metal"
+      ],
+      "shows": [
+        {
+          "festival": "Wacken Open Air 2027",
+          "date": "2027-07-28",
+          "city": "Wacken",
+          "url": "https://musicbrainz.org/event/a5a0dae4-e035-4558-9687-b8d50e2d1740"
+        },
+        {
+          "festival": "Brutal Assault 30th Edition",
+          "date": "2027-08-04",
+          "city": "Jaroměř",
+          "url": "https://musicbrainz.org/event/d259358e-a891-4e54-880a-06c20bfdfbb8"
+        },
+        {
+          "festival": "Reload Festival 2027",
+          "date": "2027-08-12",
+          "city": "Sulingen",
+          "url": "https://musicbrainz.org/event/3bff058e-19a0-431f-ace9-b02d1c21a4a6"
+        },
+        {
+          "festival": "Rock the Lakes 2027",
+          "date": "2027-08-20",
+          "city": "Cudrefin",
+          "url": "https://musicbrainz.org/event/2ce9210f-977b-40ab-9f7e-0b3566a5df83"
+        }
+      ]
+    },
+    {
+      "name": "Parkway Drive",
+      "mbid": "a436dd02-0549-4c91-b608-df451217fdeb",
+      "wikipedias": 30,
+      "genres": [
+        "heavy metal music",
+        "metalcore"
+      ],
+      "shows": [
+        {
+          "festival": "Sweden Rock Festival 2027",
+          "date": "2027-06-09",
+          "city": "Norje",
+          "url": "https://musicbrainz.org/event/88ab09ed-c01d-447f-b6f9-53e2ded67def"
+        },
+        {
+          "festival": "Greenfield Festival 2027",
+          "date": "2027-06-10",
+          "city": "Interlaken",
+          "url": "https://musicbrainz.org/event/c04c0026-2dfb-4fe4-b136-f98e688f9025"
+        },
+        {
+          "festival": "Nova Rock 2027",
+          "date": "2027-06-10",
+          "city": "Nickelsdorf",
+          "url": "https://musicbrainz.org/event/bb3f79a3-35ea-434f-a5fa-6f121405a8fe"
+        },
+        {
+          "festival": "Hellfest 2027",
+          "date": "2027-06-18",
+          "city": "Clisson",
+          "url": "https://musicbrainz.org/event/f25761af-44e0-4dc7-b8bd-59e2433ff109"
+        }
+      ]
+    },
+    {
+      "name": "Sevendust",
+      "mbid": "52b9e109-44a0-45eb-a197-226c4abab232",
+      "wikipedias": 30,
+      "genres": [
+        "alternative metal",
+        "nu metal"
+      ],
+      "shows": [
+        {
+          "festival": "Nova Rock 2027",
+          "date": "2027-06-10",
+          "city": "Nickelsdorf",
+          "url": "https://musicbrainz.org/event/bb3f79a3-35ea-434f-a5fa-6f121405a8fe"
+        },
+        {
+          "festival": "Hellfest 2027",
+          "date": "2027-06-19",
+          "city": "Clisson",
+          "url": "https://musicbrainz.org/event/7402c945-738c-4de8-b6f3-96c4f27b5486"
+        }
+      ]
+    },
+    {
+      "name": "CHVRCHES",
+      "mbid": "6a93afbb-257f-4166-b389-9f2a1e5c5df8",
+      "wikipedias": 29,
+      "genres": [
+        "indietronica",
+        "synth-pop"
+      ],
+      "shows": [
+        {
+          "festival": "Pinkpop Festival 2027",
+          "date": "2027-06-18",
+          "city": "Schaesberg",
+          "url": "https://musicbrainz.org/event/47aef2de-1016-428a-8954-1f2354a19205"
+        },
+        {
+          "festival": "Hurricane Festival 2027",
+          "date": "2027-06-18",
+          "city": "Scheeßel",
+          "url": "https://musicbrainz.org/event/3e5626e2-8e28-4126-8a5c-9637f8c10e28"
+        },
+        {
+          "festival": "Southside 2027",
+          "date": "2027-06-18",
+          "city": "Neuhausen ob Eck",
+          "url": "https://musicbrainz.org/event/675127cc-2c4d-49df-bb4b-159687733f88"
+        }
+      ]
+    },
+    {
+      "name": "Katatonia",
+      "mbid": "61ed9c9c-79eb-4e8f-8015-bd599ac0ab49",
+      "wikipedias": 29,
+      "genres": [
+        "alternative metal",
+        "doom metal",
+        "gothic metal"
+      ],
+      "shows": [
+        {
+          "festival": "Hellfest 2027",
+          "date": "2027-06-20",
+          "city": "Clisson",
+          "url": "https://musicbrainz.org/event/8471ea79-19f9-4b70-9202-c96de9f8edfd"
+        },
+        {
+          "festival": "Rock the Lakes 2027",
+          "date": "2027-08-20",
+          "city": "Cudrefin",
+          "url": "https://musicbrainz.org/event/2ce9210f-977b-40ab-9f7e-0b3566a5df83"
+        }
+      ]
+    },
+    {
+      "name": "Michael Schenker",
+      "mbid": "2bc078c7-bf5c-4d01-b255-6588f82f2ccf",
+      "wikipedias": 29,
+      "genres": [
+        "hard rock"
+      ],
+      "shows": [
+        {
+          "festival": "Hellfest 2027",
+          "date": "2027-06-19",
+          "city": "Clisson",
+          "url": "https://musicbrainz.org/event/7402c945-738c-4de8-b6f3-96c4f27b5486"
+        }
+      ]
+    },
+    {
+      "name": "Rednex",
+      "mbid": "64585ad9-a908-422f-b675-8ab7386d5164",
+      "wikipedias": 29,
+      "genres": [
+        "country music",
+        "techno",
+        "eurodance"
+      ],
+      "shows": [
+        {
+          "festival": "Nova Rock 2027",
+          "date": "2027-06-10",
+          "city": "Nickelsdorf",
+          "url": "https://musicbrainz.org/event/bb3f79a3-35ea-434f-a5fa-6f121405a8fe"
+        }
+      ]
+    },
+    {
+      "name": "The Sisters of Mercy",
+      "mbid": "553d8166-27b0-49fe-b8e4-89a984e2c375",
+      "wikipedias": 29,
+      "genres": [
+        "rock music",
+        "hard rock",
+        "alternative rock",
+        "gothic rock"
+      ],
+      "shows": [
+        {
+          "festival": "Rockharz Open Air 2027",
+          "date": "2027-07-07",
+          "city": "Ballenstedt",
+          "url": "https://musicbrainz.org/event/39aa7c23-a621-4a07-86b0-7c12d692ac97"
+        },
+        {
+          "festival": "Brutal Assault 30th Edition",
+          "date": "2027-08-04",
+          "city": "Jaroměř",
+          "url": "https://musicbrainz.org/event/d259358e-a891-4e54-880a-06c20bfdfbb8"
+        },
+        {
+          "festival": "M’era Luna Festival 2027",
+          "date": "2027-08-07",
+          "city": "Hildesheim",
+          "url": "https://musicbrainz.org/event/f9c1959b-cbde-4480-a4c8-91ea5d323dd5"
+        }
+      ]
+    },
+    {
+      "name": "beabadoobee",
+      "mbid": "88d17133-abbc-42db-9526-4e2c1db60336",
+      "wikipedias": 28,
+      "genres": [
+        "alternative rock",
+        "indie rock",
+        "space rock",
+        "indie pop"
+      ],
+      "shows": [
+        {
+          "festival": "Hurricane Festival 2027",
+          "date": "2027-06-18",
+          "city": "Scheeßel",
+          "url": "https://musicbrainz.org/event/3e5626e2-8e28-4126-8a5c-9637f8c10e28"
+        },
+        {
+          "festival": "Southside 2027",
+          "date": "2027-06-18",
+          "city": "Neuhausen ob Eck",
+          "url": "https://musicbrainz.org/event/675127cc-2c4d-49df-bb4b-159687733f88"
+        },
+        {
+          "festival": "Pinkpop Festival 2027",
+          "date": "2027-06-20",
+          "city": "Schaesberg",
+          "url": "https://musicbrainz.org/event/33a5c3e0-e762-4a49-8cd4-c2f3827edfbe"
+        }
+      ]
+    },
+    {
+      "name": "Daughtry",
+      "mbid": "21e3292e-dac8-4609-b57d-402f926aa41f",
+      "wikipedias": 28,
+      "genres": [
+        "alternative metal",
+        "hard rock",
+        "post-grunge",
+        "pop rock"
+      ],
+      "shows": [
+        {
+          "festival": "Sweden Rock Festival 2027",
+          "date": "2027-06-09",
+          "city": "Norje",
+          "url": "https://musicbrainz.org/event/88ab09ed-c01d-447f-b6f9-53e2ded67def"
+        },
+        {
+          "festival": "Hellfest 2027",
+          "date": "2027-06-18",
+          "city": "Clisson",
+          "url": "https://musicbrainz.org/event/f25761af-44e0-4dc7-b8bd-59e2433ff109"
+        }
+      ]
+    },
+    {
+      "name": "Edguy",
+      "mbid": "83998f9c-846b-4294-aede-d7735531c901",
+      "wikipedias": 28,
+      "genres": [
+        "power metal"
+      ],
+      "shows": [
+        {
+          "festival": "Sweden Rock Festival 2027",
+          "date": "2027-06-09",
+          "city": "Norje",
+          "url": "https://musicbrainz.org/event/88ab09ed-c01d-447f-b6f9-53e2ded67def"
+        },
+        {
+          "festival": "Wacken Open Air 2027",
+          "date": "2027-07-28",
+          "city": "Wacken",
+          "url": "https://musicbrainz.org/event/a5a0dae4-e035-4558-9687-b8d50e2d1740"
+        },
+        {
+          "festival": "Summer Breeze Open Air 2027",
+          "date": "2027-08-18",
+          "city": "Dinkelsbühl",
+          "url": "https://musicbrainz.org/event/56c6398f-53a4-4aff-8ddf-42464f07e3b2"
+        }
+      ]
+    },
+    {
+      "name": "Halestorm",
+      "mbid": "eaed2193-e026-493b-ac57-113360407b06",
+      "wikipedias": 28,
+      "genres": [
+        "alternative metal",
+        "hard rock"
+      ],
+      "shows": [
+        {
+          "festival": "Wacken Open Air 2027",
+          "date": "2027-07-28",
+          "city": "Wacken",
+          "url": "https://musicbrainz.org/event/a5a0dae4-e035-4558-9687-b8d50e2d1740"
+        },
+        {
+          "festival": "Summer Breeze Open Air 2027",
+          "date": "2027-08-18",
+          "city": "Dinkelsbühl",
+          "url": "https://musicbrainz.org/event/56c6398f-53a4-4aff-8ddf-42464f07e3b2"
+        },
+        {
+          "festival": "Rock the Lakes 2027",
+          "date": "2027-08-20",
+          "city": "Cudrefin",
+          "url": "https://musicbrainz.org/event/2ce9210f-977b-40ab-9f7e-0b3566a5df83"
+        }
+      ]
+    },
+    {
+      "name": "Insomnium",
+      "mbid": "c1f8e226-75ea-4fe6-83ce-59c122bcbca4",
+      "wikipedias": 28,
+      "genres": [
+        "melodic death metal"
+      ],
+      "shows": [
+        {
+          "festival": "Hellfest 2027",
+          "date": "2027-06-19",
+          "city": "Clisson",
+          "url": "https://musicbrainz.org/event/7402c945-738c-4de8-b6f3-96c4f27b5486"
+        },
+        {
+          "festival": "Summer Breeze Open Air 2027",
+          "date": "2027-08-18",
+          "city": "Dinkelsbühl",
+          "url": "https://musicbrainz.org/event/56c6398f-53a4-4aff-8ddf-42464f07e3b2"
+        }
+      ]
+    },
+    {
+      "name": "Lost Frequencies",
+      "mbid": "ea7260de-e1b1-43f1-bb11-f78274a36308",
+      "wikipedias": 28,
+      "genres": [
+        "deep house",
+        "tropical house"
+      ],
+      "shows": [
+        {
+          "festival": "Parookaville 2027",
+          "date": "2027-07-16",
+          "city": "Weeze",
+          "url": "https://musicbrainz.org/event/419fb78f-8dae-47d1-ba05-1273ee7cd381"
+        }
+      ]
+    },
+    {
+      "name": "The Exploited",
+      "mbid": "9876cc18-e3c4-487a-b330-e67b08eee2b2",
+      "wikipedias": 28,
+      "genres": [
+        "hardcore punk"
+      ],
+      "shows": [
+        {
+          "festival": "Hellfest 2027",
+          "date": "2027-06-17",
+          "city": "Clisson",
+          "url": "https://musicbrainz.org/event/7cf7f03b-5de1-482f-a06d-4365d62dd03c"
+        }
+      ]
+    },
+    {
+      "name": "Jet",
+      "mbid": "4efa55ba-93cf-497f-baf3-2ca9da7e193e",
+      "wikipedias": 27,
+      "genres": [
+        "alternative rock"
+      ],
+      "shows": [
+        {
+          "festival": "Open Flair Festival 2027",
+          "date": "2027-08-04",
+          "city": "Eschwege",
+          "url": "https://musicbrainz.org/event/25cb4c3b-4a5a-4150-815e-d272fb93c41b"
+        }
+      ]
+    },
+    {
+      "name": "Liv Kristine",
+      "mbid": "55d14b87-c718-463e-b4c8-318e1dc5e72f",
+      "wikipedias": 27,
+      "genres": [
+        "gothic metal",
+        "industrial metal",
+        "viking metal",
+        "folk metal"
+      ],
+      "shows": [
+        {
+          "festival": "Wacken Open Air 2027",
+          "date": "2027-07-28",
+          "city": "Wacken",
+          "url": "https://musicbrainz.org/event/a5a0dae4-e035-4558-9687-b8d50e2d1740"
+        }
+      ]
+    },
+    {
+      "name": "Magma",
+      "mbid": "7f89e84d-4c35-4d53-a965-4f3ce1c4ef4f",
+      "wikipedias": 27,
+      "genres": [
+        "zeuhl"
+      ],
+      "shows": [
+        {
+          "festival": "Hellfest 2027",
+          "date": "2027-06-18",
+          "city": "Clisson",
+          "url": "https://musicbrainz.org/event/f25761af-44e0-4dc7-b8bd-59e2433ff109"
+        }
+      ]
+    },
+    {
+      "name": "Public Image Ltd",
+      "mbid": "68950696-ee9a-49b2-a8c2-d1d6c19355cc",
+      "wikipedias": 27,
+      "genres": [
+        "alternative rock",
+        "post-punk"
+      ],
+      "shows": [
+        {
+          "festival": "Time to Rock Festival 2027",
+          "date": "2027-07-09",
+          "city": "Skåne",
+          "url": "https://musicbrainz.org/event/ada216d7-48d6-43a5-89f2-b0f6afe2f562"
+        }
+      ]
+    },
+    {
+      "name": "Quiet Riot",
+      "mbid": "5c6acb91-4b9b-4245-b92f-e817295c4ed0",
+      "wikipedias": 27,
+      "genres": [
+        "heavy metal music",
+        "hard rock",
+        "glam metal"
+      ],
+      "shows": [
+        {
+          "festival": "Sweden Rock Festival 2027",
+          "date": "2027-06-09",
+          "city": "Norje",
+          "url": "https://musicbrainz.org/event/88ab09ed-c01d-447f-b6f9-53e2ded67def"
+        }
+      ]
+    },
+    {
+      "name": "Sublime",
+      "mbid": "95f5b748-d370-47fe-85bd-0af2dc450bc0",
+      "wikipedias": 27,
+      "genres": [
+        "ska punk",
+        "reggae rock"
+      ],
+      "shows": [
+        {
+          "festival": "Hurricane Festival 2027",
+          "date": "2027-06-18",
+          "city": "Scheeßel",
+          "url": "https://musicbrainz.org/event/3e5626e2-8e28-4126-8a5c-9637f8c10e28"
+        },
+        {
+          "festival": "Southside 2027",
+          "date": "2027-06-18",
+          "city": "Neuhausen ob Eck",
+          "url": "https://musicbrainz.org/event/675127cc-2c4d-49df-bb4b-159687733f88"
+        }
+      ]
+    },
+    {
+      "name": "Tankard",
+      "mbid": "619ce797-ddb3-4411-9e42-30eafe2ca5ec",
+      "wikipedias": 27,
+      "genres": [
+        "thrash metal"
+      ],
+      "shows": [
+        {
+          "festival": "Rockharz Open Air 2027",
+          "date": "2027-07-07",
+          "city": "Ballenstedt",
+          "url": "https://musicbrainz.org/event/39aa7c23-a621-4a07-86b0-7c12d692ac97"
+        }
+      ]
+    },
+    {
+      "name": "Amaranthe",
+      "mbid": "eb380962-99bb-46c0-af40-1c7790a7822a",
+      "wikipedias": 26,
+      "genres": [
+        "metalcore",
+        "melodic death metal",
+        "power metal",
+        "electronicore"
+      ],
+      "shows": [
+        {
+          "festival": "Masters of Rock 2027",
+          "date": "2027-07-08",
+          "city": "Vizovice",
+          "url": "https://musicbrainz.org/event/f6d5da07-6426-4a12-8eb9-5697ef970a14"
+        }
+      ]
+    },
+    {
+      "name": "Dark Funeral",
+      "mbid": "7561ff6c-2ab7-4776-9a9a-662f23b2effc",
+      "wikipedias": 26,
+      "genres": [
+        "black metal"
+      ],
+      "shows": [
+        {
+          "festival": "Summer Breeze Open Air 2027",
+          "date": "2027-08-18",
+          "city": "Dinkelsbühl",
+          "url": "https://musicbrainz.org/event/56c6398f-53a4-4aff-8ddf-42464f07e3b2"
+        }
+      ]
+    },
+    {
+      "name": "Gåte",
+      "mbid": "0e70c5ac-f0a7-4089-8541-7fdd1355487e",
+      "wikipedias": 26,
+      "genres": [
+        "progressive rock",
+        "folk metal",
+        "electronica",
+        "folk rock"
+      ],
+      "shows": [
+        {
+          "festival": "Tons of Rock 2027",
+          "date": "2027-06-23",
+          "city": "Halden",
+          "url": "https://musicbrainz.org/event/55003fc3-fdc9-4077-84b7-073024411b88"
+        }
+      ]
+    },
+    {
+      "name": "Girlschool",
+      "mbid": "ebe18ea1-9fcf-426e-9c54-10eecc207a66",
+      "wikipedias": 26,
+      "genres": [
+        "heavy metal music",
+        "new wave of british heavy metal"
+      ],
+      "shows": [
+        {
+          "festival": "Time to Rock Festival 2027",
+          "date": "2027-07-09",
+          "city": "Skåne",
+          "url": "https://musicbrainz.org/event/ada216d7-48d6-43a5-89f2-b0f6afe2f562"
+        }
+      ]
+    },
+    {
+      "name": "Greta Van Fleet",
+      "mbid": "0be22557-d8c7-4706-a531-625c4c570162",
+      "wikipedias": 26,
+      "genres": [
+        "blues rock",
+        "hard rock",
+        "folk rock",
+        "country rock"
+      ],
+      "shows": [
+        {
+          "festival": "Sweden Rock Festival 2027",
+          "date": "2027-06-09",
+          "city": "Norje",
+          "url": "https://musicbrainz.org/event/88ab09ed-c01d-447f-b6f9-53e2ded67def"
+        }
+      ]
+    },
+    {
+      "name": "Hypocrisy",
+      "mbid": "b1e23ada-a7eb-42d7-91ec-67a43bead43a",
+      "wikipedias": 26,
+      "genres": [
+        "melodic death metal"
+      ],
+      "shows": [
+        {
+          "festival": "Brutal Assault 30th Edition",
+          "date": "2027-08-04",
+          "city": "Jaroměř",
+          "url": "https://musicbrainz.org/event/d259358e-a891-4e54-880a-06c20bfdfbb8"
+        },
+        {
+          "festival": "Bloodstock Open Air 2027",
+          "date": "2027-08-08",
+          "city": "Walton-on-Trent",
+          "url": "https://musicbrainz.org/event/3703f8a1-d0b9-47b9-9fec-7c961d71bf86"
+        },
+        {
+          "festival": "Reload Festival 2027",
+          "date": "2027-08-12",
+          "city": "Sulingen",
+          "url": "https://musicbrainz.org/event/3bff058e-19a0-431f-ace9-b02d1c21a4a6"
+        },
+        {
+          "festival": "Full Rewind 2027",
+          "date": "2027-08-19",
+          "city": "Löbnitz",
+          "url": "https://musicbrainz.org/event/03fc03f7-f022-451a-acf8-6ab2ab7a0f9f"
+        }
+      ]
+    },
+    {
+      "name": "Lavina",
+      "mbid": "6fa04ce4-b9f9-40d9-92b9-4fe34e668a74",
+      "wikipedias": 26,
+      "genres": [
+        "progressive metal"
+      ],
+      "shows": [
+        {
+          "festival": "Summer Breeze Open Air 2027",
+          "date": "2027-08-18",
+          "city": "Dinkelsbühl",
+          "url": "https://musicbrainz.org/event/56c6398f-53a4-4aff-8ddf-42464f07e3b2"
+        }
+      ]
+    },
+    {
+      "name": "Lord of the Lost",
+      "mbid": "8cf95123-5023-4257-933e-4d7ebbc5d8a2",
+      "wikipedias": 26,
+      "genres": [
+        "dark rock"
+      ],
+      "shows": [
+        {
+          "festival": "Hellfest 2027",
+          "date": "2027-06-19",
+          "city": "Clisson",
+          "url": "https://musicbrainz.org/event/7402c945-738c-4de8-b6f3-96c4f27b5486"
+        },
+        {
+          "festival": "Rockharz Open Air 2027",
+          "date": "2027-07-07",
+          "city": "Ballenstedt",
+          "url": "https://musicbrainz.org/event/39aa7c23-a621-4a07-86b0-7c12d692ac97"
+        },
+        {
+          "festival": "Masters of Rock 2027",
+          "date": "2027-07-08",
+          "city": "Vizovice",
+          "url": "https://musicbrainz.org/event/f6d5da07-6426-4a12-8eb9-5697ef970a14"
+        },
+        {
+          "festival": "Summer Breeze Open Air 2027",
+          "date": "2027-08-18",
+          "city": "Dinkelsbühl",
+          "url": "https://musicbrainz.org/event/56c6398f-53a4-4aff-8ddf-42464f07e3b2"
+        }
+      ]
+    },
+    {
+      "name": "Norther",
+      "mbid": "313a0007-b9d3-4036-921a-ce311f9795ad",
+      "wikipedias": 26,
+      "genres": [
+        "power metal",
+        "melodic death metal"
+      ],
+      "shows": [
+        {
+          "festival": "Wacken Open Air 2027",
+          "date": "2027-07-28",
+          "city": "Wacken",
+          "url": "https://musicbrainz.org/event/a5a0dae4-e035-4558-9687-b8d50e2d1740"
+        },
+        {
+          "festival": "Brutal Assault 30th Edition",
+          "date": "2027-08-04",
+          "city": "Jaroměř",
+          "url": "https://musicbrainz.org/event/d259358e-a891-4e54-880a-06c20bfdfbb8"
+        }
+      ]
+    },
+    {
+      "name": "Pain of Salvation",
+      "mbid": "f7c65346-9631-4220-9188-5e90baae58d5",
+      "wikipedias": 26,
+      "genres": [
+        "progressive metal"
+      ],
+      "shows": [
+        {
+          "festival": "Sweden Rock Festival 2027",
+          "date": "2027-06-09",
+          "city": "Norje",
+          "url": "https://musicbrainz.org/event/88ab09ed-c01d-447f-b6f9-53e2ded67def"
+        }
+      ]
+    },
+    {
+      "name": "Primal Fear",
+      "mbid": "32567eb3-aeca-467f-8b89-a69b11fcb781",
+      "wikipedias": 26,
+      "genres": [
+        "heavy metal music",
+        "power metal"
+      ],
+      "shows": [
+        {
+          "festival": "Wacken Open Air 2027",
+          "date": "2027-07-28",
+          "city": "Wacken",
+          "url": "https://musicbrainz.org/event/a5a0dae4-e035-4558-9687-b8d50e2d1740"
+        },
+        {
+          "festival": "Rock Castle Open Air 2027",
+          "date": "2027-08-12",
+          "city": "Jihomoravský kraj",
+          "url": "https://musicbrainz.org/event/b853ee32-c4b9-4410-a44a-b917f8bdf475"
+        },
+        {
+          "festival": "Summer Breeze Open Air 2027",
+          "date": "2027-08-18",
+          "city": "Dinkelsbühl",
+          "url": "https://musicbrainz.org/event/56c6398f-53a4-4aff-8ddf-42464f07e3b2"
+        }
+      ]
+    },
+    {
+      "name": "Angine de Poitrine",
+      "mbid": "5fd29907-c3c5-4b1d-a799-7cf9bbd288fc",
+      "wikipedias": 25,
+      "genres": [
+        "progressive rock",
+        "microtonal music",
+        "experimental rock",
+        "instrumental composition"
+      ],
+      "shows": [
+        {
+          "festival": "Hurricane Festival 2027",
+          "date": "2027-06-18",
+          "city": "Scheeßel",
+          "url": "https://musicbrainz.org/event/3e5626e2-8e28-4126-8a5c-9637f8c10e28"
+        },
+        {
+          "festival": "Southside 2027",
+          "date": "2027-06-18",
+          "city": "Neuhausen ob Eck",
+          "url": "https://musicbrainz.org/event/675127cc-2c4d-49df-bb4b-159687733f88"
+        }
+      ]
+    },
+    {
+      "name": "Carpathian Forest",
+      "mbid": "69fa5c49-12ec-4c86-a238-4e07cc6d1a7d",
+      "wikipedias": 25,
+      "genres": [
+        "black metal"
+      ],
+      "shows": [
+        {
+          "festival": "Hellfest 2027",
+          "date": "2027-06-19",
+          "city": "Clisson",
+          "url": "https://musicbrainz.org/event/7402c945-738c-4de8-b6f3-96c4f27b5486"
+        }
+      ]
+    },
+    {
+      "name": "Cavalera Conspiracy",
+      "mbid": "5bd1060b-8608-4817-93ca-207f7c828e2f",
+      "wikipedias": 25,
+      "genres": [
+        "grindcore",
+        "thrash metal",
+        "groove metal",
+        "death metal"
+      ],
+      "shows": [
+        {
+          "festival": "Wacken Open Air 2027",
+          "date": "2027-07-28",
+          "city": "Wacken",
+          "url": "https://musicbrainz.org/event/a5a0dae4-e035-4558-9687-b8d50e2d1740"
+        }
+      ]
+    },
+    {
+      "name": "Converge",
+      "mbid": "fa31e7d4-a03a-4110-98fc-f8826e95ec25",
+      "wikipedias": 25,
+      "genres": [
+        "metalcore"
+      ],
+      "shows": [
+        {
+          "festival": "Hellfest 2027",
+          "date": "2027-06-20",
+          "city": "Clisson",
+          "url": "https://musicbrainz.org/event/8471ea79-19f9-4b70-9202-c96de9f8edfd"
+        },
+        {
+          "festival": "Vainstream Rockfest 2027",
+          "date": "2027-06-25",
+          "city": "Münster",
+          "url": "https://musicbrainz.org/event/ab890c49-0a6c-455b-af5a-20831b6a80bc"
+        }
+      ]
+    },
+    {
+      "name": "Decapitated",
+      "mbid": "bfef61c6-53c0-4a12-9a42-1411111e7402",
+      "wikipedias": 25,
+      "genres": [
+        "technical death metal"
+      ],
+      "shows": [
+        {
+          "festival": "Bloodstock Open Air 2027",
+          "date": "2027-08-07",
+          "city": "Walton-on-Trent",
+          "url": "https://musicbrainz.org/event/810a2e59-bb57-41f4-915f-a8d28b3a7644"
+        }
+      ]
+    },
+    {
+      "name": "DevilDriver",
+      "mbid": "1aded574-9e16-4648-861a-24fd6f1c309e",
+      "wikipedias": 25,
+      "genres": [
+        "groove metal",
+        "melodic death metal"
+      ],
+      "shows": [
+        {
+          "festival": "Brutal Assault 30th Edition",
+          "date": "2027-08-04",
+          "city": "Jaroměř",
+          "url": "https://musicbrainz.org/event/d259358e-a891-4e54-880a-06c20bfdfbb8"
+        },
+        {
+          "festival": "Bloodstock Open Air 2027",
+          "date": "2027-08-07",
+          "city": "Walton-on-Trent",
+          "url": "https://musicbrainz.org/event/810a2e59-bb57-41f4-915f-a8d28b3a7644"
+        }
+      ]
+    },
+    {
+      "name": "Don Diablo",
+      "mbid": "d873aeb7-8bbe-4f79-91b8-0bc11c7ae313",
+      "wikipedias": 25,
+      "genres": [
+        "electro"
+      ],
+      "shows": [
+        {
+          "festival": "Parookaville 2027",
+          "date": "2027-07-17",
+          "city": "Weeze",
+          "url": "https://musicbrainz.org/event/cef4a08f-702a-4755-aa82-be2f11be654b"
+        }
+      ]
+    },
+    {
+      "name": "Enter Shikari",
+      "mbid": "329f95db-f02e-40bf-a5f7-0dea11529ce3",
+      "wikipedias": 25,
+      "genres": [
+        "alternative rock",
+        "screamo",
+        "electronic rock",
+        "metalcore"
+      ],
+      "shows": [
+        {
+          "festival": "Greenfield Festival 2027",
+          "date": "2027-06-10",
+          "city": "Interlaken",
+          "url": "https://musicbrainz.org/event/c04c0026-2dfb-4fe4-b136-f98e688f9025"
+        },
+        {
+          "festival": "Nova Rock 2027",
+          "date": "2027-06-10",
+          "city": "Nickelsdorf",
+          "url": "https://musicbrainz.org/event/bb3f79a3-35ea-434f-a5fa-6f121405a8fe"
+        },
+        {
+          "festival": "Hurricane Festival 2027",
+          "date": "2027-06-18",
+          "city": "Scheeßel",
+          "url": "https://musicbrainz.org/event/3e5626e2-8e28-4126-8a5c-9637f8c10e28"
+        },
+        {
+          "festival": "Southside 2027",
+          "date": "2027-06-18",
+          "city": "Neuhausen ob Eck",
+          "url": "https://musicbrainz.org/event/675127cc-2c4d-49df-bb4b-159687733f88"
+        },
+        {
+          "festival": "Vainstream Rockfest 2027",
+          "date": "2027-06-25",
+          "city": "Münster",
+          "url": "https://musicbrainz.org/event/ab890c49-0a6c-455b-af5a-20831b6a80bc"
+        }
+      ]
+    },
+    {
+      "name": "Metal Church",
+      "mbid": "09830e79-cc8d-422f-ae25-6efde4320b73",
+      "wikipedias": 25,
+      "genres": [
+        "heavy metal music",
+        "power metal",
+        "thrash metal"
+      ],
+      "shows": [
+        {
+          "festival": "Sweden Rock Festival 2027",
+          "date": "2027-06-09",
+          "city": "Norje",
+          "url": "https://musicbrainz.org/event/88ab09ed-c01d-447f-b6f9-53e2ded67def"
+        },
+        {
+          "festival": "Hellfest 2027",
+          "date": "2027-06-17",
+          "city": "Clisson",
+          "url": "https://musicbrainz.org/event/7cf7f03b-5de1-482f-a06d-4365d62dd03c"
+        },
+        {
+          "festival": "Rockharz Open Air 2027",
+          "date": "2027-07-07",
+          "city": "Ballenstedt",
+          "url": "https://musicbrainz.org/event/39aa7c23-a621-4a07-86b0-7c12d692ac97"
+        },
+        {
+          "festival": "Wacken Open Air 2027",
+          "date": "2027-07-28",
+          "city": "Wacken",
+          "url": "https://musicbrainz.org/event/a5a0dae4-e035-4558-9687-b8d50e2d1740"
+        }
+      ]
+    },
+    {
+      "name": "Alestorm",
+      "mbid": "c0252a1b-0133-46bb-8c4f-cade46349ec3",
+      "wikipedias": 24,
+      "genres": [
+        "power metal",
+        "folk metal"
+      ],
+      "shows": [
+        {
+          "festival": "Rockharz Open Air 2027",
+          "date": "2027-07-07",
+          "city": "Ballenstedt",
+          "url": "https://musicbrainz.org/event/39aa7c23-a621-4a07-86b0-7c12d692ac97"
+        },
+        {
+          "festival": "Masters of Rock 2027",
+          "date": "2027-07-08",
+          "city": "Vizovice",
+          "url": "https://musicbrainz.org/event/f6d5da07-6426-4a12-8eb9-5697ef970a14"
+        }
+      ]
+    },
+    {
+      "name": "Body Count",
+      "mbid": "8b12db5d-54a9-4014-9fa8-d646ac291361",
+      "wikipedias": 24,
+      "genres": [
+        "thrash metal",
+        "speed metal"
+      ],
+      "shows": [
+        {
+          "festival": "Hellfest 2027",
+          "date": "2027-06-17",
+          "city": "Clisson",
+          "url": "https://musicbrainz.org/event/7cf7f03b-5de1-482f-a06d-4365d62dd03c"
+        }
+      ]
+    },
+    {
+      "name": "Clutch",
+      "mbid": "0cdb0359-5698-487d-9aae-a25fb4dcdc4d",
+      "wikipedias": 24,
+      "genres": [
+        "hard rock",
+        "blues rock",
+        "stoner rock"
+      ],
+      "shows": [
+        {
+          "festival": "Sweden Rock Festival 2027",
+          "date": "2027-06-09",
+          "city": "Norje",
+          "url": "https://musicbrainz.org/event/88ab09ed-c01d-447f-b6f9-53e2ded67def"
+        },
+        {
+          "festival": "Hellfest 2027",
+          "date": "2027-06-20",
+          "city": "Clisson",
+          "url": "https://musicbrainz.org/event/8471ea79-19f9-4b70-9202-c96de9f8edfd"
+        }
+      ]
+    },
+    {
+      "name": "Grave Digger",
+      "mbid": "ed114045-8462-4b49-89ae-527fa2544a2b",
+      "wikipedias": 24,
+      "genres": [
+        "heavy metal music",
+        "power metal"
+      ],
+      "shows": [
+        {
+          "festival": "Hellfest 2027",
+          "date": "2027-06-19",
+          "city": "Clisson",
+          "url": "https://musicbrainz.org/event/7402c945-738c-4de8-b6f3-96c4f27b5486"
+        },
+        {
+          "festival": "Rockharz Open Air 2027",
+          "date": "2027-07-07",
+          "city": "Ballenstedt",
+          "url": "https://musicbrainz.org/event/39aa7c23-a621-4a07-86b0-7c12d692ac97"
+        }
+      ]
+    },
+    {
+      "name": "Kataklysm",
+      "mbid": "91d51bc3-bfcc-49f2-b6c4-d6d205d6291b",
+      "wikipedias": 24,
+      "genres": [
+        "death metal"
+      ],
+      "shows": [
+        {
+          "festival": "Summer Breeze Open Air 2027",
+          "date": "2027-08-18",
+          "city": "Dinkelsbühl",
+          "url": "https://musicbrainz.org/event/56c6398f-53a4-4aff-8ddf-42464f07e3b2"
+        },
+        {
+          "festival": "Full Rewind 2027",
+          "date": "2027-08-19",
+          "city": "Löbnitz",
+          "url": "https://musicbrainz.org/event/03fc03f7-f022-451a-acf8-6ab2ab7a0f9f"
+        }
+      ]
+    },
+    {
+      "name": "Rage",
+      "mbid": "2a90aa9c-d2ff-49fd-a8e5-2463f657eb45",
+      "wikipedias": 24,
+      "genres": [
+        "heavy metal music",
+        "power metal"
+      ],
+      "shows": [
+        {
+          "festival": "Rock das Ding Open Air 2027",
+          "date": "2027-07-16",
+          "city": "Balge",
+          "url": "https://musicbrainz.org/event/da20776c-952a-42a6-af1b-393a77f0f852"
+        }
+      ]
+    },
+    {
+      "name": "Samael",
+      "mbid": "6a2ca1ac-408d-49b0-a7f6-cd608f2f684f",
+      "wikipedias": 24,
+      "genres": [
+        "industrial metal"
+      ],
+      "shows": [
+        {
+          "festival": "Hellfest 2027",
+          "date": "2027-06-19",
+          "city": "Clisson",
+          "url": "https://musicbrainz.org/event/7402c945-738c-4de8-b6f3-96c4f27b5486"
+        }
+      ]
+    },
+    {
+      "name": "Taake",
+      "mbid": "52d858dc-d61d-4572-b70f-cc467d1612d8",
+      "wikipedias": 24,
+      "genres": [
+        "black metal"
+      ],
+      "shows": [
+        {
+          "festival": "Party.San Metal Open Air 2027",
+          "date": "2027-08-05",
+          "city": "Thüringen",
+          "url": "https://musicbrainz.org/event/7bed9ea8-de21-41ae-b943-24ce60538b2f"
+        }
+      ]
+    },
+    {
+      "name": "VNV Nation",
+      "mbid": "8385f26a-f374-4a04-9aad-4442ce24db2b",
+      "wikipedias": 24,
+      "genres": [
+        "synth-pop",
+        "industrial music",
+        "futurepop",
+        "alternative electronic"
+      ],
+      "shows": [
+        {
+          "festival": "M’era Luna Festival 2027",
+          "date": "2027-08-07",
+          "city": "Hildesheim",
+          "url": "https://musicbrainz.org/event/f9c1959b-cbde-4480-a4c8-91ea5d323dd5"
+        }
+      ]
+    },
+    {
+      "name": "Anaal Nathrakh",
+      "mbid": "9bf82496-9d7b-43ac-b3ee-076c90ada9d7",
+      "wikipedias": 23,
+      "genres": [
+        "black metal"
+      ],
+      "shows": [
+        {
+          "festival": "Summer Breeze Open Air 2027",
+          "date": "2027-08-18",
+          "city": "Dinkelsbühl",
+          "url": "https://musicbrainz.org/event/56c6398f-53a4-4aff-8ddf-42464f07e3b2"
+        }
+      ]
+    },
+    {
+      "name": "Architects",
+      "mbid": "05dffdbe-dc6e-4c8d-a075-50a09c4cb45c",
+      "wikipedias": 23,
+      "genres": [
+        "alternative metal",
+        "metalcore",
+        "post-hardcore",
+        "mathcore"
+      ],
+      "shows": [
+        {
+          "festival": "Vainstream Rockfest 2027",
+          "date": "2027-06-25",
+          "city": "Münster",
+          "url": "https://musicbrainz.org/event/ab890c49-0a6c-455b-af5a-20831b6a80bc"
+        }
+      ]
+    },
+    {
+      "name": "Avatar",
+      "mbid": "a8d77515-f7b7-4d71-9646-8446a3b2a341",
+      "wikipedias": 23,
+      "genres": [
+        "melodic death metal"
+      ],
+      "shows": [
+        {
+          "festival": "Wacken Open Air 2027",
+          "date": "2027-07-28",
+          "city": "Wacken",
+          "url": "https://musicbrainz.org/event/a5a0dae4-e035-4558-9687-b8d50e2d1740"
+        }
+      ]
+    },
+    {
+      "name": "Down",
+      "mbid": "4c01333f-e8e8-43bd-9923-8de83ef6f63d",
+      "wikipedias": 23,
+      "genres": [
+        "national socialist black metal",
+        "sludge metal",
+        "stoner metal",
+        "southern metal"
+      ],
+      "shows": [
+        {
+          "festival": "Hellfest 2027",
+          "date": "2027-06-19",
+          "city": "Clisson",
+          "url": "https://musicbrainz.org/event/7402c945-738c-4de8-b6f3-96c4f27b5486"
+        }
+      ]
+    },
+    {
+      "name": "Draconian",
+      "mbid": "54d76201-3b30-4722-978f-2abdd62e88dd",
+      "wikipedias": 23,
+      "genres": [
+        "gothic metal",
+        "doom metal",
+        "death-doom"
+      ],
+      "shows": [
+        {
+          "festival": "Wacken Open Air 2027",
+          "date": "2027-07-28",
+          "city": "Wacken",
+          "url": "https://musicbrainz.org/event/a5a0dae4-e035-4558-9687-b8d50e2d1740"
+        }
+      ]
+    },
+    {
+      "name": "Elvenking",
+      "mbid": "3d6bbeb7-f90e-4d10-b440-e153c0d10b53",
+      "wikipedias": 23,
+      "genres": [
+        "power metal",
+        "folk metal"
+      ],
+      "shows": [
+        {
+          "festival": "Rockharz Open Air 2027",
+          "date": "2027-07-07",
+          "city": "Ballenstedt",
+          "url": "https://musicbrainz.org/event/39aa7c23-a621-4a07-86b0-7c12d692ac97"
+        },
+        {
+          "festival": "Wacken Open Air 2027",
+          "date": "2027-07-28",
+          "city": "Wacken",
+          "url": "https://musicbrainz.org/event/a5a0dae4-e035-4558-9687-b8d50e2d1740"
+        },
+        {
+          "festival": "Rock Castle Open Air 2027",
+          "date": "2027-08-12",
+          "city": "Jihomoravský kraj",
+          "url": "https://musicbrainz.org/event/b853ee32-c4b9-4410-a44a-b917f8bdf475"
+        }
+      ]
+    },
+    {
+      "name": "Equilibrium",
+      "mbid": "43dc147b-a289-4e64-b115-6b86f9e47de9",
+      "wikipedias": 23,
+      "genres": [
+        "folk metal",
+        "symphonic black metal"
+      ],
+      "shows": [
+        {
+          "festival": "Rockharz Open Air 2027",
+          "date": "2027-07-07",
+          "city": "Ballenstedt",
+          "url": "https://musicbrainz.org/event/39aa7c23-a621-4a07-86b0-7c12d692ac97"
+        },
+        {
+          "festival": "Summer Breeze Open Air 2027",
+          "date": "2027-08-18",
+          "city": "Dinkelsbühl",
+          "url": "https://musicbrainz.org/event/56c6398f-53a4-4aff-8ddf-42464f07e3b2"
+        }
+      ]
+    },
+    {
+      "name": "Felix Jaehn",
+      "mbid": "930448f9-a67a-402f-bc73-2bf6b279afaa",
+      "wikipedias": 23,
+      "genres": [
+        "deep house",
+        "electronic dance music",
+        "tropical house"
+      ],
+      "shows": [
+        {
+          "festival": "Hurricane Festival 2027",
+          "date": "2027-06-18",
+          "city": "Scheeßel",
+          "url": "https://musicbrainz.org/event/3e5626e2-8e28-4126-8a5c-9637f8c10e28"
+        },
+        {
+          "festival": "Southside 2027",
+          "date": "2027-06-18",
+          "city": "Neuhausen ob Eck",
+          "url": "https://musicbrainz.org/event/675127cc-2c4d-49df-bb4b-159687733f88"
+        }
+      ]
+    },
+    {
+      "name": "Mark Forster",
+      "mbid": "82931296-9466-447f-a7af-8f3a856bcfd9",
+      "wikipedias": 23,
+      "genres": [
+        "pop music"
+      ],
+      "shows": [
+        {
+          "festival": "Deichbrand Festival 2027",
+          "date": "2027-07-15",
+          "city": "Nordholz",
+          "url": "https://musicbrainz.org/event/9dbd9a41-de08-441d-9545-55f5cb459074"
+        }
+      ]
+    },
+    {
+      "name": "Motionless in White",
+      "mbid": "1c5b9bd6-76e8-4fe7-a6df-3bc0b5a452cc",
+      "wikipedias": 23,
+      "genres": [
+        "metalcore"
+      ],
+      "shows": [
+        {
+          "festival": "Sweden Rock Festival 2027",
+          "date": "2027-06-09",
+          "city": "Norje",
+          "url": "https://musicbrainz.org/event/88ab09ed-c01d-447f-b6f9-53e2ded67def"
+        },
+        {
+          "festival": "Nova Rock 2027",
+          "date": "2027-06-10",
+          "city": "Nickelsdorf",
+          "url": "https://musicbrainz.org/event/bb3f79a3-35ea-434f-a5fa-6f121405a8fe"
+        },
+        {
+          "festival": "Hellfest 2027",
+          "date": "2027-06-18",
+          "city": "Clisson",
+          "url": "https://musicbrainz.org/event/f25761af-44e0-4dc7-b8bd-59e2433ff109"
+        },
+        {
+          "festival": "Tons of Rock 2027",
+          "date": "2027-06-23",
+          "city": "Halden",
+          "url": "https://musicbrainz.org/event/55003fc3-fdc9-4077-84b7-073024411b88"
+        },
+        {
+          "festival": "Jera On Air 2027",
+          "date": "2027-06-24",
+          "city": "Ysselsteyn",
+          "url": "https://musicbrainz.org/event/839d658f-63c4-494a-89a4-4112207fad19"
+        },
+        {
+          "festival": "Bloodstock Open Air 2027",
+          "date": "2027-08-08",
+          "city": "Walton-on-Trent",
+          "url": "https://musicbrainz.org/event/3703f8a1-d0b9-47b9-9fec-7c961d71bf86"
+        }
+      ]
+    },
+    {
+      "name": "U.D.O.",
+      "mbid": "3fef3bbc-53eb-46f8-8679-980d0c943c34",
+      "wikipedias": 23,
+      "genres": [
+        "heavy metal music"
+      ],
+      "shows": [
+        {
+          "festival": "Hellfest 2027",
+          "date": "2027-06-19",
+          "city": "Clisson",
+          "url": "https://musicbrainz.org/event/7402c945-738c-4de8-b6f3-96c4f27b5486"
+        },
+        {
+          "festival": "Rock am Härtsfeldsee 2027",
+          "date": "2027-06-25",
+          "city": "Dischingen",
+          "url": "https://musicbrainz.org/event/0f779c53-af36-4ba8-9f9d-7b8514adc36a"
+        },
+        {
+          "festival": "Wacken Open Air 2027",
+          "date": "2027-07-28",
+          "city": "Wacken",
+          "url": "https://musicbrainz.org/event/a5a0dae4-e035-4558-9687-b8d50e2d1740"
+        }
+      ]
+    },
+    {
+      "name": "Agnostic Front",
+      "mbid": "40b8a690-94e4-4c82-ad0f-73f4b841e46a",
+      "wikipedias": 22,
+      "genres": [
+        "crossover thrash",
+        "new york hardcore"
+      ],
+      "shows": [
+        {
+          "festival": "Hellfest 2027",
+          "date": "2027-06-18",
+          "city": "Clisson",
+          "url": "https://musicbrainz.org/event/f25761af-44e0-4dc7-b8bd-59e2433ff109"
+        },
+        {
+          "festival": "Brutal Assault 30th Edition",
+          "date": "2027-08-04",
+          "city": "Jaroměř",
+          "url": "https://musicbrainz.org/event/d259358e-a891-4e54-880a-06c20bfdfbb8"
+        }
+      ]
+    },
+    {
+      "name": "Arcturus",
+      "mbid": "20953548-6d06-4428-99a9-c284bfaa5514",
+      "wikipedias": 22,
+      "genres": [
+        "black metal",
+        "progressive metal",
+        "avant-garde metal"
+      ],
+      "shows": [
+        {
+          "festival": "Brutal Assault 30th Edition",
+          "date": "2027-08-04",
+          "city": "Jaroměř",
+          "url": "https://musicbrainz.org/event/d259358e-a891-4e54-880a-06c20bfdfbb8"
+        }
+      ]
+    },
+    {
+      "name": "Atreyu",
+      "mbid": "17e137fb-59e5-4fd7-af48-afc34995396c",
+      "wikipedias": 22,
+      "genres": [
+        "hardcore punk",
+        "emo",
+        "alternative metal",
+        "screamo"
+      ],
+      "shows": [
+        {
+          "festival": "Reload Festival 2027",
+          "date": "2027-08-12",
+          "city": "Sulingen",
+          "url": "https://musicbrainz.org/event/3bff058e-19a0-431f-ace9-b02d1c21a4a6"
+        },
+        {
+          "festival": "Summer Breeze Open Air 2027",
+          "date": "2027-08-18",
+          "city": "Dinkelsbühl",
+          "url": "https://musicbrainz.org/event/56c6398f-53a4-4aff-8ddf-42464f07e3b2"
+        }
+      ]
+    },
+    {
+      "name": "Belphegor",
+      "mbid": "a41cc6b0-ff0c-4331-9add-907025607e95",
+      "wikipedias": 22,
+      "genres": [
+        "black metal",
+        "death metal"
+      ],
+      "shows": [
+        {
+          "festival": "Hellfest 2027",
+          "date": "2027-06-20",
+          "city": "Clisson",
+          "url": "https://musicbrainz.org/event/8471ea79-19f9-4b70-9202-c96de9f8edfd"
+        },
+        {
+          "festival": "Wacken Open Air 2027",
+          "date": "2027-07-28",
+          "city": "Wacken",
+          "url": "https://musicbrainz.org/event/a5a0dae4-e035-4558-9687-b8d50e2d1740"
+        },
+        {
+          "festival": "Brutal Assault 30th Edition",
+          "date": "2027-08-04",
+          "city": "Jaroměř",
+          "url": "https://musicbrainz.org/event/d259358e-a891-4e54-880a-06c20bfdfbb8"
+        }
+      ]
+    },
+    {
+      "name": "Borknagar",
+      "mbid": "8df2629f-8ae9-4687-9207-4cf3c22cc763",
+      "wikipedias": 22,
+      "genres": [
+        "progressive metal"
+      ],
+      "shows": [
+        {
+          "festival": "Tons of Rock 2027",
+          "date": "2027-06-23",
+          "city": "Halden",
+          "url": "https://musicbrainz.org/event/55003fc3-fdc9-4077-84b7-073024411b88"
+        }
+      ]
+    },
+    {
+      "name": "Clawfinger",
+      "mbid": "f16d25c6-556f-42f9-b648-5f48a8f96ec2",
+      "wikipedias": 22,
+      "genres": [
+        "nu metal",
+        "rap metal"
+      ],
+      "shows": [
+        {
+          "festival": "Tons of Rock 2027",
+          "date": "2027-06-23",
+          "city": "Halden",
+          "url": "https://musicbrainz.org/event/55003fc3-fdc9-4077-84b7-073024411b88"
+        },
+        {
+          "festival": "Reload Festival 2027",
+          "date": "2027-08-12",
+          "city": "Sulingen",
+          "url": "https://musicbrainz.org/event/3bff058e-19a0-431f-ace9-b02d1c21a4a6"
+        },
+        {
+          "festival": "Summer Breeze Open Air 2027",
+          "date": "2027-08-18",
+          "city": "Dinkelsbühl",
+          "url": "https://musicbrainz.org/event/56c6398f-53a4-4aff-8ddf-42464f07e3b2"
+        }
+      ]
+    },
+    {
+      "name": "Corrosion of Conformity",
+      "mbid": "0f6e80ef-1972-4dee-8896-dc9955f1beeb",
+      "wikipedias": 22,
+      "genres": [
+        "sludge metal",
+        "southern metal",
+        "stoner metal"
+      ],
+      "shows": [
+        {
+          "festival": "Bloodstock Open Air 2027",
+          "date": "2027-08-07",
+          "city": "Walton-on-Trent",
+          "url": "https://musicbrainz.org/event/810a2e59-bb57-41f4-915f-a8d28b3a7644"
+        }
+      ]
+    },
+    {
+      "name": "Discharge",
+      "mbid": "0c9bfbdc-4e64-497d-bf80-5c891e6766a3",
+      "wikipedias": 22,
+      "genres": [
+        "hardcore punk"
+      ],
+      "shows": [
+        {
+          "festival": "Hellfest 2027",
+          "date": "2027-06-17",
+          "city": "Clisson",
+          "url": "https://musicbrainz.org/event/7cf7f03b-5de1-482f-a06d-4365d62dd03c"
+        }
+      ]
+    },
+    {
+      "name": "Lagwagon",
+      "mbid": "c7788fba-e635-4d8b-a937-01a68ab154e3",
+      "wikipedias": 22,
+      "genres": [
+        "hardcore punk"
+      ],
+      "shows": [
+        {
+          "festival": "Masters of Rock 2027",
+          "date": "2027-07-08",
+          "city": "Vizovice",
+          "url": "https://musicbrainz.org/event/f6d5da07-6426-4a12-8eb9-5697ef970a14"
+        }
+      ]
+    },
+    {
+      "name": "Mick Gordon",
+      "mbid": "01a36baf-fa2d-4659-8bc2-dbfb5ffed791",
+      "wikipedias": 22,
+      "genres": [
+        "rock music"
+      ],
+      "shows": [
+        {
+          "festival": "Brutal Assault 30th Edition",
+          "date": "2027-08-04",
+          "city": "Jaroměř",
+          "url": "https://musicbrainz.org/event/d259358e-a891-4e54-880a-06c20bfdfbb8"
+        }
+      ]
+    },
+    {
+      "name": "Myrath",
+      "mbid": "a0c61019-6f4a-4313-9c43-57df14ab4dce",
+      "wikipedias": 22,
+      "genres": [
+        "progressive metal"
+      ],
+      "shows": [
+        {
+          "festival": "Rockharz Open Air 2027",
+          "date": "2027-07-07",
+          "city": "Ballenstedt",
+          "url": "https://musicbrainz.org/event/39aa7c23-a621-4a07-86b0-7c12d692ac97"
+        },
+        {
+          "festival": "Masters of Rock 2027",
+          "date": "2027-07-08",
+          "city": "Vizovice",
+          "url": "https://musicbrainz.org/event/f6d5da07-6426-4a12-8eb9-5697ef970a14"
+        }
+      ]
+    },
+    {
+      "name": "Septicflesh",
+      "mbid": "f23d00be-5619-43aa-a9b0-b32b73e5ba4f",
+      "wikipedias": 22,
+      "genres": [
+        "black metal",
+        "melodic death metal",
+        "symphonic metal",
+        "death-doom"
+      ],
+      "shows": [
+        {
+          "festival": "Masters of Rock 2027",
+          "date": "2027-07-08",
+          "city": "Vizovice",
+          "url": "https://musicbrainz.org/event/f6d5da07-6426-4a12-8eb9-5697ef970a14"
+        },
+        {
+          "festival": "Party.San Metal Open Air 2027",
+          "date": "2027-08-05",
+          "city": "Thüringen",
+          "url": "https://musicbrainz.org/event/7bed9ea8-de21-41ae-b943-24ce60538b2f"
+        }
+      ]
+    },
+    {
+      "name": "Zebrahead",
+      "mbid": "4df5d35b-a9d4-4d4f-91f6-bae55693de31",
+      "wikipedias": 22,
+      "genres": [
+        "alternative rock"
+      ],
+      "shows": [
+        {
+          "festival": "Open Flair Festival 2027",
+          "date": "2027-08-04",
+          "city": "Eschwege",
+          "url": "https://musicbrainz.org/event/25cb4c3b-4a5a-4150-815e-d272fb93c41b"
+        },
+        {
+          "festival": "Hütte Rockt Festival 2027",
+          "date": "2027-08-05",
+          "city": "Georgsmarienhütte",
+          "url": "https://musicbrainz.org/event/4e62a5e8-db64-432e-a51a-cefdfef00b9d"
+        }
+      ]
+    },
+    {
+      "name": "Anna von Hausswolff",
+      "mbid": "6bd920ac-3b7c-47e0-8f0f-c390f63f5112",
+      "wikipedias": 21,
+      "genres": [
+        "indie rock"
+      ],
+      "shows": [
+        {
+          "festival": "Hellfest 2027",
+          "date": "2027-06-20",
+          "city": "Clisson",
+          "url": "https://musicbrainz.org/event/8471ea79-19f9-4b70-9202-c96de9f8edfd"
+        }
+      ]
+    },
+    {
+      "name": "Biohazard",
+      "mbid": "be5fe2ab-007c-4610-8d53-d81675d06a09",
+      "wikipedias": 21,
+      "genres": [
+        "hardcore punk",
+        "groove metal",
+        "rap metal",
+        "new york hardcore"
+      ],
+      "shows": [
+        {
+          "festival": "Reload Festival 2027",
+          "date": "2027-08-12",
+          "city": "Sulingen",
+          "url": "https://musicbrainz.org/event/3bff058e-19a0-431f-ace9-b02d1c21a4a6"
+        }
+      ]
+    },
+    {
+      "name": "Boris",
+      "mbid": "57652bf8-cfe8-42e7-b9a7-5572a7080d8d",
+      "wikipedias": 21,
+      "genres": [
+        "noise rock",
+        "stoner rock",
+        "drone music",
+        "sludge metal"
+      ],
+      "shows": [
+        {
+          "festival": "Hellfest 2027",
+          "date": "2027-06-19",
+          "city": "Clisson",
+          "url": "https://musicbrainz.org/event/7402c945-738c-4de8-b6f3-96c4f27b5486"
+        }
+      ]
+    },
+    {
+      "name": "Eisbrecher",
+      "mbid": "36e348fe-0cbc-4343-8fa5-b91e727ce94f",
+      "wikipedias": 21,
+      "genres": [
+        "neue deutsche härte",
+        "industrial metal"
+      ],
+      "shows": [
+        {
+          "festival": "Greenfield Festival 2027",
+          "date": "2027-06-10",
+          "city": "Interlaken",
+          "url": "https://musicbrainz.org/event/c04c0026-2dfb-4fe4-b136-f98e688f9025"
+        },
+        {
+          "festival": "Feuertanz Festival 2027",
+          "date": "2027-06-11",
+          "city": "Abenberg",
+          "url": "https://musicbrainz.org/event/b0b98c81-2aa9-4bd0-a016-bf645b54daf3"
+        },
+        {
+          "festival": "Rockharz Open Air 2027",
+          "date": "2027-07-07",
+          "city": "Ballenstedt",
+          "url": "https://musicbrainz.org/event/39aa7c23-a621-4a07-86b0-7c12d692ac97"
+        }
+      ]
+    },
+    {
+      "name": "Electric Callboy",
+      "mbid": "cf075492-d880-4afc-b87b-d6b03e33dacc",
+      "wikipedias": 21,
+      "genres": [
+        "metalcore",
+        "post-hardcore",
+        "electronicore",
+        "comedy rock"
+      ],
+      "shows": [
+        {
+          "festival": "Wacken Open Air 2027",
+          "date": "2027-07-28",
+          "city": "Wacken",
+          "url": "https://musicbrainz.org/event/a5a0dae4-e035-4558-9687-b8d50e2d1740"
+        },
+        {
+          "festival": "Bloodstock Open Air 2027",
+          "date": "2027-08-07",
+          "city": "Walton-on-Trent",
+          "url": "https://musicbrainz.org/event/810a2e59-bb57-41f4-915f-a8d28b3a7644"
+        },
+        {
+          "festival": "Reload Festival 2027",
+          "date": "2027-08-12",
+          "city": "Sulingen",
+          "url": "https://musicbrainz.org/event/3bff058e-19a0-431f-ace9-b02d1c21a4a6"
+        },
+        {
+          "festival": "Summer Breeze Open Air 2027",
+          "date": "2027-08-18",
+          "city": "Dinkelsbühl",
+          "url": "https://musicbrainz.org/event/56c6398f-53a4-4aff-8ddf-42464f07e3b2"
+        }
+      ]
+    },
+    {
+      "name": "GWAR",
+      "mbid": "f7ccd53a-234c-4800-8d1b-21b201bad1de",
+      "wikipedias": 21,
+      "genres": [
+        "thrash metal",
+        "crossover thrash",
+        "shock rock"
+      ],
+      "shows": [
+        {
+          "festival": "Hellfest 2027",
+          "date": "2027-06-18",
+          "city": "Clisson",
+          "url": "https://musicbrainz.org/event/f25761af-44e0-4dc7-b8bd-59e2433ff109"
+        },
+        {
+          "festival": "Tons of Rock 2027",
+          "date": "2027-06-23",
+          "city": "Halden",
+          "url": "https://musicbrainz.org/event/55003fc3-fdc9-4077-84b7-073024411b88"
+        },
+        {
+          "festival": "Rockharz Open Air 2027",
+          "date": "2027-07-07",
+          "city": "Ballenstedt",
+          "url": "https://musicbrainz.org/event/39aa7c23-a621-4a07-86b0-7c12d692ac97"
+        }
+      ]
+    },
+    {
+      "name": "John 5",
+      "mbid": "66ac10d4-37cc-4b84-91dd-4863e3dc9a32",
+      "wikipedias": 21,
+      "genres": [
+        "alternative metal",
+        "alternative rock",
+        "hard rock",
+        "glam metal"
+      ],
+      "shows": [
+        {
+          "festival": "Wacken Open Air 2027",
+          "date": "2027-07-28",
+          "city": "Wacken",
+          "url": "https://musicbrainz.org/event/a5a0dae4-e035-4558-9687-b8d50e2d1740"
+        },
+        {
+          "festival": "Reload Festival 2027",
+          "date": "2027-08-12",
+          "city": "Sulingen",
+          "url": "https://musicbrainz.org/event/3bff058e-19a0-431f-ace9-b02d1c21a4a6"
+        }
+      ]
+    },
+    {
+      "name": "King Gizzard & the Lizard Wizard",
+      "mbid": "f58384a4-2ad2-4f24-89c5-c7b74ae1cce7",
+      "wikipedias": 21,
+      "genres": [
+        "psychedelic rock",
+        "garage rock",
+        "stoner rock"
+      ],
+      "shows": [
+        {
+          "festival": "Hellfest 2027",
+          "date": "2027-06-17",
+          "city": "Clisson",
+          "url": "https://musicbrainz.org/event/7cf7f03b-5de1-482f-a06d-4365d62dd03c"
+        }
+      ]
+    },
+    {
+      "name": "Millencolin",
+      "mbid": "a11aacf5-fcbe-47f9-b065-75f4466c00ae",
+      "wikipedias": 21,
+      "genres": [
+        "pop-punk",
+        "skate punk"
+      ],
+      "shows": [
+        {
+          "festival": "Hellfest 2027",
+          "date": "2027-06-18",
+          "city": "Clisson",
+          "url": "https://musicbrainz.org/event/f25761af-44e0-4dc7-b8bd-59e2433ff109"
+        },
+        {
+          "festival": "Jera On Air 2027",
+          "date": "2027-06-24",
+          "city": "Ysselsteyn",
+          "url": "https://musicbrainz.org/event/839d658f-63c4-494a-89a4-4112207fad19"
+        }
+      ]
+    },
+    {
+      "name": "Silverstein",
+      "mbid": "d89de379-665d-425c-b2e9-41b95d1edb36",
+      "wikipedias": 21,
+      "genres": [
+        "hardcore punk",
+        "emo",
+        "screamo",
+        "post-hardcore"
+      ],
+      "shows": [
+        {
+          "festival": "Nova Rock 2027",
+          "date": "2027-06-10",
+          "city": "Nickelsdorf",
+          "url": "https://musicbrainz.org/event/bb3f79a3-35ea-434f-a5fa-6f121405a8fe"
+        },
+        {
+          "festival": "Vainstream Rockfest 2027",
+          "date": "2027-06-25",
+          "city": "Münster",
+          "url": "https://musicbrainz.org/event/ab890c49-0a6c-455b-af5a-20831b6a80bc"
+        }
+      ]
+    },
+    {
+      "name": "The Devil Wears Prada",
+      "mbid": "43c0958c-27ef-46c4-b4cc-83cfca54170d",
+      "wikipedias": 21,
+      "genres": [
+        "metalcore"
+      ],
+      "shows": [
+        {
+          "festival": "Nova Rock 2027",
+          "date": "2027-06-10",
+          "city": "Nickelsdorf",
+          "url": "https://musicbrainz.org/event/bb3f79a3-35ea-434f-a5fa-6f121405a8fe"
+        },
+        {
+          "festival": "Vainstream Rockfest 2027",
+          "date": "2027-06-25",
+          "city": "Münster",
+          "url": "https://musicbrainz.org/event/ab890c49-0a6c-455b-af5a-20831b6a80bc"
+        }
+      ]
+    },
+    {
+      "name": "The Toy Dolls",
+      "mbid": "c1c10a2a-241a-403a-a020-61545f31d374",
+      "wikipedias": 21,
+      "genres": [],
+      "shows": [
+        {
+          "festival": "Hellfest 2027",
+          "date": "2027-06-17",
+          "city": "Clisson",
+          "url": "https://musicbrainz.org/event/7cf7f03b-5de1-482f-a06d-4365d62dd03c"
+        }
+      ]
+    },
+    {
+      "name": "Atomic Rooster",
+      "mbid": "5cf54b1a-831f-4cfc-b946-41131c463fc1",
+      "wikipedias": 20,
+      "genres": [
+        "progressive rock",
+        "hard rock",
+        "blues rock"
+      ],
+      "shows": [
+        {
+          "festival": "Time to Rock Festival 2027",
+          "date": "2027-07-09",
+          "city": "Skåne",
+          "url": "https://musicbrainz.org/event/ada216d7-48d6-43a5-89f2-b0f6afe2f562"
+        }
+      ]
+    },
+    {
+      "name": "Battle Beast",
+      "mbid": "d0cb5651-e1f2-4ffb-8ae1-b4b263af75fa",
+      "wikipedias": 20,
+      "genres": [
+        "heavy metal music",
+        "power metal"
+      ],
+      "shows": [
+        {
+          "festival": "Rock Castle Open Air 2027",
+          "date": "2027-08-12",
+          "city": "Jihomoravský kraj",
+          "url": "https://musicbrainz.org/event/b853ee32-c4b9-4410-a44a-b917f8bdf475"
+        }
+      ]
+    },
+    {
+      "name": "Big Country",
+      "mbid": "b4013ff1-d7ce-4b1a-af6e-e0b19ca7f378",
+      "wikipedias": 20,
+      "genres": [
+        "alternative rock"
+      ],
+      "shows": [
+        {
+          "festival": "Time to Rock Festival 2027",
+          "date": "2027-07-09",
+          "city": "Skåne",
+          "url": "https://musicbrainz.org/event/ada216d7-48d6-43a5-89f2-b0f6afe2f562"
+        }
+      ]
+    },
+    {
+      "name": "Coroner",
+      "mbid": "509dc5b1-f264-43f3-9035-473e7020e77f",
+      "wikipedias": 20,
+      "genres": [
+        "progressive metal",
+        "technical thrash metal"
+      ],
+      "shows": [
+        {
+          "festival": "Hellfest 2027",
+          "date": "2027-06-18",
+          "city": "Clisson",
+          "url": "https://musicbrainz.org/event/f25761af-44e0-4dc7-b8bd-59e2433ff109"
+        }
+      ]
+    },
+    {
+      "name": "Cryptopsy",
+      "mbid": "756af95c-8793-4546-a93f-f3581b5b1c8d",
+      "wikipedias": 20,
+      "genres": [
+        "technical death metal",
+        "brutal death metal"
+      ],
+      "shows": [
+        {
+          "festival": "Hellfest 2027",
+          "date": "2027-06-20",
+          "city": "Clisson",
+          "url": "https://musicbrainz.org/event/8471ea79-19f9-4b70-9202-c96de9f8edfd"
+        }
+      ]
+    },
+    {
+      "name": "Ektomorf",
+      "mbid": "c938e79d-23fb-4a26-a5e9-65ea74cb0f1d",
+      "wikipedias": 20,
+      "genres": [
+        "groove metal"
+      ],
+      "shows": [
+        {
+          "festival": "Full Rewind 2027",
+          "date": "2027-08-19",
+          "city": "Löbnitz",
+          "url": "https://musicbrainz.org/event/03fc03f7-f022-451a-acf8-6ab2ab7a0f9f"
+        }
+      ]
+    },
+    {
+      "name": "Fleshgod Apocalypse",
+      "mbid": "48cb4248-889d-45ed-8462-acb29c002a8d",
+      "wikipedias": 20,
+      "genres": [
+        "symphonic metal",
+        "technical death metal"
+      ],
+      "shows": [
+        {
+          "festival": "Summer Breeze Open Air 2027",
+          "date": "2027-08-18",
+          "city": "Dinkelsbühl",
+          "url": "https://musicbrainz.org/event/56c6398f-53a4-4aff-8ddf-42464f07e3b2"
+        },
+        {
+          "festival": "Rock the Lakes 2027",
+          "date": "2027-08-20",
+          "city": "Cudrefin",
+          "url": "https://musicbrainz.org/event/2ce9210f-977b-40ab-9f7e-0b3566a5df83"
+        }
+      ]
+    },
+    {
+      "name": "Freedom Call",
+      "mbid": "d4310265-7415-4802-b4f3-4b762217efbb",
+      "wikipedias": 20,
+      "genres": [
+        "power metal"
+      ],
+      "shows": [
+        {
+          "festival": "Masters of Rock 2027",
+          "date": "2027-07-08",
+          "city": "Vizovice",
+          "url": "https://musicbrainz.org/event/f6d5da07-6426-4a12-8eb9-5697ef970a14"
+        }
+      ]
+    },
+    {
+      "name": "Ghostemane",
+      "mbid": "1989dd59-7f11-4c90-9450-4d728ed07fb0",
+      "wikipedias": 20,
+      "genres": [
+        "hip-hop",
+        "heavy metal music",
+        "black metal",
+        "trap metal"
+      ],
+      "shows": [
+        {
+          "festival": "Hellfest 2027",
+          "date": "2027-06-18",
+          "city": "Clisson",
+          "url": "https://musicbrainz.org/event/f25761af-44e0-4dc7-b8bd-59e2433ff109"
+        }
+      ]
+    },
+    {
+      "name": "Jinjer",
+      "mbid": "51b37017-859c-465e-8810-2d2dd41a401e",
+      "wikipedias": 20,
+      "genres": [
+        "metalcore",
+        "groove metal",
+        "progressive metal",
+        "djent"
+      ],
+      "shows": [
+        {
+          "festival": "Nova Rock 2027",
+          "date": "2027-06-10",
+          "city": "Nickelsdorf",
+          "url": "https://musicbrainz.org/event/bb3f79a3-35ea-434f-a5fa-6f121405a8fe"
+        },
+        {
+          "festival": "Jera On Air 2027",
+          "date": "2027-06-24",
+          "city": "Ysselsteyn",
+          "url": "https://musicbrainz.org/event/839d658f-63c4-494a-89a4-4112207fad19"
+        },
+        {
+          "festival": "Rockharz Open Air 2027",
+          "date": "2027-07-07",
+          "city": "Ballenstedt",
+          "url": "https://musicbrainz.org/event/39aa7c23-a621-4a07-86b0-7c12d692ac97"
+        },
+        {
+          "festival": "Wacken Open Air 2027",
+          "date": "2027-07-28",
+          "city": "Wacken",
+          "url": "https://musicbrainz.org/event/a5a0dae4-e035-4558-9687-b8d50e2d1740"
+        },
+        {
+          "festival": "Reload Festival 2027",
+          "date": "2027-08-12",
+          "city": "Sulingen",
+          "url": "https://musicbrainz.org/event/3bff058e-19a0-431f-ace9-b02d1c21a4a6"
+        }
+      ]
+    },
+    {
+      "name": "Neurosis",
+      "mbid": "a9416fb3-4d28-4575-abae-f0d160be83ed",
+      "wikipedias": 20,
+      "genres": [
+        "hardcore punk",
+        "sludge metal"
+      ],
+      "shows": [
+        {
+          "festival": "Hellfest 2027",
+          "date": "2027-06-19",
+          "city": "Clisson",
+          "url": "https://musicbrainz.org/event/7402c945-738c-4de8-b6f3-96c4f27b5486"
+        }
+      ]
+    },
+    {
+      "name": "Nothing But Thieves",
+      "mbid": "7e2e4e3a-4e85-4d5a-b78e-5e4afd467a3e",
+      "wikipedias": 20,
+      "genres": [
+        "alternative rock",
+        "noise rock",
+        "indie rock",
+        "psychedelic rock"
+      ],
+      "shows": [
+        {
+          "festival": "Nova Rock 2027",
+          "date": "2027-06-10",
+          "city": "Nickelsdorf",
+          "url": "https://musicbrainz.org/event/bb3f79a3-35ea-434f-a5fa-6f121405a8fe"
+        },
+        {
+          "festival": "Pinkpop Festival 2027",
+          "date": "2027-06-20",
+          "city": "Schaesberg",
+          "url": "https://musicbrainz.org/event/33a5c3e0-e762-4a49-8cd4-c2f3827edfbe"
+        }
+      ]
+    },
+    {
+      "name": "Prong",
+      "mbid": "366b86a0-74b2-4fcb-ba79-637258299dbb",
+      "wikipedias": 20,
+      "genres": [
+        "alternative metal",
+        "industrial metal",
+        "groove metal",
+        "thrash metal"
+      ],
+      "shows": [
+        {
+          "festival": "Rock the Lakes 2027",
+          "date": "2027-08-20",
+          "city": "Cudrefin",
+          "url": "https://musicbrainz.org/event/2ce9210f-977b-40ab-9f7e-0b3566a5df83"
+        }
+      ]
+    },
+    {
+      "name": "Royal Blood",
+      "mbid": "aa62b28e-b6d4-4086-91d4-e5fac1ed56f3",
+      "wikipedias": 20,
+      "genres": [
+        "hard rock",
+        "blues rock"
+      ],
+      "shows": [
+        {
+          "festival": "Pinkpop Festival 2027",
+          "date": "2027-06-18",
+          "city": "Schaesberg",
+          "url": "https://musicbrainz.org/event/47aef2de-1016-428a-8954-1f2354a19205"
+        },
+        {
+          "festival": "Hurricane Festival 2027",
+          "date": "2027-06-18",
+          "city": "Scheeßel",
+          "url": "https://musicbrainz.org/event/3e5626e2-8e28-4126-8a5c-9637f8c10e28"
+        },
+        {
+          "festival": "Southside 2027",
+          "date": "2027-06-18",
+          "city": "Neuhausen ob Eck",
+          "url": "https://musicbrainz.org/event/675127cc-2c4d-49df-bb4b-159687733f88"
+        }
+      ]
+    },
+    {
+      "name": "Skindred",
+      "mbid": "36e371e9-e76b-4b66-b813-e1d1af6d7128",
+      "wikipedias": 20,
+      "genres": [
+        "alternative metal",
+        "heavy metal music",
+        "nu metal",
+        "ragga"
+      ],
+      "shows": [
+        {
+          "festival": "Reload Festival 2027",
+          "date": "2027-08-12",
+          "city": "Sulingen",
+          "url": "https://musicbrainz.org/event/3bff058e-19a0-431f-ace9-b02d1c21a4a6"
+        }
+      ]
+    },
+    {
+      "name": "Sólstafir",
+      "mbid": "5f976464-4a48-4c0e-aee4-bb70afaf7a8b",
+      "wikipedias": 20,
+      "genres": [
+        "black metal"
+      ],
+      "shows": [
+        {
+          "festival": "Hellfest 2027",
+          "date": "2027-06-18",
+          "city": "Clisson",
+          "url": "https://musicbrainz.org/event/f25761af-44e0-4dc7-b8bd-59e2433ff109"
+        }
+      ]
+    },
+    {
+      "name": "Steel Panther",
+      "mbid": "f82927e4-b905-4e3b-a82e-5184fbb68b29",
+      "wikipedias": 20,
+      "genres": [
+        "hard rock",
+        "glam metal"
+      ],
+      "shows": [
+        {
+          "festival": "Nova Rock 2027",
+          "date": "2027-06-10",
+          "city": "Nickelsdorf",
+          "url": "https://musicbrainz.org/event/bb3f79a3-35ea-434f-a5fa-6f121405a8fe"
+        }
+      ]
+    }
+  ]
+}
