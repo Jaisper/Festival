@@ -1,6 +1,9 @@
 # Changelog
 
 ## Ikke udgivet
+- Roskilde: i stedet for farvespillet fra orange til lilla glider bløde pletter i mørkere orange (#e86000–#a63e00)
+  langsomt rundt på grundfarven #ff7300. Ny valgfri `plasmaSoft` (slørede pletter uden kant). Plasmaen bevæger sig
+  langsommere og ad flere veje (90 s), også på Heartland. SW v40.
 - Heartland i egne farver fra heartlandfestival.dk: sort/hvid med Heartlands grønne #2cea8b, sorte kort med hvid
   skrift og grå plasma, der flyder langsomt rundt i baggrunden. Ny valgfri temanøgle `plasma` (2–4 farver, bløde
   former på bg; står stille ved »reducér bevægelse«; teksten testes mod hver farve). Rettet: »AI-indstillinger« brugte

@@ -35,7 +35,8 @@ export const CARD_GLOSS = 'linear-gradient(180deg, rgba(255, 255, 255, .16), rgb
 // each colour one shape, moved by the CSS animation »plasma« (still for prefers-reduced-motion).
 export const hasPlasma = (theme) => theme.plasma?.length >= 2;
 const PLASMA_SIZES = ['75vmax 60vmax', '60vmax 75vmax', '85vmax 55vmax', '55vmax 70vmax'];
-export const plasmaCss = (theme) => [...theme.plasma.map((c) => `radial-gradient(closest-side, ${c}, ${c} 78%, ${rgba(c, 0)})`),
+// theme.plasmaSoft: blurry patches that melt into each other instead of shapes with a clear edge.
+export const plasmaCss = (theme) => [...theme.plasma.map((c) => `radial-gradient(closest-side, ${c}, ${c} ${theme.plasmaSoft ? 20 : 78}%, ${rgba(c, 0)})`),
   `linear-gradient(${theme.bg}, ${theme.bg})`].join(', ');
 export const plasmaSize = (theme) => [...theme.plasma.map((_, i) => PLASMA_SIZES[i]), '100% 100%'].join(', ');
 export const hasSky = (theme) => theme.sky?.length >= 2 || hasPlasma(theme);
