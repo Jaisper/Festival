@@ -6,6 +6,13 @@
   "monogram": "RF",
   "favicon": "roskilde-favicon.png",
   "city": "Roskilde (Dyrskuepladsen)",
+  "weather": {
+    "lat": 55.6417,
+    "lon": 12.0808,
+    "place": "Roskilde",
+    "dmiUrl": "https://www.dmi.dk/lokation/show/DK/2614481/Roskilde/",
+    "source": "Wikidata: koordinater og GeoNames-id 2614481 (2026-12-22)"
+  },
   "website": "https://www.roskilde-festival.dk/",
   "programUrl": "https://www.roskilde-festival.dk/program",
   "lineup": {

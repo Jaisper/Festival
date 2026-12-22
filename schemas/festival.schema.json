@@ -298,6 +298,19 @@
         }
       }
     },
+    "weather": {
+      "description": "Valgfrit: vejret de næste timer under navnet (spec 015) – sted, koordinater og DMI's lokale side.",
+      "type": "object",
+      "required": ["lat", "lon", "place", "dmiUrl", "source"],
+      "additionalProperties": false,
+      "properties": {
+        "lat": { "type": "number", "minimum": 54, "maximum": 58 },
+        "lon": { "type": "number", "minimum": 8, "maximum": 16 },
+        "place": { "type": "string", "minLength": 2 },
+        "dmiUrl": { "type": "string", "pattern": "^https://www\\.dmi\\.dk/" },
+        "source": { "type": "string", "minLength": 5 }
+      }
+    },
     "emblem": {
       "type": "string",
       "pattern": "^[a-z0-9-]+\\.(png|svg)$",

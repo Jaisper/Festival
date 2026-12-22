@@ -5,6 +5,13 @@
   "shortName": "Distortion",
   "monogram": "DI",
   "city": "København (byens gader)",
+  "weather": {
+    "lat": 55.6761,
+    "lon": 12.5689,
+    "place": "København",
+    "dmiUrl": "https://www.dmi.dk/lokation/show/DK/2618425/Koebenhavn/",
+    "source": "Wikidata: koordinater og GeoNames-id 2618425 (2026-12-22)"
+  },
   "website": "https://www.cphdistortion.dk/",
   "programUrl": "https://www.cphdistortion.dk/",
   "lineup": {

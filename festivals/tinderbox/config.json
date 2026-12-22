@@ -5,6 +5,13 @@
   "shortName": "Tinderbox",
   "monogram": "TB",
   "city": "Odense (Tusindårsskoven)",
+  "weather": {
+    "lat": 55.4,
+    "lon": 10.3833,
+    "place": "Odense",
+    "dmiUrl": "https://www.dmi.dk/lokation/show/DK/2615876/Odense/",
+    "source": "Wikidata: koordinater og GeoNames-id 2615876 (2026-12-22)"
+  },
   "website": "https://www.tinderbox.dk/",
   "programUrl": "https://www.tinderbox.dk/",
   "lineup": {

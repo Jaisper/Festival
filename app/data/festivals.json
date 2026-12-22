@@ -10,6 +10,13 @@
       "emblem": "copenhell-skull.svg",
       "favicon": "copenhell-favicon.svg",
       "city": "København (Refshaleøen)",
+      "weather": {
+        "lat": 55.6934,
+        "lon": 12.6164,
+        "place": "Refshaleøen",
+        "dmiUrl": "https://www.dmi.dk/lokation/show/DK/2614833/Refshaleoeen/",
+        "source": "Wikidata: koordinater og GeoNames-id 2614833 (2026-12-22)"
+      },
       "website": "https://copenhell.dk/",
       "programUrl": "https://copenhell.dk/program/",
       "lineup": {
@@ -82,6 +89,13 @@
       "monogram": "RF",
       "favicon": "roskilde-favicon.png",
       "city": "Roskilde (Dyrskuepladsen)",
+      "weather": {
+        "lat": 55.6417,
+        "lon": 12.0808,
+        "place": "Roskilde",
+        "dmiUrl": "https://www.dmi.dk/lokation/show/DK/2614481/Roskilde/",
+        "source": "Wikidata: koordinater og GeoNames-id 2614481 (2026-12-22)"
+      },
       "website": "https://www.roskilde-festival.dk/",
       "programUrl": "https://www.roskilde-festival.dk/program",
       "lineup": {
@@ -166,6 +180,13 @@
       "shortName": "Smukfest",
       "monogram": "SF",
       "city": "Skanderborg (Bøgeskoven)",
+      "weather": {
+        "lat": 56.0333,
+        "lon": 9.9333,
+        "place": "Skanderborg",
+        "dmiUrl": "https://www.dmi.dk/lokation/show/DK/2613887/Skanderborg/",
+        "source": "Wikidata: koordinater og GeoNames-id 2613887 (2026-12-22)"
+      },
       "website": "https://www.smukfest.dk/",
       "programUrl": "https://www.smukfest.dk/program",
       "edition": {
@@ -228,6 +249,13 @@
       "shortName": "Heartland",
       "monogram": "HL",
       "city": "Egeskov, Fyn",
+      "weather": {
+        "lat": 55.1769,
+        "lon": 10.5256,
+        "place": "Kværndrup",
+        "dmiUrl": "https://www.dmi.dk/lokation/show/DK/2618070/Kvaerndrup/",
+        "source": "Wikidata: koordinater og GeoNames-id 2618070 (2026-12-22)"
+      },
       "website": "https://heartlandfestival.dk/",
       "programUrl": "https://heartlandfestival.dk/program/",
       "lineup": {
@@ -285,6 +313,13 @@
       "shortName": "Tinderbox",
       "monogram": "TB",
       "city": "Odense (Tusindårsskoven)",
+      "weather": {
+        "lat": 55.4,
+        "lon": 10.3833,
+        "place": "Odense",
+        "dmiUrl": "https://www.dmi.dk/lokation/show/DK/2615876/Odense/",
+        "source": "Wikidata: koordinater og GeoNames-id 2615876 (2026-12-22)"
+      },
       "website": "https://www.tinderbox.dk/",
       "programUrl": "https://www.tinderbox.dk/",
       "lineup": {
@@ -336,6 +371,13 @@
       "shortName": "NorthSide",
       "monogram": "NS",
       "city": "Aarhus (Eskelunden)",
+      "weather": {
+        "lat": 56.1564,
+        "lon": 10.2097,
+        "place": "Aarhus",
+        "dmiUrl": "https://www.dmi.dk/lokation/show/DK/2624652/Aarhus/",
+        "source": "Wikidata: koordinater og GeoNames-id 2624652 (2026-12-22)"
+      },
       "website": "https://www.northside.dk/",
       "programUrl": "https://www.northside.dk/",
       "lineup": {
@@ -387,6 +429,13 @@
       "shortName": "Distortion",
       "monogram": "DI",
       "city": "København (byens gader)",
+      "weather": {
+        "lat": 55.6761,
+        "lon": 12.5689,
+        "place": "København",
+        "dmiUrl": "https://www.dmi.dk/lokation/show/DK/2618425/Koebenhavn/",
+        "source": "Wikidata: koordinater og GeoNames-id 2618425 (2026-12-22)"
+      },
       "website": "https://www.cphdistortion.dk/",
       "programUrl": "https://www.cphdistortion.dk/",
       "lineup": {

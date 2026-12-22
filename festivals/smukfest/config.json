@@ -5,6 +5,13 @@
   "shortName": "Smukfest",
   "monogram": "SF",
   "city": "Skanderborg (Bøgeskoven)",
+  "weather": {
+    "lat": 56.0333,
+    "lon": 9.9333,
+    "place": "Skanderborg",
+    "dmiUrl": "https://www.dmi.dk/lokation/show/DK/2613887/Skanderborg/",
+    "source": "Wikidata: koordinater og GeoNames-id 2613887 (2026-12-22)"
+  },
   "website": "https://www.smukfest.dk/",
   "programUrl": "https://www.smukfest.dk/program",
   "edition": {
