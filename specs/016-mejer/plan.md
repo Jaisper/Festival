@@ -12,6 +12,6 @@
 ## Design
 - `app/js/mejer.js` (uden DOM): `roll(rand)`, `value(dice)`, `rank(v)`, `label(v)`, `beats(a, b)`, `bidsAbove(v)`,
   `verdict(actual, bid)`.
-- `app/js/mejer-app.js`: bæger (SVG), terninger, ryst (knap + `devicemotion`), lyd (Web Audio: rasl, dunk), kig/løft,
+- `app/js/mejer-app.js`: bæger (SVG), terninger, ryst (kun knappen), lyd (Web Audio: rasl, dunk), kig/løft,
   meld og løft/tro.
 - `app/mejer/index.html`, CSS, link fra forsiden; SW-skal + navnetest; VERSION op.

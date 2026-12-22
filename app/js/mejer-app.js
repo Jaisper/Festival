@@ -1,5 +1,5 @@
-// Mejer (spec 016): a leather dice cup on a green board. The dice change only when the cup is shaken – shake the phone
-// or press »Ryst« – with the sound of dice in leather, and a thud when the cup is set down. Hold the cup to peek; »Løft«
+// Mejer (spec 016): a leather dice cup on a green board. The dice change only when the cup is shaken – press »Ryst« –
+// with the sound of dice in leather, and a thud when the cup is set down. Hold the cup to peek; »Løft«
 // shows everyone. The bid is said out loud; the next player lifts or shakes again.
 // Sound is made on the phone (Web Audio, no files); nothing is sent.
 import { el, registerServiceWorker } from './core.js';
@@ -167,7 +167,6 @@ function main() {
     d1.show(dice[0]);
     d2.show(dice[1]);
     thud();
-    landedAt = performance.now();
     phase = 'closed';
     shaking = false;
     board.classList.remove('shaking');
@@ -184,53 +183,10 @@ function main() {
   // Shake by button: a short shake with sound, then the cup is set down with the new dice.
   function shakeOnce() {
     if (shaking) return;
-    askMotion();
     startShaking();
     const s = reduced.matches ? 0.6 : 1.1;
     rattle(s);
     setTimeout(settle, s * 1000);
-  }
-
-  // Shake by moving the phone: rattles while it moves, lands when it stops.
-  const SHAKE_HARD = 22; // m/s² without gravity – a firm shake; a hand-over stays well below
-  const SHAKE_QUIET = 8;
-  let jolts = [];
-  let landedAt = 0;
-  let quietSince = 0;
-  let loop = null;
-  function onMotion(e) {
-    const a = e.acceleration?.x != null ? e.acceleration : null;
-    const g = e.accelerationIncludingGravity;
-    const mag = a ? Math.hypot(a.x, a.y, a.z) : g ? Math.abs(Math.hypot(g.x, g.y, g.z) - 9.81) : 0;
-    const now = performance.now();
-    // A real shake, not handing the phone over: at least 4 hard jolts within 0.8 s, and not right after the cup landed.
-    if (mag > SHAKE_HARD) jolts = [...jolts.filter((t) => now - t < 800), now];
-    if (!shaking && jolts.length >= 4 && now - landedAt > 1200) {
-      jolts = [];
-      startShaking();
-      rattle(0.25);
-      loop = setInterval(() => rattle(0.25), 230);
-      quietSince = 0;
-    } else if (shaking && loop) {
-      if (mag > SHAKE_QUIET) quietSince = 0;
-      else if (!quietSince) quietSince = now;
-      else if (now - quietSince > 350) {
-        clearInterval(loop);
-        loop = null;
-        settle();
-      }
-    }
-  }
-  let motionAsked = false;
-  function askMotion() {
-    if (motionAsked) return;
-    motionAsked = true;
-    const DME = window.DeviceMotionEvent;
-    if (!DME) return;
-    const listen = () => window.addEventListener('devicemotion', onMotion);
-    // iPhone asks once; Chrome answers »granted« or »prompt« and still sends motion – only »denied« means no.
-    if (typeof DME.requestPermission === 'function') DME.requestPermission().then((r) => r !== 'denied' && listen()).catch(listen);
-    else listen();
   }
 
   // Peek: hold anywhere on the board (or the button). The cup tips well clear of the dice; the pointer is captured, so
@@ -255,9 +211,6 @@ function main() {
     target.addEventListener('keyup', () => peek(false));
   }
 
-  // Shaking the phone works after the first tap anywhere (iPhone asks for motion only after a tap).
-  document.addEventListener('click', askMotion, { once: true });
-  document.addEventListener('touchend', askMotion, { once: true });
   shakeBtn.addEventListener('click', shakeOnce);
   liftBtn.addEventListener('click', () => {
     phase = 'lifted';
@@ -282,7 +235,7 @@ function main() {
 
   app.replaceChildren(
     el('nav', { class: 'topbar' }, el('a', { href: '../', class: 'back' }, '← Festivalsommer'), soundBtn),
-    el('header', { class: 'mj-head' }, el('h1', {}, 'Mejer'), el('p', { class: 'muted' }, 'Raflebæger – ryst telefonen eller tryk »Ryst«')),
+    el('header', { class: 'mj-head' }, el('h1', {}, 'Mejer'), el('p', { class: 'muted' }, 'Raflebæger – tryk »Ryst«')),
     board, status, seen, el('div', { class: 'mj-row' }, shakeBtn, peekBtn, liftBtn), rules);
   paintSound();
   render();
