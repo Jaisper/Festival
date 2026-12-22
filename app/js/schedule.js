@@ -179,3 +179,27 @@ export function countdownText(ms) {
 }
 
 export const endClock = (item) => (item.start ? clock(minutes(item.start) + item.duration) : null);
+
+// All timed performances as moments (spec 014): [{ item, day, start, end }] sorted by start.
+export const allSlots = (program, timeZone) => planSlots(program, { has: () => true }, timeZone);
+
+// »Nu på scenerne« (spec 014): per stage, what is on now and what starts next within `horizon` minutes, in the
+// festival's stage order; stages with neither are left out. Performances without a stage share one entry (stage null).
+export function stagesNow(slots, now, { horizon = 180 } = {}) {
+  const until = now + horizon * 60000;
+  const byStage = new Map();
+  for (const s of slots) {
+    const key = s.item.stage?.id ?? '';
+    if (!byStage.has(key)) byStage.set(key, { stage: s.item.stage, live: [], next: [] });
+    const e = byStage.get(key);
+    if (s.start <= now && now < s.end) e.live.push(s);
+    else if (s.start > now && s.start <= until) e.next.push(s);
+  }
+  return [...byStage.values()]
+    .map((e) => {
+      const at = e.next.length ? Math.min(...e.next.map((s) => s.start)) : null;
+      return { stage: e.stage, live: e.live, next: e.next.filter((s) => s.start === at), at };
+    })
+    .filter((e) => e.live.length || e.next.length)
+    .sort((a, b) => (a.stage ? a.stage.order : Infinity) - (b.stage ? b.stage.order : Infinity));
+}

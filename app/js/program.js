@@ -3,8 +3,9 @@
 // initials (spec 005 rev. 1) – friends' plans opened from such links show as coloured initials on the cards.
 // The plan is stored locally per festival and year (constitution IV). Knows no festival by name (constitution I).
 import { el } from './core.js';
-import { buildProgram, timeline, planKey, planText, spotifySearch, formatDate, clock, SLOT, UNCONFIRMED, myPlan, planSlots, overlaps, endClock } from './schedule.js';
+import { buildProgram, timeline, planKey, planText, spotifySearch, formatDate, clock, SLOT, UNCONFIRMED, myPlan, planSlots, allSlots, overlaps, endClock } from './schedule.js';
 import { countdownBar } from './countdown.js';
+import { stagesBoard } from './stages-now.js';
 import { qrSvg } from './qr.js';
 import { cleanInitials, encodePlan, decodePlan, planFromHash, addFriend, inkOn, meKey, friendsKey, planFile, planFileName, readPlanText } from './plans.js';
 
@@ -91,6 +92,9 @@ export function renderProgram({ festival, lineup, likes = null, timeZone = 'Euro
   const planView = el('div', { class: 'program-mine', hidden: true });
   const countdown = countdownBar({ getSlots: () => planSlots(program, plan, timeZone), timeZone, edition: festival.edition });
   countdown.node.hidden = true;
+  // »Nu på scenerne« (spec 014): every stage now and next, right after the countdown – in both views, only when on.
+  const allTimed = allSlots(program, timeZone);
+  const stages = stagesBoard({ getSlots: () => allTimed, isPlanned: (id) => plan.has(id), timeZone });
   const mineBtn = el('button', { class: 'btn btn-small btn-ghost mine-toggle', type: 'button', 'aria-pressed': 'false', onclick: () => showMine(planView.hidden) });
   const planBar = el('div', { class: 'plan-bar' }, planCount, mineBtn, shareBtn, importBtn, fileInput, countdown.node);
 
@@ -138,6 +142,7 @@ export function renderProgram({ festival, lineup, likes = null, timeZone = 'Euro
     if (!plan.size && !planView.hidden) showMine(false);
     else if (!planView.hidden) drawMine();
     else mineBtn.textContent = 'Vis min plan';
+    stages.refresh(); // plan marks on »Nu på scenerne«
     if (!qrBox.hidden) showQr(true, { quiet: true });
   }
 
@@ -409,7 +414,8 @@ export function renderProgram({ festival, lineup, likes = null, timeZone = 'Euro
         el('div', { class: 'band-list' }, program.undated.map((i) => card(i, { showStage: true }))))
       : '');
   updatePlanBar();
-  root.append(planBar, panel, planView, fullView);
+  root.append(planBar, panel, stages.node, planView, fullView);
+  stages.start();
   if (location.hash === PLAN_HASH) showMine(true);
   importFromLink();
   paintFriends();

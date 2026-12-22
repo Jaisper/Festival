@@ -1,6 +1,9 @@
 # Changelog
 
 ## Ikke udgivet
+- 014 – Nu på scenerne: lige under nedtællingen til din næste koncert viser en tavle hver scene med hvem der spiller nu
+  (til kl.) og hvem der er næste inden for 3 timer (kl., »om 30 min«); koncerter i din plan er markeret. Kun når der
+  sker noget, i begge visninger, natten med som dagen før, offline. Ny test fanger syntaksfejl i app-filerne. SW v44.
 - Copenhell: dødningehovedernes øjne blinker nu samtidigt, langsomt (6 s) og i mørkere rød. SW v43.
 - Copenhell: dødningehoved på begge sider af titlen (ejerens foto, fritlagt) med røde lys i øjnene, der skifter og flakker (SVG;
   stille ved »reducér bevægelse«). Ny valgfri config-nøgle `emblem` (billede i app/icons/), i
