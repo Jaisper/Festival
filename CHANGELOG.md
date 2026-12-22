@@ -1,6 +1,7 @@
 # Changelog
 
 ## Ikke udgivet
+- Copenhell: dødningehovedernes øjne blinker nu samtidigt, langsomt (6 s) og i mørkere rød. SW v43.
 - Copenhell: dødningehoved på begge sider af titlen (ejerens foto, fritlagt) med røde lys i øjnene, der skifter og flakker (SVG;
   stille ved »reducér bevægelse«). Ny valgfri config-nøgle `emblem` (billede i app/icons/), i
   versalernes højde. Pilen ↗ ved festivalnavnet er fjernet (navnet er stadig et link til programmet). SW v42.
