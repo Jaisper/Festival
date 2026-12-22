@@ -6,9 +6,9 @@ rystes med lyd!« Mejer er det gamle danske bluff-terningespil med to terninger 
 
 ## Krav
 - **FR-001** Egen side `mejer/` (link fra forsiden): et raflebæger i læder på et grønt raflebræt, to terninger under.
-- **FR-002** Terningerne ændres **kun** når der rystes: ryst telefonen (bevægelsessensor, iPhone spørger om lov første
-  gang) eller tryk på »Ryst«. Rysten lyder som terninger i et læderbæger, og bægeret sættes i bordet med et dunk; først
-  da ligger de nye terninger.
+- **FR-002** Terningerne ændres **kun** når der rystes – med knappen »Ryst«. Rysten lyder som terninger i et
+  læderbæger, og bægeret sættes i bordet med et dunk; først da ligger de nye terninger. (Ændret 2026-12-22: telefonens
+  bevægelse bruges ikke – »Fint bare at trykke på ryst knap – den ryster let når den sendes videre«.)
 - **FR-003** Hold fingeren på bægeret for at kigge i skjul – bægeret løftes helt fri af terningerne; slip, og det
   lukker. »Løft« viser terningerne for alle. (Ændret 2026-12-22: »Kig skal lige lidt højere op – kan ikke se terninger«.)
 - **FR-004** Buddet siges højt – appen viser og vælger ikke meldinger (ejeren 2026-12-22: »behøver ikke vise/vælge

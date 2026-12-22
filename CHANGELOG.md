@@ -1,6 +1,8 @@
 # Changelog
 
 ## Ikke udgivet
+- 016 (rettelse): Mejer ryster kun med knappen »Ryst« – telefonens bevægelse bruges ikke længere (rystede, når
+  telefonen blev givet videre). SW v48.
 - 016 (rettelse): Mejer – kig løfter bægeret helt fri af terningerne (hold hvor som helst på brættet), og buddet siges
   højt: ingen meld-liste, kun Ryst, Kig og Løft. Spilikon lige under festivalerne på forsiden. Ryst skal være et rigtigt ryst (4 kraftige ryk inden for 0,8 s) – ikke når telefonen gives videre. SW v47.
 - 016 – Mejer: raflebæger på grønt bræt (`mejer/`, link fra forsiden under »Spil«). Terningerne skifter kun ved ryst –
