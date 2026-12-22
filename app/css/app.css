@@ -561,3 +561,53 @@ body[data-festival] .band.planned { background-image: var(--card-gloss, none); }
 .weather-outlook { color: var(--on-surface-muted); }
 .weather-old { color: var(--on-surface-muted); font-size: .8rem; margin-left: 4px; }
 .weather-source { font-size: .68rem; color: var(--muted); letter-spacing: .04em; }
+
+/* Mejer (spec 016): a leather dice cup on a green board. */
+body.mejer main { max-width: 560px; text-align: center; }
+body.mejer .topbar { display: flex; justify-content: space-between; align-items: center; }
+.mj-head h1 { margin: 6px 0 0; font: 400 clamp(3rem, 14vw, 4.6rem)/.9 var(--display); text-transform: uppercase; letter-spacing: .06em; color: var(--ink-cream); }
+.mj-head p { margin: 6px 0 0; }
+.mj-bid { margin: 14px 0 0; font: 400 1.6rem var(--display); text-transform: uppercase; letter-spacing: .08em; color: var(--ink-yellow); }
+.board {
+  position: relative; margin: 16px auto 0; width: min(88vw, 340px); aspect-ratio: 1; border-radius: 50%;
+  background: radial-gradient(circle at 45% 40%, #2a8a4c 0, #1b6a37 45%, #0e4222 78%, #0a2f18 100%);
+  box-shadow: inset 0 0 0 10px #5a3418, inset 0 0 0 13px #2e1608, inset 0 10px 40px rgba(0, 0, 0, .55), 0 18px 40px rgba(0, 0, 0, .5);
+  touch-action: none; user-select: none; -webkit-user-select: none; -webkit-touch-callout: none;
+}
+.dice { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; gap: 14px; }
+.die {
+  width: 22%; aspect-ratio: 1; border-radius: 18%; padding: 4%; box-sizing: border-box;
+  display: grid; grid-template-columns: repeat(3, 1fr); grid-template-rows: repeat(3, 1fr); place-items: center;
+  background: linear-gradient(145deg, #fffdf6, #e7e0cf); box-shadow: inset -3px -4px 6px rgba(0, 0, 0, .18), 0 4px 8px rgba(0, 0, 0, .45);
+  transform: translate(var(--dx, 0), var(--dy, 0)) rotate(var(--tilt, 0deg));
+}
+.pip { width: 62%; aspect-ratio: 1; border-radius: 50%; }
+.pip.on { background: radial-gradient(circle at 35% 35%, #3a3a3a, #050505); }
+.cup {
+  position: absolute; left: 50%; top: 50%; width: 64%; aspect-ratio: 200 / 230; padding: 0; border: 0; background: none;
+  transform: translate(-50%, -52%); transition: transform .35s cubic-bezier(.2, .8, .2, 1); cursor: grab;
+  filter: drop-shadow(0 14px 14px rgba(0, 0, 0, .55)); -webkit-tap-highlight-color: transparent;
+}
+.cup:disabled { cursor: default; }
+.cup svg { width: 100%; height: 100%; display: block; }
+.cup:focus-visible { outline: 3px solid var(--ink-yellow); outline-offset: 4px; border-radius: 12px; }
+.board.peek .cup { transform: translate(-50%, -96%) rotate(-9deg); }
+.board.lifted .cup { transform: translate(-50%, -128%) scale(.82); }
+.board.shaking .cup { animation: mj-shake .16s ease-in-out infinite alternate; }
+@keyframes mj-shake {
+  0% { transform: translate(-56%, -55%) rotate(-7deg); }
+  50% { transform: translate(-45%, -49%) rotate(6deg); }
+  100% { transform: translate(-52%, -57%) rotate(-3deg); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .board.shaking .cup { animation: mj-shake-soft .3s ease-in-out infinite alternate; }
+  @keyframes mj-shake-soft { from { transform: translate(-51%, -52%) rotate(-1.5deg); } to { transform: translate(-49%, -52%) rotate(1.5deg); } }
+}
+.mj-status { min-height: 3em; margin: 14px 0 6px; }
+.mj-true { color: #7ee2a1; }
+.mj-lie { color: var(--ink-red); }
+.mj-row { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin: 10px 0 0; }
+.mj-row[hidden] { display: none; }
+.mj-select { font: inherit; font-size: 1.05rem; padding: 8px 10px; border-radius: 6px; background: #fffdf6; color: #0b0c36; }
+.mj-rules { margin-top: 26px; text-align: left; }
+.mj-rules summary { cursor: pointer; font-weight: 700; }
