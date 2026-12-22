@@ -76,7 +76,7 @@ function play(game) {
     tableDice.replaceChildren(...dieBtns.filter((_, i) => !game.held[i]));
     tray.replaceChildren(...dieBtns.filter((_, i) => game.held[i]));
     dieBtns.forEach((b, i) => {
-      b.disabled = busy || game.throws === 0 || game.throws >= THROWS || over();
+      b.disabled = busy || game.throws === 0 || over(); // also after the last throw: lay the dice out to see them
       b.classList.toggle('held', game.held[i]);
       b.setAttribute('aria-pressed', String(game.held[i]));
       b.setAttribute('aria-label', `Terning ${game.dice[i]}${game.held[i] ? ', holdes' : ''}`);
@@ -84,7 +84,7 @@ function play(game) {
     board.classList.toggle('lifted', game.throws > 0 && !busy);
     tray.classList.toggle('empty', !game.held.some(Boolean));
     const left = THROWS - game.throws;
-    shakeBtn.textContent = game.throws === 0 ? '🎲 Ryst' : `🎲 Ryst igen (${left} tilbage)`;
+    shakeBtn.textContent = game.throws === 0 ? '🎲 Ryst' : left ? `🎲 Ryst igen (${left} tilbage)` : 'Ingen kast tilbage';
     shakeBtn.disabled = busy || left === 0 || game.held.every(Boolean) || over();
     shakeBtn.hidden = over();
     undoBtn.hidden = !game.undo || game.throws > 0 || busy;
@@ -142,7 +142,7 @@ function play(game) {
   }
 
   function toggleHold(i) {
-    if (busy || game.throws === 0 || game.throws >= THROWS) return;
+    if (busy || game.throws === 0 || over()) return;
     game.held[i] = !game.held[i];
     persist();
     render();
