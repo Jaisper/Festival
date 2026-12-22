@@ -1,8 +1,8 @@
 # Changelog
 
 ## Ikke udgivet
-- Copenhell: dødningehoved på begge sider af titlen med røde lys i øjnene, der skifter og flakker (egen SVG i stil med
-  fane-ikonet; stille ved »reducér bevægelse«). Ny valgfri config-nøgle `emblem` (billede i app/icons/). SW v41.
+- Copenhell: dødningehoved på begge sider af titlen (ejerens foto, fritlagt) med røde lys i øjnene, der skifter og flakker (SVG;
+  stille ved »reducér bevægelse«). Ny valgfri config-nøgle `emblem` (billede i app/icons/). SW v41.
 - Roskilde: i stedet for farvespillet fra orange til lilla glider bløde pletter i mørkere orange (#e86000–#a63e00)
   langsomt rundt på grundfarven #ff7300. Ny valgfri `plasmaSoft` (slørede pletter uden kant). Plasmaen bevæger sig
   langsommere og ad flere veje (90 s), også på Heartland. SW v40.
