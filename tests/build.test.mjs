@@ -139,6 +139,14 @@ test('festivalsider: tider og accenttekst i festivalens egen farve – kun når 
   assert.equal(inks({ surface: '#fff4ec', bg: '#e8621e', highlight: '#ffffff', accent: '#1a1a1a', text: '#1a1a1a' }).time, '#1a1a1a');
 });
 
+test('emblem: billedet ved titlen findes i app/icons og er cachet til offline', () => {
+  const sw = readFileSync(join(ROOT, 'app', 'sw.js'), 'utf8');
+  for (const f of festivals.filter((x) => x.emblem)) {
+    assert.ok(existsSync(join(ROOT, 'app', 'icons', f.emblem)), `${f.id}: app/icons/${f.emblem} mangler`);
+  }
+  assert.ok(sw.includes('stale-while-revalidate'), 'ikoner hentes af SW');
+});
+
 test('fane-ikoner: festivalens favicon findes i app/icons og bruges på festivalsiden', () => {
   for (const f of festivals.filter((x) => x.favicon)) {
     assert.ok(existsSync(join(ROOT, 'app', 'icons', f.favicon)), `${f.id}: app/icons/${f.favicon} mangler`);
