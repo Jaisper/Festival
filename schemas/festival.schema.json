@@ -138,6 +138,10 @@
           "maxItems": 4,
           "items": { "$ref": "#/$defs/hex" }
         },
+        "plasmaSoft": {
+          "description": "Valgfri: plasmaens former som slørede pletter, der glider over i hinanden, i stedet for former med tydelig kant.",
+          "type": "boolean"
+        },
         "skyGlow": {
           "description": "Valgfri: farven på lysskæret øverst, når der er sky (standard varm gul).",
           "$ref": "#/$defs/hex"

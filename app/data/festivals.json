@@ -107,12 +107,13 @@
         "brand": "#ff7300",
         "onBrand": "#ffffff",
         "bg": "#ff7300",
-        "sky": [
-          "#ff7d00",
-          "#f25a14",
-          "#d42a3c",
-          "#a8176e"
+        "plasma": [
+          "#e86000",
+          "#d45300",
+          "#f26b00",
+          "#a63e00"
         ],
+        "plasmaSoft": true,
         "surface": "#d66501",
         "onSurface": "#ffffff",
         "mutedOnSurface": "#ffffff",
