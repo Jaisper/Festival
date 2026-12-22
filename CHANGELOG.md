@@ -1,6 +1,9 @@
 # Changelog
 
 ## Ikke udgivet
+- Raflebægeret (Mejer, Yatzy, Snyd) er tegnet om: mørkt blankt læder, flettede sømme foroven og ved mundingen og et
+  præget nordisk knudebånd – egen SVG, ingen billedfiler. Mejer: terningerne kan ikke længere skimtes ved bægerets
+  kant. SW v52.
 - 018 – Snyd (`snyd/`, ikon på forsiden): løgnerterninger for 2–6 spillere på én telefon. 4 terninger hver, enere er
   jokere, taberen mister én. Hver ryster og kigger i skjul i sit eget bæger; ved »Snyd!« løftes alle bægre, appen
   tæller og siger, hvem der mister en terning. SW v51.

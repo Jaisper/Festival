@@ -706,3 +706,7 @@ body.mejer .topbar { display: flex; justify-content: space-between; align-items:
 .sn-reveal-dice .die.miss { opacity: .45; }
 .sn-verdict .ok { color: #7ee2a1; }
 .sn-verdict .lie { color: var(--ink-red); }
+
+/* Mejer: the dice stay hidden under the cup until you peek or lift (they must not show at its edges). */
+.mj-board .dice { transition: opacity .15s; }
+.mj-board:not(.peek):not(.lifted) .dice { opacity: 0; }
