@@ -43,6 +43,9 @@ export const hasSky = (theme) => theme.sky?.length >= 2 || hasPlasma(theme);
 export const skyCss = (theme) => (hasPlasma(theme) ? plasmaCss(theme)
   : theme.sky?.length >= 2 ? `${gloss(theme)}, linear-gradient(165deg, ${theme.sky.join(', ')})` : 'none');
 // CSS variables that start the drift (none without plasma).
-export const motionVars = (theme) => (hasPlasma(theme) ? { 'sky-motion': 'plasma', 'sky-size': plasmaSize(theme) } : {});
+export const motionVars = (theme) => (hasPlasma(theme) ? {
+  'sky-motion': 'plasma', 'sky-swirl': 'plasma-swirl', 'sky-size': plasmaSize(theme),
+  'sky-box': '160vmax', 'sky-top': 'calc(50vh - 80vmax)', 'sky-left': 'calc(50vw - 80vmax)',
+} : {});
 // With a sky, the sticky plan bar is see-through (blurred) instead of a solid block of --bg.
 export const barBg = (theme) => `color-mix(in srgb, ${theme.bg} 45%, transparent)`;

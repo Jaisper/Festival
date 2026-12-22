@@ -1,6 +1,9 @@
 # Changelog
 
 ## Ikke udgivet
+- Plasma: hele laget drejer og driver nu langsomt (transform, 70 s) oven i pletternes egen bevægelse – kunne ikke ses på
+  iPad, hvor Safari ikke gentegnede den flyttede baggrund. Laget er et kvadrat større end skærmens diagonal, så hjørnerne
+  aldrig ses. Roskildes pletter er lidt mørkere, så bevægelsen kan ses. SW v41.
 - Roskilde: i stedet for farvespillet fra orange til lilla glider bløde pletter i mørkere orange (#e86000–#a63e00)
   langsomt rundt på grundfarven #ff7300. Ny valgfri `plasmaSoft` (slørede pletter uden kant). Plasmaen bevæger sig
   langsommere og ad flere veje (90 s), også på Heartland. SW v40.
