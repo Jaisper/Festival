@@ -18,7 +18,7 @@ function main() {
 
   const cup = el('button', { class: 'cup', type: 'button', 'aria-label': 'Raflebæger – hold for at kigge' });
   cup.innerHTML = CUP_SVG; // static markup from this file, no data
-  const board = el('div', { class: 'board' }, el('div', { class: 'dice' }, d1.node, d2.node), cup);
+  const board = el('div', { class: 'board mj-board' }, el('div', { class: 'dice' }, d1.node, d2.node), cup);
   const status = el('p', { class: 'mj-status', role: 'status' });
   const seen = el('p', { class: 'sr-only', 'aria-live': 'polite' });
   const shakeBtn = el('button', { class: 'btn mj-shake', type: 'button' }, '🎲 Ryst');

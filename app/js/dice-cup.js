@@ -82,30 +82,77 @@ export function thud() {
 }
 
 // ---------- Graphics ----------
+// A dark, stitched leather cup with an embossed knotwork band – drawn here, no image files.
 export const CUP_SVG = `
 <svg viewBox="0 0 200 230" aria-hidden="true">
   <defs>
-    <linearGradient id="leather" x1="0" x2="1">
-      <stop offset="0" stop-color="#2a1208"/><stop offset=".22" stop-color="#7a3d19"/><stop offset=".45" stop-color="#b8692f"/>
-      <stop offset=".6" stop-color="#9a5224"/><stop offset=".85" stop-color="#5a2a10"/><stop offset="1" stop-color="#220e05"/>
+    <linearGradient id="lth" x1="0" x2="1">
+      <stop offset="0" stop-color="#1a0b05"/><stop offset=".14" stop-color="#3e1f12"/><stop offset=".34" stop-color="#6d3c25"/>
+      <stop offset=".44" stop-color="#9a6346"/><stop offset=".52" stop-color="#7a462c"/><stop offset=".78" stop-color="#432213"/><stop offset="1" stop-color="#140703"/>
     </linearGradient>
-    <linearGradient id="band" x1="0" x2="1">
-      <stop offset="0" stop-color="#1c0b04"/><stop offset=".45" stop-color="#6e3514"/><stop offset="1" stop-color="#160803"/>
+    <linearGradient id="lthV" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#000" stop-opacity=".35"/><stop offset=".2" stop-color="#000" stop-opacity="0"/>
+      <stop offset=".85" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".45"/>
     </linearGradient>
-    <radialGradient id="top" cx=".45" cy=".4" r=".7"><stop offset="0" stop-color="#8a4a22"/><stop offset="1" stop-color="#3a1a0a"/></radialGradient>
-    <filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="3" result="n"/>
-      <feColorMatrix in="n" type="saturate" values="0"/><feComponentTransfer><feFuncA type="linear" slope=".18"/></feComponentTransfer>
-      <feComposite in2="SourceGraphic" operator="in"/></filter>
+    <radialGradient id="base" cx=".42" cy=".35" r=".75"><stop offset="0" stop-color="#7a4529"/><stop offset=".7" stop-color="#3d1d10"/><stop offset="1" stop-color="#1c0b05"/></radialGradient>
+    <filter id="grain2" x="0" y="0" width="1" height="1"><feTurbulence type="fractalNoise" baseFrequency="1.2 .6" numOctaves="3" seed="4"/>
+      <feColorMatrix type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 .5 -.12"/><feComposite in2="SourceGraphic" operator="in"/></filter>
+    <filter id="emboss" x="-5%" y="-10%" width="110%" height="120%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="1.1" result="b"/>
+      <feSpecularLighting in="b" surfaceScale="3" specularConstant=".38" specularExponent="22" lighting-color="#d9a079" result="s"><feDistantLight azimuth="235" elevation="38"/></feSpecularLighting>
+      <feComposite in="s" in2="SourceAlpha" operator="in" result="sl"/>
+      <feOffset in="SourceAlpha" dx=".8" dy="1.6" result="o"/><feGaussianBlur in="o" stdDeviation=".8" result="ob"/>
+      <feFlood flood-color="#0d0502" flood-opacity=".85"/><feComposite in2="ob" operator="in" result="sh"/>
+      <feMerge><feMergeNode in="sh"/><feMergeNode in="SourceGraphic"/><feMergeNode in="sl"/></feMerge>
+    </filter>
+    <clipPath id="cupclip"><path d="M30 34 Q100 20 170 34 L178 206 Q100 224 22 206Z"/></clipPath>
   </defs>
-  <path id="body" d="M28 208 Q22 120 46 26 Q100 14 154 26 Q178 120 172 208 Q100 224 28 208Z" fill="url(#leather)"/>
-  <path d="M28 208 Q22 120 46 26 Q100 14 154 26 Q178 120 172 208 Q100 224 28 208Z" fill="#000" filter="url(#grain)"/>
-  <path d="M27 186 Q100 200 173 186 L172 208 Q100 224 28 208Z" fill="url(#band)"/>
-  <path d="M30 192 Q100 206 170 192" fill="none" stroke="#e8c79a" stroke-width="1.6" stroke-dasharray="5 4" opacity=".85"/>
-  <path d="M43 40 Q100 30 157 40 L159 54 Q100 44 41 54Z" fill="url(#band)"/>
-  <path d="M43 47 Q100 38 157 47" fill="none" stroke="#e8c79a" stroke-width="1.4" stroke-dasharray="5 4" opacity=".8"/>
-  <ellipse cx="100" cy="25" rx="54" ry="10" fill="url(#top)" stroke="#1c0b04" stroke-width="1.5"/>
-  <path d="M72 60 Q64 130 70 196" fill="none" stroke="#fff" stroke-width="9" stroke-linecap="round" opacity=".12"/>
-  <path d="M84 62 Q80 130 84 196" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" opacity=".14"/>
+  <!-- body: slightly wider at the mouth (bottom) -->
+  <path d="M30 34 Q100 20 170 34 L178 206 Q100 224 22 206Z" fill="url(#lth)"/>
+  <path d="M30 34 Q100 20 170 34 L178 206 Q100 224 22 206Z" fill="#fff" filter="url(#grain2)" opacity=".45"/>
+  <g clip-path="url(#cupclip)">
+    <!-- embossed knotwork band -->
+    <g filter="url(#emboss)" fill="none" stroke-linecap="round">
+      <g stroke="#160803" stroke-width="15">
+        <path d="M14 98 C55 70 80 158 112 136 S160 82 190 104"/>
+        <path d="M14 150 C50 170 78 92 108 100 S158 160 190 140"/>
+        <path d="M60 118 C70 96 92 90 104 118 C116 146 138 140 146 118"/>
+      </g>
+      <g stroke="#5a301c" stroke-width="11">
+        <path d="M14 98 C55 70 80 158 112 136 S160 82 190 104"/>
+        <path d="M14 150 C50 170 78 92 108 100 S158 160 190 140"/>
+        <path d="M60 118 C70 96 92 90 104 118 C116 146 138 140 146 118"/>
+      </g>
+      <g stroke="#1e0c05" stroke-width="7" stroke-dasharray="1.6 3.2">
+        <path d="M14 98 C55 70 80 158 112 136 S160 82 190 104"/>
+        <path d="M14 150 C50 170 78 92 108 100 S158 160 190 140"/>
+      </g>
+      <path d="M60 118 C70 96 92 90 104 118 C116 146 138 140 146 118" stroke="#2a1309" stroke-width="1.4" stroke-dasharray="4 2"/>
+      <!-- over-under: redraw ribbon A over B at the right crossing -->
+      <path d="M128 124 C140 112 150 100 162 95" stroke="#160803" stroke-width="15"/>
+      <path d="M128 124 C140 112 150 100 162 95" stroke="#5a301c" stroke-width="11"/>
+      <path d="M128 124 C140 112 150 100 162 95" stroke="#1e0c05" stroke-width="7" stroke-dasharray="1.6 3.2"/>
+      <!-- beast head at the left end -->
+      <path d="M22 132 q-8 -14 6 -22 q14 -6 18 8 q2 10 -8 14 q-10 4 -16 0z" fill="#4e2816" stroke="#160803" stroke-width="1.4"/>
+      <circle cx="32" cy="120" r="2.6" fill="#1a0a04"/>
+    </g>
+    <path d="M30 34 Q100 20 170 34 L178 206 Q100 224 22 206Z" fill="url(#lthV)"/>
+    <!-- sheen -->
+    <path d="M70 44 Q64 120 66 200" stroke="#ffe2c8" stroke-width="10" opacity=".09" fill="none" stroke-linecap="round"/>
+    <path d="M82 46 Q78 120 80 200" stroke="#ffe2c8" stroke-width="3" opacity=".12" fill="none" stroke-linecap="round"/>
+  </g>
+  <!-- braided stitching: top and mouth -->
+  <g fill="none" stroke-linecap="round">
+    <path d="M31 44 Q100 30 169 44" stroke="#120602" stroke-width="5" stroke-dasharray="3.2 1.6"/>
+    <path d="M31 44 Q100 30 169 44" stroke="#5c3320" stroke-width="2.4" stroke-dasharray="2 2.8"/>
+    <path d="M24 196 Q100 213 176 196" stroke="#120602" stroke-width="5" stroke-dasharray="3.2 1.6"/>
+    <path d="M24 196 Q100 213 176 196" stroke="#5c3320" stroke-width="2.4" stroke-dasharray="2 2.8"/>
+  </g>
+  <!-- closed base (the cup stands mouth-down) -->
+  <ellipse cx="100" cy="30" rx="70" ry="11" fill="url(#base)" stroke="#120602" stroke-width="1.6"/>
+  <ellipse cx="100" cy="30" rx="62" ry="8" fill="none" stroke="#120602" stroke-width="2.6" stroke-dasharray="2.4 1.8" opacity=".85"/>
+  <!-- rolled rim at the mouth -->
+  <path d="M22 206 Q100 224 178 206 L178 210 Q100 230 22 210Z" fill="#1e0d06"/>
 </svg>`;
 
 const PIPS = { 1: [5], 2: [3, 7], 3: [3, 5, 7], 4: [1, 3, 7, 9], 5: [1, 3, 5, 7, 9], 6: [1, 3, 4, 6, 7, 9] };
