@@ -193,10 +193,10 @@ async function main() {
         el('p', { class: 'hero-lead' }, `2027 · ${festivals.length} festivaler · program · din plan · nye navne hver fredag`)),
       searchBox(festivals, grid),
       grid,
+      el('nav', { class: 'games', 'aria-label': 'Spil' },
+        el('a', { class: 'game-icon', href: 'mejer/' }, el('span', { class: 'game-emoji', 'aria-hidden': 'true' }, '🎲'), 'Mejer')),
       await newsSection(festivals, site),
       aiSection(site),
-      el('section', { class: 'card games' }, el('h2', {}, 'Spil'),
-        el('p', {}, el('a', { href: 'mejer/' }, '🎲 Mejer'), ' – raflebæger med lyd: ryst telefonen, kig i skjul og bluf.')),
       el('footer', { class: 'muted small' },
         'Data hentes fra festivalernes egne sider. Uofficiel app – ikke tilknyttet festivalerne.'));
     if (location.hash === '#nyheder') document.getElementById('nyheder').scrollIntoView();
