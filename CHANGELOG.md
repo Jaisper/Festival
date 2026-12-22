@@ -1,6 +1,9 @@
 # Changelog
 
 ## Ikke udgivet
+- 016 – Mejer: raflebæger på grønt bræt (`mejer/`, link fra forsiden under »Spil«). Terningerne skifter kun ved ryst –
+  ryst telefonen eller tryk »Ryst« – med lyd af terninger i læder og et dunk, når bægeret sættes (Web Audio, ingen
+  lydfiler, kan slås fra). Hold på bægeret for at kigge i skjul; meld, send videre, løft eller tro på det. SW v46.
 - 015 – Vejret de næste timer: lille vejrfelt under festivalens navn (ikon, temperatur, sted og »Tørt de næste 6 t« /
   »Regn fra kl. 17« / »Regn nu«), som linker til DMI's lokale udsigt. DMI's egen prognose (HARMONIE) via Open-Meteo,
   hentet fra telefonen med kun festivalens koordinater; gemt 30 min, offline det sidste svar (under 6 t). Sted pr.

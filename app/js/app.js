@@ -195,6 +195,8 @@ async function main() {
       grid,
       await newsSection(festivals, site),
       aiSection(site),
+      el('section', { class: 'card games' }, el('h2', {}, 'Spil'),
+        el('p', {}, el('a', { href: 'mejer/' }, '🎲 Mejer'), ' – raflebæger med lyd: ryst telefonen, kig i skjul og bluf.')),
       el('footer', { class: 'muted small' },
         'Data hentes fra festivalernes egne sider. Uofficiel app – ikke tilknyttet festivalerne.'));
     if (location.hash === '#nyheder') document.getElementById('nyheder').scrollIntoView();
