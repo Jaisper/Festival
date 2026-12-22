@@ -149,10 +149,13 @@ async function main() {
         el('a', { href: BASE, class: 'back' }, '← Alle festivaler')),
       el('header', { class: 'fest-head' },
         // The name is the link to the festival's official program (owner's wish: no extra lines under the head).
-        el('h1', { class: 'fest-logo' },
+        el('h1', { class: `fest-logo${festival.emblem ? ' has-emblem' : ''}` },
+          // Optional emblem on both sides of the name (config `emblem`, an image in app/icons/) – decoration only.
+          festival.emblem ? el('img', { class: 'fest-emblem', src: `${BASE}icons/${festival.emblem}`, alt: '', 'aria-hidden': 'true' }) : null,
           el('a', { href: festival.programUrl, rel: 'noopener', target: '_blank', title: `Officielt program hos ${festival.shortName}` },
             festival.name, el('span', { class: 'fest-ext', 'aria-hidden': 'true' }, '↗'),
-            el('span', { class: 'sr-only' }, ` – officielt program hos ${festival.shortName}, åbner festivalens side`))),
+            el('span', { class: 'sr-only' }, ` – officielt program hos ${festival.shortName}, åbner festivalens side`)),
+          festival.emblem ? el('img', { class: 'fest-emblem flip', src: `${BASE}icons/${festival.emblem}`, alt: '', 'aria-hidden': 'true' }) : null),
         el('p', { class: 'fest-sub' }, `${dateRange(edition)} · ${festival.city}`)),
       await programSection(festival, festivals),
       // null when the page already runs as an installed app – replaceChildren would print it as »null«.
