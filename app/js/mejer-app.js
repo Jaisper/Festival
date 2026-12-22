@@ -167,6 +167,7 @@ function main() {
     d1.show(dice[0]);
     d2.show(dice[1]);
     thud();
+    landedAt = performance.now();
     phase = 'closed';
     shaking = false;
     board.classList.remove('shaking');
@@ -191,6 +192,10 @@ function main() {
   }
 
   // Shake by moving the phone: rattles while it moves, lands when it stops.
+  const SHAKE_HARD = 22; // m/s² without gravity – a firm shake; a hand-over stays well below
+  const SHAKE_QUIET = 8;
+  let jolts = [];
+  let landedAt = 0;
   let quietSince = 0;
   let loop = null;
   function onMotion(e) {
@@ -198,13 +203,16 @@ function main() {
     const g = e.accelerationIncludingGravity;
     const mag = a ? Math.hypot(a.x, a.y, a.z) : g ? Math.abs(Math.hypot(g.x, g.y, g.z) - 9.81) : 0;
     const now = performance.now();
-    if (!shaking && mag > 14) {
+    // A real shake, not handing the phone over: at least 4 hard jolts within 0.8 s, and not right after the cup landed.
+    if (mag > SHAKE_HARD) jolts = [...jolts.filter((t) => now - t < 800), now];
+    if (!shaking && jolts.length >= 4 && now - landedAt > 1200) {
+      jolts = [];
       startShaking();
       rattle(0.25);
       loop = setInterval(() => rattle(0.25), 230);
       quietSince = 0;
     } else if (shaking && loop) {
-      if (mag > 6) quietSince = 0;
+      if (mag > SHAKE_QUIET) quietSince = 0;
       else if (!quietSince) quietSince = now;
       else if (now - quietSince > 350) {
         clearInterval(loop);
