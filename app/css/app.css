@@ -323,10 +323,21 @@ body[data-festival]::before {
    z-index into the scrolling page, so the colours stopped halfway down while scrolling: the layer gets its own
    compositing layer (translateZ), the large viewport's height and z-index 0, with the page above it. */
 body[data-festival]::after {
-  content: ''; position: fixed; top: 0; left: 0; width: 100%; height: 100vh; height: 100lvh; pointer-events: none;
+  content: ''; position: fixed; top: var(--sky-top, 0); left: var(--sky-left, 0); width: var(--sky-box, 100%);
+  height: 100vh; height: var(--sky-box, 100lvh); pointer-events: none;
   z-index: 0; background: var(--sky); transform: translateZ(0); will-change: transform;
   background-size: var(--sky-size, auto); background-repeat: no-repeat;
-  animation: var(--sky-motion, none) 90s ease-in-out infinite alternate;
+  animation: var(--sky-motion, none) 90s ease-in-out infinite alternate, var(--sky-swirl, none) 70s ease-in-out infinite alternate;
+}
+/* The whole plasma layer also turns and drifts slowly (a transform – smooth on phones and iPads, where Safari may not
+   repaint a moving background). The layer is a square larger than the screen's diagonal, so turning never shows its
+   corners. */
+@keyframes plasma-swirl {
+  0% { transform: translateZ(0) rotate(0deg) translate(0, 0); }
+  25% { transform: translateZ(0) rotate(14deg) translate(4vmax, -3vmax) scale(1.06); }
+  50% { transform: translateZ(0) rotate(-8deg) translate(-3vmax, 4vmax); }
+  75% { transform: translateZ(0) rotate(22deg) translate(2vmax, 2vmax) scale(1.1); }
+  100% { transform: translateZ(0) rotate(-16deg) translate(-4vmax, -2vmax) scale(1.03); }
 }
 /* Plasma (theme.plasma): each shape drifts on its own path; layers beyond the shapes (the background) ignore it. */
 @keyframes plasma {

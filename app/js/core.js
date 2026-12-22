@@ -35,7 +35,7 @@ export function applyTheme(theme) {
     else document.documentElement.style.removeProperty(k);
   }
   const motion = motionVars(theme);
-  for (const k of ['sky-motion', 'sky-size']) {
+  for (const k of ['sky-motion', 'sky-swirl', 'sky-size', 'sky-box', 'sky-top', 'sky-left']) {
     if (motion[k]) document.documentElement.style.setProperty(`--${k}`, motion[k]);
     else document.documentElement.style.removeProperty(`--${k}`);
   }
