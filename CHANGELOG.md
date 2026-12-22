@@ -1,6 +1,8 @@
 # Changelog
 
 ## Ikke udgivet
+- 017 (rettelse): Yatzy – terninger kan flyttes til/fra bakken også efter sidste kast; knappen siger »Ingen kast
+  tilbage«. SW v50.
 - 017 – Yatzy (`yatzy/`, ikon på forsiden): 1–6 spillere med initialer, fælles pointkort med skandinaviske rækker,
   bonus og total. Samme raflebæger og lyd som Mejer (nu delt i `dice-cup.js`); hold terninger i en bakke, 3 kast,
   tryk i din kolonne for at skrive, fortryd, spillet gemmes på telefonen. SW v49.
