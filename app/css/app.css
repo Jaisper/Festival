@@ -662,3 +662,47 @@ body.mejer .topbar { display: flex; justify-content: space-between; align-items:
 .yz-error { color: var(--ink-red); min-height: 1.2em; margin: 0 0 8px; }
 .yz-board .yz-dice { transition: opacity .2s; }
 .yz-board:not(.lifted) .yz-dice { opacity: 0; } /* under the cup until it lifts */
+
+/* Snyd (spec 018): one cup per player, lifted all at once on »Snyd!«. */
+.sn-players { list-style: none; display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; padding: 0; margin: 14px 0 0; }
+.sn-player { display: flex; flex-direction: column; align-items: center; min-width: 54px; padding: 4px 8px; border-radius: 10px; border: 1px solid color-mix(in srgb, var(--ink-cream) 22%, transparent); }
+.sn-player strong { font: 400 1.1rem var(--display); letter-spacing: .06em; }
+.sn-player.now { border-color: var(--ink-yellow); background: color-mix(in srgb, var(--ink-yellow) 14%, transparent); color: var(--ink-yellow); }
+.sn-player.out { opacity: .45; text-decoration: line-through; }
+.sn-pips { font-size: .7rem; letter-spacing: 2px; color: var(--ink-yellow); }
+.sn-board .dice { gap: 8px; padding: 0 12%; flex-wrap: wrap; align-content: center; }
+.sn-board .die, .sn-mini-board .die { width: 19%; }
+.sn-board .dice, .sn-mini-board .dice { opacity: 0; transition: opacity .15s; }
+.sn-board.peek .dice, .sn-mini-board.peek .dice { opacity: 1; }
+.sn-cups { display: grid; grid-template-columns: repeat(auto-fit, minmax(110px, 1fr)); gap: 16px 10px; margin: 18px 0 0; }
+.sn-mini {
+  display: flex; flex-direction: column; align-items: center; gap: 2px; padding: 0; border: 0; background: none; color: var(--ink-cream);
+  cursor: pointer; touch-action: none; user-select: none; -webkit-user-select: none; -webkit-touch-callout: none; -webkit-tap-highlight-color: transparent;
+}
+.sn-mini:focus-visible { outline: 3px solid var(--ink-yellow); outline-offset: 4px; border-radius: 12px; }
+.sn-mini strong { font: 400 1.2rem var(--display); letter-spacing: .06em; }
+.sn-mini-board { width: 104px; margin: 34px auto 0; box-shadow: inset 0 0 0 5px #5a3418, inset 0 6px 18px rgba(0, 0, 0, .55), 0 8px 18px rgba(0, 0, 0, .5); }
+.sn-mini-board .dice { gap: 3px; padding: 0 14%; flex-wrap: wrap; align-content: center; }
+.sn-mini-board .die { width: 30%; border-radius: 22%; }
+.sn-call { font-size: 1.25rem; padding: 12px 26px; background: var(--ink-red); color: #fff; }
+.sn-form { text-align: center; margin-top: 16px; }
+.sn-bid { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 10px; }
+.sn-stepper { display: flex; align-items: center; gap: 8px; }
+.sn-stepper output { font: 400 2.4rem var(--display); min-width: 1.6em; }
+.sn-faces { display: flex; gap: 6px; }
+.sn-face { padding: 3px; width: 46px; border: 2px solid transparent; border-radius: 10px; background: none; cursor: pointer; }
+.sn-face .die { width: 100%; transform: none; }
+.sn-face.sel { border-color: var(--ink-yellow); }
+.sn-face:focus-visible { outline: 3px solid var(--ink-yellow); outline-offset: 2px; }
+.sn-choose { border: 0; margin: 14px 0 0; padding: 0; display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; }
+.sn-choose legend { width: 100%; font-weight: 700; margin-bottom: 6px; }
+.sn-choose .sel { background: var(--ink-yellow); color: #0b0c36; }
+.sn-reveal { list-style: none; padding: 0; margin: 18px auto 0; max-width: 420px; display: grid; gap: 10px; }
+.sn-reveal-row { display: flex; align-items: center; gap: 12px; padding: 8px 12px; border-radius: 12px; background: radial-gradient(circle at 40% 35%, #2a8a4c, #0e4222); }
+.sn-reveal-row strong { font: 400 1.3rem var(--display); letter-spacing: .06em; min-width: 2.6em; text-align: left; }
+.sn-reveal-dice { display: flex; gap: 8px; }
+.sn-reveal-dice .die { width: 42px; }
+.sn-reveal-dice .die.hit { box-shadow: 0 0 0 3px var(--ink-yellow), 0 4px 8px rgba(0, 0, 0, .45); }
+.sn-reveal-dice .die.miss { opacity: .45; }
+.sn-verdict .ok { color: #7ee2a1; }
+.sn-verdict .lie { color: var(--ink-red); }

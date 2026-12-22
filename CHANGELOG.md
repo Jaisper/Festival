@@ -1,6 +1,9 @@
 # Changelog
 
 ## Ikke udgivet
+- 018 – Snyd (`snyd/`, ikon på forsiden): løgnerterninger for 2–6 spillere på én telefon. 4 terninger hver, enere er
+  jokere, taberen mister én. Hver ryster og kigger i skjul i sit eget bæger; ved »Snyd!« løftes alle bægre, appen
+  tæller og siger, hvem der mister en terning. SW v51.
 - 017 (rettelse): Yatzy – terninger kan flyttes til/fra bakken også efter sidste kast; knappen siger »Ingen kast
   tilbage«. SW v50.
 - 017 – Yatzy (`yatzy/`, ikon på forsiden): 1–6 spillere med initialer, fælles pointkort med skandinaviske rækker,
