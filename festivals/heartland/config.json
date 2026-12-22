@@ -5,6 +5,13 @@
   "shortName": "Heartland",
   "monogram": "HL",
   "city": "Egeskov, Fyn",
+  "weather": {
+    "lat": 55.1769,
+    "lon": 10.5256,
+    "place": "Kværndrup",
+    "dmiUrl": "https://www.dmi.dk/lokation/show/DK/2618070/Kvaerndrup/",
+    "source": "Wikidata: koordinater og GeoNames-id 2618070 (2026-12-22)"
+  },
   "website": "https://heartlandfestival.dk/",
   "programUrl": "https://heartlandfestival.dk/program/",
   "lineup": {

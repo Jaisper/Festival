@@ -546,3 +546,18 @@ body[data-festival] .band.planned { background-image: var(--card-gloss, none); }
 .sn-mine { font: 700 .62rem var(--mono, monospace); letter-spacing: .08em; }
 .sn-meta { color: var(--muted); font-size: .85rem; }
 .sn-in { color: var(--time); font-weight: 800; font-size: .85rem; white-space: nowrap; }
+
+/* Weather in the next hours (spec 015): a small chip under the festival's name, a link to DMI's local forecast. */
+.weather { margin: 12px 0 0; display: flex; flex-direction: column; align-items: center; gap: 3px; }
+.weather[hidden] { display: none; }
+.weather-chip {
+  display: inline-flex; align-items: center; gap: 6px; padding: 5px 12px; border-radius: 999px; text-decoration: none;
+  color: var(--on-surface); background: var(--surface); background-image: var(--card-gloss, none); font-size: .9rem;
+  border: 1px solid color-mix(in srgb, var(--on-surface) 18%, transparent);
+}
+.weather-chip:hover, .weather-chip:focus-visible { text-decoration: underline; }
+.weather-chip:focus-visible { outline: 3px solid var(--highlight); outline-offset: 3px; }
+.weather-icon { font-size: 1.15rem; line-height: 1; }
+.weather-outlook { color: var(--on-surface-muted); }
+.weather-old { color: var(--on-surface-muted); font-size: .8rem; margin-left: 4px; }
+.weather-source { font-size: .68rem; color: var(--muted); letter-spacing: .04em; }

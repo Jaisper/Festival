@@ -1,6 +1,10 @@
 # Changelog
 
 ## Ikke udgivet
+- 015 – Vejret de næste timer: lille vejrfelt under festivalens navn (ikon, temperatur, sted og »Tørt de næste 6 t« /
+  »Regn fra kl. 17« / »Regn nu«), som linker til DMI's lokale udsigt. DMI's egen prognose (HARMONIE) via Open-Meteo,
+  hentet fra telefonen med kun festivalens koordinater; gemt 30 min, offline det sidste svar (under 6 t). Sted pr.
+  festival i config (`weather`, koordinater og GeoNames-id fra Wikidata). SW v45.
 - 014 – Nu på scenerne: lige under nedtællingen til din næste koncert viser en tavle hver scene med hvem der spiller nu
   (til kl.) og hvem der er næste inden for 3 timer (kl., »om 30 min«); koncerter i din plan er markeret. Kun når der
   sker noget, i begge visninger, natten med som dagen før, offline. Ny test fanger syntaksfejl i app-filerne. SW v44.
