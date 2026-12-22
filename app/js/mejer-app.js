@@ -1,9 +1,9 @@
 // Mejer (spec 016): a leather dice cup on a green board. The dice change only when the cup is shaken – shake the phone
 // or press »Ryst« – with the sound of dice in leather, and a thud when the cup is set down. Hold the cup to peek; »Løft«
-// shows everyone. Meld a bid (true or a lie) and pass the phone; the next player lifts or believes and shakes.
+// shows everyone. The bid is said out loud; the next player lifts or shakes again.
 // Sound is made on the phone (Web Audio, no files); nothing is sent.
 import { el, registerServiceWorker } from './core.js';
-import { roll, value, label, bidsAbove, verdict, MEJER } from './mejer.js';
+import { roll, value, label } from './mejer.js';
 
 const SOUND_KEY = 'mejer:sound';
 const reduced = matchMedia('(prefers-reduced-motion: reduce)');
@@ -140,22 +140,13 @@ function main() {
   const board = el('div', { class: 'board' }, el('div', { class: 'dice' }, d1.node, d2.node), cup);
   const status = el('p', { class: 'mj-status', role: 'status' });
   const seen = el('p', { class: 'sr-only', 'aria-live': 'polite' });
-  const bidShown = el('p', { class: 'mj-bid', hidden: true });
-  const bidSelect = el('select', { class: 'mj-select', 'aria-label': 'Dit bud' });
   const shakeBtn = el('button', { class: 'btn mj-shake', type: 'button' }, '🎲 Ryst');
   const peekBtn = el('button', { class: 'btn btn-ghost', type: 'button' }, '👀 Kig (hold)');
-  const meldBtn = el('button', { class: 'btn', type: 'button' }, 'Meld og send videre');
   const liftBtn = el('button', { class: 'btn btn-ghost', type: 'button' }, '⬆ Løft');
-  const believeBtn = el('button', { class: 'btn', type: 'button' }, 'Tro på det – ryst selv');
-  const newBtn = el('button', { class: 'btn', type: 'button' }, 'Ny runde');
   const soundBtn = el('button', { class: 'btn btn-small btn-ghost mj-sound', type: 'button', 'aria-pressed': String(soundOn) });
-  const meldRow = el('div', { class: 'mj-row' }, bidSelect, meldBtn);
-  const answerRow = el('div', { class: 'mj-row' }, liftBtn, believeBtn);
-  const rollRow = el('div', { class: 'mj-row' }, shakeBtn, peekBtn);
 
-  let lastBid = null; // the bid on the table
-  let rolled = false; // shaken since the last meld
-  let phase = 'start'; // start | rolled | melded | lifted
+  // The bid is said out loud – the app only shakes, hides and shows.
+  let phase = 'start'; // start | closed (shaken, cup down) | lifted
   let shaking = false;
 
   const paintSound = () => {
@@ -164,26 +155,11 @@ function main() {
   };
 
   function render() {
-    const canPeek = rolled && phase === 'rolled';
-    peekBtn.disabled = !canPeek;
-    cup.disabled = !canPeek && phase !== 'lifted';
-    shakeBtn.disabled = phase === 'melded' || phase === 'lifted' || shaking;
-    meldRow.hidden = phase !== 'rolled';
-    answerRow.hidden = phase !== 'melded';
-    believeBtn.hidden = lastBid === MEJER;
-    newBtn.hidden = phase !== 'lifted';
-    bidShown.hidden = lastBid == null;
-    if (lastBid != null) bidShown.textContent = `Meldt: ${label(lastBid)}`;
-    if (phase === 'rolled') {
-      const bids = bidsAbove(lastBid);
-      bidSelect.replaceChildren(...bids.map((v) => el('option', { value: v }, label(v))));
-    }
-    status.textContent = {
-      start: lastBid == null ? 'Ryst bægeret for at starte runden.' : `Du skal over ${label(lastBid)}. Ryst bægeret.`,
-      rolled: 'Hold på bægeret for at kigge i skjul. Meld så et bud – sandt eller løgn.',
-      melded: lastBid === MEJER ? 'Mejer kan ikke slås – løft bægeret!' : 'Giv telefonen videre. Løft – eller tro på det og ryst selv.',
-      lifted: '',
-    }[phase] || status.textContent;
+    shakeBtn.disabled = shaking;
+    peekBtn.disabled = liftBtn.disabled = phase !== 'closed' || shaking;
+    cup.disabled = phase !== 'closed' || shaking;
+    if (phase === 'start') status.textContent = 'Ryst bægeret for at starte.';
+    if (phase === 'closed') status.textContent = 'Hold på bægeret for at kigge i skjul. Sig dit bud højt og send telefonen videre – den næste løfter eller ryster selv.';
   }
 
   function settle() {
@@ -191,20 +167,24 @@ function main() {
     d1.show(dice[0]);
     d2.show(dice[1]);
     thud();
-    rolled = true;
-    phase = 'rolled';
+    phase = 'closed';
     shaking = false;
     board.classList.remove('shaking');
     render();
   }
 
-  // Shake by button: a short shake with sound, then the cup is set down with the new dice.
-  function shakeOnce() {
-    if (shakeBtn.disabled) return;
-    askMotion();
+  function startShaking() {
     shaking = true;
+    board.classList.remove('lifted', 'peek');
     board.classList.add('shaking');
     render();
+  }
+
+  // Shake by button: a short shake with sound, then the cup is set down with the new dice.
+  function shakeOnce() {
+    if (shaking) return;
+    askMotion();
+    startShaking();
     const s = reduced.matches ? 0.6 : 1.1;
     rattle(s);
     setTimeout(settle, s * 1000);
@@ -218,10 +198,8 @@ function main() {
     const g = e.accelerationIncludingGravity;
     const mag = a ? Math.hypot(a.x, a.y, a.z) : g ? Math.abs(Math.hypot(g.x, g.y, g.z) - 9.81) : 0;
     const now = performance.now();
-    if (!shaking && mag > 14 && !shakeBtn.disabled) {
-      shaking = true;
-      board.classList.add('shaking');
-      render();
+    if (!shaking && mag > 14) {
+      startShaking();
       rattle(0.25);
       loop = setInterval(() => rattle(0.25), 230);
       quietSince = 0;
@@ -247,51 +225,38 @@ function main() {
     else listen();
   }
 
+  // Peek: hold anywhere on the board (or the button). The cup tips well clear of the dice; the pointer is captured, so
+  // the cup moving away from under the finger does not close it.
   const peek = (on) => {
-    if (on && !(rolled && phase === 'rolled')) return;
+    if (on && (phase !== 'closed' || shaking)) return;
     board.classList.toggle('peek', on);
     if (on) seen.textContent = `Du har ${dice[0]} og ${dice[1]} – ${label(value(dice))}`;
   };
+  for (const target of [board, peekBtn]) {
+    target.addEventListener('pointerdown', (e) => {
+      if (phase !== 'closed') return;
+      e.preventDefault();
+      target.setPointerCapture?.(e.pointerId);
+      peek(true);
+    });
+    for (const ev of ['pointerup', 'pointercancel', 'lostpointercapture']) target.addEventListener(ev, () => peek(false));
+    target.addEventListener('contextmenu', (e) => e.preventDefault());
+  }
   for (const target of [cup, peekBtn]) {
-    target.addEventListener('pointerdown', (e) => { e.preventDefault(); peek(true); });
-    for (const ev of ['pointerup', 'pointerleave', 'pointercancel']) target.addEventListener(ev, () => peek(false));
     target.addEventListener('keydown', (e) => { if (e.key === ' ' || e.key === 'Enter') { e.preventDefault(); peek(true); } });
     target.addEventListener('keyup', () => peek(false));
   }
-  cup.addEventListener('contextmenu', (e) => e.preventDefault());
 
   // Shaking the phone works after the first tap anywhere (iPhone asks for motion only after a tap).
   document.addEventListener('click', askMotion, { once: true });
   document.addEventListener('touchend', askMotion, { once: true });
   shakeBtn.addEventListener('click', shakeOnce);
-  meldBtn.addEventListener('click', () => {
-    lastBid = Number(bidSelect.value);
-    rolled = false;
-    phase = 'melded';
-    peek(false);
-    render();
-  });
   liftBtn.addEventListener('click', () => {
     phase = 'lifted';
+    board.classList.remove('peek');
     board.classList.add('lifted');
-    const actual = value(dice);
-    const holds = verdict(actual, lastBid);
-    status.replaceChildren(
-      el('strong', { class: holds ? 'mj-true' : 'mj-lie' }, holds ? 'Det passer!' : 'Løgn!'),
-      ` Under bægeret: ${dice[0]} og ${dice[1]} – ${label(actual)}. `,
-      holds ? 'Den, der løftede, taber runden.' : 'Den, der meldte, taber runden.');
+    status.replaceChildren(el('strong', {}, `${dice[0]} og ${dice[1]} – ${label(value(dice))}`), '. Ryst for at gå videre.');
     seen.textContent = status.textContent;
-    render();
-  });
-  believeBtn.addEventListener('click', () => {
-    phase = 'start';
-    render();
-  });
-  newBtn.addEventListener('click', () => {
-    lastBid = null;
-    rolled = false;
-    phase = 'start';
-    board.classList.remove('lifted');
     render();
   });
   soundBtn.addEventListener('click', () => {
@@ -303,14 +268,14 @@ function main() {
 
   const rules = el('details', { class: 'card mj-rules' },
     el('summary', {}, 'Sådan spiller man Mejer'),
-    el('p', {}, 'Ryst, kig i skjul, og meld et bud, der er højere end det forrige – sandt eller løgn. Send telefonen videre. Den næste løfter, hvis de tror, du lyver; ellers tror de på det, ryster selv og skal melde højere.'),
+    el('p', {}, 'Ryst, kig i skjul, og sig et bud højt, der er højere end det forrige – sandt eller løgn. Send telefonen videre. Den næste løfter, hvis de tror, du lyver; ellers tror de på det, ryster selv og skal melde højere.'),
     el('p', {}, 'Løfter man, og buddet passer, taber den, der løftede. Er det løgn, taber den, der meldte.'),
     el('p', {}, el('strong', {}, 'Højest først: '), 'Mejer (2-1), Lille Mejer (3-1), par seksere … par enere, derefter 65, 64, 63, 62, 61, 54 … 32. Højeste terning læses først. Mejer kan ikke slås.'));
 
   app.replaceChildren(
     el('nav', { class: 'topbar' }, el('a', { href: '../', class: 'back' }, '← Festivalsommer'), soundBtn),
     el('header', { class: 'mj-head' }, el('h1', {}, 'Mejer'), el('p', { class: 'muted' }, 'Raflebæger – ryst telefonen eller tryk »Ryst«')),
-    bidShown, board, status, seen, rollRow, meldRow, answerRow, el('div', { class: 'mj-row' }, newBtn), rules);
+    board, status, seen, el('div', { class: 'mj-row' }, shakeBtn, peekBtn, liftBtn), rules);
   paintSound();
   render();
 }

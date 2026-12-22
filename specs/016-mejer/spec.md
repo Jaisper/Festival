@@ -9,10 +9,10 @@ rystes med lyd!« Mejer er det gamle danske bluff-terningespil med to terninger 
 - **FR-002** Terningerne ændres **kun** når der rystes: ryst telefonen (bevægelsessensor, iPhone spørger om lov første
   gang) eller tryk på »Ryst«. Rysten lyder som terninger i et læderbæger, og bægeret sættes i bordet med et dunk; først
   da ligger de nye terninger.
-- **FR-003** Hold fingeren på bægeret for at kigge i skjul (bægeret vippes op mod dig); slip, og det lukker. »Løft«
-  viser terningerne for alle.
-- **FR-004** Meld: efter et ryst vælger man et bud, der slår det forrige (eller lyver) og sender telefonen videre. Den
-  næste kan **løfte** (appen afgør: »Løgn!« eller »Det passer!«) eller **tro på det** og ryste selv for at melde højere.
+- **FR-003** Hold fingeren på bægeret for at kigge i skjul – bægeret løftes helt fri af terningerne; slip, og det
+  lukker. »Løft« viser terningerne for alle. (Ændret 2026-12-22: »Kig skal lige lidt højere op – kan ikke se terninger«.)
+- **FR-004** Buddet siges højt – appen viser og vælger ikke meldinger (ejeren 2026-12-22: »behøver ikke vise/vælge
+  melding – det siger man højt«). Knapperne er Ryst, Kig og Løft; efter et løft ryster man for at gå videre.
 - **FR-005** Mejers rækkefølge (højest først): Mejer (2-1), Lille Mejer (3-1), par 6 … par 1, derefter 65, 64 … 32
   (højeste terning først). Mejer kan ikke slås – den næste må løfte. Reglerne står på siden.
 - **FR-006** Lyden laves i telefonen (Web Audio, ingen lydfiler) og kan slås fra (huskes). Intet sendes; virker offline.
