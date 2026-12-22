@@ -105,8 +105,11 @@ export const CUP_SVG = `
       <feFlood flood-color="#0d0502" flood-opacity=".85"/><feComposite in2="ob" operator="in" result="sh"/>
       <feMerge><feMergeNode in="sh"/><feMergeNode in="SourceGraphic"/><feMergeNode in="sl"/></feMerge>
     </filter>
+    <filter id="cupshadow" x="-20%" y="-80%" width="140%" height="260%"><feGaussianBlur stdDeviation="5"/></filter>
     <clipPath id="cupclip"><path d="M30 30 L170 30 L178 206 A78 13 0 0 1 22 206Z"/></clipPath>
   </defs>
+  <!-- soft shadow under the mouth (instead of a CSS filter) -->
+  <ellipse cx="100" cy="214" rx="88" ry="12" fill="#000" opacity=".45" filter="url(#cupshadow)"/>
   <!-- body: slightly wider at the mouth (bottom) -->
   <path d="M30 30 L170 30 L178 206 A78 13 0 0 1 22 206Z" fill="url(#lth)"/>
   <path d="M30 30 L170 30 L178 206 A78 13 0 0 1 22 206Z" fill="#fff" filter="url(#grain2)" opacity=".45"/>
