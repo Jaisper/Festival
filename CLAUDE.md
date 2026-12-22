@@ -45,6 +45,7 @@
     »Vis min plan« `#min-plan` – specs/013), `js/countdown.js` (nedtællingsbaren nu/næste – specs/013),
     `js/stages-now.js` (»Nu på scenerne« – alle scener nu/næste – specs/014),
     `js/mejer.js` + `js/mejer-app.js` (Mejer-terningespil på `mejer/` – specs/016),
+    `js/yatzy.js` + `js/yatzy-app.js` (Yatzy på `yatzy/` – specs/017), `js/dice-cup.js` (fælles raflebæger og lyd),
     `js/weather.js` + `js/weather-chip.js` (vejret de næste timer, link til DMI – specs/015; sted i config `weather`)
   - `js/plans.js` (delte planer: initialer, plan-link `#plan=`, venners farver – specs/005 rev. 1; UI i `program.js`);
   `js/qr.js` (QR-encoder uden afhængigheder til plan-linket – specs/005 FR-006);

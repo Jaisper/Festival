@@ -1,6 +1,9 @@
 # Changelog
 
 ## Ikke udgivet
+- 017 – Yatzy (`yatzy/`, ikon på forsiden): 1–6 spillere med initialer, fælles pointkort med skandinaviske rækker,
+  bonus og total. Samme raflebæger og lyd som Mejer (nu delt i `dice-cup.js`); hold terninger i en bakke, 3 kast,
+  tryk i din kolonne for at skrive, fortryd, spillet gemmes på telefonen. SW v49.
 - 016 (rettelse): Mejer ryster kun med knappen »Ryst« – telefonens bevægelse bruges ikke længere (rystede, når
   telefonen blev givet videre). SW v48.
 - 016 (rettelse): Mejer – kig løfter bægeret helt fri af terningerne (hold hvor som helst på brættet), og buddet siges

@@ -620,3 +620,45 @@ body.mejer .topbar { display: flex; justify-content: space-between; align-items:
 }
 .game-icon:hover .game-emoji, .game-icon:focus-visible .game-emoji { transform: rotate(-8deg) scale(1.06); }
 .game-icon:focus-visible { outline: 3px solid var(--ink-yellow); outline-offset: 4px; border-radius: 12px; }
+
+/* Yatzy (spec 017): five dice, a tray for held dice and a shared score card. */
+.yz-board .dice { flex-wrap: wrap; align-content: center; gap: 8px 10px; padding: 0 16%; }
+.yz-die { padding: 0; border: 0; background: none; width: 19%; cursor: pointer; -webkit-tap-highlight-color: transparent; }
+.yz-die .die { width: 100%; }
+.yz-die:disabled { cursor: default; }
+.yz-die:focus-visible { outline: 3px solid var(--ink-yellow); outline-offset: 3px; border-radius: 10px; }
+.yz-board .cup { pointer-events: none; }
+.yz-tray {
+  display: flex; justify-content: center; gap: 10px; min-height: 64px; margin: 14px auto 0; padding: 8px; max-width: 340px;
+  border-radius: 14px; border: 2px dashed color-mix(in srgb, var(--ink-yellow) 55%, transparent);
+}
+.yz-tray.empty::before { content: 'Holdte terninger'; align-self: center; font-size: .85rem; color: var(--muted); }
+.yz-tray .yz-die { width: 52px; }
+.yz-tray .die { box-shadow: 0 0 0 3px var(--ink-yellow), 0 4px 8px rgba(0, 0, 0, .45); transform: none; }
+.yz-status { min-height: 2.6em; }
+.yz-card-wrap { margin: 18px 0 0; overflow-x: auto; }
+.yz-card { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; font-size: .95rem; }
+.yz-card th, .yz-card td { padding: 5px 4px; border-bottom: 1px solid color-mix(in srgb, var(--ink-cream) 18%, transparent); text-align: center; }
+.yz-card tbody th { text-align: left; font-weight: 600; white-space: nowrap; }
+.yz-card tbody th small { font-weight: 400; color: var(--muted); font-size: .72rem; }
+.yz-card thead th { font: 400 1.1rem var(--display); letter-spacing: .06em; color: var(--ink-cream); }
+.yz-card .now { background: color-mix(in srgb, var(--ink-yellow) 16%, transparent); }
+.yz-card thead th.now { color: var(--ink-yellow); }
+.yz-sum th, .yz-sum td { color: var(--muted); font-size: .85rem; }
+.yz-total th, .yz-total td { font-weight: 800; border-top: 2px solid var(--ink-cream); border-bottom: 0; font-size: 1.05rem; }
+.yz-pick {
+  width: 100%; min-width: 34px; min-height: 32px; border-radius: 6px; border: 1px dashed var(--ink-yellow); background: transparent;
+  color: var(--ink-yellow); font: inherit; font-weight: 700; cursor: pointer;
+}
+.yz-pick.zero { color: var(--muted); border-color: color-mix(in srgb, var(--muted) 60%, transparent); }
+.yz-pick:hover, .yz-pick:focus-visible { background: var(--ink-yellow); color: #0b0c36; outline: none; }
+.yz-setup { text-align: center; margin-top: 18px; }
+.yz-names { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin: 14px 0; }
+.yz-name {
+  font: 400 1.6rem var(--display); text-align: center; text-transform: uppercase; letter-spacing: .1em; padding: 8px 4px;
+  border-radius: 8px; border: 2px solid color-mix(in srgb, var(--ink-cream) 35%, transparent); background: #fffdf6; color: #0b0c36; min-width: 0;
+}
+.yz-name:focus-visible { outline: 3px solid var(--ink-yellow); outline-offset: 2px; }
+.yz-error { color: var(--ink-red); min-height: 1.2em; margin: 0 0 8px; }
+.yz-board .yz-dice { transition: opacity .2s; }
+.yz-board:not(.lifted) .yz-dice { opacity: 0; } /* under the cup until it lifts */
