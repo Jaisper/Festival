@@ -1,6 +1,8 @@
 # Changelog
 
 ## Ikke udgivet
+- Terningespil: på iPad blev der hængende spor af terninger, når de blev flyttet til bakken (Safari). Bægerets skygge
+  er flyttet ind i tegningen (ikke et CSS-filter på et bevægeligt element), og terningerne har deres eget lag. SW v54.
 - Raflebægeret: bund, munding og sømme buer nu som rigtige ellipser (før knækkede bunden ved hjørnerne, og den øverste
   søm buede den forkerte vej). SW v53.
 - Raflebægeret (Mejer, Yatzy, Snyd) er tegnet om: mørkt blankt læder, flettede sømme foroven og ved mundingen og et
