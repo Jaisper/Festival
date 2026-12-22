@@ -90,7 +90,7 @@ test('app-manifest har en genvej pr. festival', () => {
 });
 
 test('ingen festivalnavne hardcodet i app-koden (constitution I)', () => {
-  for (const file of ['js/core.js', 'js/app.js', 'js/festival.js', 'js/install.js', 'js/program.js', 'js/schedule.js', 'js/search.js', 'js/news.js', 'js/news-view.js', 'js/archive.js', 'js/colors.js', 'js/recommend.js', 'js/recommend-view.js', 'js/ai-key.js', 'js/plans.js', 'js/qr.js', 'js/rumours.js', 'js/countdown.js', 'nyheder/index.html', 'sw.js', 'css/app.css']) {
+  for (const file of ['js/core.js', 'js/app.js', 'js/festival.js', 'js/install.js', 'js/program.js', 'js/schedule.js', 'js/search.js', 'js/news.js', 'js/news-view.js', 'js/archive.js', 'js/colors.js', 'js/recommend.js', 'js/recommend-view.js', 'js/ai-key.js', 'js/plans.js', 'js/qr.js', 'js/rumours.js', 'js/countdown.js', 'js/stages-now.js', 'nyheder/index.html', 'sw.js', 'css/app.css']) {
     const src = readFileSync(join(ROOT, 'app', file), 'utf8').toLowerCase();
     for (const f of festivals) assert.ok(!src.includes(f.id), `${file} nævner ${f.id}`);
   }
@@ -162,4 +162,12 @@ test('Rygtebørsens links (spec 011 v3): kun https, søgelinks med {q}', () => {
   for (const l of search) assert.match(l.url, /^https:\/\/.*\{q\}/, l.label);
   for (const l of site.rumours?.links ?? []) assert.match(l.url, /^https:\/\//, l.label);
   for (const f of festivals) for (const l of f.rumourLinks ?? []) assert.match(l.url, /^https:\/\//, `${f.id}: ${l.label}`);
+});
+
+test('app-filerne kan læses af JavaScript (ingen syntaksfejl i filer, som kun browseren indlæser)', async () => {
+  const { execFileSync } = await import('node:child_process');
+  const { readdirSync } = await import('node:fs');
+  for (const f of readdirSync(join(ROOT, 'app', 'js')).filter((n) => n.endsWith('.js'))) {
+    execFileSync(process.execPath, ['--check', join(ROOT, 'app', 'js', f)]);
+  }
 });
