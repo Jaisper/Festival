@@ -1,6 +1,8 @@
 # Changelog
 
 ## Ikke udgivet
+- Raflebægeret: bund, munding og sømme buer nu som rigtige ellipser (før knækkede bunden ved hjørnerne, og den øverste
+  søm buede den forkerte vej). SW v53.
 - Raflebægeret (Mejer, Yatzy, Snyd) er tegnet om: mørkt blankt læder, flettede sømme foroven og ved mundingen og et
   præget nordisk knudebånd – egen SVG, ingen billedfiler. Mejer: terningerne kan ikke længere skimtes ved bægerets
   kant. SW v52.

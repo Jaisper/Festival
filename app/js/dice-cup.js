@@ -105,11 +105,11 @@ export const CUP_SVG = `
       <feFlood flood-color="#0d0502" flood-opacity=".85"/><feComposite in2="ob" operator="in" result="sh"/>
       <feMerge><feMergeNode in="sh"/><feMergeNode in="SourceGraphic"/><feMergeNode in="sl"/></feMerge>
     </filter>
-    <clipPath id="cupclip"><path d="M30 34 Q100 20 170 34 L178 206 Q100 224 22 206Z"/></clipPath>
+    <clipPath id="cupclip"><path d="M30 30 L170 30 L178 206 A78 13 0 0 1 22 206Z"/></clipPath>
   </defs>
   <!-- body: slightly wider at the mouth (bottom) -->
-  <path d="M30 34 Q100 20 170 34 L178 206 Q100 224 22 206Z" fill="url(#lth)"/>
-  <path d="M30 34 Q100 20 170 34 L178 206 Q100 224 22 206Z" fill="#fff" filter="url(#grain2)" opacity=".45"/>
+  <path d="M30 30 L170 30 L178 206 A78 13 0 0 1 22 206Z" fill="url(#lth)"/>
+  <path d="M30 30 L170 30 L178 206 A78 13 0 0 1 22 206Z" fill="#fff" filter="url(#grain2)" opacity=".45"/>
   <g clip-path="url(#cupclip)">
     <!-- embossed knotwork band -->
     <g filter="url(#emboss)" fill="none" stroke-linecap="round">
@@ -136,23 +136,23 @@ export const CUP_SVG = `
       <path d="M22 132 q-8 -14 6 -22 q14 -6 18 8 q2 10 -8 14 q-10 4 -16 0z" fill="#4e2816" stroke="#160803" stroke-width="1.4"/>
       <circle cx="32" cy="120" r="2.6" fill="#1a0a04"/>
     </g>
-    <path d="M30 34 Q100 20 170 34 L178 206 Q100 224 22 206Z" fill="url(#lthV)"/>
+    <path d="M30 30 L170 30 L178 206 A78 13 0 0 1 22 206Z" fill="url(#lthV)"/>
     <!-- sheen -->
     <path d="M70 44 Q64 120 66 200" stroke="#ffe2c8" stroke-width="10" opacity=".09" fill="none" stroke-linecap="round"/>
     <path d="M82 46 Q78 120 80 200" stroke="#ffe2c8" stroke-width="3" opacity=".12" fill="none" stroke-linecap="round"/>
   </g>
   <!-- braided stitching: top and mouth -->
   <g fill="none" stroke-linecap="round">
-    <path d="M31 44 Q100 30 169 44" stroke="#120602" stroke-width="5" stroke-dasharray="3.2 1.6"/>
-    <path d="M31 44 Q100 30 169 44" stroke="#5c3320" stroke-width="2.4" stroke-dasharray="2 2.8"/>
-    <path d="M24 196 Q100 213 176 196" stroke="#120602" stroke-width="5" stroke-dasharray="3.2 1.6"/>
-    <path d="M24 196 Q100 213 176 196" stroke="#5c3320" stroke-width="2.4" stroke-dasharray="2 2.8"/>
+    <path d="M31 40 A69 10 0 0 0 169 40" stroke="#120602" stroke-width="5" stroke-dasharray="3.2 1.6"/>
+    <path d="M31 40 A69 10 0 0 0 169 40" stroke="#5c3320" stroke-width="2.4" stroke-dasharray="2 2.8"/>
+    <path d="M24 194 A76 12.5 0 0 0 176 194" stroke="#120602" stroke-width="5" stroke-dasharray="3.2 1.6"/>
+    <path d="M24 194 A76 12.5 0 0 0 176 194" stroke="#5c3320" stroke-width="2.4" stroke-dasharray="2 2.8"/>
   </g>
   <!-- closed base (the cup stands mouth-down) -->
   <ellipse cx="100" cy="30" rx="70" ry="11" fill="url(#base)" stroke="#120602" stroke-width="1.6"/>
   <ellipse cx="100" cy="30" rx="62" ry="8" fill="none" stroke="#120602" stroke-width="2.6" stroke-dasharray="2.4 1.8" opacity=".85"/>
   <!-- rolled rim at the mouth -->
-  <path d="M22 206 Q100 224 178 206 L178 210 Q100 230 22 210Z" fill="#1e0d06"/>
+  <path d="M22 206 A78 13 0 0 0 178 206 L178 210 A78 13 0 0 1 22 210Z" fill="#1e0d06"/>
 </svg>`;
 
 const PIPS = { 1: [5], 2: [3, 7], 3: [3, 5, 7], 4: [1, 3, 7, 9], 5: [1, 3, 5, 7, 9], 6: [1, 3, 4, 6, 7, 9] };
