@@ -153,7 +153,7 @@ async function main() {
           // Optional emblem on both sides of the name (config `emblem`, an image in app/icons/) – decoration only.
           festival.emblem ? el('img', { class: 'fest-emblem', src: `${BASE}icons/${festival.emblem}`, alt: '', 'aria-hidden': 'true' }) : null,
           el('a', { href: festival.programUrl, rel: 'noopener', target: '_blank', title: `Officielt program hos ${festival.shortName}` },
-            festival.name, el('span', { class: 'fest-ext', 'aria-hidden': 'true' }, '↗'),
+            festival.name,
             el('span', { class: 'sr-only' }, ` – officielt program hos ${festival.shortName}, åbner festivalens side`)),
           festival.emblem ? el('img', { class: 'fest-emblem flip', src: `${BASE}icons/${festival.emblem}`, alt: '', 'aria-hidden': 'true' }) : null),
         el('p', { class: 'fest-sub' }, `${dateRange(edition)} · ${festival.city}`)),
