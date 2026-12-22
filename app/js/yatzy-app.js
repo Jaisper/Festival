@@ -16,6 +16,13 @@ const soundBtn = soundButton();
 const topbar = () => el('nav', { class: 'topbar' }, el('a', { href: '../', class: 'back' }, '← Festivalsommer'), soundBtn);
 const head = (sub) => el('header', { class: 'mj-head' }, el('h1', {}, 'Yatzy'), el('p', { class: 'muted' }, sub));
 
+// Safari (iPad) can keep stale pixels of dice that changed; promoting the board to its own layer for two frames makes
+// it paint the board afresh.
+function repaint(node) {
+  node.style.transform = 'translateZ(0)';
+  requestAnimationFrame(() => requestAnimationFrame(() => { node.style.transform = ''; }));
+}
+
 // ---------- Setup: who is playing ----------
 function setup() {
   const last = load(NAMES_KEY) ?? [];
@@ -58,6 +65,7 @@ function play(game) {
   const cup = el('div', { class: 'cup', 'aria-hidden': 'true' });
   cup.innerHTML = CUP_SVG; // static markup from dice-cup.js, no data
   const tableDice = el('div', { class: 'dice yz-dice' });
+  tableDice.append(...dieBtns);
   const board = el('div', { class: 'board yz-board' }, tableDice, cup);
   const tray = el('div', { class: 'yz-tray', 'aria-label': 'Holdte terninger' });
   const status = el('p', { class: 'mj-status yz-status', role: 'status' });
@@ -72,15 +80,25 @@ function play(game) {
   const persist = () => save(GAME_KEY, game);
 
   function render() {
-    // Dice: the free ones on the board, the held ones in the tray.
-    tableDice.replaceChildren(...dieBtns.filter((_, i) => !game.held[i]));
-    tray.replaceChildren(...dieBtns.filter((_, i) => game.held[i]));
+    // Dice: each keeps its own place on the board (nothing is moved – Safari left trails when dice were moved between
+    // containers); a held die leaves its place empty and is shown in the tray.
+    const canHold = !busy && game.throws > 0 && !over(); // also after the last throw: lay the dice out to see them
     dieBtns.forEach((b, i) => {
-      b.disabled = busy || game.throws === 0 || over(); // also after the last throw: lay the dice out to see them
-      b.classList.toggle('held', game.held[i]);
-      b.setAttribute('aria-pressed', String(game.held[i]));
-      b.setAttribute('aria-label', `Terning ${game.dice[i]}${game.held[i] ? ', holdes' : ''}`);
+      b.disabled = !canHold || game.held[i];
+      b.classList.toggle('away', game.held[i]);
+      b.setAttribute('aria-hidden', String(game.held[i]));
+      b.setAttribute('aria-label', `Terning ${game.dice[i]} – hold`);
     });
+    tray.replaceChildren(...game.held.map((h, i) => {
+      if (!h) return null;
+      const f = dieNode();
+      f.show(game.dice[i]);
+      const t = el('button', { class: 'yz-die held', type: 'button', 'aria-label': `Terning ${game.dice[i]}, holdes – slip` }, f.node);
+      t.disabled = !canHold;
+      t.addEventListener('click', () => toggleHold(i));
+      return t;
+    }).filter(Boolean));
+    repaint(board);
     board.classList.toggle('lifted', game.throws > 0 && !busy);
     tray.classList.toggle('empty', !game.held.some(Boolean));
     const left = THROWS - game.throws;

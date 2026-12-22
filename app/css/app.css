@@ -660,8 +660,8 @@ body.mejer .topbar { display: flex; justify-content: space-between; align-items:
 }
 .yz-name:focus-visible { outline: 3px solid var(--ink-yellow); outline-offset: 2px; }
 .yz-error { color: var(--ink-red); min-height: 1.2em; margin: 0 0 8px; }
-.yz-board .yz-dice { transition: opacity .2s; }
-.yz-board:not(.lifted) .yz-dice { opacity: 0; } /* under the cup until it lifts */
+.yz-board:not(.lifted) .yz-dice { visibility: hidden; } /* under the cup until it lifts */
+.yz-board .yz-die.away { visibility: hidden; } /* held: its place stays, the die is in the tray */
 
 /* Snyd (spec 018): one cup per player, lifted all at once on »Snyd!«. */
 .sn-players { list-style: none; display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; padding: 0; margin: 14px 0 0; }
@@ -711,8 +711,4 @@ body.mejer .topbar { display: flex; justify-content: space-between; align-items:
 .mj-board .dice { transition: opacity .15s; }
 .mj-board:not(.peek):not(.lifted) .dice { opacity: 0; }
 
-/* Safari (iPad/iPhone) left trails of dice behind when they moved to the tray: give the dice their own layer so it is
-   repainted whole. */
 .board { isolation: isolate; }
-.board .dice { transform: translateZ(0); will-change: opacity; }
-.board .cup { will-change: transform; }
