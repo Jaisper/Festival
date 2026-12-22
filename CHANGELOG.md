@@ -1,6 +1,8 @@
 # Changelog
 
 ## Ikke udgivet
+- Yatzy: stadig spor af terninger på iPad. Nu flyttes terningerne ikke mellem brættet og bakken – hver har sin faste
+  plads (tom, mens den holdes), bakken viser kopier, og brættet tegnes helt om efter hver ændring. SW v55.
 - Terningespil: på iPad blev der hængende spor af terninger, når de blev flyttet til bakken (Safari). Bægerets skygge
   er flyttet ind i tegningen (ikke et CSS-filter på et bevægeligt element), og terningerne har deres eget lag. SW v54.
 - Raflebægeret: bund, munding og sømme buer nu som rigtige ellipser (før knækkede bunden ved hjørnerne, og den øverste
