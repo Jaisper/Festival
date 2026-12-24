@@ -41,10 +41,27 @@ export function renderProgram({ festival, lineup, likes = null, timeZone = 'Euro
   const root = el('div', { class: 'program' });
   // Days as swipeable pages (spec 021) – an experiment, on per festival (`dayPager` in config).
   const paged = festival.dayPager === true;
-  let minePage = null; // the day the »Min plan« pager was on, kept when it is redrawn
-  const pagesOf = (sections, dates, opts) => (paged && sections.length > 1
-    ? [dayPager(sections, { start: todayIndex(dates, timeZone), ...opts })]
-    : sections);
+  // One choice for both views – a day (its key) or »Alle« – so »Vis min plan« / »Vis hele programmet« keep the day you
+  // are on. »Alle« is remembered on this phone; the day starts from today each visit.
+  const choiceKey = `daypager:${festival.id}`;
+  const choice = { all: read(choiceKey, null) === 'alle', key: null };
+  const pagers = { full: null, mine: null };
+  const atOrAfter = (sections, key) => { const i = sections.findIndex((s) => s.dataset.key >= key); return i < 0 ? sections.length - 1 : i; };
+  const pagesOf = (sections, dates, name, label) => {
+    if (!(paged && sections.length > 1)) { pagers[name] = null; return sections; }
+    const node = dayPager(sections, {
+      label,
+      start: choice.key == null ? todayIndex(dates, timeZone) : atOrAfter(sections, choice.key),
+      all: choice.all,
+      onChange: (c) => {
+        if (c.all !== choice.all) write(choiceKey, c.all ? 'alle' : 'dag');
+        choice.all = c.all;
+        if (c.key != null) choice.key = c.key;
+      },
+    });
+    pagers[name] = node.pager;
+    return [node];
+  };
 
   const fKey = friendsKey(festival.id, lineup.year);
   let friends = read(fKey, {});
@@ -115,7 +132,10 @@ export function renderProgram({ festival, lineup, likes = null, timeZone = 'Euro
     if (on) {
       drawMine();
       countdown.start();
-    } else countdown.stop();
+    } else {
+      countdown.stop();
+      pagers.full?.select(choice); // the same day (or »Alle«) as in »Min plan«
+    }
     const hash = on ? PLAN_HASH : '';
     if ((location.hash === PLAN_HASH) !== on) history.replaceState(null, '', location.pathname + location.search + hash);
   }
@@ -126,7 +146,7 @@ export function renderProgram({ festival, lineup, likes = null, timeZone = 'Euro
     const note = (i) => (clash.has(i.id) ? el('p', { class: 'overlap-note' }, `⚠ Overlapper med ${clash.get(i.id).join(' og ')}`) : null);
     const cards = (items) => el('div', { class: 'band-list mine-list' }, items.map((i) => [card(i, { showStage: true, until: true }), note(i)]));
     const mineSections = [
-      ...mine.days.map((day) => el('section', { class: 'day', 'aria-label': day.label, 'data-tab': tabLabel(day.label, day.date) },
+      ...mine.days.map((day) => el('section', { class: 'day', 'aria-label': day.label, 'data-tab': tabLabel(day.label, day.date), 'data-key': day.date ?? day.label },
         el('header', { class: 'day-header' },
           el('h2', { class: 'day-name' }, day.label),
           day.date ? el('span', { class: 'day-date' }, formatDate(day.date)) : null,
@@ -134,19 +154,14 @@ export function renderProgram({ festival, lineup, likes = null, timeZone = 'Euro
         day.timed.length ? cards(day.timed) : null,
         day.untimed.length ? [el('h3', { class: 'stage-name tba' }, 'Tid kommer senere'), cards(day.untimed)] : null)),
       mine.undated.length
-        ? el('section', { class: 'day', 'aria-label': 'Dag annonceres senere', 'data-tab': 'Senere' },
+        ? el('section', { class: 'day', 'aria-label': 'Dag annonceres senere', 'data-tab': 'Senere', 'data-key': 'senere' },
           el('header', { class: 'day-header' }, el('h2', { class: 'day-name' }, 'Dag annonceres senere'),
             el('span', { class: 'day-count' }, count(mine.undated.length))),
           cards(mine.undated))
         : [],
     ].flat();
     const mineDates = mine.days.map((d) => d.date);
-    planView.replaceChildren(...pagesOf(mineSections, mineDates, {
-      label: 'Dage i min plan',
-      allKey: `daypager-mine:${festival.id}`,
-      ...(minePage != null ? { start: Math.min(minePage, mineSections.length - 1) } : {}),
-      onChange: (i) => { minePage = i; },
-    }));
+    planView.replaceChildren(...pagesOf(mineSections, mineDates, 'mine', 'Dage i min plan'));
     countdown.refresh();
   }
 
@@ -409,7 +424,7 @@ export function renderProgram({ festival, lineup, likes = null, timeZone = 'Euro
       body.replaceChildren(...[tl ? timelineView(day) : listView(day)].flat(3).filter(Boolean));
     }
     draw();
-    return el('section', { class: 'day', 'aria-label': day.label, 'data-tab': tabLabel(day.label, day.date) },
+    return el('section', { class: 'day', 'aria-label': day.label, 'data-tab': tabLabel(day.label, day.date), 'data-key': day.date ?? day.label },
       el('header', { class: 'day-header' },
         el('h2', { class: 'day-name' }, day.label),
         day.date ? el('span', { class: 'day-date' }, formatDate(day.date)) : null,
@@ -421,13 +436,13 @@ export function renderProgram({ festival, lineup, likes = null, timeZone = 'Euro
   fullView.append(...pagesOf([
     ...program.days.map(daySection),
     program.undated.length
-      ? el('section', { class: 'day', 'aria-label': 'Dag annonceres senere', 'data-tab': 'Senere' },
+      ? el('section', { class: 'day', 'aria-label': 'Dag annonceres senere', 'data-tab': 'Senere', 'data-key': 'senere' },
         el('header', { class: 'day-header' },
           el('h2', { class: 'day-name' }, 'Dag annonceres senere'),
           el('span', { class: 'day-count' }, count(program.undated.length))),
         el('div', { class: 'band-list' }, program.undated.map((i) => card(i, { showStage: true }))))
       : null,
-  ].filter(Boolean), program.days.map((d) => d.date), { label: 'Dage', allKey: `daypager:${festival.id}` }));
+  ].filter(Boolean), program.days.map((d) => d.date), 'full', 'Dage'));
   // The day tabs stick just under the plan bar.
   if (paged && 'ResizeObserver' in window) {
     new ResizeObserver(() => root.style.setProperty('--pager-top', `${planBar.offsetHeight}px`)).observe(planBar);

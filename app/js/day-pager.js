@@ -5,9 +5,10 @@ import { el } from './core.js';
 
 const reduced = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-// pages: elements with data-tab (the tab's text). start: the page to open on. allKey: where the »Alle« choice (every
-// day under each other, as before) is remembered on this phone.
-export function dayPager(pages, { start = 0, label = 'Dage', onChange = () => {}, allKey = null } = {}) {
+// pages: elements with data-tab (the tab's text) and data-key (the day: ISO date or 'senere'). start: the page to open
+// on; all: open on »Alle« (every day under each other). onChange({ all, key }) tells the caller what is on screen, so
+// it can keep the programme and »Min plan« on the same choice; node.pager.select({ all, key }) moves there.
+export function dayPager(pages, { start = 0, all: startAll = false, label = 'Dage', onChange = () => {} } = {}) {
   const track = el('div', { class: 'pager-track' }, pages);
   const tabs = pages.map((p, i) => {
     const b = el('button', { class: 'pager-tab', type: 'button' }, p.dataset.tab ?? String(i + 1));
@@ -22,13 +23,13 @@ export function dayPager(pages, { start = 0, label = 'Dage', onChange = () => {}
   const node = el('div', { class: 'day-pager' }, bar, track);
   let cur = -1;
   let all = false;
-  const remember = (v) => { try { if (allKey) localStorage.setItem(allKey, v ? 'alle' : 'dag'); } catch { /* private mode */ } };
-  const remembered = () => { try { return allKey && localStorage.getItem(allKey) === 'alle'; } catch { return false; } };
+  const keyOf = (i) => pages[i]?.dataset.key ?? String(i);
+  const tell = () => onChange({ all, key: all ? null : keyOf(cur) });
 
   // »Alle«: every day under each other – the whole programme at once (e.g. to go through it for the AI picks).
   function showAll(on) {
     all = on;
-    remember(on);
+    if (on) tell();
     node.classList.toggle('all', on);
     allTab.setAttribute('aria-current', String(on));
     if (on) {
@@ -63,7 +64,7 @@ export function dayPager(pages, { start = 0, label = 'Dage', onChange = () => {}
     if (i === cur || !pages[i]) return;
     const first = cur === -1;
     cur = i;
-    onChange(i);
+    tell();
     tabs.forEach((t, k) => t.setAttribute('aria-current', k === i ? 'true' : 'false'));
     // Only the day on screen is reachable by keyboard and screen readers.
     pages.forEach((p, k) => { p.inert = k !== i; });
@@ -113,11 +114,33 @@ export function dayPager(pages, { start = 0, label = 'Dage', onChange = () => {}
     pages.forEach((p) => ro.observe(p));
   }
 
-  // Open on the start page once the pager is on screen (it is built before it is attached).
-  const open = () => {
-    if (!track.clientWidth) return requestAnimationFrame(open);
-    if (remembered()) { cur = Math.min(start, pages.length - 1); showAll(true); } else go(Math.min(start, pages.length - 1), false);
+  // The page for a day key: that day, else the next one after it (keys sort by date, 'senere' last), else the last.
+  const indexOf = (key) => {
+    if (key == null) return Math.min(start, pages.length - 1);
+    const i = pages.findIndex((p, k) => keyOf(k) >= key);
+    return i < 0 ? pages.length - 1 : i;
   };
-  requestAnimationFrame(open);
+
+  // Show a choice; waits until the pager is on screen (built before it is attached, or in a hidden view). Always
+  // places the track again: Safari forgets the horizontal scroll of a view that was hidden.
+  let want = { all: startAll, key: null, first: true };
+  let waiting = false;
+  function apply() {
+    waiting = false;
+    if (!track.clientWidth) { waiting = true; requestAnimationFrame(apply); return; }
+    const { all: a, key, first } = want;
+    const i = first ? Math.min(start, pages.length - 1) : indexOf(key);
+    if (a) { cur = i; showAll(true); return; }
+    if (all) { all = false; node.classList.remove('all'); allTab.setAttribute('aria-current', 'false'); }
+    cur = -1; // mark() again, so tabs, inert and height are set
+    go(i, false);
+  }
+  function select(choice) {
+    want = { all: !!choice?.all, key: choice?.key ?? null };
+    if (!waiting) apply();
+  }
+  node.pager = { select };
+  requestAnimationFrame(apply);
+  waiting = true;
   return node;
 }
