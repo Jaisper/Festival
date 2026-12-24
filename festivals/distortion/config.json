@@ -5,6 +5,7 @@
   "shortName": "Distortion",
   "monogram": "DI",
   "city": "København (byens gader)",
+  "dayPager": true,
   "weather": {
     "lat": 55.6761,
     "lon": 12.5689,

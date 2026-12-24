@@ -90,6 +90,7 @@
       "monogram": "RF",
       "favicon": "roskilde-favicon.png",
       "city": "Roskilde (Dyrskuepladsen)",
+      "dayPager": true,
       "weather": {
         "lat": 55.6417,
         "lon": 12.0808,
@@ -181,6 +182,7 @@
       "shortName": "Smukfest",
       "monogram": "SF",
       "city": "Skanderborg (Bøgeskoven)",
+      "dayPager": true,
       "weather": {
         "lat": 56.0333,
         "lon": 9.9333,
@@ -250,6 +252,7 @@
       "shortName": "Heartland",
       "monogram": "HL",
       "city": "Egeskov, Fyn",
+      "dayPager": true,
       "weather": {
         "lat": 55.1769,
         "lon": 10.5256,
@@ -314,6 +317,7 @@
       "shortName": "Tinderbox",
       "monogram": "TB",
       "city": "Odense (Tusindårsskoven)",
+      "dayPager": true,
       "weather": {
         "lat": 55.4,
         "lon": 10.3833,
@@ -372,6 +376,7 @@
       "shortName": "NorthSide",
       "monogram": "NS",
       "city": "Aarhus (Eskelunden)",
+      "dayPager": true,
       "weather": {
         "lat": 56.1564,
         "lon": 10.2097,
@@ -430,6 +435,7 @@
       "shortName": "Distortion",
       "monogram": "DI",
       "city": "København (byens gader)",
+      "dayPager": true,
       "weather": {
         "lat": 55.6761,
         "lon": 12.5689,

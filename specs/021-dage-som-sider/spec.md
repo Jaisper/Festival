@@ -5,7 +5,8 @@ Ejeren (2026-12-24): »Forsøg – prøv først på Copenhell: man swiper mellem
 egne dagsplaner etc.«
 
 ## Krav
-- **FR-001** Slås til pr. festival med `dayPager: true` i config; først Copenhell. Andre festivaler er uændrede.
+- **FR-001** Slås til pr. festival med `dayPager: true` i config; først Copenhell, siden 2026-12-24 alle festivaler
+  (ejeren: »Slå swipe til for alle festivaler«).
 - **FR-002** Programmet viser én dag ad gangen; swipe til højre/venstre skifter dag (browserens egen scroll-snap).
 - **FR-003** Dag-faner (»Ons 23/6« …) foroven, der bliver hængende lige under plan-bjælken; tryk skifter dag.
 - **FR-004** Åbner på i dag under festivalen (00–06 hører til dagen før), ellers første dag.

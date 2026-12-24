@@ -1,6 +1,7 @@
 # Changelog
 
 ## Ikke udgivet
+- 021: dage som sider (swipe) er slået til for alle festivaler. SW v60.
 - 021: fanen »Alle« viser hele programmet under hinanden (fx til AI-anbefalingerne); valget huskes på telefonen. SW v59.
 - 021 (rettelse): swipe mellem dage stoppede halvvejs på iPad – nu ændres intet, mens man swiper; når scrollen er
   faldet til ro, lægges den præcist på nærmeste dag, og så opdateres faner og højde. SW v58.
