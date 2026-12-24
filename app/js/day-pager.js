@@ -67,11 +67,17 @@ export function dayPager(pages, { start = 0, label = 'Dage', onChange = () => {}
   }
 
   let target = null; // while a tab tap scrolls there, the pages passed on the way do not count
+  let release = 0;
   function go(i, smooth = true) {
-    target = i;
+    // Already there (e.g. opening on the first day): no scroll event will come, so there is nothing to wait for.
+    target = Math.abs(track.scrollLeft - leftOf(i)) > 1 ? i : null;
+    clearTimeout(release);
+    release = setTimeout(() => { target = null; }, 1200); // never wait for longer than a tap's scroll can take
     track.scrollTo({ left: leftOf(i), behavior: smooth && !reduced() ? 'smooth' : 'auto' });
     mark(i);
   }
+  // A finger on the days always wins over a tab tap still on its way.
+  for (const ev of ['touchstart', 'pointerdown', 'wheel']) track.addEventListener(ev, () => { target = null; }, { passive: true });
 
   // Nothing changes while a finger is still swiping (a height change mid-swipe makes Safari stop between two days):
   // when the scrolling has settled, snap exactly onto the nearest day and only then update tabs and height.
