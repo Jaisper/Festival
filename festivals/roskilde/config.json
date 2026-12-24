@@ -38,24 +38,24 @@
   "theme": {
     "brand": "#ff7300",
     "onBrand": "#ffffff",
-    "bg": "#ff7300",
+    "bg": "#d95500",
     "plasma": [
-      "#d95500",
-      "#c44a00",
-      "#e86200",
-      "#9e3a00"
+      "#b84600",
+      "#9e3a00",
+      "#c44f00",
+      "#7a2c00"
     ],
     "plasmaSoft": true,
-    "surface": "#d66501",
+    "surface": "#b84a00",
     "onSurface": "#ffffff",
     "mutedOnSurface": "#ffffff",
     "text": "#ffffff",
     "muted": "#ffffff",
     "accent": "#ffffff",
-    "onAccent": "#ff7300",
+    "onAccent": "#c44a00",
     "highlight": "#ffffff",
     "mark": "#ffffff",
-    "contrastException": "Ejerens valg 21/12 2026: Roskildes egne farver fra roskilde-festival.dk (hvid på #ff7300, 2,7:1)",
+    "contrastException": "Ejerens valg 21/12 2026: Roskildes egne farver fra roskilde-festival.dk; 24/12 2026 mørkere base (#d95500) med endnu mørkere plasma – hvid på #d95500, 4,0:1",
     "source": "roskilde-festival.dk (skærmbillede 21/12 2026)"
   },
   "genres": [
