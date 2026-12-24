@@ -5,21 +5,47 @@ import { el } from './core.js';
 
 const reduced = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-// pages: elements with data-tab (the tab's text). start: the page to open on.
-export function dayPager(pages, { start = 0, label = 'Dage', onChange = () => {} } = {}) {
+// pages: elements with data-tab (the tab's text). start: the page to open on. allKey: where the »Alle« choice (every
+// day under each other, as before) is remembered on this phone.
+export function dayPager(pages, { start = 0, label = 'Dage', onChange = () => {}, allKey = null } = {}) {
   const track = el('div', { class: 'pager-track' }, pages);
   const tabs = pages.map((p, i) => {
     const b = el('button', { class: 'pager-tab', type: 'button' }, p.dataset.tab ?? String(i + 1));
-    b.addEventListener('click', () => go(i));
+    b.addEventListener('click', () => {
+      if (all) { showAll(false); go(i, false); } else go(i);
+    });
     return b;
   });
-  const bar = el('nav', { class: 'pager-tabs', 'aria-label': label }, tabs);
+  const allTab = el('button', { class: 'pager-tab pager-all', type: 'button', 'aria-current': 'false' }, 'Alle');
+  allTab.addEventListener('click', () => showAll(true));
+  const bar = el('nav', { class: 'pager-tabs', 'aria-label': label }, allTab, tabs);
   const node = el('div', { class: 'day-pager' }, bar, track);
   let cur = -1;
+  let all = false;
+  const remember = (v) => { try { if (allKey) localStorage.setItem(allKey, v ? 'alle' : 'dag'); } catch { /* private mode */ } };
+  const remembered = () => { try { return allKey && localStorage.getItem(allKey) === 'alle'; } catch { return false; } };
+
+  // »Alle«: every day under each other – the whole programme at once (e.g. to go through it for the AI picks).
+  function showAll(on) {
+    all = on;
+    remember(on);
+    node.classList.toggle('all', on);
+    allTab.setAttribute('aria-current', String(on));
+    if (on) {
+      tabs.forEach((t) => t.setAttribute('aria-current', 'false'));
+      pages.forEach((p) => { p.inert = false; });
+      track.style.height = '';
+      bar.scrollTo({ left: 0 });
+    } else {
+      const i = cur < 0 ? Math.min(start, pages.length - 1) : cur;
+      cur = -1; // mark() again, so tabs, inert and height are set
+      go(i, false);
+    }
+  }
   const leftOf = (i) => pages[i].offsetLeft - pages[0].offsetLeft; // the page's place in the track
 
   function fit() {
-    if (cur >= 0) track.style.height = `${pages[cur].offsetHeight}px`;
+    if (!all && cur >= 0) track.style.height = `${pages[cur].offsetHeight}px`;
   }
 
   function mark(i) {
@@ -52,7 +78,7 @@ export function dayPager(pages, { start = 0, label = 'Dage', onChange = () => {}
   let settle = 0;
   function settled() {
     const w = track.clientWidth;
-    if (!w) return;
+    if (!w || all) return;
     const i = Math.max(0, Math.min(pages.length - 1, Math.round(track.scrollLeft / w)));
     if (target != null && i !== target) return; // a tab tap is still on its way
     target = null;
@@ -71,7 +97,10 @@ export function dayPager(pages, { start = 0, label = 'Dage', onChange = () => {}
   }
 
   // Open on the start page once the pager is on screen (it is built before it is attached).
-  const open = () => (track.clientWidth ? go(Math.min(start, pages.length - 1), false) : requestAnimationFrame(open));
+  const open = () => {
+    if (!track.clientWidth) return requestAnimationFrame(open);
+    if (remembered()) { cur = Math.min(start, pages.length - 1); showAll(true); } else go(Math.min(start, pages.length - 1), false);
+  };
   requestAnimationFrame(open);
   return node;
 }
