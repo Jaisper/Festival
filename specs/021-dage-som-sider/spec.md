@@ -12,5 +12,8 @@ egne dagsplaner etc.«
 - **FR-005** Det samme i »Vis min plan«; dagen huskes, når planen ændres.
 - **FR-006** Siden er lige så høj som den dag, man står på; er man langt nede, rykkes den nye dag op under fanerne.
 - **FR-007** Inde på en dag står scenerne under hinanden (ikke sidelæns), så et swipe altid betyder næste dag.
+- **FR-009** Fanen »Alle« (først) viser alle dage under hinanden som før – fx for at gå hele programmet igennem til
+  AI-anbefalingerne. Valget huskes på telefonen (ejeren 2026-12-24: »Man skal også kunne vælge Alle så hele program
+  vises ift ai anbefalinger«).
 - **FR-008** Kun dagen på skærmen kan nås med tastatur/skærmlæser (`inert` på de andre); fanerne er knapper med
   `aria-current`.

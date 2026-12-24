@@ -143,6 +143,7 @@ export function renderProgram({ festival, lineup, likes = null, timeZone = 'Euro
     const mineDates = mine.days.map((d) => d.date);
     planView.replaceChildren(...pagesOf(mineSections, mineDates, {
       label: 'Dage i min plan',
+      allKey: `daypager-mine:${festival.id}`,
       ...(minePage != null ? { start: Math.min(minePage, mineSections.length - 1) } : {}),
       onChange: (i) => { minePage = i; },
     }));
@@ -426,7 +427,7 @@ export function renderProgram({ festival, lineup, likes = null, timeZone = 'Euro
           el('span', { class: 'day-count' }, count(program.undated.length))),
         el('div', { class: 'band-list' }, program.undated.map((i) => card(i, { showStage: true }))))
       : null,
-  ].filter(Boolean), program.days.map((d) => d.date), { label: 'Dage' }));
+  ].filter(Boolean), program.days.map((d) => d.date), { label: 'Dage', allKey: `daypager:${festival.id}` }));
   // The day tabs stick just under the plan bar.
   if (paged && 'ResizeObserver' in window) {
     new ResizeObserver(() => root.style.setProperty('--pager-top', `${planBar.offsetHeight}px`)).observe(planBar);

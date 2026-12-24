@@ -736,3 +736,7 @@ body.mejer .topbar { display: flex; justify-content: space-between; align-items:
 .pager-track > .day { flex: 0 0 100%; min-width: 0; scroll-snap-align: start; scroll-snap-stop: always; margin: 0; padding-bottom: 12px; }
 /* Inside a page the stages stack instead of scrolling sideways, so a swipe always means the next day. */
 .day-pager .stage-grid { grid-auto-flow: row; grid-auto-columns: auto; grid-template-columns: repeat(auto-fill, minmax(min(15rem, 100%), 1fr)); overflow-x: visible; }
+/* »Alle«: every day under each other, as without the pager. */
+.day-pager.all .pager-track { display: block; overflow: visible; height: auto !important; scroll-snap-type: none; }
+.day-pager.all .pager-track > .day { margin: 0 0 28px; padding-bottom: 0; }
+.pager-all { margin-right: 6px; }
