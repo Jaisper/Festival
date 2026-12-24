@@ -1,13 +1,13 @@
 {
-  "checked": "2026-12-23",
+  "checked": "2026-12-24",
   "feeds": {
     "Festileaks": {
-      "etag": "W/\"fde09c46fb6747fae142340c7794b75b\"",
-      "lastModified": "Wed, 23 Dec 2026 14:58:03 GMT"
+      "etag": "W/\"9ef6d5c61984faadbea0568e91f6dcc7\"",
+      "lastModified": "Thu, 24 Dec 2026 11:00:00 GMT"
     },
     "Soundvenue": {
-      "etag": "\"cc7019526e774e879bd098205744c03e\"",
-      "lastModified": "Wed, 23 Dec 2026 13:17:45 GMT"
+      "etag": "\"3c64d7aa352031a214fb575b6e0c0eb8\"",
+      "lastModified": "Thu, 24 Dec 2026 10:59:34 GMT"
     },
     "GAFFA": {}
   },
