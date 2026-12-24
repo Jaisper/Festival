@@ -3,7 +3,8 @@
 // initials (spec 005 rev. 1) – friends' plans opened from such links show as coloured initials on the cards.
 // The plan is stored locally per festival and year (constitution IV). Knows no festival by name (constitution I).
 import { el } from './core.js';
-import { buildProgram, timeline, planKey, planText, spotifySearch, formatDate, clock, SLOT, UNCONFIRMED, myPlan, planSlots, allSlots, overlaps, endClock } from './schedule.js';
+import { dayPager } from './day-pager.js';
+import { todayIndex, tabLabel, buildProgram, timeline, planKey, planText, spotifySearch, formatDate, clock, SLOT, UNCONFIRMED, myPlan, planSlots, allSlots, overlaps, endClock } from './schedule.js';
 import { countdownBar } from './countdown.js';
 import { stagesBoard } from './stages-now.js';
 import { qrSvg } from './qr.js';
@@ -38,6 +39,12 @@ export function renderProgram({ festival, lineup, likes = null, timeZone = 'Euro
   const plan = loadPlan(key);
   const mode = new Map(); // day key → 'list' | 'timeline'
   const root = el('div', { class: 'program' });
+  // Days as swipeable pages (spec 021) – an experiment, on per festival (`dayPager` in config).
+  const paged = festival.dayPager === true;
+  let minePage = null; // the day the »Min plan« pager was on, kept when it is redrawn
+  const pagesOf = (sections, dates, opts) => (paged && sections.length > 1
+    ? [dayPager(sections, { start: todayIndex(dates, timeZone), ...opts })]
+    : sections);
 
   const fKey = friendsKey(festival.id, lineup.year);
   let friends = read(fKey, {});
@@ -118,8 +125,8 @@ export function renderProgram({ festival, lineup, likes = null, timeZone = 'Euro
     const clash = overlaps(planSlots(program, plan, timeZone));
     const note = (i) => (clash.has(i.id) ? el('p', { class: 'overlap-note' }, `⚠ Overlapper med ${clash.get(i.id).join(' og ')}`) : null);
     const cards = (items) => el('div', { class: 'band-list mine-list' }, items.map((i) => [card(i, { showStage: true, until: true }), note(i)]));
-    planView.replaceChildren(
-      ...mine.days.map((day) => el('section', { class: 'day', 'aria-label': day.label },
+    const mineSections = [
+      ...mine.days.map((day) => el('section', { class: 'day', 'aria-label': day.label, 'data-tab': tabLabel(day.label, day.date) },
         el('header', { class: 'day-header' },
           el('h2', { class: 'day-name' }, day.label),
           day.date ? el('span', { class: 'day-date' }, formatDate(day.date)) : null,
@@ -127,12 +134,18 @@ export function renderProgram({ festival, lineup, likes = null, timeZone = 'Euro
         day.timed.length ? cards(day.timed) : null,
         day.untimed.length ? [el('h3', { class: 'stage-name tba' }, 'Tid kommer senere'), cards(day.untimed)] : null)),
       mine.undated.length
-        ? el('section', { class: 'day', 'aria-label': 'Dag annonceres senere' },
+        ? el('section', { class: 'day', 'aria-label': 'Dag annonceres senere', 'data-tab': 'Senere' },
           el('header', { class: 'day-header' }, el('h2', { class: 'day-name' }, 'Dag annonceres senere'),
             el('span', { class: 'day-count' }, count(mine.undated.length))),
           cards(mine.undated))
         : [],
-    );
+    ].flat();
+    const mineDates = mine.days.map((d) => d.date);
+    planView.replaceChildren(...pagesOf(mineSections, mineDates, {
+      label: 'Dage i min plan',
+      ...(minePage != null ? { start: Math.min(minePage, mineSections.length - 1) } : {}),
+      onChange: (i) => { minePage = i; },
+    }));
     countdown.refresh();
   }
 
@@ -395,7 +408,7 @@ export function renderProgram({ festival, lineup, likes = null, timeZone = 'Euro
       body.replaceChildren(...[tl ? timelineView(day) : listView(day)].flat(3).filter(Boolean));
     }
     draw();
-    return el('section', { class: 'day', 'aria-label': day.label },
+    return el('section', { class: 'day', 'aria-label': day.label, 'data-tab': tabLabel(day.label, day.date) },
       el('header', { class: 'day-header' },
         el('h2', { class: 'day-name' }, day.label),
         day.date ? el('span', { class: 'day-date' }, formatDate(day.date)) : null,
@@ -404,15 +417,20 @@ export function renderProgram({ festival, lineup, likes = null, timeZone = 'Euro
       body);
   }
 
-  fullView.append(
+  fullView.append(...pagesOf([
     ...program.days.map(daySection),
     program.undated.length
-      ? el('section', { class: 'day', 'aria-label': 'Dag annonceres senere' },
+      ? el('section', { class: 'day', 'aria-label': 'Dag annonceres senere', 'data-tab': 'Senere' },
         el('header', { class: 'day-header' },
           el('h2', { class: 'day-name' }, 'Dag annonceres senere'),
           el('span', { class: 'day-count' }, count(program.undated.length))),
         el('div', { class: 'band-list' }, program.undated.map((i) => card(i, { showStage: true }))))
-      : '');
+      : null,
+  ].filter(Boolean), program.days.map((d) => d.date), { label: 'Dage' }));
+  // The day tabs stick just under the plan bar.
+  if (paged && 'ResizeObserver' in window) {
+    new ResizeObserver(() => root.style.setProperty('--pager-top', `${planBar.offsetHeight}px`)).observe(planBar);
+  }
   updatePlanBar();
   root.append(planBar, panel, stages.node, planView, fullView);
   stages.start();

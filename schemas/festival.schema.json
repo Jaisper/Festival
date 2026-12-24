@@ -311,6 +311,10 @@
         "source": { "type": "string", "minLength": 5 }
       }
     },
+    "dayPager": {
+      "type": "boolean",
+      "description": "Valgfrit forsøg (spec 021): dagene som sider, man swiper imellem, med dag-faner foroven"
+    },
     "emblem": {
       "type": "string",
       "pattern": "^[a-z0-9-]+\\.(png|svg)$",

@@ -203,3 +203,20 @@ export function stagesNow(slots, now, { horizon = 180 } = {}) {
     .filter((e) => e.live.length || e.next.length)
     .sort((a, b) => (a.stage ? a.stage.order : Infinity) - (b.stage ? b.stage.order : Infinity));
 }
+
+// Days as pages (spec 021).
+// The day to open on: today if it is a festival day, else the first.
+export function todayIndex(dates, timeZone = 'Europe/Copenhagen', now = new Date()) {
+  // Before 06:00 it is still the night of the day before (as in the plan, NIGHT_UNTIL).
+  const today = new Intl.DateTimeFormat('sv-SE', { timeZone }).format(new Date(now.getTime() - NIGHT_UNTIL * 3600000)); // YYYY-MM-DD
+  const i = dates.indexOf(today);
+  return i < 0 ? 0 : i;
+}
+
+// »Ons 23/6« – short tab text for a day.
+export function tabLabel(label, iso) {
+  const short = String(label).slice(0, 3);
+  if (!iso) return label;
+  const [, m, d] = iso.split('-').map(Number);
+  return `${short} ${d}/${m}`;
+}
