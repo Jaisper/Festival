@@ -10,6 +10,7 @@
       "emblem": "copenhell-skull.svg",
       "favicon": "copenhell-favicon.svg",
       "city": "København (Refshaleøen)",
+      "dayPager": true,
       "weather": {
         "lat": 55.6934,
         "lon": 12.6164,

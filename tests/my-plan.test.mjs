@@ -105,3 +105,13 @@ test('site.json: festivalernes tidszone er gyldig', async () => {
   const site = JSON.parse(await readFile(new URL('../site.json', import.meta.url), 'utf8'));
   assert.ok(Intl.supportedValuesOf('timeZone').includes(site.timeZone), site.timeZone);
 });
+
+test('dage som sider: åbner på i dag (natten hører til dagen før), ellers første dag', async () => {
+  const { todayIndex, tabLabel } = await import('../app/js/schedule.js');
+  const dates = ['2027-06-23', '2027-06-24', '2027-06-25', '2027-06-26'];
+  assert.equal(todayIndex(dates, 'Europe/Copenhagen', new Date('2027-06-25T14:00:00+02:00')), 2);
+  assert.equal(todayIndex(dates, 'Europe/Copenhagen', new Date('2027-06-25T02:30:00+02:00')), 1); // nat efter torsdag
+  assert.equal(todayIndex(dates, 'Europe/Copenhagen', new Date('2026-12-24T12:00:00+01:00')), 0);
+  assert.equal(tabLabel('Onsdag', '2027-06-23'), 'Ons 23/6');
+  assert.equal(tabLabel('Dag annonceres senere', null), 'Dag annonceres senere');
+});

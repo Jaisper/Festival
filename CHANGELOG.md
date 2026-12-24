@@ -1,6 +1,8 @@
 # Changelog
 
 ## Ikke udgivet
+- 021 – Dage som sider (forsøg, Copenhell): swipe mellem dagene, dag-faner der hænger under plan-bjælken, åbner på i
+  dag; også i »Vis min plan«. Slås til med `dayPager: true` i config. SW v57.
 - Roskilde: mørkere base (#d95500 i stedet for #ff7300) og endnu mørkere plasma (#b84600, #9e3a00, #c44f00,
   #7a2c00); kort #b84a00. Hvid tekst nu 4,0:1 mod 2,7:1 før. SW v56.
 - Yatzy: stadig spor af terninger på iPad. Nu flyttes terningerne ikke mellem brættet og bakken – hver har sin faste

@@ -712,3 +712,28 @@ body.mejer .topbar { display: flex; justify-content: space-between; align-items:
 .mj-board:not(.peek):not(.lifted) .dice { opacity: 0; }
 
 .board { isolation: isolate; }
+
+/* Days as swipeable pages (spec 021, `dayPager` in config): native scroll-snap, day tabs stuck under the plan bar. */
+.pager-tabs {
+  position: sticky; top: var(--pager-top, 0px); z-index: 4; display: flex; gap: 6px; overflow-x: auto; scrollbar-width: none;
+  padding: 8px 2px; margin: 0 0 10px; background: var(--bar-bg, var(--bg));
+  -webkit-backdrop-filter: blur(14px); backdrop-filter: blur(14px);
+  border-bottom: 1px solid color-mix(in srgb, var(--text) 15%, transparent);
+}
+.pager-tabs::-webkit-scrollbar { display: none; }
+.pager-tab {
+  flex: 0 0 auto; font: inherit; font-weight: 800; font-size: .85rem; text-transform: uppercase; letter-spacing: .06em;
+  min-height: 36px; padding: 4px 14px; border-radius: 999px; cursor: pointer;
+  background: transparent; color: var(--text); border: 1px solid color-mix(in srgb, var(--text) 40%, transparent);
+}
+.pager-tab[aria-current="true"] { background: var(--accent); color: var(--on-accent); border-color: var(--accent); }
+.pager-tab:focus-visible { outline: 3px solid var(--highlight); outline-offset: 2px; }
+.pager-track {
+  display: flex; align-items: flex-start; overflow-x: auto; overflow-y: hidden; scroll-snap-type: x mandatory;
+  overscroll-behavior-x: contain; scrollbar-width: none; transition: height .25s ease;
+}
+.pager-track::-webkit-scrollbar { display: none; }
+.pager-track > .day { flex: 0 0 100%; min-width: 0; scroll-snap-align: start; scroll-snap-stop: always; margin: 0; padding-bottom: 12px; }
+/* Inside a page the stages stack instead of scrolling sideways, so a swipe always means the next day. */
+.day-pager .stage-grid { grid-auto-flow: row; grid-auto-columns: auto; grid-template-columns: repeat(auto-fill, minmax(min(15rem, 100%), 1fr)); overflow-x: visible; }
+@media (prefers-reduced-motion: reduce) { .pager-track { transition: none; } }
