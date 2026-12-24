@@ -1,6 +1,8 @@
 # Changelog
 
 ## Ikke udgivet
+- 021 (rettelse): »Vis min plan« / »Vis hele programmet« følger nu samme dag – eller »Alle« – i begge visninger, og
+  dagen placeres igen korrekt, når en visning vises. SW v63.
 - 021 (rettelse): listen kunne blive skåret af (fx »Senere« på Tinderbox). Sporet får ikke længere en fast højde; i
   stedet trimmes de andre dage til højden af den dag, man står på – den kan aldrig skæres. SW v62.
 - 021 (rettelse): dag-fanen fulgte ikke med ved swipe, når siden åbnede på første dag (den ventede på en scroll, der
