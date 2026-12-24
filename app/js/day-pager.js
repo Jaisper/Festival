@@ -34,7 +34,7 @@ export function dayPager(pages, { start = 0, label = 'Dage', onChange = () => {}
     if (on) {
       tabs.forEach((t) => t.setAttribute('aria-current', 'false'));
       pages.forEach((p) => { p.inert = false; });
-      track.style.height = '';
+      fit();
       bar.scrollTo({ left: 0 });
     } else {
       const i = cur < 0 ? Math.min(start, pages.length - 1) : cur;
@@ -44,8 +44,19 @@ export function dayPager(pages, { start = 0, label = 'Dage', onChange = () => {}
   }
   const leftOf = (i) => pages[i].offsetLeft - pages[0].offsetLeft; // the page's place in the track
 
+  // The track is as tall as its tallest page, so the day you are on is never cut: the other days are trimmed to its
+  // height instead (still visible while you swipe), and the page ends right after the day on screen.
   function fit() {
-    if (!all && cur >= 0) track.style.height = `${pages[cur].offsetHeight}px`;
+    pages.forEach((p) => { if (p !== pages[cur]) p.classList.add('pager-off'); });
+    if (all || cur < 0) {
+      pages.forEach((p) => { p.classList.remove('pager-off'); p.style.maxHeight = ''; });
+      return;
+    }
+    const here = pages[cur];
+    here.classList.remove('pager-off');
+    here.style.maxHeight = '';
+    const h = `${here.offsetHeight}px`;
+    pages.forEach((p) => { if (p !== here) p.style.maxHeight = h; });
   }
 
   function mark(i) {
