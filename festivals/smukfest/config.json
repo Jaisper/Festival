@@ -5,6 +5,7 @@
   "shortName": "Smukfest",
   "monogram": "SF",
   "city": "Skanderborg (Bøgeskoven)",
+  "dayPager": true,
   "weather": {
     "lat": 56.0333,
     "lon": 9.9333,

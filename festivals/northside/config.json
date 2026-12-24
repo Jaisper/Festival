@@ -5,6 +5,7 @@
   "shortName": "NorthSide",
   "monogram": "NS",
   "city": "Aarhus (Eskelunden)",
+  "dayPager": true,
   "weather": {
     "lat": 56.1564,
     "lon": 10.2097,

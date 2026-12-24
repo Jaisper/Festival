@@ -5,6 +5,7 @@
   "shortName": "Heartland",
   "monogram": "HL",
   "city": "Egeskov, Fyn",
+  "dayPager": true,
   "weather": {
     "lat": 55.1769,
     "lon": 10.5256,
