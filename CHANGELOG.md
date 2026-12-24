@@ -1,6 +1,8 @@
 # Changelog
 
 ## Ikke udgivet
+- 021 (rettelse): swipe mellem dage stoppede halvvejs på iPad – nu ændres intet, mens man swiper; når scrollen er
+  faldet til ro, lægges den præcist på nærmeste dag, og så opdateres faner og højde. SW v58.
 - 021 – Dage som sider (forsøg, Copenhell): swipe mellem dagene, dag-faner der hænger under plan-bjælken, åbner på i
   dag; også i »Vis min plan«. Slås til med `dayPager: true` i config. SW v57.
 - Roskilde: mørkere base (#d95500 i stedet for #ff7300) og endnu mørkere plasma (#b84600, #9e3a00, #c44f00,

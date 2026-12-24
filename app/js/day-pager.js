@@ -16,6 +16,7 @@ export function dayPager(pages, { start = 0, label = 'Dage', onChange = () => {}
   const bar = el('nav', { class: 'pager-tabs', 'aria-label': label }, tabs);
   const node = el('div', { class: 'day-pager' }, bar, track);
   let cur = -1;
+  const leftOf = (i) => pages[i].offsetLeft - pages[0].offsetLeft; // the page's place in the track
 
   function fit() {
     if (cur >= 0) track.style.height = `${pages[cur].offsetHeight}px`;
@@ -40,27 +41,29 @@ export function dayPager(pages, { start = 0, label = 'Dage', onChange = () => {}
   }
 
   let target = null; // while a tab tap scrolls there, the pages passed on the way do not count
-  let release = 0;
   function go(i, smooth = true) {
     target = i;
-    clearTimeout(release);
-    release = setTimeout(() => { target = null; }, 900);
-    track.scrollTo({ left: pages[i].offsetLeft, behavior: smooth && !reduced() ? 'smooth' : 'auto' });
+    track.scrollTo({ left: leftOf(i), behavior: smooth && !reduced() ? 'smooth' : 'auto' });
     mark(i);
   }
 
-  let ticking = false;
+  // Nothing changes while a finger is still swiping (a height change mid-swipe makes Safari stop between two days):
+  // when the scrolling has settled, snap exactly onto the nearest day and only then update tabs and height.
+  let settle = 0;
+  function settled() {
+    const w = track.clientWidth;
+    if (!w) return;
+    const i = Math.max(0, Math.min(pages.length - 1, Math.round(track.scrollLeft / w)));
+    if (target != null && i !== target) return; // a tab tap is still on its way
+    target = null;
+    if (Math.abs(track.scrollLeft - leftOf(i)) > 1) track.scrollTo({ left: leftOf(i), behavior: 'auto' });
+    mark(i);
+  }
   track.addEventListener('scroll', () => {
-    if (ticking) return;
-    ticking = true;
-    requestAnimationFrame(() => {
-      ticking = false;
-      if (!track.clientWidth) return;
-      const i = Math.round(track.scrollLeft / track.clientWidth);
-      if (target != null) { if (i === target) target = null; return; }
-      mark(i);
-    });
+    clearTimeout(settle);
+    settle = setTimeout(settled, 140); // fallback where »scrollend« is missing (older Safari)
   }, { passive: true });
+  track.addEventListener('scrollend', () => { clearTimeout(settle); settled(); });
 
   if ('ResizeObserver' in window) {
     const ro = new ResizeObserver(fit);

@@ -729,11 +729,10 @@ body.mejer .topbar { display: flex; justify-content: space-between; align-items:
 .pager-tab[aria-current="true"] { background: var(--accent); color: var(--on-accent); border-color: var(--accent); }
 .pager-tab:focus-visible { outline: 3px solid var(--highlight); outline-offset: 2px; }
 .pager-track {
-  display: flex; align-items: flex-start; overflow-x: auto; overflow-y: hidden; scroll-snap-type: x mandatory;
-  overscroll-behavior-x: contain; scrollbar-width: none; transition: height .25s ease;
+  position: relative; display: flex; align-items: flex-start; overflow-x: auto; overflow-y: hidden; scroll-snap-type: x mandatory;
+  overscroll-behavior-x: contain; scrollbar-width: none; -webkit-overflow-scrolling: touch;
 }
 .pager-track::-webkit-scrollbar { display: none; }
 .pager-track > .day { flex: 0 0 100%; min-width: 0; scroll-snap-align: start; scroll-snap-stop: always; margin: 0; padding-bottom: 12px; }
 /* Inside a page the stages stack instead of scrolling sideways, so a swipe always means the next day. */
 .day-pager .stage-grid { grid-auto-flow: row; grid-auto-columns: auto; grid-template-columns: repeat(auto-fill, minmax(min(15rem, 100%), 1fr)); overflow-x: visible; }
-@media (prefers-reduced-motion: reduce) { .pager-track { transition: none; } }
