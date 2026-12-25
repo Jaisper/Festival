@@ -51,3 +51,10 @@ test('listeningHints: liked artists → the festival names their fans also hear,
   const msg = buildMessages({ festival: { name: 'F' }, lineup, liked: ['a'], related });
   assert.match(msg[1].content, /Lyttedata \(ListenBrainz/);
 });
+
+test('bubbleRadius: area grows with listeners, smallest without a number', async () => {
+  const { bubbleRadius } = await import('../app/js/network.js');
+  assert.equal(bubbleRadius(0, 1000), 2.5);
+  assert.equal(bubbleRadius(1000, 1000), 18);
+  assert.equal(bubbleRadius(250, 1000), 2.5 + 15.5 / 2);
+});

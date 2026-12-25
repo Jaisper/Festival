@@ -1,6 +1,8 @@
 # Changelog
 
 ## Ikke udgivet
+- 022: boblerne i band-netværket er så store, som navnet er hørt (antal lyttere på ListenBrainz – arealet følger
+  antallet). SW v73.
 - Copenhell (`plainType`): knapperne på hvert navn (+, ♥, Spotify, band-netværk) ligger i en lille menu bag »⋯« – smallere
   kort. Band-netværket åbner på det valgte navn. SW v72.
 - 022: Band-netværk i 3D (Copenhell): festivalens navne i en kube, der kan drejes og zoomes – tæt på hinanden, når
