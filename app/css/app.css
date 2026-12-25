@@ -756,3 +756,9 @@ body[data-type="plain"] :is(.btn, .pager-tab, .view-toggle, .section-label, .rec
 body[data-type="plain"] .rec-name { font-weight: 700; font-size: 1.15rem; }
 body[data-type="plain"] .fest-sub { letter-spacing: .02em; }
 body[data-type="plain"] .back, body[data-type="plain"] .plan-count { font-weight: 600; }
+/* … and minimalist: no emblem, a smaller name, flat cards without gloss. */
+body[data-type="plain"] .fest-emblem { display: none; }
+body[data-type="plain"] .fest-logo { font-size: clamp(2rem, 7vw, 3.4rem); letter-spacing: .03em; }
+body[data-type="plain"] .fest-sub { font-size: .85rem; font-weight: 600; }
+body[data-type="plain"] :is(.band, .stage-name:not(.tba), .card, .band.planned) { background-image: none; }
+body[data-type="plain"] .band { min-height: 42px; }

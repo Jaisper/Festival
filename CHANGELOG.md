@@ -1,6 +1,7 @@
 # Changelog
 
 ## Ikke udgivet
+- Copenhell (`plainType`): endnu mere minimalistisk – ingen dødningehoveder, mindre festivalnavn, flade kort. SW v65.
 - Copenhell: almindelig skrift med små og store bogstaver i programmet (`plainType`) – bedre læsbarhed og mere plads;
   kun festivalnavnet i display-skrift. Forsøg, først på Copenhell. SW v64.
 - 021 (rettelse): »Vis min plan« / »Vis hele programmet« følger nu samme dag – eller »Alle« – i begge visninger, og
