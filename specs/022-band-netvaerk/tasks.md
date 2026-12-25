@@ -20,8 +20,8 @@
 - [X] T17 SW, build-test, CHANGELOG
 
 ## v3
-- [ ] T18 Spec FR-022…FR-026
-- [ ] T19 `net-views.js`: genre-, kunstner- og opdagelseslayout, tilstand pr. visning, scener
-- [ ] T20 Tests (forskellige layouts, valg påvirker ikke Genrekort, klynge-adskillelse, radial monotoni, 5–15 naboer)
-- [ ] T21 Siden: tegning ud fra scener, kamera pr. visning, klyngenavne på mobil, forbindelser til/fra
-- [ ] T22 Browser-tjek iPhone/iPad, Copenhell/Roskilde; SW, CHANGELOG
+- [X] T18 Spec FR-022…FR-026
+- [X] T19 `net-views.js`: genre-, kunstner- og opdagelseslayout, tilstand pr. visning, scener
+- [X] T20 Tests (forskellige layouts, valg påvirker ikke Genrekort, klynge-adskillelse, radial monotoni, 5–15 naboer)
+- [X] T21 Siden: tegning ud fra scener, kamera pr. visning, klyngenavne på mobil, forbindelser til/fra
+- [X] T22 Browser-tjek iPhone/iPad, Copenhell/Roskilde; SW, CHANGELOG

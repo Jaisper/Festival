@@ -111,3 +111,34 @@ topscore), Amon Amarth – CROCELL 0,68 → 0,16, Caroline Polachek – Kelsey L
   ugentlige kørsel. Fire Roskilde-navne (bed, Kundo, Picture, Rigmor) er flertydige; kandidaterne gemmes i cachen, og
   ejeren kan afgøre dem med `bandMapIdentities`.
 - Ordbogen skal udvides, når nye genrer dukker op; ukendte genrenavne tælles ikke med (vises i dækningen).
+
+## v3 – plan (FR-022…FR-026)
+**Constitution Check:** uændret – ingen nye kilder, data eller afhængigheder; alt beregnes i browseren af de samme
+filer (III, V, VIII); ingen festivalnavne i koden (I); tests på rigtige data (IX); knapper og lister som før (VI).
+
+- **Ny modul `app/js/net-views.js`** (uden DOM, testbar): `genreLayout`, `artistLayout`, `discoveryLayout`,
+  `createState`/`update` (tilstand og kamera pr. visning) og `buildScene` (noder, kanter, grupper, som siden tegner).
+  Datamodellen (`net-model.js`) og tegneprimitiverne (`project`, `bubbleRadius`, `placeLabels`) deles; koordinaterne
+  deles ikke. `model.pos` (v2-layoutet) bruges ikke længere til tegning, men beholdes til målingerne fra v2.
+- **Genrekort:** klyngecentre jævnt på en kugle (Fibonacci) i nøgleorden – undergenrer af samme familie får nabopladser –
+  og skubbes fra hinanden til afstand ≥ 1,8 × summen af radierne; inden for en klynge en lille kraftsimulering, hvor
+  genre-lighed trækker sammen. Klyngens radius vokser med √antal. Gruppenavne centreret over klyngen og placeret før
+  bandnavne (også på mobil). Valg i andre visninger indgår ikke i genrekortets input.
+- **Kunstner:** relevans = styrke × tillid (afledt × 0,8); de 5 bedste og op til 15, så længe de er mindst ¼ så relevante
+  som den bedste. Radius = 0,22 + 0,68·(1 − w/wmax); retninger jævnt på en kugle, sorteret efter genregruppe, så samme
+  farve ligger side om side.
+- **Min opdagelse:** valgene på en indre ring (r ≈ 0,32), forslagene på r = 0,55–0,9 (bedre = tættere), hver i sin
+  retning og drejet mod de valg, der begrunder den.
+- **Kamera:** ét pr. visning, huskes ved skift; nyt centrum nulstiller Kunstner-kameraet. Auto-drej som før (stopper ved
+  første berøring og starter ikke selv igen).
+
+**Afvejninger:** Genrekortet er tydeligt opdelt, men viser ikke længere lytte-nærhed mellem bands – det er Kunstner-
+visningens opgave (forbindelserne kan slås til). Fibonacci-placering af klynger er deterministisk og stabil, men ikke
+optimeret efter, hvilke genrer der lyttes til sammen. Radial-layoutet viser kun centrets egne naboer, ikke naboernes
+indbyrdes forbindelser.
+
+**Validering (2026-12-25):** `tests/network-views.test.mjs` (13 tests): forskellige koordinater mellem visningerne og
+i forhold til v2-layoutet; genrekortet identisk før og efter valg af bands; ingen kanter som standard; et filter dæmper,
+men flytter ikke; hvert band nærmere egen klynges centrum end nogen anden (Copenhell ≥ 5 metal-klynger); 1–15 naboer
+for hvert band med lyttedata og radius faldende med styrken; forslag kun fra valg og placeret uden for dem. Browser:
+iPhone 13 og iPad Pro 11, begge festivaler, alle tre visninger, ingen fejl; tegning ≈ 2 ms pr. frame (iPhone, CPU × 4).
