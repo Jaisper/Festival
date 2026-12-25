@@ -120,7 +120,21 @@ export function renderProgram({ festival, lineup, likes = null, timeZone = 'Euro
   const allTimed = allSlots(program, timeZone);
   const stages = stagesBoard({ getSlots: () => allTimed, isPlanned: (id) => plan.has(id), timeZone });
   const mineBtn = el('button', { class: 'btn btn-small btn-ghost mine-toggle', type: 'button', 'aria-pressed': 'false', onclick: () => showMine(planView.hidden) });
-  const planBar = el('div', { class: 'plan-bar' }, planCount, mineBtn, shareBtn, importBtn, fileInput, countdown.node);
+  // With `plainType` (the minimalist look) the plan bar folds: one line with the count, the options when you open it.
+  const fold = festival.plainType === true;
+  const options = el('div', { class: 'plan-options' }, mineBtn, shareBtn, importBtn, fileInput);
+  const planHead = fold
+    ? el('button', { class: 'plan-head', type: 'button', 'aria-expanded': 'false', onclick: () => openOptions(options.hidden) },
+      planCount, el('span', { class: 'plan-chev', 'aria-hidden': 'true' }, '▾'))
+    : planCount;
+  function openOptions(on) {
+    if (!fold) return;
+    options.hidden = !on;
+    planHead.setAttribute('aria-expanded', String(on));
+    if (!on && !panel.hidden) shareBtn.click(); // folding up closes the share panel too
+  }
+  openOptions(false);
+  const planBar = el('div', { class: `plan-bar${fold ? ' foldable' : ''}` }, planHead, options, countdown.node);
 
   function showMine(on) {
     on = on && plan.size > 0;
@@ -130,6 +144,7 @@ export function renderProgram({ festival, lineup, likes = null, timeZone = 'Euro
     mineBtn.setAttribute('aria-pressed', String(on));
     mineBtn.textContent = on ? 'Vis hele programmet' : 'Vis min plan';
     if (on) {
+      openOptions(true); // so »Vis hele programmet« is right there
       drawMine();
       countdown.start();
     } else {
