@@ -1,6 +1,8 @@
 # Changelog
 
 ## Ikke udgivet
+- Copenhell: almindelig skrift med små og store bogstaver i programmet (`plainType`) – bedre læsbarhed og mere plads;
+  kun festivalnavnet i display-skrift. Forsøg, først på Copenhell. SW v64.
 - 021 (rettelse): »Vis min plan« / »Vis hele programmet« følger nu samme dag – eller »Alle« – i begge visninger, og
   dagen placeres igen korrekt, når en visning vises. SW v63.
 - 021 (rettelse): listen kunne blive skåret af (fx »Senere« på Tinderbox). Sporet får ikke længere en fast højde; i

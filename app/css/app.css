@@ -741,3 +741,18 @@ body.mejer .topbar { display: flex; justify-content: space-between; align-items:
 .day-pager.all .pager-track > .day { margin: 0 0 28px; padding-bottom: 0; }
 .pager-all { margin-right: 6px; }
 .pager-track > .day.pager-off { overflow: hidden; }
+
+/* Ordinary type (config `plainType`): system font in mixed case for the programme – easier to read, more names per
+   screen. Only the festival name keeps the display face. */
+body[data-type="plain"] { --display: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; --mono: var(--display); }
+body[data-type="plain"] .fest-logo { --display: 'Anton', Impact, 'Arial Narrow Bold', sans-serif; }
+body[data-type="plain"] :is(.back, .fest-sub, .btn, .section-label, .rumours > summary, .plan-count, .day-name, .day-date,
+  .pager-tab, .stage-name, .sort-note, .band-name, .view-toggle, .tl-stage, .rec-sub, .rec-name, .rec-settings summary, .kicker) {
+  text-transform: none; letter-spacing: normal;
+}
+body[data-type="plain"] .band-name { font-weight: 700; font-size: 1rem; line-height: 1.25; }
+body[data-type="plain"] .day-name { font-weight: 800; font-size: clamp(1.4rem, 4vw, 1.8rem); }
+body[data-type="plain"] :is(.btn, .pager-tab, .view-toggle, .section-label, .rec-sub, .rumours > summary, .tl-stage, .stage-name) { font-weight: 700; }
+body[data-type="plain"] .rec-name { font-weight: 700; font-size: 1.15rem; }
+body[data-type="plain"] .fest-sub { letter-spacing: .02em; }
+body[data-type="plain"] .back, body[data-type="plain"] .plan-count { font-weight: 600; }

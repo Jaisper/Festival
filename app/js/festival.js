@@ -143,6 +143,7 @@ async function main() {
     const festival = festivals.find((f) => f.id === id);
     if (!festival) throw new Error(`Ukendt festival: ${id}`);
     applyTheme(festival.theme);
+    if (festival.plainType === true) document.body.dataset.type = 'plain'; // ordinary type, not all capitals
     const { edition } = festival;
 
     app.replaceChildren(
