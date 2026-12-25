@@ -133,15 +133,19 @@ export function layout3d(ids, links, { iterations = 300, targets = null, genreNe
   return new Map(nodes.map((id, i) => [id, pos[i].map((v, c) => Math.max(-0.95, Math.min(0.95, (v - mid[c]) * scale)))]));
 }
 
-// Labels without overlap (FR-019): items [{ id, x, y, r, text, size, priority }] → Set of ids whose label fits,
-// highest priority first. measure(text, size) → width in px. Labels sit to the right of the bubble.
+// Labels without overlap (FR-019): items [{ id, x, y, r, text, size, priority, align? }] → Map id → box { x, y, w, h }
+// for the labels that fit, highest priority first. measure(text, size) → width in px. Labels sit to the right of the
+// bubble; align 'center' centres them on (x, y) – group names – and shifts them inside the canvas instead of dropping.
 export function placeLabels(items, { measure = (t, s) => t.length * s * 0.55, w = Infinity, h = Infinity } = {}) {
-  const placed = []; const shown = new Set();
+  const placed = []; const shown = new Map();
   for (const it of [...items].sort((a, b) => b.priority - a.priority)) {
-    const box = { x: it.x + it.r + 4, y: it.y - it.size / 2 - 1, w: measure(it.text, it.size), h: it.size + 2 };
+    const bw = measure(it.text, it.size);
+    const box = it.align === 'center'
+      ? { x: Math.max(2, Math.min(w - bw - 2, it.x - bw / 2)), y: it.y - it.size / 2 - 1, w: bw, h: it.size + 2 }
+      : { x: it.x + it.r + 4, y: it.y - it.size / 2 - 1, w: bw, h: it.size + 2 };
     if (box.x + box.w > w + 40 || box.y < -4 || box.y + box.h > h + 4) continue;
     if (placed.some((b) => box.x < b.x + b.w && b.x < box.x + box.w && box.y < b.y + b.h && b.y < box.y + box.h)) continue;
-    placed.push(box); shown.add(it.id);
+    placed.push(box); shown.set(it.id, box);
   }
   return shown;
 }

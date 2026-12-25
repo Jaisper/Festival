@@ -1,6 +1,10 @@
 # Changelog
 
 ## Ikke udgivet
+- 022 v3: tre ægte forskellige visninger (FR-022…FR-026). Genrekort med eget genre-layout: adskilte, navngivne
+  genreklynger (også på mobil), lytteforbindelser skjult som standard. Kunstner: det valgte band i midten og de 5–15
+  mest relevante naboer radialt efter lyttestyrke. Min opdagelse: kun dine valg og forslag med begrundelse. Egen
+  tilstand og eget kamera pr. visning. SW v79.
 - 022 v2: band-netværket gennemarbejdet (spec 022, FR-011…FR-021). Identitet pr. festival-kunstner med overrides
   (`bandMapIdentities`) og månedlig validering; sidst kendte gode data ved API-fejl; status pr. kunstner. Ny
   relationsmodel: rå score begge veje, direkte styrke √-normaliseret for popularitet, fælles naboer og tillid hver for
