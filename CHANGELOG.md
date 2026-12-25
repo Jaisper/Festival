@@ -1,6 +1,8 @@
 # Changelog
 
 ## Ikke udgivet
+- Copenhell (`plainType`): knapperne på hvert navn (+, ♥, Spotify, band-netværk) ligger i en lille menu bag »⋯« – smallere
+  kort. Band-netværket åbner på det valgte navn. SW v72.
 - 022: Band-netværk i 3D (Copenhell): festivalens navne i en kube, der kan drejes og zoomes – tæt på hinanden, når
   de samme folk lytter til dem (ListenBrainz). Tryk på et band for at se, hvem fans også hører. AI-anbefaleren får de
   samme lyttedata med. `scripts/related.mjs` henter data, ugentligt. SW v71.

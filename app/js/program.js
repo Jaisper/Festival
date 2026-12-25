@@ -2,7 +2,7 @@
 // list/timeline toggle, cards with Spotify link and + for the personal plan, and "Del plan" as a link with your
 // initials (spec 005 rev. 1) – friends' plans opened from such links show as coloured initials on the cards.
 // The plan is stored locally per festival and year (constitution IV). Knows no festival by name (constitution I).
-import { el } from './core.js';
+import { el, BASE } from './core.js';
 import { dayPager } from './day-pager.js';
 import { todayIndex, tabLabel, buildProgram, timeline, planKey, planText, spotifySearch, formatDate, clock, SLOT, UNCONFIRMED, myPlan, planSlots, allSlots, overlaps, endClock } from './schedule.js';
 import { countdownBar } from './countdown.js';
@@ -369,13 +369,48 @@ export function renderProgram({ festival, lineup, likes = null, timeZone = 'Euro
         item.unconfirmed ? el('span', { class: 'unconfirmed', title: UNCONFIRMED }, ' ?', el('span', { class: 'sr-only' }, ` (${UNCONFIRMED})`)) : null),
       el('span', { class: 'band-friends', hidden: true }),
       showStage && item.stage ? el('span', { class: 'band-stage' }, item.stage.name) : null),
-    el('div', { class: 'band-actions' },
-      likes ? el('button', { class: 'band-like', type: 'button', onclick: () => like(item) }) : null,
-      el('a', { class: 'band-spotify', href: spotifySearch(item.name), target: '_blank', rel: 'noopener', 'aria-label': `Søg efter ${item.name} på Spotify`, title: 'Spotify' }, '♫'),
-      el('button', { class: 'band-plan', type: 'button', onclick: () => toggle(item) })));
+    actions(item));
     setPlanned(node, plan.has(item.id), item);
     if (likes) setLiked(node, likes.has(item.artistId), item);
     return node;
+  }
+
+  // The card's buttons. With `plainType` (the compact look) they sit in a small menu behind »⋯« – narrower cards – and
+  // the menu also leads to the band network (spec 022), opened on this artist. Plan and ♥ still show on the card itself.
+  const folded = festival.plainType === true;
+  function actions(item) {
+    const buttons = [
+      el('button', { class: 'band-plan', type: 'button', onclick: () => toggle(item) }),
+      likes ? el('button', { class: 'band-like', type: 'button', onclick: () => like(item) }) : null,
+      el('a', { class: 'band-spotify', href: spotifySearch(item.name), target: '_blank', rel: 'noopener', 'aria-label': `Søg efter ${item.name} på Spotify`, title: 'Spotify' }, '♫'),
+      folded && festival.bandMap === true
+        ? el('a', { class: 'band-net', href: `${BASE}netvaerk/?f=${encodeURIComponent(festival.id)}&a=${encodeURIComponent(item.artistId)}`, 'aria-label': `Se ${item.name} i band-netværket`, title: 'Band-netværk' }, '🕸')
+        : null,
+    ];
+    if (!folded) return el('div', { class: 'band-actions' }, buttons[1], buttons[2], buttons[0]);
+    const menu = el('div', { class: 'band-actions band-menu', hidden: true }, buttons);
+    const more = el('button', { class: 'band-more', type: 'button', 'aria-expanded': 'false', 'aria-label': `Valg for ${item.name}`, onclick: () => openMenu(more.closest('.band'), menu.hidden) }, '⋯');
+    return [menu, more];
+  }
+
+  let openCard = null;
+  function openMenu(card, on) {
+    if (openCard && openCard !== card) openMenu(openCard, false);
+    const menu = card.querySelector('.band-menu');
+    const more = card.querySelector('.band-more');
+    menu.hidden = !on;
+    card.classList.toggle('menu-open', on);
+    more.setAttribute('aria-expanded', String(on));
+    more.textContent = on ? '✕' : '⋯';
+    openCard = on ? card : null;
+    if (on) menu.querySelector('button, a')?.focus({ preventScroll: true });
+  }
+  if (folded) {
+    // A tap anywhere else, or Escape, closes the open menu.
+    document.addEventListener('pointerdown', (e) => { if (openCard && !openCard.contains(e.target)) openMenu(openCard, false); });
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && openCard) { const c = openCard; openMenu(c, false); c.querySelector('.band-more').focus(); }
+    });
   }
 
   function setLiked(card, on, item) {
