@@ -807,7 +807,7 @@ body.bandnet main { max-width: 1100px; }
 .net-source { margin-top: 18px; }
 .rec-net { margin: 6px 0 0; }
 
-/* Card menu (with plainType): plan, ♥, Spotify and the band network behind »⋯«, laid over the card's right side. */
+/* Card menu (with plainType): plan, ♥, Spotify and the band network behind »⋯«, sliding open below the name. */
 body[data-type="plain"] .band { position: relative; }
 .band-more {
   appearance: none; display: grid; place-items: center; width: 34px; height: 34px; flex-shrink: 0; padding: 0; cursor: pointer;
@@ -815,16 +815,22 @@ body[data-type="plain"] .band { position: relative; }
   color: var(--text); font: inherit; font-size: 1.1rem; line-height: 1;
 }
 .band-more:focus-visible, .band-net:focus-visible { outline: 3px solid var(--highlight); outline-offset: 2px; }
-.band-menu {
-  position: absolute; top: 2px; bottom: 2px; right: 44px; z-index: 6; padding: 0 6px; gap: 6px;
-  background: var(--surface); border-radius: 3px; box-shadow: -10px 0 12px -6px rgba(0, 0, 0, .55);
-}
-.band-menu[hidden] { display: none; }
-.band.menu-open { z-index: 7; overflow: visible; }
 .band-net { display: grid; place-items: center; width: 34px; height: 36px; text-decoration: none; font-size: 1.05rem; }
-.timeline .band-menu { flex-direction: row; top: auto; bottom: auto; min-height: 40px; right: 40px; }
 body[data-type="plain"] .band-list { grid-template-columns: repeat(auto-fill, minmax(min(10.5rem, 100%), 1fr)); }
 body[data-type="plain"] .mine-list { grid-template-columns: 1fr; }
 body[data-type="plain"] .band { padding: 6px 6px 6px 10px; gap: 6px; }
-.band-menu { left: 4px; right: 44px; justify-content: space-evenly; box-shadow: none; padding: 0 2px; gap: 2px; }
-.timeline .band-menu { left: 2px; right: 38px; }
+body[data-type="plain"] .band { flex-wrap: wrap; row-gap: 0; }
+body[data-type="plain"] .band-list { align-items: start; }
+.band-menu {
+  flex-basis: 100%; order: 3; display: grid; grid-template-rows: 0fr; visibility: hidden;
+  transition: grid-template-rows .18s ease, visibility 0s linear .18s;
+}
+.band.menu-open .band-menu { grid-template-rows: 1fr; visibility: visible; transition: grid-template-rows .18s ease; }
+.band-menu-inner {
+  min-height: 0; overflow: hidden; display: flex; align-items: center; justify-content: space-evenly; gap: 4px;
+}
+.band.menu-open .band-menu-inner { border-top: 1px solid color-mix(in srgb, var(--text) 14%, transparent); margin-top: 6px; padding-top: 4px; }
+.timeline .band.menu-open { z-index: 7; overflow: visible; height: auto !important; min-height: var(--h, auto); }
+.timeline .band-menu-inner { background: var(--surface); }
+@media (prefers-reduced-motion: reduce) { .band-menu, .band.menu-open .band-menu { transition: none; } }
+.timeline .band-menu-inner { flex-direction: row; }

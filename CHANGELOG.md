@@ -1,6 +1,7 @@
 # Changelog
 
 ## Ikke udgivet
+- Copenhell: menuen bag »⋯« glider op under navnet i stedet for at lægge sig over det. SW v74.
 - 022: boblerne i band-netværket er så store, som navnet er hørt (antal lyttere på ListenBrainz – arealet følger
   antallet). SW v73.
 - Copenhell (`plainType`): knapperne på hvert navn (+, ♥, Spotify, band-netværk) ligger i en lille menu bag »⋯« – smallere
