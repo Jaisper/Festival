@@ -1,137 +1,174 @@
-// Band network (spec 022) – the DOM-free part: a 3D layout of the festival's artists from related.json, the
-// neighbours of one artist, and the projection onto the screen. Pure functions, tested in Node.
+// Band network (spec 022, v2) – the DOM-free part: layout of the festival's artists in the cube, label placement,
+// discovery from the visitor's own choices, bubble size and projection. Pure functions, tested in Node.
+export { readLinks, neighbours } from './related-links.js';
 
-// A small seeded random generator, so the same data gives the same cube every time.
+// Stable hash of a string (FNV-1a) and a seeded generator: the same artist starts at the same spot every time, and
+// adding an artist does not move the others' starting points (FR-019).
+export function hash(str) {
+  let h = 2166136261;
+  for (let i = 0; i < str.length; i++) { h ^= str.charCodeAt(i); h = Math.imul(h, 16777619); }
+  return h >>> 0;
+}
 function rng(seed) {
   let s = seed >>> 0 || 1;
   return () => ((s = (s * 1664525 + 1013904223) >>> 0) / 2 ** 32);
 }
-
-// Genre families: the cube's neighbourhoods. An artist belongs to the family of its first (most voted) genre that maps.
-export const FAMILIES = [
-  ['Metal', /metal|deathcore|djent|grind|doom|sludge|thrash|black ?gaze/],
-  ['Punk/hardcore', /punk|hardcore|emo\b|screamo/],
-  ['Hip-hop', /hip ?-?hop|\brap\b|trap|grime|drill/],
-  ['Jazz', /jazz/],
-  ['Folk/country', /folk|country|americana|bluegrass|singer-songwriter/],
-  ['Elektronisk', /^(?!.*pop).*(electro|techno|house|edm|dubstep|drum and bass|ambient|trance|idm|breakbeat|bass music)/],
-  ['Pop/R&B', /pop|r&b|rhythm and blues|soul|funk|disco/],
-  ['Rock', /rock|grunge|shoegaze|indie|psychedel|stoner|garage|blues|alternative|new wave|post-punk/],
-];
-export function genreFamily(genres = []) {
-  if (!genres.length) return 'Ukendt genre';
-  for (const g of genres) {
-    const hit = FAMILIES.find(([, re]) => re.test(g.toLowerCase()));
-    if (hit) return hit[0];
-  }
-  return 'Andet';
+// A point on the unit sphere from a string.
+function direction(str) {
+  const r = rng(hash(str));
+  const z = r() * 2 - 1; const t = r() * Math.PI * 2; const q = Math.sqrt(1 - z * z);
+  return [q * Math.cos(t), q * Math.sin(t), z];
 }
+const sub = (a, b) => a.map((v, i) => v - b[i]);
+const len = (a) => Math.hypot(...a);
 
-// How alike two artists' genres are, 0–1: shared genres count fully, shared words (»death«, »metal«) half.
-export function genreSimilarity(a = [], b = []) {
-  if (!a.length || !b.length) return 0;
-  const jac = (x, y) => { const s = new Set(x); const i = y.filter((v) => s.has(v)).length; return i / (new Set([...x, ...y]).size || 1); };
-  const words = (g) => [...new Set(g.flatMap((x) => x.toLowerCase().split(/[\s-]+/)).filter((w) => w.length > 2))];
-  return Math.min(1, jac(a, b) + 0.5 * jac(words(a), words(b)));
-}
-
-// Evenly spread points on a sphere (Fibonacci) – one anchor per genre family.
-function anchors(n, r = 0.62) {
-  return Array.from({ length: n }, (_, i) => {
-    const y = n === 1 ? 0 : 1 - (2 * i) / (n - 1);
-    const rad = Math.sqrt(1 - y * y);
-    const t = i * Math.PI * (3 - Math.sqrt(5));
-    return [Math.cos(t) * rad * r, y * r, Math.sin(t) * rad * r];
-  });
-}
-
-// ids: artist ids; links: [[a, b, weight 0–1, direct]] → Map id → [x, y, z] inside the cube (-1…1).
-// genres (optional Map id → [genre]): artists of the same genre family are drawn to the same part of the cube, and
-// artists with alike genres to each other – the listening links still decide who is closest.
-// A force layout: every pair pushes apart, linked artists pull together (stronger links pull harder and closer),
-// and everything is kept inside the cube. Unlinked artists are not placed (they have no position to show).
-const STRONGEST = 4;
-export function layout3d(ids, links, { iterations = 300, seed = 22, genres = null } = {}) {
-  const linked = new Set(links.flatMap((l) => [l[0], l[1]]));
-  // Artists without listening links are placed by their genres alone, when they have any.
-  const nodes = ids.filter((id) => linked.has(id) || genres?.get(id)?.length);
-  const index = new Map(nodes.map((id, i) => [id, i]));
-  const rand = rng(seed);
-  const pos = nodes.map(() => [rand() * 2 - 1, rand() * 2 - 1, rand() * 2 - 1]);
-  // Only each artist's strongest few links pull (all links would knot everything into one ball).
-  const top = new Set();
-  for (const id of nodes) {
-    links.filter((l) => l[0] === id || l[1] === id).sort((a, b) => b[2] - a[2]).slice(0, STRONGEST).forEach((l) => top.add(l));
-  }
-  const edges = [...top].filter((l) => index.has(l[0]) && index.has(l[1])).map((l) => [index.get(l[0]), index.get(l[1]), l[2]]);
-  const n = nodes.length;
-  // Genre neighbourhoods: an anchor per family (largest families first, so they are furthest apart) …
-  let home = null;
-  if (genres) {
-    const fam = nodes.map((id) => genreFamily(genres.get(id)));
-    const sizes = new Map();
-    fam.forEach((f) => { if (f !== 'Ukendt genre') sizes.set(f, (sizes.get(f) ?? 0) + 1); });
-    const order = [...sizes.keys()].sort((a, b) => sizes.get(b) - sizes.get(a));
-    const at = new Map(order.map((f, i) => [f, anchors(order.length)[i]]));
-    // No genre known → no neighbourhood: placed by its listening links alone.
-    home = fam.map((f) => (sizes.size > 1 && f !== 'Ukendt genre' ? at.get(f) : null));
-    // … and springs between the artists whose genres are most alike (each artist's 3 closest).
-    for (let i = 0; i < n; i++) {
-      const best = [];
-      for (let j = 0; j < n; j++) {
-        if (i === j) continue;
-        const s = genreSimilarity(genres.get(nodes[i]), genres.get(nodes[j]));
-        if (s >= 0.25) best.push([j, s]);
+// One anchor per genre group on a sphere: start from the group key's hash, push apart, and pull siblings (groups
+// with the same parent, e.g. two metal subgenres) together – so the tree shows in the space. → Map key → [x, y, z]
+export function clusterAnchors(clusters, { radius = 0.62, iterations = 120 } = {}) {
+  const keys = [...clusters].sort();
+  const parent = (k) => k.split('/')[0];
+  const p = keys.map((k) => direction(k));
+  for (let it = 0; it < iterations; it++) {
+    const move = p.map(() => [0, 0, 0]);
+    for (let i = 0; i < p.length; i++) {
+      for (let j = i + 1; j < p.length; j++) {
+        const d = sub(p[i], p[j]); const l = len(d) || 1e-3;
+        const sibling = parent(keys[i]) === parent(keys[j]);
+        const f = 0.04 / (l * l) - (sibling ? 0.05 * l : 0);
+        for (let c = 0; c < 3; c++) { move[i][c] += (d[c] / l) * f; move[j][c] -= (d[c] / l) * f; }
       }
-      best.sort((a, b) => b[1] - a[1]).slice(0, 3).forEach(([j, s]) => edges.push([i, j, s * 0.9]));
+    }
+    for (let i = 0; i < p.length; i++) {
+      const q = p[i].map((v, c) => v + Math.max(-0.1, Math.min(0.1, move[i][c])));
+      const l = len(q) || 1;
+      p[i] = q.map((v) => v / l);
     }
   }
-  const k = 1.4 / Math.cbrt(Math.max(n, 1)); // ideal distance
+  return new Map(keys.map((k, i) => [k, p[i].map((v) => v * radius)]));
+}
+
+// An artist's genre target: the weighted mean of its groups' anchors (weighted multi-genre membership, FR-016) –
+// a crossover between two groups sits between them. shares: Map group → share. → [x, y, z] | null
+export function genreTarget(shares, anchors) {
+  let t = 0; const out = [0, 0, 0];
+  for (const [k, w] of shares ?? []) {
+    const a = anchors.get(k);
+    if (!a) continue;
+    t += w; for (let c = 0; c < 3; c++) out[c] += a[c] * w;
+  }
+  return t ? out.map((v) => v / t) : null;
+}
+
+// ids: artist ids; links: readLinks() objects. → Map id → [x, y, z] inside the cube (-1…1).
+// targets (Map id → [x, y, z]): genre targets. genreNeighbours (Map id → [[id, similarity]]): for artists without
+// listening links, the most genre-alike others.
+// Layout edges (FR-019) are each artist's `perNode` strongest listening links, each pair once; genre-placed artists
+// (no listening links) get springs to their two most genre-alike artists instead. The genre pull on an artist weakens
+// with its strongest listening link (× (1 − 0.75·w)), so strong listening ties win. Scaled with one factor on all axes.
+export function layout3d(ids, links, { iterations = 300, targets = null, genreNeighbours = null, perNode = 5, genrePull = 0.06, genreOnlyPull = 0.14, directFirst = false, inferredFactor = 1, damp = 0.75 } = {}) {
+  const linked = new Set(links.flatMap((l) => [l.a, l.b]));
+  const nodes = [...new Set(ids)].filter((id) => linked.has(id) || targets?.get(id)).sort();
+  const index = new Map(nodes.map((id, i) => [id, i]));
+  const n = nodes.length;
+  const pairKey = (i, j) => (i < j ? `${i}:${j}` : `${j}:${i}`);
+  const chosen = new Map();
+  const byNode = new Map(nodes.map((id) => [id, []]));
+  for (const l of links) if (index.has(l.a) && index.has(l.b)) { byNode.get(l.a).push(l); byNode.get(l.b).push(l); }
+  const strongest = new Array(n).fill(0);
+  for (const [id, list] of byNode) {
+    const eff = (l) => (l.kind === 'direct' ? l.w : l.w * inferredFactor) + (directFirst && l.kind === 'direct' ? 1 : 0);
+    list.sort((x, y) => eff(y) - eff(x) || (x.a + x.b).localeCompare(y.a + y.b)).slice(0, perNode).forEach((l) => {
+      const i = index.get(l.a); const j = index.get(l.b);
+      chosen.set(pairKey(i, j), [i, j, l.kind === 'direct' ? l.w : l.w * inferredFactor]);
+    });
+    strongest[index.get(id)] = list[0]?.w ?? 0;
+  }
+  const genreOnly = nodes.map((id) => !linked.has(id));
+  if (genreNeighbours) {
+    nodes.forEach((id, i) => {
+      if (!genreOnly[i]) return;
+      for (const [o, sim] of (genreNeighbours.get(id) ?? []).filter(([x]) => index.has(x)).slice(0, 2)) {
+        const j = index.get(o); const key = pairKey(i, j);
+        if (!chosen.has(key) && sim > 0) chosen.set(key, [i, j, 0.35 * sim]);
+      }
+    });
+  }
+  const edges = [...chosen.values()];
+  const home = nodes.map((id) => targets?.get(id) ?? null);
+  const pos = nodes.map((id, i) => {
+    const r = rng(hash(id)); const j = () => (r() * 2 - 1) * 0.15;
+    return home[i] ? home[i].map((v) => v + j()) : direction(id).map((v) => v * 0.7);
+  });
+  const k = 1.4 / Math.cbrt(Math.max(n, 1));
   for (let it = 0; it < iterations; it++) {
-    const t = 0.12 * (1 - it / iterations) + 0.005; // cooling
+    const t = 0.12 * (1 - it / iterations) + 0.005;
     const move = pos.map(() => [0, 0, 0]);
     for (let i = 0; i < n; i++) {
       for (let j = i + 1; j < n; j++) {
-        const d = [0, 1, 2].map((c) => pos[i][c] - pos[j][c]);
-        const dist2 = d[0] ** 2 + d[1] ** 2 + d[2] ** 2 || 1e-4;
-        const f = (k * k) / dist2 * 0.16;
+        const d = sub(pos[i], pos[j]);
+        const f = ((k * k) / (d[0] ** 2 + d[1] ** 2 + d[2] ** 2 || 1e-4)) * 0.16;
         for (let c = 0; c < 3; c++) { move[i][c] += d[c] * f; move[j][c] -= d[c] * f; }
       }
     }
     for (const [i, j, w] of edges) {
-      const d = [0, 1, 2].map((c) => pos[i][c] - pos[j][c]);
-      const dist = Math.hypot(...d) || 1e-4;
-      const want = k * (1.3 - w); // close for strong links
-      const f = ((dist - want) / dist) * 0.08 * (0.3 + w);
+      const d = sub(pos[i], pos[j]); const dist = len(d) || 1e-4;
+      const f = ((dist - k * (1.3 - w)) / dist) * 0.08 * (0.3 + w);
       for (let c = 0; c < 3; c++) { move[i][c] -= d[c] * f; move[j][c] += d[c] * f; }
     }
-    if (home) {
-      for (let i = 0; i < n; i++) {
-        if (!home[i]) continue;
-        const g = linked.has(nodes[i]) ? 0.07 : 0.16; // placed by genre alone → held firmly in its neighbourhood
-        for (let c = 0; c < 3; c++) move[i][c] += (home[i][c] - pos[i][c]) * g;
-      }
+    for (let i = 0; i < n; i++) {
+      if (!home[i]) continue;
+      const g = genreOnly[i] ? genreOnlyPull : genrePull * Math.max(0, 1 - damp * strongest[i]);
+      for (let c = 0; c < 3; c++) move[i][c] += (home[i][c] - pos[i][c]) * g;
     }
     for (let i = 0; i < n; i++) {
-      const len = Math.hypot(...move[i]);
-      const s = len > t ? t / len : 1;
-      for (let c = 0; c < 3; c++) pos[i][c] = Math.max(-0.95, Math.min(0.95, pos[i][c] + move[i][c] * s - pos[i][c] * 0.002));
+      const l = len(move[i]); const s = l > t ? t / l : 1;
+      for (let c = 0; c < 3; c++) pos[i][c] = Math.max(-1.5, Math.min(1.5, pos[i][c] + move[i][c] * s));
     }
   }
-  // Centre and scale to fill the cube – by the 85th percentile per axis, so one far-off artist does not squeeze the rest.
+  // Isotropic: centre, then one scale for all axes, so distances keep their proportions: the 90th percentile of the
+  // largest coordinate → 0.85 (fills the cube; the few beyond are held at its walls).
   const mid = [0, 1, 2].map((c) => pos.reduce((s, p) => s + p[c], 0) / (n || 1));
-  const span = [0, 1, 2].map((c) => {
-    const d = pos.map((p) => Math.abs(p[c] - mid[c])).sort((a, b) => a - b);
-    return Math.max(1e-6, d[Math.floor((d.length - 1) * 0.85)] ?? 1);
-  });
-  return new Map(nodes.map((id, i) => [id, pos[i].map((v, c) => Math.max(-0.95, Math.min(0.95, ((v - mid[c]) / span[c]) * 0.8)))]));
+  const radii = pos.map((p) => Math.max(...sub(p, mid).map(Math.abs))).sort((a, b) => a - b);
+  const scale = 0.85 / Math.max(1e-6, radii[Math.floor((radii.length - 1) * 0.9)] ?? 1);
+  return new Map(nodes.map((id, i) => [id, pos[i].map((v, c) => Math.max(-0.95, Math.min(0.95, (v - mid[c]) * scale)))]));
 }
 
-// → [{ id, weight, direct }] – the artists linked to id, strongest first.
-export function neighbours(id, links) {
-  return links.filter((l) => l[0] === id || l[1] === id)
-    .map((l) => ({ id: l[0] === id ? l[1] : l[0], weight: l[2], direct: Boolean(l[3]) }))
-    .sort((a, b) => b.weight - a.weight);
+// Labels without overlap (FR-019): items [{ id, x, y, r, text, size, priority }] → Set of ids whose label fits,
+// highest priority first. measure(text, size) → width in px. Labels sit to the right of the bubble.
+export function placeLabels(items, { measure = (t, s) => t.length * s * 0.55, w = Infinity, h = Infinity } = {}) {
+  const placed = []; const shown = new Set();
+  for (const it of [...items].sort((a, b) => b.priority - a.priority)) {
+    const box = { x: it.x + it.r + 4, y: it.y - it.size / 2 - 1, w: measure(it.text, it.size), h: it.size + 2 };
+    if (box.x + box.w > w + 40 || box.y < -4 || box.y + box.h > h + 4) continue;
+    if (placed.some((b) => box.x < b.x + b.w && b.x < box.x + box.w && box.y < b.y + b.h && b.y < box.y + box.h)) continue;
+    placed.push(box); shown.add(it.id);
+  }
+  return shown;
+}
+
+// My discovery (FR-020): artists not yet chosen, scored by their links to the chosen (direct evidence counts fully,
+// inferred 0.6, × confidence). → [{ id, score, via: [{ id, w, kind }] }] best first.
+export function discover(seeds, links, { limit = 10 } = {}) {
+  const chosen = new Set(seeds); const acc = new Map();
+  for (const l of links) {
+    const inA = chosen.has(l.a); const inB = chosen.has(l.b);
+    if (inA === inB) continue;
+    const [seed, other] = inA ? [l.a, l.b] : [l.b, l.a];
+    const e = acc.get(other) ?? { id: other, score: 0, via: [] };
+    e.score += l.w * (l.kind === 'direct' ? 1 : 0.6) * (l.conf ?? 1);
+    e.via.push({ id: seed, w: l.w, kind: l.kind });
+    acc.set(other, e);
+  }
+  return [...acc.values()].map((e) => ({ ...e, via: e.via.sort((a, b) => b.w - a.w) }))
+    .sort((a, b) => b.score - a.score || a.id.localeCompare(b.id)).slice(0, limit);
+}
+
+// Strength in words (FR-015) – never a percentage: tertiles of the festival's own link weights.
+export function strengthTiers(links) {
+  const ws = links.map((l) => l.w).sort((a, b) => a - b);
+  const q = (p) => ws[Math.min(ws.length - 1, Math.floor(ws.length * p))] ?? 0;
+  const [lo, hi] = [q(1 / 3), q(2 / 3)];
+  return (w) => (w >= hi ? 'stærk' : w >= lo ? 'middel' : 'svag');
 }
 
 // Rotate a point by yaw (around y) and pitch (around x), then perspective onto a w×h canvas.
@@ -151,21 +188,19 @@ export const CUBE_EDGES = (() => {
   const c = [];
   for (const x of [-1, 1]) for (const y of [-1, 1]) for (const z of [-1, 1]) c.push([x, y, z]);
   const e = [];
-  for (let i = 0; i < 8; i++) for (let j = i + 1; j < 8; j++) {
-    if (c[i].filter((v, k) => v !== c[j][k]).length === 1) e.push([c[i], c[j]]);
-  }
+  for (let i = 0; i < 8; i++) for (let j = i + 1; j < 8; j++) if (c[i].filter((v, k) => v !== c[j][k]).length === 1) e.push([c[i], c[j]]);
   return e;
 })();
 
-// Bubble radius from the number of listeners, relative to the festival's most heard name: the area grows with the
-// listeners (radius ∝ √), so a band with a quarter of the listeners is half as wide. No number → the smallest size.
-export function bubbleRadius(listeners, max, { min = 2.5, span = 15.5 } = {}) {
-  if (!listeners || !max) return min;
-  return min + span * Math.sqrt(Math.min(1, listeners / max));
+// Bubble radius from the number of ListenBrainz users (FR-020): the AREA grows linearly with the listeners, from a
+// floor (min) to max for the festival's most heard name. Unknown (null/undefined) → null: the caller draws it as
+// unknown, never as »0 listeners«.
+export function bubbleRadius(listeners, most, { min = 3, max = 18 } = {}) {
+  if (listeners == null || !Number.isFinite(listeners)) return null;
+  const f = most > 0 ? Math.min(1, Math.max(0, listeners / most)) : 0;
+  return Math.sqrt(min * min + (max * max - min * min) * f);
 }
 
-// One colour per genre family – light, distinct hues on the cube's dark stage.
-export const FAMILY_COLORS = {
-  Metal: '#ff6b6b', 'Punk/hardcore': '#ffd166', Rock: '#4cc9f0', 'Pop/R&B': '#f78fe0', 'Hip-hop': '#b8f35d',
-  Elektronisk: '#a99bff', 'Folk/country': '#f4a261', Jazz: '#2ec4b6', Andet: '#d0d0d0', 'Ukendt genre': '#8a8a8a',
-};
+// Light, distinct colours for the genre groups on the cube's dark stage (by group size); unknown genre is grey.
+export const PALETTE = ['#ff6b6b', '#4cc9f0', '#ffd166', '#b8f35d', '#f78fe0', '#a99bff', '#f4a261', '#2ec4b6', '#ffb3c1', '#9be7ff', '#e9edc9'];
+export const UNKNOWN_COLOR = '#8a8a8a';

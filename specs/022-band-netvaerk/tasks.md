@@ -8,13 +8,13 @@
 - [X] T6 SW-skal, build-test, CHANGELOG
 
 ## v2
-- [ ] T8 Spec, plan, tasks (FR-011…FR-021)
-- [ ] T9 Regressionsdata (Copenhell/Roskilde 2027) + målinger før (`scripts/network-metrics.mjs`)
-- [ ] T10 Tests først: identitet/flertydighed, API-fejl, asymmetri, sparsomme data, genre-placerede, taksonomi, layout
-- [ ] T11 `related.mjs`: identitet, overrides, validering, sidst kendte gode data, status, relationsmodel v2
-- [ ] T12 `related-links.js` + AI-prompt (direkte/afledt)
-- [ ] T13 `genre-taxonomy.js` (træ, vægtet medlemskab, tilpasset granularitet)
-- [ ] T14 `network.js` v2 (layout, etiketter, opdagelse, størrelse)
-- [ ] T15 Siden: tre visninger, filtre, søgning, knapper, kanter, evidens, dækning
-- [ ] T16 Kør pipelinen for Copenhell/Roskilde; målinger efter; benchmark på mobil
-- [ ] T17 SW, build-test, CHANGELOG
+- [X] T8 Spec, plan, tasks (FR-011…FR-021)
+- [X] T9 Regressionsdata (Copenhell/Roskilde 2027) + målinger før (`scripts/network-metrics.mjs`)
+- [X] T10 Tests først: identitet/flertydighed, API-fejl, asymmetri, sparsomme data, genre-placerede, taksonomi, layout
+- [X] T11 `related.mjs`: identitet, overrides, validering, sidst kendte gode data, status, relationsmodel v2
+- [X] T12 `related-links.js` + AI-prompt (direkte/afledt)
+- [X] T13 `genre-taxonomy.js` (træ, vægtet medlemskab, tilpasset granularitet)
+- [X] T14 `network.js` v2 (layout, etiketter, opdagelse, størrelse)
+- [X] T15 Siden: tre visninger, filtre, søgning, knapper, kanter, evidens, dækning
+- [X] T16 Kør pipelinen for Copenhell/Roskilde; målinger efter; benchmark på mobil
+- [X] T17 SW, build-test, CHANGELOG

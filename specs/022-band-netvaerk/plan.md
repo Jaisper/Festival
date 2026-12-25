@@ -50,5 +50,64 @@
 - **Genre-træk vs. lyttedata.** Gruppens træk ganges med (1 − 0,75·stærkeste lyttebånd), så stærke lyttebånd vinder;
   genre-placerede navne trækkes fastere og har ingen lytte-kanter.
 
-### Målinger
-Se »Før/efter« nederst (udfyldes af `scripts/network-metrics.mjs`).
+
+### Layout-indstilling
+`LAYOUT` i `net-model.js` (genre-træk 0,1; direkte kanter først; 6 layout-kanter pr. navn) er valgt ved en
+parameter-gennemgang på regressionsdata (genre-træk 0,03–0,4, dæmpning, antal kanter, afledt vægt). Forskellene var
+ofte inden for støjen ved ~25–55 direkte par pr. festival; den valgte indstilling er den mest balancerede på begge
+festivaler, ikke den bedste på én måling.
+
+## Før/efter (2026-12-25)
+Samme indfrosne input (`tests/fixtures/network/*-2027.json`): før = koden på `main` (v1-relationer og -layout), efter = v2.
+Referencen for naboskab er den direkte lyttestyrke fra listerne selv, uafhængig af begge modeller. Grupper = v2's
+festival-tilpassede grupper (Copenhell: metal-undergenrer). Plausible/usandsynlige par: `tests/fixtures/network/pairs.json`.
+Gentag: `node scripts/network-metrics.mjs tests/fixtures/network/*-2027.json` (v2) – før-tallene kræver koden fra `main`.
+
+| Festival | Måling | Før (main) | Efter (v2) |
+|---|---|---|---|
+| copenhell | links (direkte/afledte) | 264 (55/209) | 185 (55/130) |
+| copenhell | max grad (hub-koncentration) | 26 | 21 |
+| copenhell | placerede navne | 52 | 51 |
+| copenhell | naboskabsbevarelse NP@5 ↑ | 0.33 | 0.52 |
+| copenhell | Spearman styrke↔afstand ↓ | -0.23 | -0.56 |
+| copenhell | silhuet, festivalens grupper ↑ | -0.11 | 0.00 |
+| copenhell | silhuet, familier ↑ | -0.03 | 0.09 |
+| copenhell | genre-løft k=3 (1 = tilfældigt) ↑ | 2.51 | 3.09 |
+| copenhell | stabilitet (−10 % navne) ↓ | 0.85 | 0.41 |
+| copenhell | etiketter / overlap, iPad | 6 / 0 | 10 / 0 |
+| copenhell | etiketter / overlap, iPhone | 6 / 1 | 5 / 0 |
+| copenhell | par: værste plausible / nærmeste usandsynlige (percentil) | 0.07 / 0.44 | 0.02 / 0.60 |
+| copenhell | layout-tid i Node (ms) | 126 | 128 |
+| roskilde | links (direkte/afledte) | 77 (25/52) | 117 (25/92) |
+| roskilde | max grad (hub-koncentration) | 15 | 17 |
+| roskilde | placerede navne | 37 | 37 |
+| roskilde | naboskabsbevarelse NP@5 ↑ | 0.34 | 0.55 |
+| roskilde | Spearman styrke↔afstand ↓ | -0.54 | -0.36 |
+| roskilde | silhuet, festivalens grupper ↑ | 0.01 | 0.12 |
+| roskilde | silhuet, familier ↑ | 0.01 | 0.12 |
+| roskilde | genre-løft k=3 (1 = tilfældigt) ↑ | 2.37 | 3.11 |
+| roskilde | stabilitet (−10 % navne) ↓ | 0.88 | 0.50 |
+| roskilde | etiketter / overlap, iPad | 9 / 1 | 9 / 0 |
+| roskilde | etiketter / overlap, iPhone | 9 / 2 | 7 / 0 |
+| roskilde | par: værste plausible / nærmeste usandsynlige (percentil) | 0.35 / 0.31 | 0.17 / 0.33 |
+| roskilde | layout-tid i Node (ms) | 47 | 56 |
+
+**Mobil** (Playwright, iPhone 13, CPU × 4, `netvaerk/`): klar til tegning 1131 → 930 ms (Copenhell), 774 → 821 ms
+(Roskilde); tegning pr. frame median 1,6 → 2,1 ms og 95-percentil 3,3 → 3,5 ms (Copenhell), 2,8 → 4,1 ms (Roskilde) – langt under
+16 ms. Layout alene i browseren: 369 ms (Copenhell) og 277 ms (Roskilde) med CPU × 4.
+
+**Største ændringer i relationer**: Angel Dust – Judas Priest 0,81 → 0,40 (lille kunstner pustet op af egen
+topscore), Amon Amarth – CROCELL 0,68 → 0,16, Caroline Polachek – Kelsey Lu 1,00 → 0,39, Pond – Tame Impala
+1,00 → 0,66 (stadig blandt de stærkeste, men ikke længere »perfekt«).
+
+### Læsning og kendte begrænsninger
+- Naboskab (+0,19/+0,21), stabilitet (−52 %/−43 %), genre-løft og etiketter uden overlap er klart bedre begge steder.
+- Roskildes rang-korrelation styrke↔afstand er svækket (−0,54 → −0,36): genregrupperne trækker nogle stærke par på
+  tværs af genre (Billie Eilish – Tame Impala, Denzel Curry – Thundercat) lidt fra hinanden. Det er prisen for
+  genreorganiseringen; dæmpningen (× (1 − 0,75·w)) begrænser den, og naboskabsbevarelsen er alligevel steget.
+- Silhuetten for Copenhells fine metal-grupper er ≈ 0: undergenrerne overlapper i lytning (samme publikum). Det
+  lokale genre-løft (3,1× tilfældigt) viser, at de nærmeste naboer oftest deler gruppe.
+- Identitet: 24 navne kunne ikke genbekræftes pga. MusicBrainz 503 og beholder sidst kendte id; de prøves igen i den
+  ugentlige kørsel. Fire Roskilde-navne (bed, Kundo, Picture, Rigmor) er flertydige; kandidaterne gemmes i cachen, og
+  ejeren kan afgøre dem med `bandMapIdentities`.
+- Ordbogen skal udvides, når nye genrer dukker op; ukendte genrenavne tælles ikke med (vises i dækningen).

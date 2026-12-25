@@ -1,449 +1,4 @@
 {
- "mbids": {
-  "454": {
-   "mbid": null,
-   "checked": "2026-12-25",
-   "ambiguous": true
-  },
-  "Amon Amarth": {
-   "mbid": "5b687684-ad34-4a9f-b425-0e7aa81fbd38",
-   "checked": "2026-12-25"
-  },
-  "BAD BREEDING": {
-   "mbid": "d66e36e8-9b9b-46c1-aaf0-8217c1ce848a",
-   "checked": "2026-12-25"
-  },
-  "BIG ASS TRUCK I.E.": {
-   "mbid": "b0caf649-6cbb-4279-a511-d5b5a0a31a93",
-   "checked": "2026-12-25"
-  },
-  "Clutch": {
-   "mbid": "0cdb0359-5698-487d-9aae-a25fb4dcdc4d",
-   "checked": "2026-12-25"
-  },
-  "Cryptopsy": {
-   "mbid": "756af95c-8793-4546-a93f-f3581b5b1c8d",
-   "checked": "2026-12-25"
-  },
-  "D-A-D": {
-   "mbid": "47f94b87-c184-4a9a-9f17-7c4e7e5abeff",
-   "checked": "2026-12-25"
-  },
-  "FERAL NATURE": {
-   "mbid": "089ffac7-9fe1-4c44-ac9c-27dee0701099",
-   "checked": "2026-12-25"
-  },
-  "Feuerschwanz": {
-   "mbid": "107fe9d9-903d-4bdc-ba88-d1df3c2fa32c",
-   "checked": "2026-12-25"
-  },
-  "Fu Manchu": {
-   "mbid": "f96de591-5dae-41da-855b-eb387d88d7d4",
-   "checked": "2026-12-25"
-  },
-  "Gwar": {
-   "mbid": "f7ccd53a-234c-4800-8d1b-21b201bad1de",
-   "checked": "2026-12-25"
-  },
-  "Humanity’s Last Breath": {
-   "mbid": "f2883c50-5a86-46f4-9f94-6567cc0a07f1",
-   "checked": "2026-12-25"
-  },
-  "Judas Priest": {
-   "mbid": "6b335658-22c8-485d-93de-0bc29a1d0349",
-   "checked": "2026-12-25"
-  },
-  "Kanonenfieber": {
-   "mbid": "b0016af8-3953-47ce-b865-475a770d7b17",
-   "checked": "2026-12-25"
-  },
-  "King Yosef": {
-   "mbid": "ae6242d8-40a6-4934-973d-ca9603c2c253",
-   "checked": "2026-12-25"
-  },
-  "Ladrones": {
-   "mbid": "dc09e796-ef63-4aae-838c-ac1157155893",
-   "checked": "2026-12-25"
-  },
-  "Lynyrd Skynyrd": {
-   "mbid": "c544ed4d-2390-4442-a83e-1ea2883b09c8",
-   "checked": "2026-12-25"
-  },
-  "Motionless in White": {
-   "mbid": "1c5b9bd6-76e8-4fe7-a6df-3bc0b5a452cc",
-   "checked": "2026-12-25"
-  },
-  "Nile": {
-   "mbid": "adc68a50-38ee-456d-927e-715cbf74c0d5",
-   "checked": "2026-12-25"
-  },
-  "Onslaught": {
-   "mbid": "faa76524-c57c-4303-843e-925f5aa02f87",
-   "checked": "2026-12-25"
-  },
-  "Parkway Drive": {
-   "mbid": "a436dd02-0549-4c91-b608-df451217fdeb",
-   "checked": "2026-12-25"
-  },
-  "PINTGLASS": {
-   "mbid": "dbc02dcd-c533-4d25-9605-742657d3f1ec",
-   "checked": "2026-12-25"
-  },
-  "Raunchy": {
-   "mbid": "72c81780-1f0f-482c-88c5-6e80788a36f7",
-   "checked": "2026-12-25"
-  },
-  "The Barbarians of California": {
-   "mbid": "2f6cf231-c233-406a-bf30-76d0fc4cfe66",
-   "checked": "2026-12-25"
-  },
-  "THE MAINLINERS": {
-   "mbid": "60cf217e-0e7b-424c-9a79-7e290265b21a",
-   "checked": "2026-12-25"
-  },
-  "Watain": {
-   "mbid": "8c51b06d-b678-4bbf-aeac-7295dfb69d13",
-   "checked": "2026-12-25"
-  },
-  "WYATT E.": {
-   "mbid": "3432cfdf-9d9a-4e0f-b561-2e6882db84da",
-   "checked": "2026-12-25"
-  },
-  "Babe Haven": {
-   "mbid": "526c63a9-842c-4d6c-9aad-e9830fe521e0",
-   "checked": "2026-12-25"
-  },
-  "Baest": {
-   "mbid": "44d6f863-3838-403b-800e-672707ca374f",
-   "checked": "2026-12-25"
-  },
-  "Bloodstain": {
-   "mbid": "0862aa58-f59e-4a6c-9c9f-daf9f9b98af1",
-   "checked": "2026-12-25"
-  },
-  "COILGUNS": {
-   "mbid": "fb8365df-88ac-4715-bf2f-8757a6c847b3",
-   "checked": "2026-12-25"
-  },
-  "COLD CULTURE": {
-   "mbid": "49e1088f-6263-4260-8f36-386934ed4f83",
-   "checked": "2026-12-25"
-  },
-  "CROCELL": {
-   "mbid": "3ea25c8f-4366-4ec0-9c03-ab15a70e133e",
-   "checked": "2026-12-25"
-  },
-  "DREAD WITCH": {
-   "mbid": "adb3fd2a-5094-45ac-9585-9b9522dd148c",
-   "checked": "2026-12-25"
-  },
-  "Faith No More": {
-   "mbid": "b15ebd71-a252-417d-9e1c-3e6863da68f8",
-   "checked": "2026-12-25"
-  },
-  "GUTTURAL DISGORGE": {
-   "mbid": "da7aad69-6646-4770-bdde-91828349879c",
-   "checked": "2026-12-25"
-  },
-  "Haywire": {
-   "mbid": "9b28f7ce-ba5b-4220-b1f3-ebaa9e2d1b70",
-   "checked": "2026-12-25"
-  },
-  "I Prevail": {
-   "mbid": "1921c28c-ec61-4725-8e35-38dd656f7923",
-   "checked": "2026-12-25"
-  },
-  "Kansas": {
-   "mbid": "69689acf-d9cd-4d20-a972-47db4ed51b1a",
-   "checked": "2026-12-25"
-  },
-  "KRØYER": {
-   "mbid": "155c8121-dba6-4846-a23b-b76413e1acc2",
-   "checked": "2026-12-25"
-  },
-  "NETHERWILDS": {
-   "mbid": "875ac2b8-22a4-468f-9b7d-7a10302d3d31",
-   "checked": "2026-12-25"
-  },
-  "Ondt Blod": {
-   "mbid": "fd908341-de7d-4944-bb41-bfcbb712d9c3",
-   "checked": "2026-12-25"
-  },
-  "Orbit Culture": {
-   "mbid": "c4f8b170-36cf-4774-bbe9-8d93d204a681",
-   "checked": "2026-12-25"
-  },
-  "Paradise Lost": {
-   "mbid": "10bf95b6-30e3-44f1-817f-45762cdc0de0",
-   "checked": "2026-12-25"
-  },
-  "Pierce the Veil": {
-   "mbid": "8ed919fb-eaee-45a1-ba99-b3ede9ca5f1d",
-   "checked": "2026-12-25"
-  },
-  "Primus": {
-   "mbid": "84dc4f23-c0b8-4fe1-bbca-a3993ddc8fc2",
-   "checked": "2026-12-25"
-  },
-  "Sevendust": {
-   "mbid": "52b9e109-44a0-45eb-a197-226c4abab232",
-   "checked": "2026-12-25"
-  },
-  "SPLIT DOGS": {
-   "mbid": "7f2b6721-2d04-40e6-b442-47c0c092fcfb",
-   "checked": "2026-12-25"
-  },
-  "SUBLIME": {
-   "mbid": "95f5b748-d370-47fe-85bd-0af2dc450bc0",
-   "checked": "2026-12-25"
-  },
-  "SUNKEN": {
-   "mbid": "e8c079c6-6bc2-44b8-97e0-2c28c36c4f9d",
-   "checked": "2026-12-25"
-  },
-  "TEAR DUNGEON": {
-   "mbid": "82053240-b1d5-417a-aa0b-2df8999dbc4f",
-   "checked": "2026-12-25"
-  },
-  "THE DARK.FM": {
-   "mbid": "1dddf6a2-2f46-4fce-8894-0462f6a08dad",
-   "checked": "2026-12-25"
-  },
-  "VIDNET": {
-   "mbid": "9c423cc9-451f-4b1b-9751-2e201c08787a",
-   "checked": "2026-12-25"
-  },
-  "Wind Rose": {
-   "mbid": "592b488d-dd42-4d9a-a343-d7ca4f69d0bb",
-   "checked": "2026-12-25"
-  },
-  "Angel Dust": {
-   "mbid": "0c48f429-a407-4716-af13-ca7b83ad3d07",
-   "checked": "2026-12-25"
-  },
-  "ASHES OF BILLY": {
-   "mbid": "1e1a643e-30f4-4b8b-8565-ba43a7212d82",
-   "checked": "2026-12-25"
-  },
-  "BRUTUS": {
-   "mbid": "90b8f9f7-dfda-409c-a9dc-391bd0de6d8a",
-   "checked": "2026-12-25"
-  },
-  "Home Front": {
-   "mbid": "61fe64d2-983d-487c-bcb8-1e2fe07a1c98",
-   "checked": "2026-12-25"
-  },
-  "SHOWING TEETH": {
-   "mbid": "4af64db6-0182-4538-800c-bece70ae3a2a",
-   "checked": "2026-12-25"
-  },
-  "Static-X": {
-   "mbid": "8ac9e35c-e92d-4030-99ef-ba4127b1555c",
-   "checked": "2026-12-25"
-  },
-  "XCOMM": {
-   "mbid": "b530627f-0b03-4fae-a972-435d26c90e7c",
-   "checked": "2026-12-25"
-  },
-  "Annika": {
-   "mbid": null,
-   "checked": "2026-12-25",
-   "ambiguous": true
-  },
-  "Atarashii Gakko!": {
-   "mbid": null,
-   "checked": "2026-12-25"
-  },
-  "bed": {
-   "mbid": null,
-   "checked": "2026-12-25",
-   "ambiguous": true
-  },
-  "Billie Eilish": {
-   "mbid": "f4abc0b5-3f7a-4eff-8f78-ac078dbce533",
-   "checked": "2026-12-25"
-  },
-  "Celso Piña": {
-   "mbid": "2367fff3-4d28-4a3a-bae5-769186b85a1d",
-   "checked": "2026-12-25"
-  },
-  "Denzel Curry": {
-   "mbid": "5f95440d-7737-4a36-9bcf-c05337f7129b",
-   "checked": "2026-12-25"
-  },
-  "Dinosaur Jr.": {
-   "mbid": "77c167d2-4965-4421-830a-9815e4956475",
-   "checked": "2026-12-25"
-  },
-  "DRAIN": {
-   "mbid": "9b0a6218-d0ad-4131-8c80-53b8f78913ee",
-   "checked": "2026-12-25"
-  },
-  "Emma Sehested Høeg": {
-   "mbid": "a9555c39-3e7e-4f18-9883-b8c9b2d1d5b8",
-   "checked": "2026-12-25"
-  },
-  "Ezra Collective": {
-   "mbid": "d51acca9-a88b-4f5c-a2fe-f069de70ca1d",
-   "checked": "2026-12-25"
-  },
-  "feeble little horse": {
-   "mbid": "56252a59-5731-4a3b-96d2-fea7fe88a5d6",
-   "checked": "2026-12-25"
-  },
-  "G Jones B2B Eprom": {
-   "mbid": null,
-   "checked": "2026-12-25"
-  },
-  "Hekt": {
-   "mbid": "177a4baa-9033-4bc2-8d00-15dbb80dbe6f",
-   "checked": "2026-12-25"
-  },
-  "ICEKIID": {
-   "mbid": "583ca604-3a1d-4692-bce1-1659c9a00773",
-   "checked": "2026-12-25"
-  },
-  "james K": {
-   "mbid": "1b1ecf77-6435-4c3f-9570-9ae941112ade",
-   "checked": "2026-12-25"
-  },
-  "Jay Mitta": {
-   "mbid": "4fe5b990-7bcf-4023-b77b-3e4535daa652",
-   "checked": "2026-12-25"
-  },
-  "John Glacier": {
-   "mbid": "34ebe14b-113c-4004-9625-77cb6b13b27d",
-   "checked": "2026-12-25"
-  },
-  "Jump Source": {
-   "mbid": "d50fd0c2-ea32-4fb2-b27a-a89e4d3501cd",
-   "checked": "2026-12-25"
-  },
-  "Karpe": {
-   "mbid": null,
-   "checked": "2026-12-25",
-   "ambiguous": true
-  },
-  "Kelsey Lu": {
-   "mbid": "b5970f40-4de3-43fc-9dad-e9b160b3db04",
-   "checked": "2026-12-25"
-  },
-  "Konvent": {
-   "mbid": "fd909c71-b54f-4e9d-bbf7-b2f53abf6142",
-   "checked": "2026-12-25"
-  },
-  "Kundo": {
-   "mbid": null,
-   "checked": "2026-12-25",
-   "ambiguous": true
-  },
-  "Lambrini Girls": {
-   "mbid": "4eeea7eb-7554-48cb-9e50-c26d434ed9ef",
-   "checked": "2026-12-25"
-  },
-  "Liim": {
-   "mbid": "9ca74a20-5011-4031-a390-9fbbe4d9155d",
-   "checked": "2026-12-25"
-  },
-  "Marstein": {
-   "mbid": "64dba024-3c85-4741-bd90-56aaa8509861",
-   "checked": "2026-12-25"
-  },
-  "Mekdes": {
-   "mbid": "7935a7ed-9908-47aa-a61d-1e617a1986de",
-   "checked": "2026-12-25"
-  },
-  "MUNA": {
-   "mbid": "19991eaf-c64b-4db7-bc06-12cade54bfe5",
-   "checked": "2026-12-25"
-  },
-  "Neurosis": {
-   "mbid": "a9416fb3-4d28-4575-abae-f0d160be83ed",
-   "checked": "2026-12-25"
-  },
-  "Nu Jazz": {
-   "mbid": "d326527b-35c4-4b66-8ba7-f329de1360a1",
-   "checked": "2026-12-25"
-  },
-  "Patti Smith": {
-   "mbid": "d135874d-9cae-4fef-97e3-36acbd9f5a26",
-   "checked": "2026-12-25"
-  },
-  "Picture": {
-   "mbid": null,
-   "checked": "2026-12-25",
-   "ambiguous": true
-  },
-  "Pond": {
-   "mbid": "69ac44f7-c80d-47b4-9bc8-fcc758d209e6",
-   "checked": "2026-12-25"
-  },
-  "Portrayal of Guilt": {
-   "mbid": "0f3f7357-73d3-42a3-81a5-b359bc4e8a56",
-   "checked": "2026-12-25"
-  },
-  "Prostitute": {
-   "mbid": "0dcd4b84-8c8d-4aab-92bb-2c59cba111ae",
-   "checked": "2026-12-25"
-  },
-  "Putumayo": {
-   "mbid": "2a59f0de-6fae-44de-b79d-e8a4dc959245",
-   "checked": "2026-12-25"
-  },
-  "Rigmor": {
-   "mbid": null,
-   "checked": "2026-12-25",
-   "ambiguous": true
-  },
-  "Tame Impala": {
-   "mbid": "63aa26c3-d59b-4da4-84ac-716b54f1ef4d",
-   "checked": "2026-12-25"
-  },
-  "The Avalanches": {
-   "mbid": "a6623d39-2d8e-4f70-8242-0a9553b91e50",
-   "checked": "2026-12-25"
-  },
-  "The War On Drugs": {
-   "mbid": "87b9b3b8-ab93-426c-a200-4012d667a626",
-   "checked": "2026-12-25"
-  },
-  "Thundercat": {
-   "mbid": "044fd265-79dd-43eb-afc4-8b20becf7e17",
-   "checked": "2026-12-25"
-  },
-  "Twisted Teens": {
-   "mbid": "c97b7cfb-3637-4cc7-a7c5-470f79a20a9d",
-   "checked": "2026-12-25"
-  },
-  "underscores": {
-   "mbid": "ab1a3f85-e0ea-470a-af5c-175447ae774c",
-   "checked": "2026-12-25"
-  },
-  "untitled (halo)": {
-   "mbid": "defc7b30-587a-4d8d-b405-f8ae5bc70789",
-   "checked": "2026-12-25"
-  },
-  "Violet Grohl": {
-   "mbid": "c17f32b5-66fc-4d73-99c9-2085201ff9a6",
-   "checked": "2026-12-25"
-  },
-  "Westside Cowboy": {
-   "mbid": "243e9a4d-f824-4ec2-8967-09907f954c56",
-   "checked": "2026-12-25"
-  },
-  "YEISON LANDERO": {
-   "mbid": "ae2e44a8-42b4-4e5f-8534-dda012d73cf7",
-   "checked": "2026-12-25"
-  },
-  "ADÉLA": {
-   "mbid": "f40856e6-079f-4a0a-916e-9e6a5e04f646",
-   "checked": "2026-12-25"
-  },
-  "Suki Waterhouse": {
-   "mbid": "8389ff77-a7a4-4ba4-bf1b-17ded47d41a1",
-   "checked": "2026-12-25"
-  }
- },
  "similar": {
   "5b687684-ad34-4a9f-b425-0e7aa81fbd38": {
    "checked": "2026-12-25",
@@ -21222,805 +20777,3954 @@
      "score": 1674
     }
    ]
-  }
- },
- "genres": {
-  "5b687684-ad34-4a9f-b425-0e7aa81fbd38": {
+  },
+  "07cfc39d-7915-4085-bb33-09729e454739": {
+   "checked": "2026-12-25",
+   "list": []
+  },
+  "fbc87e6f-e9ee-47b6-ae59-abea98a40680": {
    "checked": "2026-12-25",
    "list": [
-    "melodic death metal",
-    "death metal",
-    "metal",
-    "viking metal"
+    {
+     "mbid": "5f95440d-7737-4a36-9bcf-c05337f7129b",
+     "score": 798
+    },
+    {
+     "mbid": "333e76b4-9606-4fd3-bcb3-8e7660bb4d96",
+     "score": 442
+    },
+    {
+     "mbid": "ce55e49a-32f4-4757-9849-bf04d06d5fcc",
+     "score": 407
+    },
+    {
+     "mbid": "827d5188-55fd-426c-a159-eba1a7fad9b6",
+     "score": 398
+    },
+    {
+     "mbid": "61ca4f08-a811-4079-8524-038fc7503a9c",
+     "score": 376
+    },
+    {
+     "mbid": "6e8f82ea-9e6d-4fdd-9b32-32feef13186b",
+     "score": 333
+    },
+    {
+     "mbid": "f5535b25-11fb-429c-8589-417ded07caf7",
+     "score": 236
+    },
+    {
+     "mbid": "f5df1a9e-8b0e-4c34-8ad5-83a4ee890a2f",
+     "score": 142
+    },
+    {
+     "mbid": "f6beac20-5dfe-4d1f-ae02-0b0a740aafd6",
+     "score": 101
+    },
+    {
+     "mbid": "9e6a6a2f-f696-4cc0-87f1-e4f712e46802",
+     "score": 50
+    },
+    {
+     "mbid": "a4285c08-715a-4145-a217-49e98f7f0364",
+     "score": 44
+    },
+    {
+     "mbid": "ced1b7d4-c711-46c0-9649-65bdcc7650e1",
+     "score": 22
+    },
+    {
+     "mbid": "c5460e21-d5e7-4e26-ab4c-ba9c627809f8",
+     "score": 22
+    },
+    {
+     "mbid": "860d7dc2-618d-437e-a3bb-7b91c2d40095",
+     "score": 21
+    },
+    {
+     "mbid": "8f4d9eb5-7b8f-4e7e-8c05-86cb211d7a7c",
+     "score": 18
+    },
+    {
+     "mbid": "f30fea51-fa9c-4067-bc49-fc43236e89ba",
+     "score": 18
+    },
+    {
+     "mbid": "f7a94446-aa3f-41e6-b3d0-46dd695d7d6e",
+     "score": 16
+    },
+    {
+     "mbid": "87836294-7e73-4bb2-9272-a8a4efd524c4",
+     "score": 15
+    },
+    {
+     "mbid": "d78119f0-9268-4547-8b8f-bab6cea6378c",
+     "score": 15
+    },
+    {
+     "mbid": "faf916e0-ffc5-4345-a10b-b79ed8c9b8f6",
+     "score": 14
+    },
+    {
+     "mbid": "c2a41668-983f-4f73-af00-45000a252811",
+     "score": 14
+    },
+    {
+     "mbid": "f7d8f1ce-6a72-422a-b746-22137b3a05d0",
+     "score": 14
+    },
+    {
+     "mbid": "d6b9cf17-ac91-419a-b863-3e879f685fa0",
+     "score": 13
+    },
+    {
+     "mbid": "f89aa182-ceec-4ef7-a96d-eb47a9fe6b15",
+     "score": 12
+    },
+    {
+     "mbid": "e23984a4-7e5a-4e70-8aab-376072f30955",
+     "score": 12
+    },
+    {
+     "mbid": "d82481ab-4f2e-4fd7-af2f-9dbaa38704da",
+     "score": 12
+    },
+    {
+     "mbid": "a3ada2c7-5d5d-442c-a4ad-7ad8d414c966",
+     "score": 12
+    },
+    {
+     "mbid": "abe48328-8b0b-43bf-ada9-0603644b2142",
+     "score": 11
+    }
+   ]
+  },
+  "37bdcd7f-a45b-429f-82b9-7817acfd46c6": {
+   "checked": "2026-12-25",
+   "list": []
+  },
+  "d8f43dc5-4613-48ac-8c23-a62b82f8c67a": {
+   "checked": "2026-12-25",
+   "list": [
+    {
+     "mbid": "260b6184-8828-48eb-945c-bc4cb6fc34ca",
+     "score": 2821
+    },
+    {
+     "mbid": "7e5a2a59-6d9f-4a17-b7c2-e1eedb7bd222",
+     "score": 1479
+    },
+    {
+     "mbid": "52494f9b-789d-4467-bcaf-9915e70cc8f6",
+     "score": 1331
+    },
+    {
+     "mbid": "3ab2ee23-1c2f-458c-9c8c-ca4844729120",
+     "score": 962
+    },
+    {
+     "mbid": "1e4e9db7-5068-4a9c-bdd0-5777e47172c8",
+     "score": 895
+    },
+    {
+     "mbid": "d8c5c228-0dff-4236-beae-3e2982714a72",
+     "score": 822
+    },
+    {
+     "mbid": "774b02d7-5056-4b0f-9d69-a82b6ae27cde",
+     "score": 814
+    },
+    {
+     "mbid": "96855c21-b832-4366-ba12-0d2330c36a86",
+     "score": 799
+    },
+    {
+     "mbid": "54fc0558-12b5-4854-9d57-9441bcd73a72",
+     "score": 754
+    },
+    {
+     "mbid": "c8b03190-306c-4120-bb0b-6f2ebfc06ea9",
+     "score": 750
+    },
+    {
+     "mbid": "fa58cf24-0e44-421d-8519-8bf461dcfaa5",
+     "score": 722
+    },
+    {
+     "mbid": "aef06569-098f-4218-a577-b413944d9493",
+     "score": 710
+    },
+    {
+     "mbid": "9c90ffbf-b137-4dee-bfcc-b8010787840d",
+     "score": 671
+    },
+    {
+     "mbid": "f4abc0b5-3f7a-4eff-8f78-ac078dbce533",
+     "score": 659
+    },
+    {
+     "mbid": "f4fdbb4c-e4b7-47a0-b83b-d91bbfcfa387",
+     "score": 657
+    },
+    {
+     "mbid": "d786f59b-1836-4ddb-8393-ab753edbe984",
+     "score": 609
+    },
+    {
+     "mbid": "d6d45dda-2377-4faa-947b-e071efa085c0",
+     "score": 604
+    },
+    {
+     "mbid": "469d6414-1f06-43de-80d5-17762d4a356a",
+     "score": 599
+    },
+    {
+     "mbid": "8c529495-91f5-4e2f-b71b-adcb66878d04",
+     "score": 591
+    },
+    {
+     "mbid": "5df62a88-cac9-490a-b62c-c7c88f4020f4",
+     "score": 589
+    },
+    {
+     "mbid": "5e284bdc-3774-41dc-b5e2-b125d0349acf",
+     "score": 585
+    },
+    {
+     "mbid": "7c922f2c-9d2b-4f37-a139-cddb83722ab3",
+     "score": 581
+    },
+    {
+     "mbid": "b675f327-4738-4af4-bb83-1adb0003f2d3",
+     "score": 579
+    },
+    {
+     "mbid": "c4ff10e0-ae5a-467d-a409-6e0b4bf241eb",
+     "score": 577
+    },
+    {
+     "mbid": "e5712ceb-c37a-4c49-a11c-ccf4e21852d4",
+     "score": 568
+    },
+    {
+     "mbid": "aefba883-dfc2-45ee-bce4-1dd903b13341",
+     "score": 559
+    },
+    {
+     "mbid": "8fb5370b-9568-4b61-9da5-2aa12c9928db",
+     "score": 550
+    },
+    {
+     "mbid": "9385f1a7-8623-4d0c-b171-f1e6e87220c5",
+     "score": 547
+    },
+    {
+     "mbid": "25f3abd9-63b5-471a-bd25-feb9672dfa11",
+     "score": 547
+    },
+    {
+     "mbid": "9058d01e-8afc-47a4-8664-621fb5f159c0",
+     "score": 539
+    },
+    {
+     "mbid": "35fd8d42-b4a6-4414-9827-8766bd0daa3c",
+     "score": 529
+    },
+    {
+     "mbid": "4ad8190b-d2fd-46f8-a3d9-c0f55c034976",
+     "score": 528
+    },
+    {
+     "mbid": "185527bf-c293-4c24-8213-ed98fb8976be",
+     "score": 501
+    },
+    {
+     "mbid": "b12ef43e-72ad-43d0-b216-a8cd32f78852",
+     "score": 498
+    },
+    {
+     "mbid": "84803b1d-dcb3-490d-9af5-debbba64a011",
+     "score": 497
+    },
+    {
+     "mbid": "f7625f34-1799-42a4-a1c6-22b5377c767b",
+     "score": 497
+    },
+    {
+     "mbid": "6ed40778-8d03-4a5c-ad35-93cf814627c9",
+     "score": 491
+    },
+    {
+     "mbid": "d0c7656d-8169-4f77-9dbe-b8f24e40105d",
+     "score": 490
+    },
+    {
+     "mbid": "76130c0b-b177-434f-893f-46c8d819548d",
+     "score": 482
+    },
+    {
+     "mbid": "68c261d5-48c8-4ea9-9466-9fc908dc79bb",
+     "score": 479
+    },
+    {
+     "mbid": "d1353a0c-26fb-4318-a116-defde9c7c9ad",
+     "score": 445
+    },
+    {
+     "mbid": "05f3353e-e2d9-4344-a3c9-8009dd8e0427",
+     "score": 444
+    },
+    {
+     "mbid": "d5cc67b8-1cc4-453b-96e8-44487acdebea",
+     "score": 442
+    },
+    {
+     "mbid": "19991eaf-c64b-4db7-bc06-12cade54bfe5",
+     "score": 438
+    },
+    {
+     "mbid": "e520459c-dff4-491d-a6e4-c97be35e0044",
+     "score": 417
+    },
+    {
+     "mbid": "9f81247f-7f57-42f3-a8ba-75bef554e591",
+     "score": 393
+    },
+    {
+     "mbid": "a3cd61ef-7fd4-44af-a27f-99641a82b22b",
+     "score": 390
+    },
+    {
+     "mbid": "158778fe-55c1-4dd5-8a3a-9d1b968a5e52",
+     "score": 385
+    },
+    {
+     "mbid": "ee190f6b-7d98-43ec-b924-da5f8018eca0",
+     "score": 367
+    },
+    {
+     "mbid": "f6beac20-5dfe-4d1f-ae02-0b0a740aafd6",
+     "score": 363
+    },
+    {
+     "mbid": "8be564c3-dfba-440b-af8c-4ffbceeef45e",
+     "score": 360
+    },
+    {
+     "mbid": "f7d8f1ce-6a72-422a-b746-22137b3a05d0",
+     "score": 355
+    },
+    {
+     "mbid": "13e2db47-3010-48b8-a8b9-667551f37119",
+     "score": 347
+    },
+    {
+     "mbid": "1fd94d42-5e6a-46f2-84bf-9cc0be6c009f",
+     "score": 343
+    },
+    {
+     "mbid": "a8982cb0-7886-4e60-9f6a-3b71baa370e6",
+     "score": 341
+    },
+    {
+     "mbid": "e4bc69e2-a064-4f93-ada1-f7f209cc1cc3",
+     "score": 340
+    },
+    {
+     "mbid": "c42e60f4-4520-4954-b6e4-82bbdf532c11",
+     "score": 332
+    },
+    {
+     "mbid": "66ab36ce-8f58-46fb-9284-396c2c90ecbd",
+     "score": 330
+    },
+    {
+     "mbid": "fdb53441-e5e6-4657-9aad-8dab672e1cdc",
+     "score": 329
+    },
+    {
+     "mbid": "dbe7fdf7-81b2-418b-b3f6-81ae71532f40",
+     "score": 324
+    },
+    {
+     "mbid": "68c6e9f5-9d51-4568-8995-245df2a12f09",
+     "score": 322
+    },
+    {
+     "mbid": "0c3505e7-d884-43cf-9028-d318607190a4",
+     "score": 320
+    },
+    {
+     "mbid": "99450990-b24e-4132-bb68-235f8c3e2564",
+     "score": 316
+    },
+    {
+     "mbid": "e21857d5-3256-4547-afb3-4b6ded592596",
+     "score": 316
+    },
+    {
+     "mbid": "6925db17-f35e-42f3-a4eb-84ee6bf5d4b0",
+     "score": 316
+    },
+    {
+     "mbid": "5db88fae-df24-490e-971a-1b3fe8d373ea",
+     "score": 314
+    },
+    {
+     "mbid": "2d781050-032a-4a4f-b0a9-7b4bc99449e1",
+     "score": 311
+    },
+    {
+     "mbid": "91cd6a5a-e0db-4329-837e-9b6479d1ed2d",
+     "score": 310
+    },
+    {
+     "mbid": "6bbfc71b-5f18-4e61-82fb-bee0c2a6b5f9",
+     "score": 303
+    },
+    {
+     "mbid": "faa28a33-5470-4b90-90c3-e71955d93a44",
+     "score": 300
+    },
+    {
+     "mbid": "43e5ae21-3048-4d4b-a274-5d3cb7ab33bd",
+     "score": 298
+    },
+    {
+     "mbid": "b4b5b5a7-feff-47d0-9458-83d0d135a692",
+     "score": 290
+    },
+    {
+     "mbid": "86cd4d38-857c-42bd-a5da-9acedcab1e01",
+     "score": 288
+    },
+    {
+     "mbid": "f181961b-20f7-459e-89de-920ef03c7ed0",
+     "score": 286
+    },
+    {
+     "mbid": "cd689e77-dfdd-4f81-b50c-5e5a3f5e38a4",
+     "score": 283
+    },
+    {
+     "mbid": "4ae429fe-735c-4968-8253-a591421b1bd0",
+     "score": 277
+    },
+    {
+     "mbid": "8df10546-b908-4d7d-9acf-6ebc86ed80a8",
+     "score": 276
+    },
+    {
+     "mbid": "e96edb5d-52c3-4ba9-8097-9a4e8c5e2f88",
+     "score": 274
+    },
+    {
+     "mbid": "921f2966-dfe6-4101-95fc-c8233d76f59f",
+     "score": 272
+    },
+    {
+     "mbid": "d1393ecb-431b-4fde-a6ea-d769f2f040cb",
+     "score": 270
+    },
+    {
+     "mbid": "31da7b06-bc30-4a1f-9f4a-c2ac1a84167f",
+     "score": 269
+    },
+    {
+     "mbid": "f9133036-ab3d-4e97-bd11-7a2c98ad148a",
+     "score": 267
+    },
+    {
+     "mbid": "ce4a1c08-6912-423f-bf6c-97ce69f5e89f",
+     "score": 264
+    },
+    {
+     "mbid": "b29020d6-5dbf-4c99-b16f-c009f8a712ff",
+     "score": 262
+    },
+    {
+     "mbid": "312c7cc1-9b5c-4406-963b-9f73f50674c0",
+     "score": 259
+    },
+    {
+     "mbid": "88d17133-abbc-42db-9526-4e2c1db60336",
+     "score": 258
+    },
+    {
+     "mbid": "fa4ad5f5-568e-498f-ba98-9ffc18e54ff3",
+     "score": 255
+    },
+    {
+     "mbid": "7faffffa-d808-4e1e-b523-d6eacc6cde31",
+     "score": 255
+    },
+    {
+     "mbid": "3a17adde-9bc0-4d76-aa35-4fe8e46fbeec",
+     "score": 254
+    },
+    {
+     "mbid": "65dc16f0-2573-4747-ae7b-a7a2ff4dab8f",
+     "score": 249
+    },
+    {
+     "mbid": "dde26295-8cd4-474c-8740-3edb801b2776",
+     "score": 245
+    },
+    {
+     "mbid": "add5f522-25df-41c4-815e-0ca9f60b83e4",
+     "score": 244
+    },
+    {
+     "mbid": "fab34286-b8e1-4879-bce3-194e1358fbd2",
+     "score": 239
+    },
+    {
+     "mbid": "b5970f40-4de3-43fc-9dad-e9b160b3db04",
+     "score": 233
+    },
+    {
+     "mbid": "3abc7470-3d67-4272-a24c-439f411b42eb",
+     "score": 230
+    },
+    {
+     "mbid": "73183948-2489-41cb-9a2d-8be5071971a5",
+     "score": 229
+    },
+    {
+     "mbid": "818be9a0-e5a7-4ff5-a190-98d2411d0cbf",
+     "score": 229
+    },
+    {
+     "mbid": "8632eeb4-33f4-460d-9288-f54f4cb160f5",
+     "score": 229
+    },
+    {
+     "mbid": "e4a51f17-a57b-47b1-b37b-f552d0f8e9e6",
+     "score": 229
+    },
+    {
+     "mbid": "3b910f7b-018f-408f-950b-47e02d2ce305",
+     "score": 228
+    }
+   ]
+  },
+  "7d809463-4fc4-4042-8b51-5e2e87a93dc5": {
+   "checked": "2026-12-25",
+   "list": [
+    {
+     "mbid": "f3f9e76a-0685-4a9a-97d1-6fa2b50f9fba",
+     "score": 63
+    },
+    {
+     "mbid": "b3d2842e-7578-4f12-9af9-27371433f866",
+     "score": 60
+    },
+    {
+     "mbid": "56ba061c-7ffe-4b5c-9af2-8ca2d193d5d5",
+     "score": 52
+    },
+    {
+     "mbid": "d28df75a-61f0-4a6d-a57e-7b6c224b99ad",
+     "score": 46
+    },
+    {
+     "mbid": "b15d7103-4ba7-43fb-973d-5d302af1bba8",
+     "score": 39
+    },
+    {
+     "mbid": "766dbbe6-3a6d-4323-a6a9-e51da0fc8535",
+     "score": 39
+    },
+    {
+     "mbid": "b95ce3ff-3d05-4e87-9e01-c97b66af13d4",
+     "score": 39
+    },
+    {
+     "mbid": "48dc0b7a-4ed2-4957-b733-202ce4ddd2c5",
+     "score": 39
+    },
+    {
+     "mbid": "d556c2b0-df65-4b1c-9f90-756692ccafbb",
+     "score": 32
+    },
+    {
+     "mbid": "f90e8b26-9e52-4669-a5c9-e28529c47894",
+     "score": 31
+    },
+    {
+     "mbid": "28b82b0f-6f81-4b7d-aa52-f53de6c128bd",
+     "score": 30
+    },
+    {
+     "mbid": "cc197bad-dc9c-440d-a5b5-d52ba2e14234",
+     "score": 30
+    },
+    {
+     "mbid": "c38705f8-e105-407b-a5b6-9ad7b87747a8",
+     "score": 29
+    },
+    {
+     "mbid": "2c386253-8a97-444b-9208-d783b134a42c",
+     "score": 29
+    },
+    {
+     "mbid": "ae58b0f3-cb41-4ec8-a201-a8f8f2f0e68f",
+     "score": 29
+    },
+    {
+     "mbid": "e0140a67-e4d1-4f13-8a01-364355bee46e",
+     "score": 29
+    },
+    {
+     "mbid": "74979956-7acb-467e-8591-e285c1932a27",
+     "score": 28
+    },
+    {
+     "mbid": "c8b03190-306c-4120-bb0b-6f2ebfc06ea9",
+     "score": 27
+    },
+    {
+     "mbid": "8264722b-df00-467a-858e-5c97cda169c9",
+     "score": 27
+    },
+    {
+     "mbid": "9fff2f8a-21e6-47de-a2b8-7f449929d43f",
+     "score": 27
+    },
+    {
+     "mbid": "1e018877-f6d2-4487-8eb6-659fb389ada3",
+     "score": 26
+    },
+    {
+     "mbid": "dd3d5cef-feda-4dd4-aa15-bee252134dd6",
+     "score": 26
+    },
+    {
+     "mbid": "f82bcf78-5b69-4622-a5ef-73800768d9ac",
+     "score": 25
+    },
+    {
+     "mbid": "a03d65da-4533-4e1b-b68d-52d8199c1749",
+     "score": 25
+    },
+    {
+     "mbid": "f6beac20-5dfe-4d1f-ae02-0b0a740aafd6",
+     "score": 24
+    },
+    {
+     "mbid": "cc0b7089-c08d-4c10-b6b0-873582c17fd6",
+     "score": 24
+    },
+    {
+     "mbid": "b1e26560-60e5-4236-bbdb-9aa5a8d5ee19",
+     "score": 23
+    },
+    {
+     "mbid": "37dadb43-c093-4bc9-8b21-175901e050aa",
+     "score": 23
+    },
+    {
+     "mbid": "f4abc0b5-3f7a-4eff-8f78-ac078dbce533",
+     "score": 23
+    },
+    {
+     "mbid": "875203e1-8e58-4b86-8dcb-7190faf411c5",
+     "score": 22
+    },
+    {
+     "mbid": "9c9f1380-2516-4fc9-a3e6-f9f61941d090",
+     "score": 22
+    },
+    {
+     "mbid": "c234fa42-e6a6-443e-937e-2f4b073538a3",
+     "score": 22
+    },
+    {
+     "mbid": "a74b1b7f-71a5-4011-9441-d0b5e4122711",
+     "score": 22
+    },
+    {
+     "mbid": "d4f4a4c2-0726-449c-b100-1ee3e7ecb470",
+     "score": 21
+    },
+    {
+     "mbid": "57988953-355f-4025-b9ae-cd910d6a9ad5",
+     "score": 21
+    },
+    {
+     "mbid": "cfbc0924-0035-4d6c-8197-f024653af823",
+     "score": 21
+    },
+    {
+     "mbid": "b8a7c51f-362c-4dcb-a259-bc6e0095f0a6",
+     "score": 21
+    },
+    {
+     "mbid": "8afb628a-ab5f-405a-8759-fc03e462fe40",
+     "score": 21
+    },
+    {
+     "mbid": "b88a8ada-40da-4008-9ac5-87c38773ca09",
+     "score": 21
+    },
+    {
+     "mbid": "0a892e3b-ea20-45af-9167-391baf6cc215",
+     "score": 21
+    },
+    {
+     "mbid": "7fb57fba-a6ef-44c2-abab-2fa3bdee607e",
+     "score": 20
+    },
+    {
+     "mbid": "8bfac288-ccc5-448d-9573-c33ea2aa5c30",
+     "score": 20
+    },
+    {
+     "mbid": "80133114-6a48-422c-bad0-5469ad4aaa0d",
+     "score": 20
+    },
+    {
+     "mbid": "f59c5520-5f46-4d2c-b2c4-822eabf53419",
+     "score": 20
+    },
+    {
+     "mbid": "e520459c-dff4-491d-a6e4-c97be35e0044",
+     "score": 20
+    },
+    {
+     "mbid": "d6d45dda-2377-4faa-947b-e071efa085c0",
+     "score": 20
+    },
+    {
+     "mbid": "be389638-e74f-46a9-83d2-91ee3ce1fb0c",
+     "score": 20
+    },
+    {
+     "mbid": "fab34286-b8e1-4879-bce3-194e1358fbd2",
+     "score": 20
+    },
+    {
+     "mbid": "e4a51f17-a57b-47b1-b37b-f552d0f8e9e6",
+     "score": 19
+    },
+    {
+     "mbid": "d735497b-25f9-4503-8fb5-f50150730c18",
+     "score": 19
+    },
+    {
+     "mbid": "e0e1db18-f7ba-4dee-95ff-7ae8cf545460",
+     "score": 19
+    },
+    {
+     "mbid": "e9dc102d-0cda-4b51-bfc8-b0d9195a4ef1",
+     "score": 19
+    },
+    {
+     "mbid": "ac9a487a-d9d2-4f27-bb23-0f4686488345",
+     "score": 19
+    },
+    {
+     "mbid": "d3c82e49-3475-4f56-ae28-d6529ee10274",
+     "score": 19
+    },
+    {
+     "mbid": "9e839dc3-55f3-4492-ad0e-a1a2e84275e2",
+     "score": 18
+    },
+    {
+     "mbid": "bd13909f-1c29-4c27-a874-d4aaf27c5b1a",
+     "score": 18
+    },
+    {
+     "mbid": "e38766dc-e709-47f3-85c1-cf84857c280d",
+     "score": 18
+    },
+    {
+     "mbid": "47b295e0-e080-425d-bb57-ace174560f37",
+     "score": 18
+    },
+    {
+     "mbid": "1044c3dc-2398-4a35-86b9-821a08781219",
+     "score": 18
+    },
+    {
+     "mbid": "ce55e49a-32f4-4757-9849-bf04d06d5fcc",
+     "score": 18
+    },
+    {
+     "mbid": "e21857d5-3256-4547-afb3-4b6ded592596",
+     "score": 18
+    },
+    {
+     "mbid": "714c9959-2c0a-4475-93b3-f00cc864cb37",
+     "score": 17
+    },
+    {
+     "mbid": "7e07ffb5-c0f6-4891-a74d-a5e12a247785",
+     "score": 17
+    },
+    {
+     "mbid": "f6f2326f-6b25-4170-b89d-e235b25508e8",
+     "score": 17
+    },
+    {
+     "mbid": "31626ead-aad3-49bb-9d47-0e522b11f249",
+     "score": 17
+    },
+    {
+     "mbid": "b83bc61f-8451-4a5d-8b8e-7e9ed295e822",
+     "score": 17
+    },
+    {
+     "mbid": "b2d122f9-eadb-4930-a196-8f221eeb0c66",
+     "score": 16
+    },
+    {
+     "mbid": "e26531c7-45c5-4637-a9fe-d088b93a300f",
+     "score": 16
+    },
+    {
+     "mbid": "710e234d-e1e2-4f30-89ec-01bd71f6e4a3",
+     "score": 16
+    },
+    {
+     "mbid": "ed32ef2b-a9e6-4661-bad2-1539d9375f53",
+     "score": 16
+    },
+    {
+     "mbid": "b6b2bb8d-54a9-491f-9607-7b546023b433",
+     "score": 16
+    },
+    {
+     "mbid": "83d91898-7763-47d7-b03b-b92132375c47",
+     "score": 16
+    },
+    {
+     "mbid": "a1c8f63e-0792-4623-968f-e68eb2911394",
+     "score": 16
+    },
+    {
+     "mbid": "a0b8cb9e-7532-45fe-a74c-30e7c4009a39",
+     "score": 16
+    },
+    {
+     "mbid": "b7ffd2af-418f-4be2-bdd1-22f8b48613da",
+     "score": 16
+    },
+    {
+     "mbid": "e4bc69e2-a064-4f93-ada1-f7f209cc1cc3",
+     "score": 15
+    },
+    {
+     "mbid": "942a9807-9c1a-4a0e-a285-1fde2c5be9d1",
+     "score": 15
+    },
+    {
+     "mbid": "9a58fda3-f4ed-4080-a3a5-f457aac9fcdd",
+     "score": 15
+    },
+    {
+     "mbid": "cbfb9bcd-c5a0-4d7c-865f-2c641c171e1c",
+     "score": 15
+    },
+    {
+     "mbid": "afc362b2-f0ae-475c-aef2-f8328ff51721",
+     "score": 15
+    },
+    {
+     "mbid": "8296d738-f28e-4557-aee7-2c249b132a32",
+     "score": 15
+    },
+    {
+     "mbid": "9beb62b2-88db-4cea-801e-162cd344ee53",
+     "score": 15
+    },
+    {
+     "mbid": "a6c6897a-7415-4f8d-b5a5-3a5e05f3be67",
+     "score": 15
+    },
+    {
+     "mbid": "b202f223-9684-4e1f-939c-debe4ef257f6",
+     "score": 15
+    },
+    {
+     "mbid": "f4a31f0a-51dd-4fa7-986d-3095c40c5ed9",
+     "score": 15
+    },
+    {
+     "mbid": "8837b875-3689-4646-b3fd-d8b53815c7a8",
+     "score": 15
+    },
+    {
+     "mbid": "9ab19acf-06d9-4c92-bd5a-8c945488d45b",
+     "score": 15
+    },
+    {
+     "mbid": "4a44e05c-bb8d-4798-92db-b0310bd914ab",
+     "score": 15
+    },
+    {
+     "mbid": "8b22acd6-20e6-4463-a75c-c14b5cfdb666",
+     "score": 14
+    },
+    {
+     "mbid": "c85cfd6b-b1e9-4a50-bd55-eb725f04f7d5",
+     "score": 14
+    },
+    {
+     "mbid": "947ef7d9-5a35-4701-ba98-801f7aee7c76",
+     "score": 14
+    },
+    {
+     "mbid": "5e75e6c3-877e-4162-91d2-2b6b2ebf5c4c",
+     "score": 14
+    },
+    {
+     "mbid": "beff21d3-88c7-4ee0-8b7a-40b6db22c6d7",
+     "score": 14
+    },
+    {
+     "mbid": "73c50ea4-07d4-4e73-a3d5-c733e5783de5",
+     "score": 14
+    },
+    {
+     "mbid": "85613ba8-9589-4cd5-b42d-5b94450463d3",
+     "score": 14
+    },
+    {
+     "mbid": "8e494408-8620-4c6a-82c2-c2ca4a1e4f12",
+     "score": 14
+    },
+    {
+     "mbid": "d94b6f23-23a1-41f6-b091-8af675582ac6",
+     "score": 14
+    },
+    {
+     "mbid": "b7539c32-53e7-4908-bda3-81449c367da6",
+     "score": 14
+    },
+    {
+     "mbid": "bb44b574-5e96-49a2-81be-82f439fd8868",
+     "score": 14
+    },
+    {
+     "mbid": "f4d5cc07-3bc9-4836-9b15-88a08359bc63",
+     "score": 14
+    }
+   ]
+  }
+ },
+ "identities": {
+  "copenhell/amon-amarth-2": {
+   "name": "Amon Amarth",
+   "mbid": "5b687684-ad34-4a9f-b425-0e7aa81fbd38",
+   "status": "resolved",
+   "method": "unique",
+   "checked": "2026-12-25",
+   "validated": "2026-12-25"
+  },
+  "copenhell/angel-dust-2": {
+   "name": "Angel Dust",
+   "mbid": "0c48f429-a407-4716-af13-ca7b83ad3d07",
+   "status": "resolved",
+   "method": "legacy",
+   "checked": "2026-12-25",
+   "validated": "2026-12-25"
+  },
+  "copenhell/ashes-of-billy-2": {
+   "name": "ASHES OF BILLY",
+   "mbid": "1e1a643e-30f4-4b8b-8565-ba43a7212d82",
+   "status": "resolved",
+   "method": "unique",
+   "checked": "2026-12-25",
+   "validated": "2026-12-25"
+  },
+  "copenhell/babe-haven-2": {
+   "name": "Babe Haven",
+   "mbid": "526c63a9-842c-4d6c-9aad-e9830fe521e0",
+   "status": "resolved",
+   "method": "unique",
+   "checked": "2026-12-25",
+   "validated": "2026-12-25"
+  },
+  "copenhell/bad-breeding-2": {
+   "name": "BAD BREEDING",
+   "mbid": "d66e36e8-9b9b-46c1-aaf0-8217c1ce848a",
+   "status": "resolved",
+   "method": "unique",
+   "checked": "2026-12-25",
+   "validated": "2026-12-25"
+  },
+  "copenhell/baest-2": {
+   "name": "Baest",
+   "mbid": "44d6f863-3838-403b-800e-672707ca374f",
+   "status": "resolved",
+   "method": "legacy",
+   "checked": "2026-12-25",
+   "validated": "2026-12-25"
+  },
+  "copenhell/big-ass-truck-i-e": {
+   "name": "BIG ASS TRUCK I.E.",
+   "mbid": "b0caf649-6cbb-4279-a511-d5b5a0a31a93",
+   "status": "resolved",
+   "method": "unique",
+   "checked": "2026-12-25",
+   "validated": "2026-12-25"
+  },
+  "copenhell/bloodstain-2": {
+   "name": "Bloodstain",
+   "mbid": "0862aa58-f59e-4a6c-9c9f-daf9f9b98af1",
+   "status": "resolved",
+   "method": "legacy",
+   "checked": "2026-12-25",
+   "validated": "2026-12-25"
+  },
+  "copenhell/brutus-2": {
+   "name": "BRUTUS",
+   "mbid": "90b8f9f7-dfda-409c-a9dc-391bd0de6d8a",
+   "status": "resolved",
+   "method": "genre-context",
+   "checked": "2026-12-25",
+   "validated": "2026-12-25"
+  },
+  "copenhell/clutch-2": {
+   "name": "Clutch",
+   "mbid": "0cdb0359-5698-487d-9aae-a25fb4dcdc4d",
+   "status": "resolved",
+   "method": "unique",
+   "checked": "2026-12-25",
+   "validated": "2026-12-25"
+  },
+  "copenhell/coilguns-2": {
+   "name": "COILGUNS",
+   "mbid": "fb8365df-88ac-4715-bf2f-8757a6c847b3",
+   "status": "resolved",
+   "method": "legacy",
+   "checked": "2026-12-25",
+   "validated": "2026-12-25"
+  },
+  "copenhell/cold-culture-2": {
+   "name": "COLD CULTURE",
+   "mbid": "49e1088f-6263-4260-8f36-386934ed4f83",
+   "status": "resolved",
+   "method": "unique",
+   "checked": "2026-12-25",
+   "validated": "2026-12-25"
+  },
+  "copenhell/crocell-2": {
+   "name": "CROCELL",
+   "mbid": "3ea25c8f-4366-4ec0-9c03-ab15a70e133e",
+   "status": "resolved",
+   "method": "unique",
+   "checked": "2026-12-25",
+   "validated": "2026-12-25"
+  },
+  "copenhell/cryptopsy": {
+   "name": "Cryptopsy",
+   "mbid": "756af95c-8793-4546-a93f-f3581b5b1c8d",
+   "status": "resolved",
+   "method": "legacy",
+   "checked": "2026-12-25",
+   "validated": "2026-12-25"
+  },
+  "copenhell/d-a-d-2": {
+   "name": "D-A-D",
+   "mbid": "47f94b87-c184-4a9a-9f17-7c4e7e5abeff",
+   "status": "resolved",
+   "method": "unique",
+   "checked": "2026-12-25",
+   "validated": "2026-12-25"
+  },
+  "copenhell/dread-witch-2": {
+   "name": "DREAD WITCH",
+   "mbid": "adb3fd2a-5094-45ac-9585-9b9522dd148c",
+   "status": "resolved",
+   "method": "unique",
+   "checked": "2026-12-25",
+   "validated": "2026-12-25"
+  },
+  "copenhell/faith-no-more-2": {
+   "name": "Faith No More",
+   "mbid": "b15ebd71-a252-417d-9e1c-3e6863da68f8",
+   "status": "resolved",
+   "method": "legacy",
+   "checked": "2026-12-25",
+   "validated": "2026-12-25"
+  },
+  "copenhell/feral-nature-2": {
+   "name": "FERAL NATURE",
+   "mbid": "089ffac7-9fe1-4c44-ac9c-27dee0701099",
+   "status": "resolved",
+   "method": "unique",
+   "checked": "2026-12-25",
+   "validated": "2026-12-25"
+  },
+  "copenhell/feuerschwanz": {
+   "name": "Feuerschwanz",
+   "mbid": "107fe9d9-903d-4bdc-ba88-d1df3c2fa32c",
+   "status": "resolved",
+   "method": "legacy",
+   "checked": "2026-12-25",
+   "validated": "2026-12-25"
+  },
+  "copenhell/fu-manchu-2": {
+   "name": "Fu Manchu",
+   "mbid": "f96de591-5dae-41da-855b-eb387d88d7d4",
+   "status": "resolved",
+   "method": "unique",
+   "checked": "2026-12-25",
+   "validated": "2026-12-25"
+  },
+  "copenhell/guttural-disgorge-2": {
+   "name": "GUTTURAL DISGORGE",
+   "mbid": "da7aad69-6646-4770-bdde-91828349879c",
+   "status": "resolved",
+   "method": "unique",
+   "checked": "2026-12-25",
+   "validated": "2026-12-25"
+  },
+  "copenhell/gwar-2": {
+   "name": "Gwar",
+   "mbid": "f7ccd53a-234c-4800-8d1b-21b201bad1de",
+   "status": "resolved",
+   "method": "unique",
+   "checked": "2026-12-25",
+   "validated": "2026-12-25"
+  },
+  "copenhell/haywire-2": {
+   "name": "Haywire",
+   "mbid": "07cfc39d-7915-4085-bb33-09729e454739",
+   "status": "resolved",
+   "method": "genre-context",
+   "checked": "2026-12-25",
+   "validated": "2026-12-25"
+  },
+  "copenhell/home-front": {
+   "name": "Home Front",
+   "mbid": "61fe64d2-983d-487c-bcb8-1e2fe07a1c98",
+   "status": "resolved",
+   "method": "unique",
+   "checked": "2026-12-25",
+   "validated": "2026-12-25"
+  },
+  "copenhell/humanitys-last-breath-2": {
+   "name": "Humanity’s Last Breath",
+   "mbid": "f2883c50-5a86-46f4-9f94-6567cc0a07f1",
+   "status": "resolved",
+   "method": "unique",
+   "checked": "2026-12-25",
+   "validated": "2026-12-25"
+  },
+  "copenhell/i-prevail-2": {
+   "name": "I Prevail",
+   "mbid": "1921c28c-ec61-4725-8e35-38dd656f7923",
+   "status": "resolved",
+   "method": "legacy",
+   "checked": "2026-12-25",
+   "validated": "2026-12-25"
+  },
+  "copenhell/judas-priest-2": {
+   "name": "Judas Priest",
+   "mbid": "6b335658-22c8-485d-93de-0bc29a1d0349",
+   "status": "resolved",
+   "method": "unique",
+   "checked": "2026-12-25",
+   "validated": "2026-12-25"
+  },
+  "copenhell/kanonenfieber-2": {
+   "name": "Kanonenfieber",
+   "mbid": "b0016af8-3953-47ce-b865-475a770d7b17",
+   "status": "resolved",
+   "method": "unique",
+   "checked": "2026-12-25",
+   "validated": "2026-12-25"
+  },
+  "copenhell/kansas": {
+   "name": "Kansas",
+   "mbid": "69689acf-d9cd-4d20-a972-47db4ed51b1a",
+   "status": "resolved",
+   "method": "unique",
+   "checked": "2026-12-25",
+   "validated": "2026-12-25"
+  },
+  "copenhell/king-yosef-2": {
+   "name": "King Yosef",
+   "mbid": "ae6242d8-40a6-4934-973d-ca9603c2c253",
+   "status": "resolved",
+   "method": "legacy",
+   "checked": "2026-12-25",
+   "validated": "2026-12-25"
+  },
+  "copenhell/kroyer": {
+   "name": "KRØYER",
+   "mbid": "155c8121-dba6-4846-a23b-b76413e1acc2",
+   "status": "resolved",
+   "method": "unique",
+   "checked": "2026-12-25",
+   "validated": "2026-12-25"
+  },
+  "copenhell/ladrones-2": {
+   "name": "Ladrones",
+   "mbid": "dc09e796-ef63-4aae-838c-ac1157155893",
+   "status": "resolved",
+   "method": "genre-context",
+   "checked": "2026-12-25",
+   "validated": "2026-12-25"
+  },
+  "copenhell/lynyrd-skynyrd-2": {
+   "name": "Lynyrd Skynyrd",
+   "mbid": "c544ed4d-2390-4442-a83e-1ea2883b09c8",
+   "status": "resolved",
+   "method": "unique",
+   "checked": "2026-12-25",
+   "validated": "2026-12-25"
+  },
+  "copenhell/motionless-in-white-2": {
+   "name": "Motionless in White",
+   "mbid": "1c5b9bd6-76e8-4fe7-a6df-3bc0b5a452cc",
+   "status": "resolved",
+   "method": "unique",
+   "checked": "2026-12-25",
+   "validated": "2026-12-25"
+  },
+  "copenhell/netherwilds": {
+   "name": "NETHERWILDS",
+   "mbid": "875ac2b8-22a4-468f-9b7d-7a10302d3d31",
+   "status": "resolved",
+   "method": "unique",
+   "checked": "2026-12-25",
+   "validated": "2026-12-25"
+  },
+  "copenhell/nile": {
+   "name": "Nile",
+   "mbid": "adc68a50-38ee-456d-927e-715cbf74c0d5",
+   "status": "resolved",
+   "method": "unique",
+   "checked": "2026-12-25",
+   "validated": "2026-12-25"
+  },
+  "copenhell/ondt-blod-2": {
+   "name": "Ondt Blod",
+   "mbid": "fd908341-de7d-4944-bb41-bfcbb712d9c3",
+   "status": "resolved",
+   "method": "unique",
+   "checked": "2026-12-25",
+   "validated": "2026-12-25"
+  },
+  "copenhell/onslaught": {
+   "name": "Onslaught",
+   "mbid": "faa76524-c57c-4303-843e-925f5aa02f87",
+   "status": "resolved",
+   "method": "legacy",
+   "checked": "2026-12-25",
+   "validated": "2026-12-25"
+  },
+  "copenhell/orbit-culture-2": {
+   "name": "Orbit Culture",
+   "mbid": "c4f8b170-36cf-4774-bbe9-8d93d204a681",
+   "status": "resolved",
+   "method": "unique",
+   "checked": "2026-12-25",
+   "validated": "2026-12-25"
+  },
+  "copenhell/paradise-lost": {
+   "name": "Paradise Lost",
+   "mbid": "10bf95b6-30e3-44f1-817f-45762cdc0de0",
+   "status": "resolved",
+   "method": "unique",
+   "checked": "2026-12-25",
+   "validated": "2026-12-25"
+  },
+  "copenhell/parkway-drive": {
+   "name": "Parkway Drive",
+   "mbid": "a436dd02-0549-4c91-b608-df451217fdeb",
+   "status": "resolved",
+   "method": "unique",
+   "checked": "2026-12-25",
+   "validated": "2026-12-25"
+  },
+  "copenhell/pierce-the-veil-2": {
+   "name": "Pierce the Veil",
+   "mbid": "8ed919fb-eaee-45a1-ba99-b3ede9ca5f1d",
+   "status": "resolved",
+   "method": "unique",
+   "checked": "2026-12-25",
+   "validated": "2026-12-25"
+  },
+  "copenhell/pintglass-2": {
+   "name": "PINTGLASS",
+   "mbid": "dbc02dcd-c533-4d25-9605-742657d3f1ec",
+   "status": "resolved",
+   "method": "unique",
+   "checked": "2026-12-25",
+   "validated": "2026-12-25"
+  },
+  "copenhell/primus": {
+   "name": "Primus",
+   "mbid": "84dc4f23-c0b8-4fe1-bbca-a3993ddc8fc2",
+   "status": "resolved",
+   "method": "unique",
+   "checked": "2026-12-25",
+   "validated": "2026-12-25"
+  },
+  "copenhell/raunchy-2": {
+   "name": "Raunchy",
+   "mbid": "72c81780-1f0f-482c-88c5-6e80788a36f7",
+   "status": "resolved",
+   "method": "unique",
+   "checked": "2026-12-25",
+   "validated": "2026-12-25"
+  },
+  "copenhell/sevendust": {
+   "name": "Sevendust",
+   "mbid": "52b9e109-44a0-45eb-a197-226c4abab232",
+   "status": "resolved",
+   "method": "unique",
+   "checked": "2026-12-25",
+   "validated": "2026-12-25"
+  },
+  "copenhell/showing-teeth": {
+   "name": "SHOWING TEETH",
+   "mbid": "4af64db6-0182-4538-800c-bece70ae3a2a",
+   "status": "resolved",
+   "method": "unique",
+   "checked": "2026-12-25",
+   "validated": "2026-12-25"
+  },
+  "copenhell/split-dogs": {
+   "name": "SPLIT DOGS",
+   "mbid": "7f2b6721-2d04-40e6-b442-47c0c092fcfb",
+   "status": "resolved",
+   "method": "legacy",
+   "checked": "2026-12-25",
+   "validated": "2026-12-25"
+  },
+  "copenhell/static-x-2": {
+   "name": "Static-X",
+   "mbid": "8ac9e35c-e92d-4030-99ef-ba4127b1555c",
+   "status": "resolved",
+   "method": "unique",
+   "checked": "2026-12-25",
+   "validated": "2026-12-25"
+  },
+  "copenhell/sublime": {
+   "name": "SUBLIME",
+   "mbid": "95f5b748-d370-47fe-85bd-0af2dc450bc0",
+   "status": "resolved",
+   "method": "unique",
+   "checked": "2026-12-25",
+   "validated": "2026-12-25"
+  },
+  "copenhell/sunken-2": {
+   "name": "SUNKEN",
+   "mbid": "e8c079c6-6bc2-44b8-97e0-2c28c36c4f9d",
+   "status": "resolved",
+   "method": "genre-context",
+   "checked": "2026-12-25",
+   "validated": "2026-12-25"
+  },
+  "copenhell/tear-dungeon-2": {
+   "name": "TEAR DUNGEON",
+   "mbid": "82053240-b1d5-417a-aa0b-2df8999dbc4f",
+   "status": "resolved",
+   "method": "legacy",
+   "checked": "2026-12-25",
+   "validated": "2026-12-25"
+  },
+  "copenhell/the-barbarians-of-california-2": {
+   "name": "The Barbarians of California",
+   "mbid": "2f6cf231-c233-406a-bf30-76d0fc4cfe66",
+   "status": "resolved",
+   "method": "unique",
+   "checked": "2026-12-25",
+   "validated": "2026-12-25"
+  },
+  "copenhell/the-dark-fm": {
+   "name": "THE DARK.FM",
+   "mbid": "1dddf6a2-2f46-4fce-8894-0462f6a08dad",
+   "status": "resolved",
+   "method": "unique",
+   "checked": "2026-12-25",
+   "validated": "2026-12-25"
+  },
+  "copenhell/the-mainliners": {
+   "name": "THE MAINLINERS",
+   "mbid": "60cf217e-0e7b-424c-9a79-7e290265b21a",
+   "status": "resolved",
+   "method": "legacy",
+   "checked": "2026-12-25",
+   "validated": "2026-12-25"
+  },
+  "copenhell/vidnet-2": {
+   "name": "VIDNET",
+   "mbid": "9c423cc9-451f-4b1b-9751-2e201c08787a",
+   "status": "resolved",
+   "method": "unique",
+   "checked": "2026-12-25",
+   "validated": "2026-12-25"
+  },
+  "copenhell/watain-2": {
+   "name": "Watain",
+   "mbid": "8c51b06d-b678-4bbf-aeac-7295dfb69d13",
+   "status": "resolved",
+   "method": "unique",
+   "checked": "2026-12-25",
+   "validated": "2026-12-25"
+  },
+  "copenhell/wind-rose": {
+   "name": "Wind Rose",
+   "mbid": "592b488d-dd42-4d9a-a343-d7ca4f69d0bb",
+   "status": "resolved",
+   "method": "unique",
+   "checked": "2026-12-25",
+   "validated": "2026-12-25"
+  },
+  "copenhell/wyatt-e": {
+   "name": "WYATT E.",
+   "mbid": "3432cfdf-9d9a-4e0f-b561-2e6882db84da",
+   "status": "resolved",
+   "method": "unique",
+   "checked": "2026-12-25",
+   "validated": "2026-12-25"
+  },
+  "copenhell/xcomm": {
+   "name": "XCOMM",
+   "mbid": "b530627f-0b03-4fae-a972-435d26c90e7c",
+   "status": "resolved",
+   "method": "unique",
+   "checked": "2026-12-25",
+   "validated": "2026-12-25"
+  },
+  "roskilde/454": {
+   "name": "454",
+   "mbid": "fbc87e6f-e9ee-47b6-ae59-abea98a40680",
+   "status": "resolved",
+   "method": "genre-context",
+   "checked": "2026-12-25",
+   "validated": "2026-12-25"
+  },
+  "roskilde/adela": {
+   "name": "ADÉLA",
+   "mbid": "f40856e6-079f-4a0a-916e-9e6a5e04f646",
+   "status": "resolved",
+   "method": "unique",
+   "checked": "2026-12-25",
+   "validated": "2026-12-25"
+  },
+  "roskilde/annika": {
+   "name": "Annika",
+   "mbid": "37bdcd7f-a45b-429f-82b9-7817acfd46c6",
+   "status": "resolved",
+   "method": "genre-context",
+   "checked": "2026-12-25",
+   "validated": "2026-12-25"
+  },
+  "roskilde/atarashii-gakko": {
+   "name": "Atarashii Gakko!",
+   "mbid": null,
+   "status": "no-mbid",
+   "checked": "2026-12-25"
+  },
+  "roskilde/bed": {
+   "name": "bed",
+   "mbid": null,
+   "status": "ambiguous",
+   "checked": "2026-12-25",
+   "candidates": [
+    {
+     "mbid": "e6bf68c6-fbf5-4664-b2a4-26d98d74c12c",
+     "name": "Bed",
+     "disambiguation": "French band",
+     "fit": 0
+    },
+    {
+     "mbid": "6c9331b4-40cd-4e18-9b21-d0bb3b7bb4a0",
+     "name": "bēd",
+     "disambiguation": "Californian Indie band",
+     "fit": 0
+    },
+    {
+     "mbid": "054ef592-37a7-454c-acb6-04bc471fc91d",
+     "name": "Bed.",
+     "disambiguation": "Portland Band",
+     "fit": 0
+    },
+    {
+     "mbid": "639ed604-3e0b-4db4-8158-b6862275f486",
+     "name": "bed",
+     "disambiguation": "Japanese rock band",
+     "fit": 0
+    },
+    {
+     "mbid": "23f353f5-0340-4869-883e-5b8d49a180f6",
+     "name": "BED",
+     "disambiguation": "Jazz group",
+     "fit": 0
+    }
+   ]
+  },
+  "roskilde/billie-eilish": {
+   "name": "Billie Eilish",
+   "mbid": "f4abc0b5-3f7a-4eff-8f78-ac078dbce533",
+   "status": "resolved",
+   "method": "unique",
+   "checked": "2026-12-25",
+   "validated": "2026-12-25"
+  },
+  "roskilde/caroline-polachek": {
+   "name": "Caroline Polachek",
+   "mbid": "d8f43dc5-4613-48ac-8c23-a62b82f8c67a",
+   "status": "resolved",
+   "method": "unique",
+   "checked": "2026-12-25",
+   "validated": "2026-12-25"
+  },
+  "roskilde/celso-pina": {
+   "name": "Celso Piña",
+   "mbid": "2367fff3-4d28-4a3a-bae5-769186b85a1d",
+   "status": "resolved",
+   "method": "unique",
+   "checked": "2026-12-25",
+   "validated": "2026-12-25"
+  },
+  "roskilde/denzel-curry": {
+   "name": "Denzel Curry",
+   "mbid": "5f95440d-7737-4a36-9bcf-c05337f7129b",
+   "status": "resolved",
+   "method": "unique",
+   "checked": "2026-12-25",
+   "validated": "2026-12-25"
+  },
+  "roskilde/dinosaur-jr": {
+   "name": "Dinosaur Jr.",
+   "mbid": "77c167d2-4965-4421-830a-9815e4956475",
+   "status": "resolved",
+   "method": "unique",
+   "checked": "2026-12-25",
+   "validated": "2026-12-25"
+  },
+  "roskilde/drain": {
+   "name": "DRAIN",
+   "mbid": "9b0a6218-d0ad-4131-8c80-53b8f78913ee",
+   "status": "resolved",
+   "method": "genre-context",
+   "checked": "2026-12-25",
+   "validated": "2026-12-25"
+  },
+  "roskilde/emma-sehested-hoeg": {
+   "name": "Emma Sehested Høeg",
+   "mbid": "a9555c39-3e7e-4f18-9883-b8c9b2d1d5b8",
+   "status": "resolved",
+   "method": "unique",
+   "checked": "2026-12-25",
+   "validated": "2026-12-25"
+  },
+  "roskilde/ezra-collective": {
+   "name": "Ezra Collective",
+   "mbid": "d51acca9-a88b-4f5c-a2fe-f069de70ca1d",
+   "status": "resolved",
+   "method": "unique",
+   "checked": "2026-12-25",
+   "validated": "2026-12-25"
+  },
+  "roskilde/feeble-little-horse": {
+   "name": "feeble little horse",
+   "mbid": "56252a59-5731-4a3b-96d2-fea7fe88a5d6",
+   "status": "resolved",
+   "method": "unique",
+   "checked": "2026-12-25",
+   "validated": "2026-12-25"
+  },
+  "roskilde/g-jones-b2b-eprom": {
+   "name": "G Jones B2B Eprom",
+   "mbid": null,
+   "status": "no-mbid",
+   "checked": "2026-12-25"
+  },
+  "roskilde/hekt": {
+   "name": "Hekt",
+   "mbid": "177a4baa-9033-4bc2-8d00-15dbb80dbe6f",
+   "status": "resolved",
+   "method": "legacy",
+   "checked": "2026-12-25",
+   "validated": "2026-12-25"
+  },
+  "roskilde/icekiid": {
+   "name": "ICEKIID",
+   "mbid": "583ca604-3a1d-4692-bce1-1659c9a00773",
+   "status": "resolved",
+   "method": "unique",
+   "checked": "2026-12-25",
+   "validated": "2026-12-25"
+  },
+  "roskilde/james-k": {
+   "name": "james K",
+   "mbid": "1b1ecf77-6435-4c3f-9570-9ae941112ade",
+   "status": "resolved",
+   "method": "genre-context",
+   "checked": "2026-12-25",
+   "validated": "2026-12-25"
+  },
+  "roskilde/jay-mitta": {
+   "name": "Jay Mitta",
+   "mbid": "4fe5b990-7bcf-4023-b77b-3e4535daa652",
+   "status": "resolved",
+   "method": "legacy",
+   "checked": "2026-12-25",
+   "validated": "2026-12-25"
+  },
+  "roskilde/john-glacier": {
+   "name": "John Glacier",
+   "mbid": "34ebe14b-113c-4004-9625-77cb6b13b27d",
+   "status": "resolved",
+   "method": "unique",
+   "checked": "2026-12-25",
+   "validated": "2026-12-25"
+  },
+  "roskilde/jump-source": {
+   "name": "Jump Source",
+   "mbid": "d50fd0c2-ea32-4fb2-b27a-a89e4d3501cd",
+   "status": "resolved",
+   "method": "unique",
+   "checked": "2026-12-25",
+   "validated": "2026-12-25"
+  },
+  "roskilde/karpe": {
+   "name": "Karpe",
+   "mbid": "7d809463-4fc4-4042-8b51-5e2e87a93dc5",
+   "status": "resolved",
+   "method": "genre-context",
+   "checked": "2026-12-25",
+   "validated": "2026-12-25"
+  },
+  "roskilde/kelsey-lu": {
+   "name": "Kelsey Lu",
+   "mbid": "b5970f40-4de3-43fc-9dad-e9b160b3db04",
+   "status": "resolved",
+   "method": "legacy",
+   "checked": "2026-12-25",
+   "validated": "2026-12-25"
+  },
+  "roskilde/konvent": {
+   "name": "Konvent",
+   "mbid": "fd909c71-b54f-4e9d-bbf7-b2f53abf6142",
+   "status": "resolved",
+   "method": "genre-context",
+   "checked": "2026-12-25",
+   "validated": "2026-12-25"
+  },
+  "roskilde/kundo": {
+   "name": "Kundo",
+   "mbid": null,
+   "status": "ambiguous",
+   "checked": "2026-12-25",
+   "candidates": [
+    {
+     "mbid": "5c0ae43e-667b-4f13-90eb-f2a8e22209af",
+     "name": "Kundo",
+     "disambiguation": "Danish Rapper",
+     "fit": 0
+    },
+    {
+     "mbid": "c4e37277-daa6-4728-b722-9842d1924054",
+     "name": "Kundo",
+     "disambiguation": "American Dj/Producer, Facundo Quiroga",
+     "fit": 0
+    }
+   ]
+  },
+  "roskilde/lambrini-girls": {
+   "name": "Lambrini Girls",
+   "mbid": "4eeea7eb-7554-48cb-9e50-c26d434ed9ef",
+   "status": "resolved",
+   "method": "unique",
+   "checked": "2026-12-25",
+   "validated": "2026-12-25"
+  },
+  "roskilde/liim": {
+   "name": "Liim",
+   "mbid": "9ca74a20-5011-4031-a390-9fbbe4d9155d",
+   "status": "resolved",
+   "method": "unique",
+   "checked": "2026-12-25",
+   "validated": "2026-12-25"
+  },
+  "roskilde/marstein": {
+   "name": "Marstein",
+   "mbid": "64dba024-3c85-4741-bd90-56aaa8509861",
+   "status": "resolved",
+   "method": "legacy",
+   "checked": "2026-12-25",
+   "validated": "2026-12-25"
+  },
+  "roskilde/mekdes": {
+   "name": "Mekdes",
+   "mbid": "7935a7ed-9908-47aa-a61d-1e617a1986de",
+   "status": "resolved",
+   "method": "unique",
+   "checked": "2026-12-25",
+   "validated": "2026-12-25"
+  },
+  "roskilde/muna": {
+   "name": "MUNA",
+   "mbid": "19991eaf-c64b-4db7-bc06-12cade54bfe5",
+   "status": "resolved",
+   "method": "legacy",
+   "checked": "2026-12-25",
+   "validated": "2026-12-25"
+  },
+  "roskilde/neurosis": {
+   "name": "Neurosis",
+   "mbid": "a9416fb3-4d28-4575-abae-f0d160be83ed",
+   "status": "resolved",
+   "method": "unique",
+   "checked": "2026-12-25",
+   "validated": "2026-12-25"
+  },
+  "roskilde/nu-jazz": {
+   "name": "Nu Jazz",
+   "mbid": "d326527b-35c4-4b66-8ba7-f329de1360a1",
+   "status": "resolved",
+   "method": "legacy",
+   "checked": "2026-12-25",
+   "validated": "2026-12-25"
+  },
+  "roskilde/patti-smith": {
+   "name": "Patti Smith",
+   "mbid": "d135874d-9cae-4fef-97e3-36acbd9f5a26",
+   "status": "resolved",
+   "method": "unique",
+   "checked": "2026-12-25",
+   "validated": "2026-12-25"
+  },
+  "roskilde/picture": {
+   "name": "Picture",
+   "mbid": null,
+   "status": "ambiguous",
+   "checked": "2026-12-25",
+   "candidates": [
+    {
+     "mbid": "0fbad19c-2b5a-4909-b338-bb354bb3b059",
+     "name": "Picture",
+     "disambiguation": "Dutch heavy metal band",
+     "fit": 0
+    },
+    {
+     "mbid": "7c52dc5d-9c3e-4abc-a313-5ed9977d3476",
+     "name": "Picture",
+     "disambiguation": "Danish minimal techno producer Natal Zaks",
+     "fit": 0
+    },
+    {
+     "mbid": "5c60f0b2-187a-44ba-bed5-4d204c146d63",
+     "name": "Picture",
+     "disambiguation": "David Kyhlberg",
+     "fit": 0
+    },
+    {
+     "mbid": "1fb877e0-45f1-4239-b4ac-846e15b77924",
+     "name": "Picture",
+     "disambiguation": "Nashville group with track \"Evolution\"",
+     "fit": 0
+    }
+   ]
+  },
+  "roskilde/pond": {
+   "name": "Pond",
+   "mbid": "69ac44f7-c80d-47b4-9bc8-fcc758d209e6",
+   "status": "resolved",
+   "method": "legacy",
+   "checked": "2026-12-25",
+   "validated": "2026-12-25"
+  },
+  "roskilde/portrayal-of-guilt": {
+   "name": "Portrayal of Guilt",
+   "mbid": "0f3f7357-73d3-42a3-81a5-b359bc4e8a56",
+   "status": "resolved",
+   "method": "unique",
+   "checked": "2026-12-25",
+   "validated": "2026-12-25"
+  },
+  "roskilde/prostitute": {
+   "name": "Prostitute",
+   "mbid": "0dcd4b84-8c8d-4aab-92bb-2c59cba111ae",
+   "status": "resolved",
+   "method": "genre-context",
+   "checked": "2026-12-25",
+   "validated": "2026-12-25"
+  },
+  "roskilde/putumayo": {
+   "name": "Putumayo",
+   "mbid": "2a59f0de-6fae-44de-b79d-e8a4dc959245",
+   "status": "resolved",
+   "method": "legacy",
+   "checked": "2026-12-25",
+   "validated": "2026-12-25"
+  },
+  "roskilde/rigmor": {
+   "name": "Rigmor",
+   "mbid": null,
+   "status": "ambiguous",
+   "checked": "2026-12-25",
+   "candidates": [
+    {
+     "mbid": "b791fb17-8dc4-4910-b5f6-25036f0e81da",
+     "name": "Rigmor",
+     "disambiguation": "",
+     "fit": 0
+    },
+    {
+     "mbid": "4680dbff-fc4e-4446-acf9-4c96e26c6ae5",
+     "name": "Rigmor",
+     "disambiguation": "Danish indie band",
+     "fit": 0
+    }
+   ]
+  },
+  "roskilde/suki-waterhouse": {
+   "name": "Suki Waterhouse",
+   "mbid": "8389ff77-a7a4-4ba4-bf1b-17ded47d41a1",
+   "status": "resolved",
+   "method": "unique",
+   "checked": "2026-12-25",
+   "validated": "2026-12-25"
+  },
+  "roskilde/tame-impala": {
+   "name": "Tame Impala",
+   "mbid": "63aa26c3-d59b-4da4-84ac-716b54f1ef4d",
+   "status": "resolved",
+   "method": "unique",
+   "checked": "2026-12-25",
+   "validated": "2026-12-25"
+  },
+  "roskilde/the-avalanches": {
+   "name": "The Avalanches",
+   "mbid": "a6623d39-2d8e-4f70-8242-0a9553b91e50",
+   "status": "resolved",
+   "method": "legacy",
+   "checked": "2026-12-25",
+   "validated": "2026-12-25"
+  },
+  "roskilde/the-war-on-drugs": {
+   "name": "The War On Drugs",
+   "mbid": "87b9b3b8-ab93-426c-a200-4012d667a626",
+   "status": "resolved",
+   "method": "unique",
+   "checked": "2026-12-25",
+   "validated": "2026-12-25"
+  },
+  "roskilde/thundercat": {
+   "name": "Thundercat",
+   "mbid": "044fd265-79dd-43eb-afc4-8b20becf7e17",
+   "status": "resolved",
+   "method": "legacy",
+   "checked": "2026-12-25",
+   "validated": "2026-12-25"
+  },
+  "roskilde/twisted-teens": {
+   "name": "Twisted Teens",
+   "mbid": "c97b7cfb-3637-4cc7-a7c5-470f79a20a9d",
+   "status": "resolved",
+   "method": "legacy",
+   "checked": "2026-12-25",
+   "validated": "2026-12-25"
+  },
+  "roskilde/underscores": {
+   "name": "underscores",
+   "mbid": "ab1a3f85-e0ea-470a-af5c-175447ae774c",
+   "status": "resolved",
+   "method": "unique",
+   "checked": "2026-12-25",
+   "validated": "2026-12-25"
+  },
+  "roskilde/untitled-halo": {
+   "name": "untitled (halo)",
+   "mbid": "defc7b30-587a-4d8d-b405-f8ae5bc70789",
+   "status": "resolved",
+   "method": "unique",
+   "checked": "2026-12-25",
+   "validated": "2026-12-25"
+  },
+  "roskilde/violet-grohl": {
+   "name": "Violet Grohl",
+   "mbid": "c17f32b5-66fc-4d73-99c9-2085201ff9a6",
+   "status": "resolved",
+   "method": "unique",
+   "checked": "2026-12-25",
+   "validated": "2026-12-25"
+  },
+  "roskilde/westside-cowboy": {
+   "name": "Westside Cowboy",
+   "mbid": "243e9a4d-f824-4ec2-8967-09907f954c56",
+   "status": "resolved",
+   "method": "unique",
+   "checked": "2026-12-25",
+   "validated": "2026-12-25"
+  },
+  "roskilde/yeison-landero": {
+   "name": "YEISON LANDERO",
+   "mbid": "ae2e44a8-42b4-4e5f-8534-dda012d73cf7",
+   "status": "resolved",
+   "method": "unique",
+   "checked": "2026-12-25",
+   "validated": "2026-12-25"
+  }
+ },
+ "artists": {
+  "5b687684-ad34-4a9f-b425-0e7aa81fbd38": {
+   "checked": "2026-12-25",
+   "name": "Amon Amarth",
+   "genres": [
+    {
+     "name": "melodic death metal",
+     "count": 27
+    },
+    {
+     "name": "death metal",
+     "count": 9
+    },
+    {
+     "name": "metal",
+     "count": 6
+    },
+    {
+     "name": "viking metal",
+     "count": 4
+    }
    ]
   },
   "0c48f429-a407-4716-af13-ca7b83ad3d07": {
    "checked": "2026-12-25",
-   "list": [
-    "power metal",
-    "progressive metal",
-    "speed metal",
-    "thrash metal",
-    "heavy metal",
-    "pop"
+   "name": "Angel Dust",
+   "genres": [
+    {
+     "name": "power metal",
+     "count": 2
+    },
+    {
+     "name": "progressive metal",
+     "count": 2
+    },
+    {
+     "name": "speed metal",
+     "count": 2
+    },
+    {
+     "name": "thrash metal",
+     "count": 2
+    },
+    {
+     "name": "heavy metal",
+     "count": 1
+    },
+    {
+     "name": "pop",
+     "count": 1
+    },
+    {
+     "name": "r&b",
+     "count": 1
+    },
+    {
+     "name": "rock",
+     "count": 1
+    }
    ]
   },
   "1e1a643e-30f4-4b8b-8565-ba43a7212d82": {
    "checked": "2026-12-25",
-   "list": [
-    "alternative rock",
-    "heavy metal",
-    "post-grunge"
+   "name": "Ashes of Billy",
+   "genres": [
+    {
+     "name": "alternative rock",
+     "count": 1
+    },
+    {
+     "name": "heavy metal",
+     "count": 1
+    },
+    {
+     "name": "post-grunge",
+     "count": 1
+    }
    ]
   },
   "526c63a9-842c-4d6c-9aad-e9830fe521e0": {
    "checked": "2026-12-25",
-   "list": []
+   "name": "Babe Haven",
+   "genres": []
   },
   "d66e36e8-9b9b-46c1-aaf0-8217c1ce848a": {
    "checked": "2026-12-25",
-   "list": [
-    "hardcore punk",
-    "noise rock"
+   "name": "Bad Breeding",
+   "genres": [
+    {
+     "name": "hardcore punk",
+     "count": 2
+    },
+    {
+     "name": "noise rock",
+     "count": 1
+    }
    ]
   },
   "44d6f863-3838-403b-800e-672707ca374f": {
    "checked": "2026-12-25",
-   "list": [
-    "death metal"
+   "name": "Baest",
+   "genres": [
+    {
+     "name": "death metal",
+     "count": 1
+    }
    ]
   },
   "b0caf649-6cbb-4279-a511-d5b5a0a31a93": {
    "checked": "2026-12-25",
-   "list": [
-    "beatdown hardcore",
-    "metal",
-    "metalcore"
+   "name": "BIG ASS TRUCK I.E.",
+   "genres": [
+    {
+     "name": "beatdown hardcore",
+     "count": 1
+    },
+    {
+     "name": "metal",
+     "count": 1
+    },
+    {
+     "name": "metalcore",
+     "count": 1
+    }
    ]
   },
   "0862aa58-f59e-4a6c-9c9f-daf9f9b98af1": {
    "checked": "2026-12-25",
-   "list": [
-    "hard rock",
-    "heavy metal",
-    "metal",
-    "thrash metal"
+   "name": "Bloodstain",
+   "genres": [
+    {
+     "name": "hard rock",
+     "count": 1
+    },
+    {
+     "name": "heavy metal",
+     "count": 1
+    },
+    {
+     "name": "metal",
+     "count": 1
+    },
+    {
+     "name": "thrash metal",
+     "count": 1
+    }
    ]
   },
   "90b8f9f7-dfda-409c-a9dc-391bd0de6d8a": {
    "checked": "2026-12-25",
-   "list": [
-    "post-hardcore",
-    "post-metal",
-    "post-rock"
+   "name": "Brutus",
+   "genres": [
+    {
+     "name": "post-hardcore",
+     "count": 4
+    },
+    {
+     "name": "post-metal",
+     "count": 2
+    },
+    {
+     "name": "post-rock",
+     "count": 2
+    }
    ]
   },
   "0cdb0359-5698-487d-9aae-a25fb4dcdc4d": {
    "checked": "2026-12-25",
-   "list": [
-    "hard rock",
-    "stoner rock",
-    "blues rock",
-    "rock"
+   "name": "Clutch",
+   "genres": [
+    {
+     "name": "hard rock",
+     "count": 5
+    },
+    {
+     "name": "stoner rock",
+     "count": 4
+    },
+    {
+     "name": "blues rock",
+     "count": 2
+    },
+    {
+     "name": "rock",
+     "count": 2
+    }
    ]
   },
   "fb8365df-88ac-4715-bf2f-8757a6c847b3": {
    "checked": "2026-12-25",
-   "list": [
-    "mathcore",
-    "post-hardcore",
-    "sludge metal"
+   "name": "Coilguns",
+   "genres": [
+    {
+     "name": "mathcore",
+     "count": 1
+    },
+    {
+     "name": "post-hardcore",
+     "count": 1
+    },
+    {
+     "name": "sludge metal",
+     "count": 1
+    }
    ]
   },
   "49e1088f-6263-4260-8f36-386934ed4f83": {
    "checked": "2026-12-25",
-   "list": []
+   "name": "Cold Culture",
+   "genres": []
   },
   "3ea25c8f-4366-4ec0-9c03-ab15a70e133e": {
    "checked": "2026-12-25",
-   "list": [
-    "death metal",
-    "melodic death metal"
+   "name": "Crocell",
+   "genres": [
+    {
+     "name": "death metal",
+     "count": 1
+    },
+    {
+     "name": "melodic death metal",
+     "count": 1
+    }
    ]
   },
   "756af95c-8793-4546-a93f-f3581b5b1c8d": {
    "checked": "2026-12-25",
-   "list": [
-    "technical death metal",
-    "brutal death metal",
-    "death metal",
-    "deathcore",
-    "metal"
+   "name": "Cryptopsy",
+   "genres": [
+    {
+     "name": "technical death metal",
+     "count": 8
+    },
+    {
+     "name": "brutal death metal",
+     "count": 6
+    },
+    {
+     "name": "death metal",
+     "count": 2
+    },
+    {
+     "name": "deathcore",
+     "count": 1
+    },
+    {
+     "name": "metal",
+     "count": 1
+    }
    ]
   },
   "47f94b87-c184-4a9a-9f17-7c4e7e5abeff": {
    "checked": "2026-12-25",
-   "list": [
-    "hard rock",
-    "blues",
-    "blues rock",
-    "rock"
+   "name": "D‐A‐D",
+   "genres": [
+    {
+     "name": "hard rock",
+     "count": 4
+    },
+    {
+     "name": "blues",
+     "count": 1
+    },
+    {
+     "name": "blues rock",
+     "count": 1
+    },
+    {
+     "name": "rock",
+     "count": 1
+    }
    ]
   },
   "adb3fd2a-5094-45ac-9585-9b9522dd148c": {
    "checked": "2026-12-25",
-   "list": [
-    "doom metal",
-    "metal",
-    "sludge metal"
+   "name": "Dread Witch",
+   "genres": [
+    {
+     "name": "doom metal",
+     "count": 1
+    },
+    {
+     "name": "metal",
+     "count": 1
+    },
+    {
+     "name": "sludge metal",
+     "count": 1
+    }
    ]
   },
   "b15ebd71-a252-417d-9e1c-3e6863da68f8": {
    "checked": "2026-12-25",
-   "list": [
-    "alternative metal",
-    "alternative rock",
-    "funk metal",
-    "experimental",
-    "metal",
-    "post-punk"
+   "name": "Faith No More",
+   "genres": [
+    {
+     "name": "alternative metal",
+     "count": 20
+    },
+    {
+     "name": "alternative rock",
+     "count": 14
+    },
+    {
+     "name": "funk metal",
+     "count": 10
+    },
+    {
+     "name": "experimental",
+     "count": 5
+    },
+    {
+     "name": "metal",
+     "count": 4
+    },
+    {
+     "name": "post-punk",
+     "count": 3
+    }
    ]
   },
   "089ffac7-9fe1-4c44-ac9c-27dee0701099": {
    "checked": "2026-12-25",
-   "list": []
+   "name": "Feral Nature",
+   "genres": []
   },
   "107fe9d9-903d-4bdc-ba88-d1df3c2fa32c": {
    "checked": "2026-12-25",
-   "list": [
-    "folk rock",
-    "medieval rock",
-    "folk metal",
-    "medieval metal"
+   "name": "Feuerschwanz",
+   "genres": [
+    {
+     "name": "folk rock",
+     "count": 2
+    },
+    {
+     "name": "medieval rock",
+     "count": 2
+    },
+    {
+     "name": "folk metal",
+     "count": 1
+    },
+    {
+     "name": "medieval metal",
+     "count": 1
+    }
    ]
   },
   "f96de591-5dae-41da-855b-eb387d88d7d4": {
    "checked": "2026-12-25",
-   "list": [
-    "stoner rock",
-    "desert rock",
-    "hard rock",
-    "rock"
+   "name": "Fu Manchu",
+   "genres": [
+    {
+     "name": "stoner rock",
+     "count": 3
+    },
+    {
+     "name": "desert rock",
+     "count": 1
+    },
+    {
+     "name": "hard rock",
+     "count": 1
+    },
+    {
+     "name": "rock",
+     "count": 1
+    }
    ]
   },
   "da7aad69-6646-4770-bdde-91828349879c": {
    "checked": "2026-12-25",
-   "list": [
-    "brutal death metal"
+   "name": "Guttural Disgorge",
+   "genres": [
+    {
+     "name": "brutal death metal",
+     "count": 1
+    }
    ]
   },
   "f7ccd53a-234c-4800-8d1b-21b201bad1de": {
    "checked": "2026-12-25",
-   "list": [
-    "metal",
-    "comedy rock",
-    "hardcore punk",
-    "thrash metal",
-    "heavy metal"
+   "name": "GWAR",
+   "genres": [
+    {
+     "name": "metal",
+     "count": 4
+    },
+    {
+     "name": "comedy rock",
+     "count": 3
+    },
+    {
+     "name": "hardcore punk",
+     "count": 3
+    },
+    {
+     "name": "thrash metal",
+     "count": 3
+    },
+    {
+     "name": "heavy metal",
+     "count": 2
+    }
    ]
   },
   "9b28f7ce-ba5b-4220-b1f3-ebaa9e2d1b70": {
    "checked": "2026-12-25",
-   "list": [
-    "hardcore punk",
-    "oi",
-    "punk",
-    "street punk"
+   "name": "Haywire",
+   "genres": [
+    {
+     "name": "hardcore punk",
+     "count": 2
+    },
+    {
+     "name": "oi",
+     "count": 1
+    },
+    {
+     "name": "punk",
+     "count": 1
+    },
+    {
+     "name": "street punk",
+     "count": 1
+    }
    ]
   },
   "61fe64d2-983d-487c-bcb8-1e2fe07a1c98": {
    "checked": "2026-12-25",
-   "list": [
-    "post-punk",
-    "punk"
+   "name": "Home Front",
+   "genres": [
+    {
+     "name": "post-punk",
+     "count": 1
+    },
+    {
+     "name": "punk",
+     "count": 1
+    }
    ]
   },
   "f2883c50-5a86-46f4-9f94-6567cc0a07f1": {
    "checked": "2026-12-25",
-   "list": [
-    "deathcore",
-    "djent",
-    "progressive metal"
+   "name": "Humanity’s Last Breath",
+   "genres": [
+    {
+     "name": "deathcore",
+     "count": 4
+    },
+    {
+     "name": "djent",
+     "count": 1
+    },
+    {
+     "name": "progressive metal",
+     "count": 1
+    }
    ]
   },
   "1921c28c-ec61-4725-8e35-38dd656f7923": {
    "checked": "2026-12-25",
-   "list": [
-    "metalcore",
-    "alternative metal",
-    "post-hardcore",
-    "hard rock",
-    "metal",
-    "nu metal"
+   "name": "I Prevail",
+   "genres": [
+    {
+     "name": "metalcore",
+     "count": 6
+    },
+    {
+     "name": "alternative metal",
+     "count": 3
+    },
+    {
+     "name": "post-hardcore",
+     "count": 3
+    },
+    {
+     "name": "hard rock",
+     "count": 2
+    },
+    {
+     "name": "metal",
+     "count": 2
+    },
+    {
+     "name": "nu metal",
+     "count": 2
+    },
+    {
+     "name": "rock",
+     "count": 2
+    },
+    {
+     "name": "melodic metalcore",
+     "count": 1
+    }
    ]
   },
   "6b335658-22c8-485d-93de-0bc29a1d0349": {
    "checked": "2026-12-25",
-   "list": [
-    "heavy metal",
-    "nwobhm",
-    "metal",
-    "hard rock",
-    "classic rock",
-    "speed metal"
+   "name": "Judas Priest",
+   "genres": [
+    {
+     "name": "heavy metal",
+     "count": 30
+    },
+    {
+     "name": "nwobhm",
+     "count": 6
+    },
+    {
+     "name": "metal",
+     "count": 5
+    },
+    {
+     "name": "hard rock",
+     "count": 2
+    },
+    {
+     "name": "classic rock",
+     "count": 1
+    },
+    {
+     "name": "speed metal",
+     "count": 1
+    }
    ]
   },
   "b0016af8-3953-47ce-b865-475a770d7b17": {
    "checked": "2026-12-25",
-   "list": [
-    "black metal",
-    "death metal",
-    "melodic black metal",
-    "blackened death metal"
+   "name": "Kanonenfieber",
+   "genres": [
+    {
+     "name": "black metal",
+     "count": 8
+    },
+    {
+     "name": "death metal",
+     "count": 6
+    },
+    {
+     "name": "melodic black metal",
+     "count": 4
+    },
+    {
+     "name": "blackened death metal",
+     "count": 3
+    }
    ]
   },
   "69689acf-d9cd-4d20-a972-47db4ed51b1a": {
    "checked": "2026-12-25",
-   "list": [
-    "progressive rock",
-    "hard rock",
-    "rock",
-    "symphonic prog",
-    "aor",
-    "symphonic rock"
+   "name": "Kansas",
+   "genres": [
+    {
+     "name": "progressive rock",
+     "count": 10
+    },
+    {
+     "name": "hard rock",
+     "count": 4
+    },
+    {
+     "name": "rock",
+     "count": 4
+    },
+    {
+     "name": "symphonic prog",
+     "count": 3
+    },
+    {
+     "name": "aor",
+     "count": 2
+    },
+    {
+     "name": "symphonic rock",
+     "count": 2
+    },
+    {
+     "name": "art rock",
+     "count": 1
+    },
+    {
+     "name": "classic rock",
+     "count": 1
+    }
    ]
   },
   "ae6242d8-40a6-4934-973d-ca9603c2c253": {
    "checked": "2026-12-25",
-   "list": [
-    "electronic"
+   "name": "King Yosef",
+   "genres": [
+    {
+     "name": "electronic",
+     "count": 1
+    }
    ]
   },
   "155c8121-dba6-4846-a23b-b76413e1acc2": {
    "checked": "2026-12-25",
-   "list": []
+   "name": "Krøyer",
+   "genres": []
   },
   "dc09e796-ef63-4aae-838c-ac1157155893": {
    "checked": "2026-12-25",
-   "list": [
-    "garage punk"
+   "name": "Ladrones",
+   "genres": [
+    {
+     "name": "garage punk",
+     "count": 1
+    }
    ]
   },
   "c544ed4d-2390-4442-a83e-1ea2883b09c8": {
    "checked": "2026-12-25",
-   "list": [
-    "southern rock",
-    "hard rock",
-    "rock",
-    "blues rock",
-    "classic rock",
-    "acoustic rock"
+   "name": "Lynyrd Skynyrd",
+   "genres": [
+    {
+     "name": "southern rock",
+     "count": 13
+    },
+    {
+     "name": "hard rock",
+     "count": 10
+    },
+    {
+     "name": "rock",
+     "count": 6
+    },
+    {
+     "name": "blues rock",
+     "count": 2
+    },
+    {
+     "name": "classic rock",
+     "count": 2
+    },
+    {
+     "name": "acoustic rock",
+     "count": 1
+    },
+    {
+     "name": "boogie rock",
+     "count": 1
+    },
+    {
+     "name": "country",
+     "count": 1
+    }
    ]
   },
   "1c5b9bd6-76e8-4fe7-a6df-3bc0b5a452cc": {
    "checked": "2026-12-25",
-   "list": [
-    "metalcore",
-    "industrial metal",
-    "gothic metal",
-    "alternative metal",
-    "metal",
-    "nu metal"
+   "name": "Motionless in White",
+   "genres": [
+    {
+     "name": "metalcore",
+     "count": 11
+    },
+    {
+     "name": "industrial metal",
+     "count": 6
+    },
+    {
+     "name": "gothic metal",
+     "count": 5
+    },
+    {
+     "name": "alternative metal",
+     "count": 3
+    },
+    {
+     "name": "metal",
+     "count": 3
+    },
+    {
+     "name": "nu metal",
+     "count": 3
+    },
+    {
+     "name": "post-hardcore",
+     "count": 2
+    },
+    {
+     "name": "electronic",
+     "count": 1
+    }
    ]
   },
   "875ac2b8-22a4-468f-9b7d-7a10302d3d31": {
    "checked": "2026-12-25",
-   "list": [
-    "avant-garde metal",
-    "doom metal",
-    "metal"
+   "name": "Netherwilds",
+   "genres": [
+    {
+     "name": "avant-garde metal",
+     "count": 1
+    },
+    {
+     "name": "doom metal",
+     "count": 1
+    },
+    {
+     "name": "metal",
+     "count": 1
+    }
    ]
   },
   "adc68a50-38ee-456d-927e-715cbf74c0d5": {
    "checked": "2026-12-25",
-   "list": [
-    "technical death metal",
-    "death metal",
-    "brutal death metal",
-    "metal"
+   "name": "Nile",
+   "genres": [
+    {
+     "name": "technical death metal",
+     "count": 11
+    },
+    {
+     "name": "death metal",
+     "count": 7
+    },
+    {
+     "name": "brutal death metal",
+     "count": 6
+    },
+    {
+     "name": "metal",
+     "count": 2
+    }
    ]
   },
   "fd908341-de7d-4944-bb41-bfcbb712d9c3": {
    "checked": "2026-12-25",
-   "list": []
+   "name": "Ondt Blod",
+   "genres": []
   },
   "faa76524-c57c-4303-843e-925f5aa02f87": {
    "checked": "2026-12-25",
-   "list": [
-    "thrash metal",
-    "metal",
-    "punk",
-    "hardcore punk",
-    "punk rock"
+   "name": "Onslaught",
+   "genres": [
+    {
+     "name": "thrash metal",
+     "count": 4
+    },
+    {
+     "name": "metal",
+     "count": 2
+    },
+    {
+     "name": "punk",
+     "count": 2
+    },
+    {
+     "name": "hardcore punk",
+     "count": 1
+    },
+    {
+     "name": "punk rock",
+     "count": 1
+    }
    ]
   },
   "c4f8b170-36cf-4774-bbe9-8d93d204a681": {
    "checked": "2026-12-25",
-   "list": [
-    "melodic death metal",
-    "groove metal",
-    "death metal"
+   "name": "Orbit Culture",
+   "genres": [
+    {
+     "name": "melodic death metal",
+     "count": 11
+    },
+    {
+     "name": "groove metal",
+     "count": 8
+    },
+    {
+     "name": "death metal",
+     "count": 7
+    }
    ]
   },
   "10bf95b6-30e3-44f1-817f-45762cdc0de0": {
    "checked": "2026-12-25",
-   "list": [
-    "gothic metal",
-    "doom metal",
-    "death-doom metal",
-    "metal",
-    "death metal",
-    "gothic rock"
+   "name": "Paradise Lost",
+   "genres": [
+    {
+     "name": "gothic metal",
+     "count": 15
+    },
+    {
+     "name": "doom metal",
+     "count": 8
+    },
+    {
+     "name": "death-doom metal",
+     "count": 5
+    },
+    {
+     "name": "metal",
+     "count": 5
+    },
+    {
+     "name": "death metal",
+     "count": 3
+    },
+    {
+     "name": "gothic rock",
+     "count": 2
+    }
    ]
   },
   "a436dd02-0549-4c91-b608-df451217fdeb": {
    "checked": "2026-12-25",
-   "list": [
-    "metalcore"
+   "name": "Parkway Drive",
+   "genres": [
+    {
+     "name": "metalcore",
+     "count": 7
+    }
    ]
   },
   "8ed919fb-eaee-45a1-ba99-b3ede9ca5f1d": {
    "checked": "2026-12-25",
-   "list": [
-    "post-hardcore",
-    "easycore",
-    "emo",
-    "melodic hardcore",
-    "rock",
-    "screamo"
+   "name": "Pierce the Veil",
+   "genres": [
+    {
+     "name": "post-hardcore",
+     "count": 6
+    },
+    {
+     "name": "easycore",
+     "count": 3
+    },
+    {
+     "name": "emo",
+     "count": 2
+    },
+    {
+     "name": "melodic hardcore",
+     "count": 2
+    },
+    {
+     "name": "rock",
+     "count": 2
+    },
+    {
+     "name": "screamo",
+     "count": 2
+    },
+    {
+     "name": "alternative rock",
+     "count": 1
+    },
+    {
+     "name": "experimental rock",
+     "count": 1
+    }
    ]
   },
   "dbc02dcd-c533-4d25-9605-742657d3f1ec": {
    "checked": "2026-12-25",
-   "list": []
+   "name": "Pintglass",
+   "genres": []
   },
   "84dc4f23-c0b8-4fe1-bbca-a3993ddc8fc2": {
    "checked": "2026-12-25",
-   "list": [
-    "funk metal",
-    "alternative rock",
-    "funk rock",
-    "rock"
+   "name": "Primus",
+   "genres": [
+    {
+     "name": "funk metal",
+     "count": 8
+    },
+    {
+     "name": "alternative rock",
+     "count": 7
+    },
+    {
+     "name": "funk rock",
+     "count": 2
+    },
+    {
+     "name": "rock",
+     "count": 2
+    }
    ]
   },
   "72c81780-1f0f-482c-88c5-6e80788a36f7": {
    "checked": "2026-12-25",
-   "list": [
-    "alternative metal",
-    "groove metal",
-    "heavy metal",
-    "industrial metal",
-    "melodic death metal",
-    "metal"
+   "name": "Raunchy",
+   "genres": [
+    {
+     "name": "alternative metal",
+     "count": 1
+    },
+    {
+     "name": "groove metal",
+     "count": 1
+    },
+    {
+     "name": "heavy metal",
+     "count": 1
+    },
+    {
+     "name": "industrial metal",
+     "count": 1
+    },
+    {
+     "name": "melodic death metal",
+     "count": 1
+    },
+    {
+     "name": "metal",
+     "count": 1
+    },
+    {
+     "name": "metalcore",
+     "count": 1
+    }
    ]
   },
   "52b9e109-44a0-45eb-a197-226c4abab232": {
    "checked": "2026-12-25",
-   "list": [
-    "nu metal",
-    "alternative metal",
-    "hard rock",
-    "heavy metal"
+   "name": "Sevendust",
+   "genres": [
+    {
+     "name": "nu metal",
+     "count": 6
+    },
+    {
+     "name": "alternative metal",
+     "count": 3
+    },
+    {
+     "name": "hard rock",
+     "count": 3
+    },
+    {
+     "name": "heavy metal",
+     "count": 1
+    }
    ]
   },
   "4af64db6-0182-4538-800c-bece70ae3a2a": {
    "checked": "2026-12-25",
-   "list": [
-    "metalcore",
-    "deathcore",
-    "metal",
-    "screamo"
+   "name": "Showing Teeth",
+   "genres": [
+    {
+     "name": "metalcore",
+     "count": 2
+    },
+    {
+     "name": "deathcore",
+     "count": 1
+    },
+    {
+     "name": "metal",
+     "count": 1
+    },
+    {
+     "name": "screamo",
+     "count": 1
+    }
    ]
   },
   "7f2b6721-2d04-40e6-b442-47c0c092fcfb": {
    "checked": "2026-12-25",
-   "list": [
-    "punk"
+   "name": "Split Dogs",
+   "genres": [
+    {
+     "name": "punk",
+     "count": 1
+    }
    ]
   },
   "8ac9e35c-e92d-4030-99ef-ba4127b1555c": {
    "checked": "2026-12-25",
-   "list": [
-    "industrial metal",
-    "nu metal",
-    "alternative metal",
-    "industrial",
-    "metal",
-    "alternative rock"
+   "name": "Static‐X",
+   "genres": [
+    {
+     "name": "industrial metal",
+     "count": 7
+    },
+    {
+     "name": "nu metal",
+     "count": 4
+    },
+    {
+     "name": "alternative metal",
+     "count": 2
+    },
+    {
+     "name": "industrial",
+     "count": 2
+    },
+    {
+     "name": "metal",
+     "count": 2
+    },
+    {
+     "name": "alternative rock",
+     "count": 1
+    },
+    {
+     "name": "rock",
+     "count": 1
+    }
    ]
   },
   "95f5b748-d370-47fe-85bd-0af2dc450bc0": {
    "checked": "2026-12-25",
-   "list": [
-    "ska punk",
-    "ska",
-    "reggae",
-    "rock",
-    "alternative rock",
-    "dub"
+   "name": "Sublime",
+   "genres": [
+    {
+     "name": "ska punk",
+     "count": 6
+    },
+    {
+     "name": "ska",
+     "count": 4
+    },
+    {
+     "name": "reggae",
+     "count": 3
+    },
+    {
+     "name": "rock",
+     "count": 3
+    },
+    {
+     "name": "alternative rock",
+     "count": 2
+    },
+    {
+     "name": "dub",
+     "count": 2
+    },
+    {
+     "name": "punk rock",
+     "count": 2
+    },
+    {
+     "name": "alternative pop",
+     "count": 1
+    }
    ]
   },
   "e8c079c6-6bc2-44b8-97e0-2c28c36c4f9d": {
    "checked": "2026-12-25",
-   "list": [
-    "atmospheric black metal",
-    "black metal"
+   "name": "Sunken",
+   "genres": [
+    {
+     "name": "atmospheric black metal",
+     "count": 5
+    },
+    {
+     "name": "black metal",
+     "count": 2
+    }
    ]
   },
   "82053240-b1d5-417a-aa0b-2df8999dbc4f": {
    "checked": "2026-12-25",
-   "list": []
+   "name": "Tear Dungeon",
+   "genres": []
   },
   "2f6cf231-c233-406a-bf30-76d0fc4cfe66": {
    "checked": "2026-12-25",
-   "list": [
-    "hardcore punk",
-    "punk",
-    "rock"
+   "name": "The Barbarians of California",
+   "genres": [
+    {
+     "name": "hardcore punk",
+     "count": 1
+    },
+    {
+     "name": "punk",
+     "count": 1
+    },
+    {
+     "name": "rock",
+     "count": 1
+    }
    ]
   },
   "1dddf6a2-2f46-4fce-8894-0462f6a08dad": {
    "checked": "2026-12-25",
-   "list": []
+   "name": "THE DARK.FM",
+   "genres": []
   },
   "60cf217e-0e7b-424c-9a79-7e290265b21a": {
    "checked": "2026-12-25",
-   "list": [
-    "punk",
-    "punk rock"
+   "name": "The Mainliners",
+   "genres": [
+    {
+     "name": "punk",
+     "count": 1
+    },
+    {
+     "name": "punk rock",
+     "count": 1
+    }
    ]
   },
   "9c423cc9-451f-4b1b-9751-2e201c08787a": {
    "checked": "2026-12-25",
-   "list": []
+   "name": "Vidnet",
+   "genres": []
   },
   "8c51b06d-b678-4bbf-aeac-7295dfb69d13": {
    "checked": "2026-12-25",
-   "list": [
-    "black metal"
+   "name": "Watain",
+   "genres": [
+    {
+     "name": "black metal",
+     "count": 7
+    }
    ]
   },
   "592b488d-dd42-4d9a-a343-d7ca4f69d0bb": {
    "checked": "2026-12-25",
-   "list": [
-    "power metal",
-    "folk metal",
-    "heavy metal"
+   "name": "Wind Rose",
+   "genres": [
+    {
+     "name": "power metal",
+     "count": 4
+    },
+    {
+     "name": "folk metal",
+     "count": 2
+    },
+    {
+     "name": "heavy metal",
+     "count": 1
+    }
    ]
   },
   "3432cfdf-9d9a-4e0f-b561-2e6882db84da": {
    "checked": "2026-12-25",
-   "list": [
-    "doom metal",
-    "drone",
-    "post-metal",
-    "post-rock"
+   "name": "Wyatt E.",
+   "genres": [
+    {
+     "name": "doom metal",
+     "count": 1
+    },
+    {
+     "name": "drone",
+     "count": 1
+    },
+    {
+     "name": "post-metal",
+     "count": 1
+    },
+    {
+     "name": "post-rock",
+     "count": 1
+    }
    ]
   },
   "b530627f-0b03-4fae-a972-435d26c90e7c": {
    "checked": "2026-12-25",
-   "list": [
-    "hardcore punk",
-    "punk"
+   "name": "XCOMM",
+   "genres": [
+    {
+     "name": "hardcore punk",
+     "count": 2
+    },
+    {
+     "name": "punk",
+     "count": 1
+    }
    ]
   },
   "f40856e6-079f-4a0a-916e-9e6a5e04f646": {
    "checked": "2026-12-25",
-   "list": [
-    "pop",
-    "dance-pop",
-    "electronic",
-    "singer-songwriter"
+   "name": "ADÉLA",
+   "genres": [
+    {
+     "name": "pop",
+     "count": 4
+    },
+    {
+     "name": "dance-pop",
+     "count": 2
+    },
+    {
+     "name": "electronic",
+     "count": 2
+    },
+    {
+     "name": "singer-songwriter",
+     "count": 1
+    }
+   ]
+  },
+  "37bdcd7f-a45b-429f-82b9-7817acfd46c6": {
+   "checked": "2026-12-25",
+   "name": "Annika",
+   "genres": [
+    {
+     "name": "pop",
+     "count": 1
+    }
    ]
   },
   "f4abc0b5-3f7a-4eff-8f78-ac078dbce533": {
    "checked": "2026-12-25",
-   "list": [
-    "electropop",
-    "alternative pop",
-    "pop",
-    "alternative r&b",
-    "art pop",
-    "bedroom pop"
+   "name": "Billie Eilish",
+   "genres": [
+    {
+     "name": "electropop",
+     "count": 12
+    },
+    {
+     "name": "alternative pop",
+     "count": 11
+    },
+    {
+     "name": "pop",
+     "count": 9
+    },
+    {
+     "name": "alternative r&b",
+     "count": 5
+    },
+    {
+     "name": "art pop",
+     "count": 4
+    },
+    {
+     "name": "bedroom pop",
+     "count": 3
+    },
+    {
+     "name": "contemporary r&b",
+     "count": 3
+    },
+    {
+     "name": "indie pop",
+     "count": 3
+    }
    ]
   },
   "2367fff3-4d28-4a3a-bae5-769186b85a1d": {
    "checked": "2026-12-25",
-   "list": [
-    "cumbia",
-    "cumbia sonidera",
-    "latin",
-    "cumbia colombiana",
-    "vallenato"
+   "name": "Celso Piña",
+   "genres": [
+    {
+     "name": "cumbia",
+     "count": 3
+    },
+    {
+     "name": "cumbia sonidera",
+     "count": 3
+    },
+    {
+     "name": "latin",
+     "count": 3
+    },
+    {
+     "name": "cumbia colombiana",
+     "count": 1
+    },
+    {
+     "name": "vallenato",
+     "count": 1
+    }
    ]
   },
   "5f95440d-7737-4a36-9bcf-c05337f7129b": {
    "checked": "2026-12-25",
-   "list": [
-    "hip hop",
-    "trap",
-    "hardcore hip hop",
-    "conscious hip hop",
-    "southern hip hop",
-    "cloud rap"
+   "name": "Denzel Curry",
+   "genres": [
+    {
+     "name": "hip hop",
+     "count": 8
+    },
+    {
+     "name": "trap",
+     "count": 6
+    },
+    {
+     "name": "hardcore hip hop",
+     "count": 4
+    },
+    {
+     "name": "conscious hip hop",
+     "count": 3
+    },
+    {
+     "name": "southern hip hop",
+     "count": 3
+    },
+    {
+     "name": "cloud rap",
+     "count": 1
+    },
+    {
+     "name": "memphis rap",
+     "count": 1
+    },
+    {
+     "name": "trap metal",
+     "count": 1
+    }
    ]
   },
   "77c167d2-4965-4421-830a-9815e4956475": {
    "checked": "2026-12-25",
-   "list": [
-    "alternative rock",
-    "indie rock",
-    "noise rock",
-    "new wave",
-    "rock"
+   "name": "Dinosaur Jr.",
+   "genres": [
+    {
+     "name": "alternative rock",
+     "count": 5
+    },
+    {
+     "name": "indie rock",
+     "count": 5
+    },
+    {
+     "name": "noise rock",
+     "count": 2
+    },
+    {
+     "name": "new wave",
+     "count": 1
+    },
+    {
+     "name": "rock",
+     "count": 1
+    }
    ]
   },
   "9b0a6218-d0ad-4131-8c80-53b8f78913ee": {
    "checked": "2026-12-25",
-   "list": [
-    "hardcore punk",
-    "crossover thrash",
-    "metalcore",
-    "thrash metal",
-    "thrashcore"
+   "name": "DRAIN",
+   "genres": [
+    {
+     "name": "hardcore punk",
+     "count": 2
+    },
+    {
+     "name": "crossover thrash",
+     "count": 1
+    },
+    {
+     "name": "metalcore",
+     "count": 1
+    },
+    {
+     "name": "thrash metal",
+     "count": 1
+    },
+    {
+     "name": "thrashcore",
+     "count": 1
+    }
    ]
   },
   "a9555c39-3e7e-4f18-9883-b8c9b2d1d5b8": {
    "checked": "2026-12-25",
-   "list": []
+   "name": "Emma Sehested Høeg",
+   "genres": []
   },
   "d51acca9-a88b-4f5c-a2fe-f069de70ca1d": {
    "checked": "2026-12-25",
-   "list": [
-    "afrobeat",
-    "jazz",
-    "calypso",
-    "grime",
-    "hip hop",
-    "reggae"
+   "name": "Ezra Collective",
+   "genres": [
+    {
+     "name": "afrobeat",
+     "count": 5
+    },
+    {
+     "name": "jazz",
+     "count": 5
+    },
+    {
+     "name": "calypso",
+     "count": 1
+    },
+    {
+     "name": "grime",
+     "count": 1
+    },
+    {
+     "name": "hip hop",
+     "count": 1
+    },
+    {
+     "name": "reggae",
+     "count": 1
+    },
+    {
+     "name": "soul",
+     "count": 1
+    },
+    {
+     "name": "world fusion",
+     "count": 1
+    }
    ]
   },
   "56252a59-5731-4a3b-96d2-fea7fe88a5d6": {
    "checked": "2026-12-25",
-   "list": [
-    "indie rock",
-    "noise pop",
-    "post-punk",
-    "shoegaze"
+   "name": "feeble little horse",
+   "genres": [
+    {
+     "name": "indie rock",
+     "count": 2
+    },
+    {
+     "name": "noise pop",
+     "count": 1
+    },
+    {
+     "name": "post-punk",
+     "count": 1
+    },
+    {
+     "name": "shoegaze",
+     "count": 1
+    }
    ]
   },
   "177a4baa-9033-4bc2-8d00-15dbb80dbe6f": {
    "checked": "2026-12-25",
-   "list": []
+   "name": "Hekt",
+   "genres": []
   },
   "583ca604-3a1d-4692-bce1-1659c9a00773": {
    "checked": "2026-12-25",
-   "list": []
+   "name": "ICEKIID",
+   "genres": []
   },
   "1b1ecf77-6435-4c3f-9570-9ae941112ade": {
    "checked": "2026-12-25",
-   "list": [
-    "electronic"
+   "name": "james K",
+   "genres": [
+    {
+     "name": "electronic",
+     "count": 1
+    }
    ]
   },
   "4fe5b990-7bcf-4023-b77b-3e4535daa652": {
    "checked": "2026-12-25",
-   "list": []
+   "name": "Jay Mitta",
+   "genres": []
   },
   "34ebe14b-113c-4004-9625-77cb6b13b27d": {
    "checked": "2026-12-25",
-   "list": [
-    "abstract hip hop",
-    "cloud rap",
-    "dance",
-    "electronica",
-    "experimental hip hop",
-    "glitch hop"
+   "name": "John Glacier",
+   "genres": [
+    {
+     "name": "abstract hip hop",
+     "count": 1
+    },
+    {
+     "name": "cloud rap",
+     "count": 1
+    },
+    {
+     "name": "dance",
+     "count": 1
+    },
+    {
+     "name": "electronica",
+     "count": 1
+    },
+    {
+     "name": "experimental hip hop",
+     "count": 1
+    },
+    {
+     "name": "glitch hop",
+     "count": 1
+    },
+    {
+     "name": "hip hop",
+     "count": 1
+    },
+    {
+     "name": "house",
+     "count": 1
+    }
    ]
   },
   "d50fd0c2-ea32-4fb2-b27a-a89e4d3501cd": {
    "checked": "2026-12-25",
-   "list": [
-    "electronic"
+   "name": "Jump Source",
+   "genres": [
+    {
+     "name": "electronic",
+     "count": 1
+    }
    ]
   },
   "b5970f40-4de3-43fc-9dad-e9b160b3db04": {
    "checked": "2026-12-25",
-   "list": []
+   "name": "Kelsey Lu",
+   "genres": []
   },
   "fd909c71-b54f-4e9d-bbf7-b2f53abf6142": {
    "checked": "2026-12-25",
-   "list": [
-    "doom metal",
-    "death metal",
-    "death-doom metal",
-    "metal"
+   "name": "Konvent",
+   "genres": [
+    {
+     "name": "doom metal",
+     "count": 3
+    },
+    {
+     "name": "death metal",
+     "count": 2
+    },
+    {
+     "name": "death-doom metal",
+     "count": 1
+    },
+    {
+     "name": "metal",
+     "count": 1
+    }
    ]
   },
   "4eeea7eb-7554-48cb-9e50-c26d434ed9ef": {
    "checked": "2026-12-25",
-   "list": [
-    "punk",
-    "punk rock",
-    "riot grrrl",
-    "garage punk",
-    "post-punk",
-    "rock"
+   "name": "Lambrini Girls",
+   "genres": [
+    {
+     "name": "punk",
+     "count": 4
+    },
+    {
+     "name": "punk rock",
+     "count": 3
+    },
+    {
+     "name": "riot grrrl",
+     "count": 2
+    },
+    {
+     "name": "garage punk",
+     "count": 1
+    },
+    {
+     "name": "post-punk",
+     "count": 1
+    },
+    {
+     "name": "rock",
+     "count": 1
+    }
    ]
   },
   "9ca74a20-5011-4031-a390-9fbbe4d9155d": {
    "checked": "2026-12-25",
-   "list": [
-    "hip hop"
+   "name": "Liim",
+   "genres": [
+    {
+     "name": "hip hop",
+     "count": 1
+    }
    ]
   },
   "64dba024-3c85-4741-bd90-56aaa8509861": {
    "checked": "2026-12-25",
-   "list": [
-    "pop rap"
+   "name": "Marstein",
+   "genres": [
+    {
+     "name": "pop rap",
+     "count": 1
+    }
    ]
   },
   "7935a7ed-9908-47aa-a61d-1e617a1986de": {
    "checked": "2026-12-25",
-   "list": []
+   "name": "Mekdes",
+   "genres": []
   },
   "19991eaf-c64b-4db7-bc06-12cade54bfe5": {
    "checked": "2026-12-25",
-   "list": [
-    "pop",
-    "indie pop",
-    "pop rock"
+   "name": "MUNA",
+   "genres": [
+    {
+     "name": "pop",
+     "count": 3
+    },
+    {
+     "name": "indie pop",
+     "count": 1
+    },
+    {
+     "name": "pop rock",
+     "count": 1
+    }
    ]
   },
   "a9416fb3-4d28-4575-abae-f0d160be83ed": {
    "checked": "2026-12-25",
-   "list": [
-    "sludge metal",
-    "atmospheric sludge metal",
-    "post-metal"
+   "name": "Neurosis",
+   "genres": [
+    {
+     "name": "sludge metal",
+     "count": 11
+    },
+    {
+     "name": "atmospheric sludge metal",
+     "count": 7
+    },
+    {
+     "name": "post-metal",
+     "count": 7
+    }
    ]
   },
   "d326527b-35c4-4b66-8ba7-f329de1360a1": {
    "checked": "2026-12-25",
-   "list": []
+   "name": "Nu Jazz",
+   "genres": []
   },
   "d135874d-9cae-4fef-97e3-36acbd9f5a26": {
    "checked": "2026-12-25",
-   "list": [
-    "art rock",
-    "proto-punk",
-    "garage rock",
-    "rock",
-    "punk rock",
-    "singer-songwriter"
+   "name": "Patti Smith",
+   "genres": [
+    {
+     "name": "art rock",
+     "count": 5
+    },
+    {
+     "name": "proto-punk",
+     "count": 5
+    },
+    {
+     "name": "garage rock",
+     "count": 4
+    },
+    {
+     "name": "rock",
+     "count": 4
+    },
+    {
+     "name": "punk rock",
+     "count": 3
+    },
+    {
+     "name": "singer-songwriter",
+     "count": 3
+    },
+    {
+     "name": "glam rock",
+     "count": 2
+    },
+    {
+     "name": "pop rock",
+     "count": 2
+    }
    ]
   },
   "69ac44f7-c80d-47b4-9bc8-fcc758d209e6": {
    "checked": "2026-12-25",
-   "list": [
-    "psychedelic rock",
-    "psychedelic pop",
-    "synth-pop"
+   "name": "Pond",
+   "genres": [
+    {
+     "name": "psychedelic rock",
+     "count": 5
+    },
+    {
+     "name": "psychedelic pop",
+     "count": 1
+    },
+    {
+     "name": "synth-pop",
+     "count": 1
+    }
    ]
   },
   "0f3f7357-73d3-42a3-81a5-b359bc4e8a56": {
    "checked": "2026-12-25",
-   "list": [
-    "black metal",
-    "screamo",
-    "metal"
+   "name": "portrayal of guilt",
+   "genres": [
+    {
+     "name": "black metal",
+     "count": 4
+    },
+    {
+     "name": "screamo",
+     "count": 3
+    },
+    {
+     "name": "metal",
+     "count": 2
+    }
    ]
   },
   "0dcd4b84-8c8d-4aab-92bb-2c59cba111ae": {
    "checked": "2026-12-25",
-   "list": [
-    "noise rock",
-    "post-punk"
+   "name": "Prostitute",
+   "genres": [
+    {
+     "name": "noise rock",
+     "count": 2
+    },
+    {
+     "name": "post-punk",
+     "count": 2
+    }
    ]
   },
   "2a59f0de-6fae-44de-b79d-e8a4dc959245": {
    "checked": "2026-12-25",
-   "list": []
+   "name": "Putumayo",
+   "genres": []
   },
   "8389ff77-a7a4-4ba4-bf1b-17ded47d41a1": {
    "checked": "2026-12-25",
-   "list": [
-    "indie pop",
-    "pop rock",
-    "singer-songwriter",
-    "alternative country",
-    "alternative pop",
-    "chamber pop"
+   "name": "Suki Waterhouse",
+   "genres": [
+    {
+     "name": "indie pop",
+     "count": 3
+    },
+    {
+     "name": "pop rock",
+     "count": 3
+    },
+    {
+     "name": "singer-songwriter",
+     "count": 2
+    },
+    {
+     "name": "alternative country",
+     "count": 1
+    },
+    {
+     "name": "alternative pop",
+     "count": 1
+    },
+    {
+     "name": "chamber pop",
+     "count": 1
+    },
+    {
+     "name": "chillwave",
+     "count": 1
+    },
+    {
+     "name": "dream pop",
+     "count": 1
+    }
    ]
   },
   "63aa26c3-d59b-4da4-84ac-716b54f1ef4d": {
    "checked": "2026-12-25",
-   "list": [
-    "psychedelic rock",
-    "neo-psychedelia",
-    "psychedelic pop",
-    "alternative rock",
-    "dream pop",
-    "indie rock"
+   "name": "Tame Impala",
+   "genres": [
+    {
+     "name": "psychedelic rock",
+     "count": 15
+    },
+    {
+     "name": "neo-psychedelia",
+     "count": 14
+    },
+    {
+     "name": "psychedelic pop",
+     "count": 10
+    },
+    {
+     "name": "alternative rock",
+     "count": 5
+    },
+    {
+     "name": "dream pop",
+     "count": 4
+    },
+    {
+     "name": "indie rock",
+     "count": 4
+    },
+    {
+     "name": "synth-pop",
+     "count": 3
+    },
+    {
+     "name": "indietronica",
+     "count": 2
+    }
    ]
   },
   "a6623d39-2d8e-4f70-8242-0a9553b91e50": {
    "checked": "2026-12-25",
-   "list": [
-    "plunderphonics",
-    "hip hop",
-    "electronic",
-    "experimental",
-    "experimental hip hop",
-    "dance"
+   "name": "The Avalanches",
+   "genres": [
+    {
+     "name": "plunderphonics",
+     "count": 8
+    },
+    {
+     "name": "hip hop",
+     "count": 7
+    },
+    {
+     "name": "electronic",
+     "count": 4
+    },
+    {
+     "name": "experimental",
+     "count": 4
+    },
+    {
+     "name": "experimental hip hop",
+     "count": 3
+    },
+    {
+     "name": "dance",
+     "count": 2
+    },
+    {
+     "name": "electronica",
+     "count": 2
+    },
+    {
+     "name": "funky breaks",
+     "count": 2
+    }
    ]
   },
   "87b9b3b8-ab93-426c-a200-4012d667a626": {
    "checked": "2026-12-25",
-   "list": [
-    "indie rock",
-    "dream pop",
-    "heartland rock",
-    "neo-psychedelia"
+   "name": "The War on Drugs",
+   "genres": [
+    {
+     "name": "indie rock",
+     "count": 4
+    },
+    {
+     "name": "dream pop",
+     "count": 1
+    },
+    {
+     "name": "heartland rock",
+     "count": 1
+    },
+    {
+     "name": "neo-psychedelia",
+     "count": 1
+    }
    ]
   },
   "044fd265-79dd-43eb-afc4-8b20becf7e17": {
    "checked": "2026-12-25",
-   "list": [
-    "jazz fusion",
-    "funk",
-    "electronica",
-    "funktronica",
-    "nu jazz",
-    "soul"
+   "name": "Thundercat",
+   "genres": [
+    {
+     "name": "jazz fusion",
+     "count": 7
+    },
+    {
+     "name": "funk",
+     "count": 5
+    },
+    {
+     "name": "electronica",
+     "count": 3
+    },
+    {
+     "name": "funktronica",
+     "count": 3
+    },
+    {
+     "name": "nu jazz",
+     "count": 3
+    },
+    {
+     "name": "soul",
+     "count": 3
+    },
+    {
+     "name": "electronic",
+     "count": 2
+    },
+    {
+     "name": "psychedelic soul",
+     "count": 2
+    }
    ]
   },
   "c97b7cfb-3637-4cc7-a7c5-470f79a20a9d": {
    "checked": "2026-12-25",
-   "list": [
-    "garage rock",
-    "country",
-    "punk",
-    "punk rock",
-    "rock and roll"
+   "name": "Twisted Teens",
+   "genres": [
+    {
+     "name": "garage rock",
+     "count": 2
+    },
+    {
+     "name": "country",
+     "count": 1
+    },
+    {
+     "name": "punk",
+     "count": 1
+    },
+    {
+     "name": "punk rock",
+     "count": 1
+    },
+    {
+     "name": "rock and roll",
+     "count": 1
+    }
    ]
   },
   "ab1a3f85-e0ea-470a-af5c-175447ae774c": {
    "checked": "2026-12-25",
-   "list": [
-    "hyperpop",
-    "electronic",
-    "pop",
-    "electronica",
-    "experimental",
-    "glitch hop"
+   "name": "underscores",
+   "genres": [
+    {
+     "name": "hyperpop",
+     "count": 10
+    },
+    {
+     "name": "electronic",
+     "count": 7
+    },
+    {
+     "name": "pop",
+     "count": 5
+    },
+    {
+     "name": "electronica",
+     "count": 2
+    },
+    {
+     "name": "experimental",
+     "count": 2
+    },
+    {
+     "name": "glitch hop",
+     "count": 2
+    },
+    {
+     "name": "indie pop",
+     "count": 2
+    },
+    {
+     "name": "alternative dance",
+     "count": 1
+    }
    ]
   },
   "defc7b30-587a-4d8d-b405-f8ae5bc70789": {
    "checked": "2026-12-25",
-   "list": [
-    "dream pop",
-    "shoegaze"
+   "name": "untitled (halo)",
+   "genres": [
+    {
+     "name": "dream pop",
+     "count": 1
+    },
+    {
+     "name": "shoegaze",
+     "count": 1
+    }
    ]
   },
   "c17f32b5-66fc-4d73-99c9-2085201ff9a6": {
    "checked": "2026-12-25",
-   "list": []
+   "name": "Violet Grohl",
+   "genres": []
   },
   "243e9a4d-f824-4ec2-8967-09907f954c56": {
    "checked": "2026-12-25",
-   "list": [
-    "indie rock",
-    "alternative country",
-    "americana",
-    "shoegaze"
+   "name": "Westside Cowboy",
+   "genres": [
+    {
+     "name": "indie rock",
+     "count": 2
+    },
+    {
+     "name": "alternative country",
+     "count": 1
+    },
+    {
+     "name": "americana",
+     "count": 1
+    },
+    {
+     "name": "shoegaze",
+     "count": 1
+    }
    ]
   },
   "ae2e44a8-42b4-4e5f-8534-dda012d73cf7": {
    "checked": "2026-12-25",
-   "list": [
-    "latin"
+   "name": "Yeison Landero",
+   "genres": [
+    {
+     "name": "latin",
+     "count": 1
+    }
    ]
+  },
+  "07cfc39d-7915-4085-bb33-09729e454739": {
+   "checked": "2026-12-25",
+   "name": "Haywire",
+   "genres": [
+    {
+     "name": "heavy metal",
+     "count": 1
+    },
+    {
+     "name": "thrash metal",
+     "count": 1
+    }
+   ]
+  },
+  "fbc87e6f-e9ee-47b6-ae59-abea98a40680": {
+   "checked": "2026-12-25",
+   "name": "454",
+   "genres": [
+    {
+     "name": "hip hop",
+     "count": 1
+    }
+   ]
+  },
+  "d8f43dc5-4613-48ac-8c23-a62b82f8c67a": {
+   "checked": "2026-12-25",
+   "name": "Caroline Polachek",
+   "genres": [
+    {
+     "name": "alternative pop",
+     "count": 3
+    },
+    {
+     "name": "pop",
+     "count": 3
+    },
+    {
+     "name": "art pop",
+     "count": 2
+    },
+    {
+     "name": "avant-garde pop",
+     "count": 2
+    },
+    {
+     "name": "electronic",
+     "count": 2
+    },
+    {
+     "name": "synth-pop",
+     "count": 1
+    }
+   ]
+  },
+  "7d809463-4fc4-4042-8b51-5e2e87a93dc5": {
+   "checked": "2026-12-25",
+   "name": "Karpe",
+   "genres": []
   }
  }
 }

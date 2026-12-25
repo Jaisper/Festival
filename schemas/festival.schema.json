@@ -319,6 +319,11 @@
       "type": "boolean",
       "description": "Band-netværk i 3D (spec 022): hvor tæt festivalens navne er relateret efter lyttedata (ListenBrainz)"
     },
+    "bandMapIdentities": {
+      "type": "object",
+      "description": "Band-netværk (spec 022, FR-011): faste MusicBrainz-id'er for navne, søgningen ikke kan afgøre (navn → MBID, eller null = ikke på MusicBrainz)",
+      "additionalProperties": { "anyOf": [{ "type": "string", "pattern": "^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$" }, { "type": "null" }] }
+    },
     "dayPager": {
       "type": "boolean",
       "description": "Valgfrit forsøg (spec 021): dagene som sider, man swiper imellem, med dag-faner foroven"
