@@ -375,7 +375,8 @@ export function renderProgram({ festival, lineup, likes = null, timeZone = 'Euro
     return node;
   }
 
-  // The card's buttons. With `plainType` (the compact look) they sit in a small menu behind »⋯« – narrower cards – and
+  // The card's buttons. With `plainType` (the compact look) they sit in a menu behind »⋯« that slides open below the name
+  // – narrower cards – and
   // the menu also leads to the band network (spec 022), opened on this artist. Plan and ♥ still show on the card itself.
   const folded = festival.plainType === true;
   function actions(item) {
@@ -388,8 +389,9 @@ export function renderProgram({ festival, lineup, likes = null, timeZone = 'Euro
         : null,
     ];
     if (!folded) return el('div', { class: 'band-actions' }, buttons[1], buttons[2], buttons[0]);
-    const menu = el('div', { class: 'band-actions band-menu', hidden: true }, buttons);
-    const more = el('button', { class: 'band-more', type: 'button', 'aria-expanded': 'false', 'aria-label': `Valg for ${item.name}`, onclick: () => openMenu(more.closest('.band'), menu.hidden) }, '⋯');
+    const menu = el('div', { class: 'band-menu' }, el('div', { class: 'band-actions band-menu-inner' }, buttons));
+    menu.inert = true; // closed: out of reach for keyboard and screen readers
+    const more = el('button', { class: 'band-more', type: 'button', 'aria-expanded': 'false', 'aria-label': `Valg for ${item.name}`, onclick: () => openMenu(more.closest('.band'), menu.inert) }, '⋯');
     return [menu, more];
   }
 
@@ -398,7 +400,7 @@ export function renderProgram({ festival, lineup, likes = null, timeZone = 'Euro
     if (openCard && openCard !== card) openMenu(openCard, false);
     const menu = card.querySelector('.band-menu');
     const more = card.querySelector('.band-more');
-    menu.hidden = !on;
+    menu.inert = !on;
     card.classList.toggle('menu-open', on);
     more.setAttribute('aria-expanded', String(on));
     more.textContent = on ? '✕' : '⋯';
