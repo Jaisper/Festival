@@ -25,7 +25,7 @@ export function weatherChip(festival, { timeZone, now = () => Date.now(), fetchJ
     if (!s) return;
     const old = now() - at > FRESH ? ` · ${ago(now() - at)}` : '';
     node.replaceChildren(
-      el('a', { class: 'weather-chip', href: w.dmiUrl, target: '_blank', rel: 'noopener', title: `Vejrudsigt for ${w.place} hos DMI` },
+      el('a', { class: 'weather-chip', href: w.dmiUrl, target: '_blank', rel: 'noopener', title: `Vejrudsigt for ${w.place} hos DMI (DMI-prognose via Open-Meteo)` },
         el('span', { class: 'weather-icon', 'aria-hidden': 'true' }, s.icon),
         el('span', { class: 'sr-only' }, `${s.text}, `),
         el('strong', {}, `${s.temp}°`), ` ${w.place}`,
