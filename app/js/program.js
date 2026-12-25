@@ -41,7 +41,7 @@ export function renderProgram({ festival, lineup, likes = null, timeZone = 'Euro
   const root = el('div', { class: 'program' });
   // Days as swipeable pages (spec 021) – an experiment, on per festival (`dayPager` in config).
   const paged = festival.dayPager === true;
-  // One choice for both views – a day (its key) or »Alle« – so »Vis min plan« / »Vis hele programmet« keep the day you
+  // One choice for both views – a day (its key) or »Alle« – so »Vis min plan« / »Vis program« keep the day you
   // are on. »Alle« is remembered on this phone; the day starts from today each visit.
   const choiceKey = `daypager:${festival.id}`;
   const choice = { all: read(choiceKey, null) === 'alle', key: null };
@@ -142,9 +142,9 @@ export function renderProgram({ festival, lineup, likes = null, timeZone = 'Euro
     fullView.hidden = on;
     countdown.node.hidden = !on;
     mineBtn.setAttribute('aria-pressed', String(on));
-    mineBtn.textContent = on ? 'Vis hele programmet' : 'Vis min plan';
+    mineBtn.textContent = on ? 'Vis program' : 'Vis min plan';
     if (on) {
-      openOptions(true); // so »Vis hele programmet« is right there
+      openOptions(true); // so »Vis program« is right there
       drawMine();
       countdown.start();
     } else {
