@@ -1,6 +1,8 @@
 # Changelog
 
 ## Ikke udgivet
+- Copenhell (`plainType`): kompakt hoved – kildelinjen under vejret er flyttet til vejr-chippens tooltip, mindre luft.
+  SW v68.
 - Copenhell (`plainType`): sted og datoer under navnet er fjernet – de står på forsiden. SW v67.
 - Copenhell (`plainType`): plan-linjen kan foldes ud – én linje med antal, og »Vis min plan«, »Del plan« og »Importér«
   når den åbnes. SW v66.

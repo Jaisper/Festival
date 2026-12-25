@@ -776,3 +776,10 @@ body[data-type="plain"] .band { min-height: 42px; }
 @media (prefers-reduced-motion: reduce) { .plan-chev { transition: none; } }
 /* … no place and dates under the name (they are on the front page). */
 body[data-type="plain"] .fest-sub { display: none; }
+/* … compact header: no source line under the weather (it is in the chip's tooltip), less air. */
+body[data-type="plain"] .weather-source { display: none; }
+body[data-type="plain"] .fest-head { padding: 8px 0 10px; margin-bottom: 8px; }
+body[data-type="plain"] .weather { margin-top: 6px; }
+body[data-type="plain"] .back { display: inline-block; margin-bottom: 2px; }
+body[data-type="plain"] .program-checked { margin-bottom: 4px; }
+body[data-type="plain"] .plan-bar { padding: 4px 0; margin-bottom: 4px; }
