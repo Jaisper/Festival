@@ -54,6 +54,12 @@ export async function findMbid(name, words, fetchImpl) {
   return { ambiguous: true };
 }
 
+// → ['nu metal', 'alternative metal', …] – the artist's MusicBrainz genres (community votes), most voted first.
+export async function mbGenres(mbid, fetchImpl) {
+  const json = await getJson(`https://musicbrainz.org/ws/2/artist/${encodeURIComponent(mbid)}?inc=genres&fmt=json`, fetchImpl);
+  return (json?.genres ?? []).filter((g) => g.count > 0).sort((a, b) => b.count - a.count).slice(0, 6).map((g) => g.name.toLowerCase());
+}
+
 // → Map mbid → number of ListenBrainz users who listened to the artist (how widely heard, for the bubble size).
 export async function popularity(mbids, fetchImpl = fetch) {
   const out = new Map();
@@ -155,7 +161,22 @@ export async function run({ only = null, fetchImpl = fetch, log = console.log } 
         }
       }
       writeFileSync(CACHE, `${JSON.stringify(cache)}\n`); // kept as we go: a stopped run loses nothing
-      artists.push({ id: a.id, mbid: hit.mbid ?? null, similar });
+      // Genres for the cube's neighbourhoods: the lineup's own (Wikidata) first, then MusicBrainz (cached).
+      let genres = [...(a.genres ?? [])];
+      if (hit.mbid) {
+        const keptG = cache.genres?.[hit.mbid];
+        if (keptG && (Date.parse(day) - Date.parse(keptG.checked)) / 864e5 <= RECHECK_DAYS) genres.push(...keptG.list);
+        else {
+          try {
+            const list = await mbGenres(hit.mbid, fetchImpl);
+            (cache.genres ??= {})[hit.mbid] = { checked: day, list };
+            genres.push(...list);
+          } catch (err) { log(`  ${a.name} (genrer): ${err.message}`); }
+          await sleep(1600);
+        }
+      }
+      genres = [...new Set(genres.map((g) => g.replace(/ music$/, '')))].slice(0, 6);
+      artists.push({ id: a.id, mbid: hit.mbid ?? null, similar, genres });
     }
     const links = relate(artists);
     let listeners = new Map();
@@ -165,6 +186,7 @@ export async function run({ only = null, fetchImpl = fetch, log = console.log } 
       source: { label: 'ListenBrainz – lignende kunstnere (lyttedata)', url: 'https://listenbrainz.org/', algorithm: ALGORITHM },
       artists: Object.fromEntries(artists.map((a) => [a.id, {
         mbid: a.mbid, data: a.similar.length > 0, ...(listeners.has(a.mbid) ? { listeners: listeners.get(a.mbid) } : {}),
+        ...(a.genres.length ? { genres: a.genres } : {}),
       }])),
       links,
     };

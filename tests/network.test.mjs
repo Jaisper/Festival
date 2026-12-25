@@ -58,3 +58,21 @@ test('bubbleRadius: area grows with listeners, smallest without a number', async
   assert.equal(bubbleRadius(1000, 1000), 18);
   assert.equal(bubbleRadius(250, 1000), 2.5 + 15.5 / 2);
 });
+
+test('genreFamily and genreSimilarity: neighbourhoods by genre', async () => {
+  const { genreFamily, genreSimilarity, layout3d } = await import('../app/js/network.js');
+  assert.equal(genreFamily(['nu metal', 'alternative rock']), 'Metal');
+  assert.equal(genreFamily(['hardcore punk']), 'Punk/hardcore');
+  assert.equal(genreFamily(['dream pop']), 'Pop/R&B');
+  assert.equal(genreFamily(['techno']), 'Elektronisk');
+  assert.equal(genreFamily(['southern rock']), 'Rock');
+  assert.equal(genreFamily([]), 'Ukendt genre');
+  assert.equal(genreFamily(['cumbia']), 'Andet');
+  assert.ok(genreSimilarity(['death metal'], ['melodic death metal']) > genreSimilarity(['death metal'], ['southern rock']));
+  // Same family closer than other family, even with no listening links between them.
+  const g = new Map([['a', ['death metal']], ['b', ['black metal']], ['c', ['southern rock']], ['d', ['blues rock']]]);
+  const p = layout3d(['a', 'b', 'c', 'd'], [], { genres: g });
+  const dist = (u, v) => Math.hypot(...p.get(u).map((x, i) => x - p.get(v)[i]));
+  assert.equal(p.size, 4);
+  assert.ok(dist('a', 'b') < dist('a', 'c') && dist('c', 'd') < dist('b', 'd'));
+});

@@ -21223,5 +21223,804 @@
     }
    ]
   }
+ },
+ "genres": {
+  "5b687684-ad34-4a9f-b425-0e7aa81fbd38": {
+   "checked": "2026-12-25",
+   "list": [
+    "melodic death metal",
+    "death metal",
+    "metal",
+    "viking metal"
+   ]
+  },
+  "0c48f429-a407-4716-af13-ca7b83ad3d07": {
+   "checked": "2026-12-25",
+   "list": [
+    "power metal",
+    "progressive metal",
+    "speed metal",
+    "thrash metal",
+    "heavy metal",
+    "pop"
+   ]
+  },
+  "1e1a643e-30f4-4b8b-8565-ba43a7212d82": {
+   "checked": "2026-12-25",
+   "list": [
+    "alternative rock",
+    "heavy metal",
+    "post-grunge"
+   ]
+  },
+  "526c63a9-842c-4d6c-9aad-e9830fe521e0": {
+   "checked": "2026-12-25",
+   "list": []
+  },
+  "d66e36e8-9b9b-46c1-aaf0-8217c1ce848a": {
+   "checked": "2026-12-25",
+   "list": [
+    "hardcore punk",
+    "noise rock"
+   ]
+  },
+  "44d6f863-3838-403b-800e-672707ca374f": {
+   "checked": "2026-12-25",
+   "list": [
+    "death metal"
+   ]
+  },
+  "b0caf649-6cbb-4279-a511-d5b5a0a31a93": {
+   "checked": "2026-12-25",
+   "list": [
+    "beatdown hardcore",
+    "metal",
+    "metalcore"
+   ]
+  },
+  "0862aa58-f59e-4a6c-9c9f-daf9f9b98af1": {
+   "checked": "2026-12-25",
+   "list": [
+    "hard rock",
+    "heavy metal",
+    "metal",
+    "thrash metal"
+   ]
+  },
+  "90b8f9f7-dfda-409c-a9dc-391bd0de6d8a": {
+   "checked": "2026-12-25",
+   "list": [
+    "post-hardcore",
+    "post-metal",
+    "post-rock"
+   ]
+  },
+  "0cdb0359-5698-487d-9aae-a25fb4dcdc4d": {
+   "checked": "2026-12-25",
+   "list": [
+    "hard rock",
+    "stoner rock",
+    "blues rock",
+    "rock"
+   ]
+  },
+  "fb8365df-88ac-4715-bf2f-8757a6c847b3": {
+   "checked": "2026-12-25",
+   "list": [
+    "mathcore",
+    "post-hardcore",
+    "sludge metal"
+   ]
+  },
+  "49e1088f-6263-4260-8f36-386934ed4f83": {
+   "checked": "2026-12-25",
+   "list": []
+  },
+  "3ea25c8f-4366-4ec0-9c03-ab15a70e133e": {
+   "checked": "2026-12-25",
+   "list": [
+    "death metal",
+    "melodic death metal"
+   ]
+  },
+  "756af95c-8793-4546-a93f-f3581b5b1c8d": {
+   "checked": "2026-12-25",
+   "list": [
+    "technical death metal",
+    "brutal death metal",
+    "death metal",
+    "deathcore",
+    "metal"
+   ]
+  },
+  "47f94b87-c184-4a9a-9f17-7c4e7e5abeff": {
+   "checked": "2026-12-25",
+   "list": [
+    "hard rock",
+    "blues",
+    "blues rock",
+    "rock"
+   ]
+  },
+  "adb3fd2a-5094-45ac-9585-9b9522dd148c": {
+   "checked": "2026-12-25",
+   "list": [
+    "doom metal",
+    "metal",
+    "sludge metal"
+   ]
+  },
+  "b15ebd71-a252-417d-9e1c-3e6863da68f8": {
+   "checked": "2026-12-25",
+   "list": [
+    "alternative metal",
+    "alternative rock",
+    "funk metal",
+    "experimental",
+    "metal",
+    "post-punk"
+   ]
+  },
+  "089ffac7-9fe1-4c44-ac9c-27dee0701099": {
+   "checked": "2026-12-25",
+   "list": []
+  },
+  "107fe9d9-903d-4bdc-ba88-d1df3c2fa32c": {
+   "checked": "2026-12-25",
+   "list": [
+    "folk rock",
+    "medieval rock",
+    "folk metal",
+    "medieval metal"
+   ]
+  },
+  "f96de591-5dae-41da-855b-eb387d88d7d4": {
+   "checked": "2026-12-25",
+   "list": [
+    "stoner rock",
+    "desert rock",
+    "hard rock",
+    "rock"
+   ]
+  },
+  "da7aad69-6646-4770-bdde-91828349879c": {
+   "checked": "2026-12-25",
+   "list": [
+    "brutal death metal"
+   ]
+  },
+  "f7ccd53a-234c-4800-8d1b-21b201bad1de": {
+   "checked": "2026-12-25",
+   "list": [
+    "metal",
+    "comedy rock",
+    "hardcore punk",
+    "thrash metal",
+    "heavy metal"
+   ]
+  },
+  "9b28f7ce-ba5b-4220-b1f3-ebaa9e2d1b70": {
+   "checked": "2026-12-25",
+   "list": [
+    "hardcore punk",
+    "oi",
+    "punk",
+    "street punk"
+   ]
+  },
+  "61fe64d2-983d-487c-bcb8-1e2fe07a1c98": {
+   "checked": "2026-12-25",
+   "list": [
+    "post-punk",
+    "punk"
+   ]
+  },
+  "f2883c50-5a86-46f4-9f94-6567cc0a07f1": {
+   "checked": "2026-12-25",
+   "list": [
+    "deathcore",
+    "djent",
+    "progressive metal"
+   ]
+  },
+  "1921c28c-ec61-4725-8e35-38dd656f7923": {
+   "checked": "2026-12-25",
+   "list": [
+    "metalcore",
+    "alternative metal",
+    "post-hardcore",
+    "hard rock",
+    "metal",
+    "nu metal"
+   ]
+  },
+  "6b335658-22c8-485d-93de-0bc29a1d0349": {
+   "checked": "2026-12-25",
+   "list": [
+    "heavy metal",
+    "nwobhm",
+    "metal",
+    "hard rock",
+    "classic rock",
+    "speed metal"
+   ]
+  },
+  "b0016af8-3953-47ce-b865-475a770d7b17": {
+   "checked": "2026-12-25",
+   "list": [
+    "black metal",
+    "death metal",
+    "melodic black metal",
+    "blackened death metal"
+   ]
+  },
+  "69689acf-d9cd-4d20-a972-47db4ed51b1a": {
+   "checked": "2026-12-25",
+   "list": [
+    "progressive rock",
+    "hard rock",
+    "rock",
+    "symphonic prog",
+    "aor",
+    "symphonic rock"
+   ]
+  },
+  "ae6242d8-40a6-4934-973d-ca9603c2c253": {
+   "checked": "2026-12-25",
+   "list": [
+    "electronic"
+   ]
+  },
+  "155c8121-dba6-4846-a23b-b76413e1acc2": {
+   "checked": "2026-12-25",
+   "list": []
+  },
+  "dc09e796-ef63-4aae-838c-ac1157155893": {
+   "checked": "2026-12-25",
+   "list": [
+    "garage punk"
+   ]
+  },
+  "c544ed4d-2390-4442-a83e-1ea2883b09c8": {
+   "checked": "2026-12-25",
+   "list": [
+    "southern rock",
+    "hard rock",
+    "rock",
+    "blues rock",
+    "classic rock",
+    "acoustic rock"
+   ]
+  },
+  "1c5b9bd6-76e8-4fe7-a6df-3bc0b5a452cc": {
+   "checked": "2026-12-25",
+   "list": [
+    "metalcore",
+    "industrial metal",
+    "gothic metal",
+    "alternative metal",
+    "metal",
+    "nu metal"
+   ]
+  },
+  "875ac2b8-22a4-468f-9b7d-7a10302d3d31": {
+   "checked": "2026-12-25",
+   "list": [
+    "avant-garde metal",
+    "doom metal",
+    "metal"
+   ]
+  },
+  "adc68a50-38ee-456d-927e-715cbf74c0d5": {
+   "checked": "2026-12-25",
+   "list": [
+    "technical death metal",
+    "death metal",
+    "brutal death metal",
+    "metal"
+   ]
+  },
+  "fd908341-de7d-4944-bb41-bfcbb712d9c3": {
+   "checked": "2026-12-25",
+   "list": []
+  },
+  "faa76524-c57c-4303-843e-925f5aa02f87": {
+   "checked": "2026-12-25",
+   "list": [
+    "thrash metal",
+    "metal",
+    "punk",
+    "hardcore punk",
+    "punk rock"
+   ]
+  },
+  "c4f8b170-36cf-4774-bbe9-8d93d204a681": {
+   "checked": "2026-12-25",
+   "list": [
+    "melodic death metal",
+    "groove metal",
+    "death metal"
+   ]
+  },
+  "10bf95b6-30e3-44f1-817f-45762cdc0de0": {
+   "checked": "2026-12-25",
+   "list": [
+    "gothic metal",
+    "doom metal",
+    "death-doom metal",
+    "metal",
+    "death metal",
+    "gothic rock"
+   ]
+  },
+  "a436dd02-0549-4c91-b608-df451217fdeb": {
+   "checked": "2026-12-25",
+   "list": [
+    "metalcore"
+   ]
+  },
+  "8ed919fb-eaee-45a1-ba99-b3ede9ca5f1d": {
+   "checked": "2026-12-25",
+   "list": [
+    "post-hardcore",
+    "easycore",
+    "emo",
+    "melodic hardcore",
+    "rock",
+    "screamo"
+   ]
+  },
+  "dbc02dcd-c533-4d25-9605-742657d3f1ec": {
+   "checked": "2026-12-25",
+   "list": []
+  },
+  "84dc4f23-c0b8-4fe1-bbca-a3993ddc8fc2": {
+   "checked": "2026-12-25",
+   "list": [
+    "funk metal",
+    "alternative rock",
+    "funk rock",
+    "rock"
+   ]
+  },
+  "72c81780-1f0f-482c-88c5-6e80788a36f7": {
+   "checked": "2026-12-25",
+   "list": [
+    "alternative metal",
+    "groove metal",
+    "heavy metal",
+    "industrial metal",
+    "melodic death metal",
+    "metal"
+   ]
+  },
+  "52b9e109-44a0-45eb-a197-226c4abab232": {
+   "checked": "2026-12-25",
+   "list": [
+    "nu metal",
+    "alternative metal",
+    "hard rock",
+    "heavy metal"
+   ]
+  },
+  "4af64db6-0182-4538-800c-bece70ae3a2a": {
+   "checked": "2026-12-25",
+   "list": [
+    "metalcore",
+    "deathcore",
+    "metal",
+    "screamo"
+   ]
+  },
+  "7f2b6721-2d04-40e6-b442-47c0c092fcfb": {
+   "checked": "2026-12-25",
+   "list": [
+    "punk"
+   ]
+  },
+  "8ac9e35c-e92d-4030-99ef-ba4127b1555c": {
+   "checked": "2026-12-25",
+   "list": [
+    "industrial metal",
+    "nu metal",
+    "alternative metal",
+    "industrial",
+    "metal",
+    "alternative rock"
+   ]
+  },
+  "95f5b748-d370-47fe-85bd-0af2dc450bc0": {
+   "checked": "2026-12-25",
+   "list": [
+    "ska punk",
+    "ska",
+    "reggae",
+    "rock",
+    "alternative rock",
+    "dub"
+   ]
+  },
+  "e8c079c6-6bc2-44b8-97e0-2c28c36c4f9d": {
+   "checked": "2026-12-25",
+   "list": [
+    "atmospheric black metal",
+    "black metal"
+   ]
+  },
+  "82053240-b1d5-417a-aa0b-2df8999dbc4f": {
+   "checked": "2026-12-25",
+   "list": []
+  },
+  "2f6cf231-c233-406a-bf30-76d0fc4cfe66": {
+   "checked": "2026-12-25",
+   "list": [
+    "hardcore punk",
+    "punk",
+    "rock"
+   ]
+  },
+  "1dddf6a2-2f46-4fce-8894-0462f6a08dad": {
+   "checked": "2026-12-25",
+   "list": []
+  },
+  "60cf217e-0e7b-424c-9a79-7e290265b21a": {
+   "checked": "2026-12-25",
+   "list": [
+    "punk",
+    "punk rock"
+   ]
+  },
+  "9c423cc9-451f-4b1b-9751-2e201c08787a": {
+   "checked": "2026-12-25",
+   "list": []
+  },
+  "8c51b06d-b678-4bbf-aeac-7295dfb69d13": {
+   "checked": "2026-12-25",
+   "list": [
+    "black metal"
+   ]
+  },
+  "592b488d-dd42-4d9a-a343-d7ca4f69d0bb": {
+   "checked": "2026-12-25",
+   "list": [
+    "power metal",
+    "folk metal",
+    "heavy metal"
+   ]
+  },
+  "3432cfdf-9d9a-4e0f-b561-2e6882db84da": {
+   "checked": "2026-12-25",
+   "list": [
+    "doom metal",
+    "drone",
+    "post-metal",
+    "post-rock"
+   ]
+  },
+  "b530627f-0b03-4fae-a972-435d26c90e7c": {
+   "checked": "2026-12-25",
+   "list": [
+    "hardcore punk",
+    "punk"
+   ]
+  },
+  "f40856e6-079f-4a0a-916e-9e6a5e04f646": {
+   "checked": "2026-12-25",
+   "list": [
+    "pop",
+    "dance-pop",
+    "electronic",
+    "singer-songwriter"
+   ]
+  },
+  "f4abc0b5-3f7a-4eff-8f78-ac078dbce533": {
+   "checked": "2026-12-25",
+   "list": [
+    "electropop",
+    "alternative pop",
+    "pop",
+    "alternative r&b",
+    "art pop",
+    "bedroom pop"
+   ]
+  },
+  "2367fff3-4d28-4a3a-bae5-769186b85a1d": {
+   "checked": "2026-12-25",
+   "list": [
+    "cumbia",
+    "cumbia sonidera",
+    "latin",
+    "cumbia colombiana",
+    "vallenato"
+   ]
+  },
+  "5f95440d-7737-4a36-9bcf-c05337f7129b": {
+   "checked": "2026-12-25",
+   "list": [
+    "hip hop",
+    "trap",
+    "hardcore hip hop",
+    "conscious hip hop",
+    "southern hip hop",
+    "cloud rap"
+   ]
+  },
+  "77c167d2-4965-4421-830a-9815e4956475": {
+   "checked": "2026-12-25",
+   "list": [
+    "alternative rock",
+    "indie rock",
+    "noise rock",
+    "new wave",
+    "rock"
+   ]
+  },
+  "9b0a6218-d0ad-4131-8c80-53b8f78913ee": {
+   "checked": "2026-12-25",
+   "list": [
+    "hardcore punk",
+    "crossover thrash",
+    "metalcore",
+    "thrash metal",
+    "thrashcore"
+   ]
+  },
+  "a9555c39-3e7e-4f18-9883-b8c9b2d1d5b8": {
+   "checked": "2026-12-25",
+   "list": []
+  },
+  "d51acca9-a88b-4f5c-a2fe-f069de70ca1d": {
+   "checked": "2026-12-25",
+   "list": [
+    "afrobeat",
+    "jazz",
+    "calypso",
+    "grime",
+    "hip hop",
+    "reggae"
+   ]
+  },
+  "56252a59-5731-4a3b-96d2-fea7fe88a5d6": {
+   "checked": "2026-12-25",
+   "list": [
+    "indie rock",
+    "noise pop",
+    "post-punk",
+    "shoegaze"
+   ]
+  },
+  "177a4baa-9033-4bc2-8d00-15dbb80dbe6f": {
+   "checked": "2026-12-25",
+   "list": []
+  },
+  "583ca604-3a1d-4692-bce1-1659c9a00773": {
+   "checked": "2026-12-25",
+   "list": []
+  },
+  "1b1ecf77-6435-4c3f-9570-9ae941112ade": {
+   "checked": "2026-12-25",
+   "list": [
+    "electronic"
+   ]
+  },
+  "4fe5b990-7bcf-4023-b77b-3e4535daa652": {
+   "checked": "2026-12-25",
+   "list": []
+  },
+  "34ebe14b-113c-4004-9625-77cb6b13b27d": {
+   "checked": "2026-12-25",
+   "list": [
+    "abstract hip hop",
+    "cloud rap",
+    "dance",
+    "electronica",
+    "experimental hip hop",
+    "glitch hop"
+   ]
+  },
+  "d50fd0c2-ea32-4fb2-b27a-a89e4d3501cd": {
+   "checked": "2026-12-25",
+   "list": [
+    "electronic"
+   ]
+  },
+  "b5970f40-4de3-43fc-9dad-e9b160b3db04": {
+   "checked": "2026-12-25",
+   "list": []
+  },
+  "fd909c71-b54f-4e9d-bbf7-b2f53abf6142": {
+   "checked": "2026-12-25",
+   "list": [
+    "doom metal",
+    "death metal",
+    "death-doom metal",
+    "metal"
+   ]
+  },
+  "4eeea7eb-7554-48cb-9e50-c26d434ed9ef": {
+   "checked": "2026-12-25",
+   "list": [
+    "punk",
+    "punk rock",
+    "riot grrrl",
+    "garage punk",
+    "post-punk",
+    "rock"
+   ]
+  },
+  "9ca74a20-5011-4031-a390-9fbbe4d9155d": {
+   "checked": "2026-12-25",
+   "list": [
+    "hip hop"
+   ]
+  },
+  "64dba024-3c85-4741-bd90-56aaa8509861": {
+   "checked": "2026-12-25",
+   "list": [
+    "pop rap"
+   ]
+  },
+  "7935a7ed-9908-47aa-a61d-1e617a1986de": {
+   "checked": "2026-12-25",
+   "list": []
+  },
+  "19991eaf-c64b-4db7-bc06-12cade54bfe5": {
+   "checked": "2026-12-25",
+   "list": [
+    "pop",
+    "indie pop",
+    "pop rock"
+   ]
+  },
+  "a9416fb3-4d28-4575-abae-f0d160be83ed": {
+   "checked": "2026-12-25",
+   "list": [
+    "sludge metal",
+    "atmospheric sludge metal",
+    "post-metal"
+   ]
+  },
+  "d326527b-35c4-4b66-8ba7-f329de1360a1": {
+   "checked": "2026-12-25",
+   "list": []
+  },
+  "d135874d-9cae-4fef-97e3-36acbd9f5a26": {
+   "checked": "2026-12-25",
+   "list": [
+    "art rock",
+    "proto-punk",
+    "garage rock",
+    "rock",
+    "punk rock",
+    "singer-songwriter"
+   ]
+  },
+  "69ac44f7-c80d-47b4-9bc8-fcc758d209e6": {
+   "checked": "2026-12-25",
+   "list": [
+    "psychedelic rock",
+    "psychedelic pop",
+    "synth-pop"
+   ]
+  },
+  "0f3f7357-73d3-42a3-81a5-b359bc4e8a56": {
+   "checked": "2026-12-25",
+   "list": [
+    "black metal",
+    "screamo",
+    "metal"
+   ]
+  },
+  "0dcd4b84-8c8d-4aab-92bb-2c59cba111ae": {
+   "checked": "2026-12-25",
+   "list": [
+    "noise rock",
+    "post-punk"
+   ]
+  },
+  "2a59f0de-6fae-44de-b79d-e8a4dc959245": {
+   "checked": "2026-12-25",
+   "list": []
+  },
+  "8389ff77-a7a4-4ba4-bf1b-17ded47d41a1": {
+   "checked": "2026-12-25",
+   "list": [
+    "indie pop",
+    "pop rock",
+    "singer-songwriter",
+    "alternative country",
+    "alternative pop",
+    "chamber pop"
+   ]
+  },
+  "63aa26c3-d59b-4da4-84ac-716b54f1ef4d": {
+   "checked": "2026-12-25",
+   "list": [
+    "psychedelic rock",
+    "neo-psychedelia",
+    "psychedelic pop",
+    "alternative rock",
+    "dream pop",
+    "indie rock"
+   ]
+  },
+  "a6623d39-2d8e-4f70-8242-0a9553b91e50": {
+   "checked": "2026-12-25",
+   "list": [
+    "plunderphonics",
+    "hip hop",
+    "electronic",
+    "experimental",
+    "experimental hip hop",
+    "dance"
+   ]
+  },
+  "87b9b3b8-ab93-426c-a200-4012d667a626": {
+   "checked": "2026-12-25",
+   "list": [
+    "indie rock",
+    "dream pop",
+    "heartland rock",
+    "neo-psychedelia"
+   ]
+  },
+  "044fd265-79dd-43eb-afc4-8b20becf7e17": {
+   "checked": "2026-12-25",
+   "list": [
+    "jazz fusion",
+    "funk",
+    "electronica",
+    "funktronica",
+    "nu jazz",
+    "soul"
+   ]
+  },
+  "c97b7cfb-3637-4cc7-a7c5-470f79a20a9d": {
+   "checked": "2026-12-25",
+   "list": [
+    "garage rock",
+    "country",
+    "punk",
+    "punk rock",
+    "rock and roll"
+   ]
+  },
+  "ab1a3f85-e0ea-470a-af5c-175447ae774c": {
+   "checked": "2026-12-25",
+   "list": [
+    "hyperpop",
+    "electronic",
+    "pop",
+    "electronica",
+    "experimental",
+    "glitch hop"
+   ]
+  },
+  "defc7b30-587a-4d8d-b405-f8ae5bc70789": {
+   "checked": "2026-12-25",
+   "list": [
+    "dream pop",
+    "shoegaze"
+   ]
+  },
+  "c17f32b5-66fc-4d73-99c9-2085201ff9a6": {
+   "checked": "2026-12-25",
+   "list": []
+  },
+  "243e9a4d-f824-4ec2-8967-09907f954c56": {
+   "checked": "2026-12-25",
+   "list": [
+    "indie rock",
+    "alternative country",
+    "americana",
+    "shoegaze"
+   ]
+  },
+  "ae2e44a8-42b4-4e5f-8534-dda012d73cf7": {
+   "checked": "2026-12-25",
+   "list": [
+    "latin"
+   ]
+  }
  }
 }

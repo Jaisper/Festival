@@ -839,3 +839,6 @@ body[data-type="plain"] .band-list { align-items: start; }
 .band-menu .band-spotify { color: var(--text); }
 .band-heart { color: var(--time); font-size: .9em; }
 .band-heart[hidden] { display: none; }
+.net-stage { background: color-mix(in srgb, #000 62%, var(--surface, #111)); }
+.net-families { margin-top: -4px; }
+.net-families .dot { border: 0; }
