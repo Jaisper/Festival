@@ -762,3 +762,15 @@ body[data-type="plain"] .fest-logo { font-size: clamp(2rem, 7vw, 3.4rem); letter
 body[data-type="plain"] .fest-sub { font-size: .85rem; font-weight: 600; }
 body[data-type="plain"] :is(.band, .stage-name:not(.tba), .card, .band.planned) { background-image: none; }
 body[data-type="plain"] .band { min-height: 42px; }
+
+/* Foldable plan bar (with plainType): the count on one line, the options below when opened. */
+.plan-options { display: contents; }
+.plan-bar.foldable .plan-options { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; flex-basis: 100%; }
+.plan-bar.foldable .plan-options[hidden] { display: none; }
+.plan-head {
+  appearance: none; display: inline-flex; align-items: center; gap: 8px; min-height: 36px; padding: 4px 10px;
+  background: none; border: 0; color: var(--text); font: inherit; cursor: pointer;
+}
+.plan-chev { font-size: .9rem; color: var(--muted); transition: transform .2s; }
+.plan-head[aria-expanded="true"] .plan-chev { transform: rotate(180deg); }
+@media (prefers-reduced-motion: reduce) { .plan-chev { transition: none; } }

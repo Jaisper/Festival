@@ -1,6 +1,8 @@
 # Changelog
 
 ## Ikke udgivet
+- Copenhell (`plainType`): plan-linjen kan foldes ud – én linje med antal, og »Vis min plan«, »Del plan« og »Importér«
+  når den åbnes. SW v66.
 - Copenhell (`plainType`): endnu mere minimalistisk – ingen dødningehoveder, mindre festivalnavn, flade kort. SW v65.
 - Copenhell: almindelig skrift med små og store bogstaver i programmet (`plainType`) – bedre læsbarhed og mere plads;
   kun festivalnavnet i display-skrift. Forsøg, først på Copenhell. SW v64.
