@@ -22,4 +22,8 @@ adgang til ListenBrainz og kør på« og »Listenbrainz kan også anvendes samme
 - **FR-009** Boblens størrelse viser, hvor hørt navnet er: antal lyttere på ListenBrainz (popularity-API'et), arealet
   proportionalt med antallet i forhold til festivalens mest hørte (ejeren: »Str på de enkelte bobler afh af hvor stort
   navnet er relativt til andre ift f.eks antal lyttere«).
+- **FR-010** Kuben organiseres efter genre: hver genrefamilie (Metal, Punk/hardcore, Rock, Pop/R&B, Hip-hop,
+  Elektronisk, Folk/country, Jazz, Andet) har sit kvarter og sin farve; navne med beslægtede genrer trækkes sammen, og
+  navne uden lyttedata placeres efter genren alene. Ukendt genre → intet kvarter. Genrer: programmets (Wikidata) +
+  MusicBrainz (ejeren: »Cubes skal organiseres så kunstnere indenfor samme genre bor tæt på hinanden«).
 - **FR-007** Slås til pr. festival med `bandMap: true`; først Copenhell, så Roskilde (2026-12-25).

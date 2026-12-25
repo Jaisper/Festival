@@ -6,7 +6,7 @@ import { BASE, loadFestivals, applyTheme, el, registerServiceWorker } from './co
 import { plainName } from './search.js';
 import { planKey } from './schedule.js';
 import { likesKey } from './recommend.js';
-import { layout3d, neighbours, project, bubbleRadius, CUBE_EDGES } from './network.js';
+import { layout3d, neighbours, project, bubbleRadius, genreFamily, FAMILY_COLORS, CUBE_EDGES } from './network.js';
 
 const read = (k, fallback) => { try { return JSON.parse(localStorage.getItem(k)) ?? fallback; } catch { return fallback; } };
 const reduced = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -31,7 +31,10 @@ async function main() {
   }
   const names = new Map(lineup.artists.map((a) => [a.id, festival.plainType === true ? plainName(a.name) : a.name]));
   const links = related.links.filter((l) => names.has(l[0]) && names.has(l[1]));
-  const pos = layout3d([...names.keys()], links);
+  // Genres (pipeline: Wikidata + MusicBrainz) make the neighbourhoods; the lineup's own genres when the file has none.
+  const genres = new Map(lineup.artists.map((a) => [a.id, related.artists?.[a.id]?.genres ?? a.genres ?? []]));
+  const family = new Map([...genres].map(([k, g]) => [k, genreFamily(g)]));
+  const pos = layout3d([...names.keys()], links, { genres });
   const ids = [...pos.keys()];
   const degree = new Map(ids.map((i) => [i, neighbours(i, links).length]));
   // Bubble size: how many listen to the artist (ListenBrainz users), relative to the festival's most heard name.
@@ -55,11 +58,14 @@ async function main() {
   app.append(
     back,
     el('h1', { class: 'net-title' }, 'Band-netværk'),
-    el('p', { class: 'program-note' }, 'Jo tættere to bands er, jo flere lytter til begge. Drej kuben med en finger, zoom med to (eller rullehjulet), og tryk på et band.'),
+    el('p', { class: 'program-note' }, 'Samme genre bor i samme kvarter (farve), og jo tættere to bands er, jo flere lytter til begge. Drej kuben med en finger, zoom med to (eller rullehjulet), og tryk på et band.'),
     el('div', { class: 'net-stage' }, canvas),
     el('div', { class: 'net-legend small' },
-      el('span', {}, el('i', { class: 'dot dot-plan' }), ' i din plan'), el('span', {}, el('i', { class: 'dot dot-like' }), ' ♥'),
+      el('span', {}, el('i', { class: 'dot dot-plan' }), ' i din plan'), el('span', {}, el('i', { class: 'dot dot-like' }), ' ♥ kan lide'),
       el('span', {}, el('i', { class: 'line' }), ' fans lytter til begge'), el('span', {}, '● størrelse = antal lyttere')),
+    el('div', { class: 'net-legend net-families small', 'aria-label': 'Farver efter genre' },
+      [...new Set(ids.map((i) => family.get(i)))].sort((a, b) => ids.filter((i) => family.get(i) === b).length - ids.filter((i) => family.get(i) === a).length)
+        .map((f) => el('span', {}, el('i', { class: 'dot', style: `background:${FAMILY_COLORS[f]}` }), ` ${f}`))),
     picker,
     panel,
     unlinked.length ? el('details', { class: 'net-unlinked small' }, el('summary', {}, `Uden lyttedata (${unlinked.length})`), el('p', {}, unlinked.join(' · '))) : null,
@@ -89,7 +95,7 @@ async function main() {
     const near = neighbours(i, links);
     panel.replaceChildren(
       el('h2', { class: 'net-band' }, names.get(i)),
-      listeners.get(i) ? el('p', { class: 'small muted' }, `${fmt.format(listeners.get(i))} lyttere på ListenBrainz`) : null,
+      el('p', { class: 'small muted' }, [family.get(i), genres.get(i)?.slice(0, 3).join(', '), listeners.get(i) ? `${fmt.format(listeners.get(i))} lyttere på ListenBrainz` : ''].filter(Boolean).join(' · ')),
       ...(near.length
         ? [el('p', { class: 'small muted' }, `Lytter man til ${names.get(i)}, lytter man også til:`),
           el('ol', { class: 'net-near' }, near.slice(0, 12).map((n) => el('li', {},
@@ -130,16 +136,17 @@ async function main() {
       const dim = selected && i !== selected && !near.has(i);
       const r = bubbleRadius(listeners.get(i), maxListeners) * (p.s / (Math.min(w, h) * 0.3));
       ctx.globalAlpha = dim ? 0.18 : 0.45 + depth * 0.55;
-      ctx.fillStyle = liked.has(i) ? highlight : text;
+      ctx.fillStyle = FAMILY_COLORS[family.get(i)] ?? text;
       ctx.beginPath(); ctx.arc(p.x, p.y, r, 0, Math.PI * 2); ctx.fill();
       if (planned.has(i)) { ctx.strokeStyle = accent; ctx.lineWidth = 2.5; ctx.stroke(); }
+      if (liked.has(i)) { ctx.strokeStyle = highlight; ctx.lineWidth = 2; ctx.beginPath(); ctx.arc(p.x, p.y, r + 3, 0, Math.PI * 2); ctx.stroke(); }
       if (i === selected) { ctx.strokeStyle = highlight; ctx.lineWidth = 3; ctx.beginPath(); ctx.arc(p.x, p.y, r + 5, 0, Math.PI * 2); ctx.stroke(); }
       const label = i === selected || near?.has(i) || (!selected && (zoom > 1.8 || (hubs.has(i) && depth > 0.25) || (zoom > 1.3 && depth > 0.5)));
       if (label) {
         ctx.globalAlpha = dim ? 0.2 : i === selected ? 1 : 0.55 + depth * 0.45;
         ctx.fillStyle = text;
         ctx.font = `${i === selected ? 700 : 500} ${Math.round(11 + depth * 3 + (i === selected ? 3 : 0))}px system-ui, -apple-system, sans-serif`;
-        ctx.fillText(names.get(i), p.x + r + 4, p.y);
+        ctx.fillText(`${liked.has(i) ? '♥ ' : ''}${names.get(i)}`, p.x + r + 4, p.y);
       }
     }
     ctx.globalAlpha = 1;

@@ -1,6 +1,8 @@
 # Changelog
 
 ## Ikke udgivet
+- 022: kuben er organiseret efter genre – samme genrefamilie bor i samme kvarter (farve), og navne uden lyttedata
+  placeres efter deres genre. Genrer fra Wikidata og MusicBrainz. SW v77.
 - Roskilde: samme kompakte look som Copenhell (`plainType`) og band-netværk (`bandMap`, ListenBrainz). ♥ vises ved
   navnet på kortet, når menuen er slået til. SW v76.
 - Copenhell: tydeligere ikon for band-netværket i menuen (egen kube-tegning i tekstfarven i stedet for 🕸). SW v75.
