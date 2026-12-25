@@ -774,3 +774,5 @@ body[data-type="plain"] .band { min-height: 42px; }
 .plan-chev { font-size: .9rem; color: var(--muted); transition: transform .2s; }
 .plan-head[aria-expanded="true"] .plan-chev { transform: rotate(180deg); }
 @media (prefers-reduced-motion: reduce) { .plan-chev { transition: none; } }
+/* … no place and dates under the name (they are on the front page). */
+body[data-type="plain"] .fest-sub { display: none; }
