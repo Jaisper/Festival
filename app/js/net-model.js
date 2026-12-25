@@ -60,3 +60,11 @@ export function coverage(model) {
     inferred: model.links.filter((l) => l.kind === 'inferred').length,
   };
 }
+
+// Musical similarity (FR-032, related.json schema 3): the artist's most genre-alike names, from documented genres only
+// – kept apart from the listening relations and never shown as listening. → [{ id, m, shared, conf }], at most `k`.
+export function musicalFor(related, id, { exclude = [], k = 5 } = {}) {
+  const skip = new Set([id, ...exclude]);
+  return (related?.musical ?? []).filter((p) => p.a === id || p.b === id).map((p) => ({ id: p.a === id ? p.b : p.a, m: p.m, shared: p.shared ?? [], conf: p.conf }))
+    .filter((x) => !skip.has(x.id) && x.conf >= 0.5).sort((x, y) => y.m - x.m || x.id.localeCompare(y.id)).slice(0, k);
+}

@@ -11,7 +11,7 @@ import { likesKey } from './recommend.js';
 import { project, bubbleRadius, placeLabels, strengthTiers, CUBE_EDGES } from './network.js';
 import { createState, update, buildScene } from './net-views.js';
 import { label as groupLabel, UNKNOWN } from './genre-taxonomy.js';
-import { buildModel, coverage } from './net-model.js';
+import { buildModel, coverage, musicalFor } from './net-model.js';
 
 const read = (k, fallback) => { try { return JSON.parse(localStorage.getItem(k)) ?? fallback; } catch { return fallback; } };
 const reduced = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -181,6 +181,13 @@ async function main() {
         ? `Viser ${[...f].map(groupLabel).join(', ')}. ${ids.filter((i) => f.has(m.group.get(i))).length} navne.`
         : `${scene.groups.length} genregrupper, ${ids.length} navne. Lytteforbindelserne er skjult – slå dem til ovenfor, eller tryk på et band.`));
     } else if (mode === 'artist') {
+      // Musically related (genre, not listening data – FR-032): its own, plainly labelled list below the neighbours.
+      const musicalList = (i, shown) => {
+        const mus = musicalFor(related, i, { exclude: shown });
+        return mus.length ? [el('p', { class: 'small muted net-musical' }, `Musikalsk beslægtet – samme genrer, ikke lyttedata:`),
+          el('ul', { class: 'net-near net-near-musical' }, mus.map((x) => el('li', {}, artistBtn(x.id),
+            el('span', { class: 'muted net-evidence' }, x.shared.length ? ` fælles genre: ${x.shared.join(', ')}` : ' beslægtede genrer'))))] : [];
+      };
       const i = scene.centre;
       if (!i) { panel.replaceChildren(el('p', { class: 'small muted' }, 'Søg efter et band, eller vælg et i genrekortet.')); draw(); return; }
       const genres = (related.artists?.[i]?.genres ?? []).slice(0, 3).map((x) => (Array.isArray(x) ? x[0] : x));
@@ -194,7 +201,8 @@ async function main() {
             el('ol', { class: 'net-near' }, near.map((n) => el('li', {}, artistBtn(n.id),
               el('span', { class: 'net-why small' }, meter(tier(n.w)), ` · ${n.kind === 'direct' ? 'direkte' : 'afledt'}`,
                 el('span', { class: 'muted net-evidence' }, evidence(n, names.get(i)))))))]
-          : [el('p', { class: 'small muted' }, `Ingen lytteforbindelser til festivalens andre navne – ${STATUS[m.status.get(i)] ?? STATUS.unknown}. I genrekortet står det under ${groupLabel(m.group.get(i))}.`)]));
+          : [el('p', { class: 'small muted' }, `Ingen lytteforbindelser til festivalens andre navne – ${STATUS[m.status.get(i)] ?? STATUS.unknown}. I genrekortet står det under ${groupLabel(m.group.get(i))}.`)]),
+        ...musicalList(i, near.map((n) => n.id)));
     } else {
       const s = scene.seeds;
       panel.replaceChildren(...(!s.length

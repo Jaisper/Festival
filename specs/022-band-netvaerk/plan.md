@@ -147,21 +147,20 @@ iPhone 13 og iPad Pro 11, begge festivaler, alle tre visninger, ingen fejl; tegn
 **Constitution Check:** II (ingen opfundne fakta) styrer: en identitet afgøres kun med evidens; usikre forbliver
 uafgjorte. III/VIII: alt beriges i pipelinen; siden læser statiske filer. IV: kun offentlige metadata om kunstnere. V:
 ingen tredjepartsscripts. VII: høflige kald (MusicBrainz ≤ 1/s med User-Agent, Wikidata i samlede SPARQL-forespørgsler,
-ListenBrainz med pause, Last.fm ≤ 1/s), cache og sidst kendte gode data. I: genrenavne med festival-id holdes ude af
+ListenBrainz med pause), cache og sidst kendte gode data. I: genrenavne med festival-id holdes ude af
 app-koden (aliaser i pipelinen). IX: tests før commit.
 
 **Moduler:** `scripts/artist-identity.mjs` (nationalitet fra dansk tekst, landekoder, verifikation), `scripts/
 artist-profiles.mjs` (kanonisk profil, Wikidata via SPARQL på MBID), `scripts/genre-sources.mjs` (normalisering,
-dansk ordliste, kildevægte, specificitet), `scripts/lastfm.mjs` (valgfri), `scripts/network-quality.mjs` (mål).
+dansk ordliste, kildevægte, specificitet), `scripts/network-quality.mjs` (mål).
 `relate()` får to tidsvinduer; `musical()` er ny.
 
 **Kildeundersøgelse (2026-12-25):**
 - *ListenBrainz labs* tilbyder bl.a. vinduerne 7500, 1825 og 75 dage. Målt på alle 104 MBID'er: 65/63/51 med data,
   89/97/55 par inden for festivalerne, top-20-overlap 7500↔1825 = 0,78; foreningen 7500+1825 giver 103 par. 75 dage er
   for tyndt. Valg: 7500 + 1825, ligeligt vægtet (historisk stabilitet + nyere smag).
-- *Last.fm* kræver en API-nøgle (gratis, ikke-kommerciel brug, kreditering); nøglen sendes som URL-parameter og skal
-  derfor ligge som GitHub-hemmelighed (`LASTFM_API_KEY`) til den ugentlige kørsel. Værtsnavnet er ikke tilladt i dette
-  arbejdsmiljø, så kilden er implementeret og testet med mock, men ikke målt live. Vilkårene skal læses af ejeren.
+- *Last.fm* (`artist.getSimilar`, `artist.getTopTags`) kræver en API-nøgle, og ejeren konstaterede, at det kræver
+  betaling → fravalgt 2026-12-25. Et første udkast blev fjernet igen; ListenBrainz' to tidsvinduer er eneste lyttekilde.
 - *Discogs*: genrer/stilarter ligger på udgivelser, ikke på kunstneren; søgning kræver token, 60 kald/min. MusicBrainz
   dækker de samme stilarter med stemmer, og Discogs-id'et fås allerede gratis via MusicBrainz/Wikidata (bruges til
   identitetskontrol). Merværdien kan ikke dokumenteres her → ikke implementeret.
@@ -172,3 +171,58 @@ dansk ordliste, kildevægte, specificitet), `scripts/lastfm.mjs` (valgfri), `scr
 navne, men ingen forvekslinger. Den danske ordliste er eksplicit (»støjrock« → noise rock) og matcher kun hele ord;
 den giver ikke lighed mellem ord. To tidsvinduer giver flere og mere aktuelle par, men korrelerer (0,78) – de tæller som
 én kilde i tilliden, ikke to uafhængige.
+
+### v4 – før/efter (2026-12-25, målt med `scripts/network-quality.mjs`)
+
+| | Copenhell før | Copenhell efter | Roskilde før | Roskilde efter | Mål |
+|---|---|---|---|---|---|
+| Repræsenteret | 100 % | 100 % | 100 % | 100 % | 100 % |
+| Identitet fundet | 100 % | 100 % | 88 % | 98 % | – |
+| Valideret identitet (verificeret + konsistent) | ikke målt (24 arvet uden kontrol, 4 forkerte) | 100 % (verificeret 92 %) | ikke målt | 100 % (verificeret 94 %) | > 95 % |
+| Meningsfuld genre | 87 % (navnebaseret, flere forkerte) | 97 % | 72 % | 94 % | > 95 % |
+| Mindst én dokumenteret anbefaling | 52 % (kun lyttedata) | 95 % | 34 % | 84 % | > 80 % |
+| Publikumsforbindelser | 185 | 204 | 117 | 144 | – |
+| Bias: grad ~ lyttere (Spearman ρ) | 0,83 | 0,78 | 0,51 | 0,58 | lavere er bedre |
+| Bias: andel forbindelser med top-10 % | 32 % | 32 % | 36 % | 44 % | – |
+
+**Rettet:**
+- *Identiteter:*
+  - Angel Dust → Angel Du$t;
+  - Bloodstain → det svenske band;
+  - Haywire → Boston-hardcore;
+  - Ladrones → det mexicanske metalband (var garage-punk fra Puerto Rico);
+  - Atarashii Gakko!, Kundo, Rigmor, Picture og bed ved override med begrundelse;
+  - G Jones B2B Eprom som to medlemmer.
+- *Genrer:*
+  - Thundercat er nu rnb (0,40) med jazz og elektronisk som sekundære; før var elektronisk primær;
+  - I Prevail er nu metal/core (metal 0,60), før punk;
+  - Haywire er hardcore punk, ikke den canadiske »hard rock«;
+  - Angel Du$t er hardcore/punk rock uden det tyske bands metal;
+  - Krøyer får ingen genre frem for malerens »portræt«.
+
+**Tilbageværende huller (dokumenteret, ikke tvunget):**
+- *Lineup-tekster om en anden end kunstneren* (opdages automatisk, `textAboutOther`):
+  - Angel Dust: teksten handler om det tyske band;
+  - KRØYER: teksten handler om maleren P.S. Krøyer.
+  - Teksterne rettes i programdata, ikke her.
+- *Putumayo:* bevidst uden identitet (pladeselskabets opsamlinger).
+- *Celso Piña:* døde 2019. Identiteten er konsistent, men optrædenen er formentlig en hyldest – bør tjekkes mod festivalen.
+- *Uden genre i nogen kilde:* Emma Sehested Høeg og Mekdes (Roskilde), KRØYER og THE DARK.FM (Copenhell). Roskildes genredækning er derfor 94 %.
+- *Uden anbefaling:* hverken lyttedata eller dokumenteret genre.
+  - Copenhell: Ashes of Billy, Home Front, KRØYER, THE DARK.FM.
+  - Roskilde: DRAIN, Emma Sehested Høeg, Mekdes, Nu Jazz, Putumayo, Twisted Teens.
+
+**Kalibrering:**
+- *Genrevægte:* når MusicBrainz har ≥ 3 genrestemmer, bekræfter de andre kilder kun (Wikidata 0,25, Wikipedia 0,2, festivalens tekst 0,4). Et enkelt Wikidata-udsagn skal ikke overgå syv MusicBrainz-stemmer.
+- *Brede navne:* dæmpes til en tredjedel, når en dybere genre i samme familie er nævnt.
+- *Musikalsk lighed:* top-5 pr. kunstner over 0,35.
+  - tillid 0,8, når begge kunstneres genrer er kurateret;
+  - tillid 0,5, når den ene kun har svage kilder.
+
+**Plausible og tvivlsomme par:**
+- *Plausible:* alle 6 + 4 plausible par i `tests/fixtures/network/pairs.json` ligger inden for de nærmeste 7 % af parrene.
+- *Tvivlsomt:* Pond – Portrayal of Guilt (psykedelisk rock mod blackened hardcore) ligger ved 11 %-percentilen; målet er ≥ 30 %.
+  - Årsag: Roskildes metalgruppe har kun tre navne og ligger ved siden af rock.
+  - Både de nye genrer og det rigere relationsgrundlag skubber parret sammen (hver for sig 0,12–0,14).
+  - Svage afledte par (w ≈ 0,01) til The Avalanches trækker også. At fjerne dem løfter parret til 0,24, men koster nabobevarelse (0,59 → 0,45).
+  - Ingen datakalibrering løser det uden at skade andre mål. Det er et layoutspørgsmål og uden for v4's afgrænsning.

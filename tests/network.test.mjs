@@ -4,7 +4,7 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync, existsSync } from 'node:fs';
 import { layout3d, readLinks, neighbours, project, CUBE_EDGES, bubbleRadius, placeLabels, discover, strengthTiers, clusterAnchors } from '../app/js/network.js';
-import { relate, chooseIdentity, resolveIdentity, similarFor, genreWeights, genreContext, run } from '../scripts/related.mjs';
+import { relate, mergeWindows, chooseIdentity, resolveIdentity, similarFor, genreWeights, genreContext, run } from '../scripts/related.mjs';
 import { nodesOf, membership, genreSimilarity, chooseClusters, primary } from '../app/js/genre-taxonomy.js';
 import { buildModel, coverage } from '../app/js/net-model.js';
 import * as M from '../scripts/network-metrics.mjs';
@@ -157,13 +157,15 @@ test('run: statuses per artist, popularity failure keeps previous listener count
     [/popularity/, { status: 503, body: null }],
   ]);
   const festival = { id: 'f', bandMap: true, edition: { year: 2027 }, lineupData, previous: { artists: { a: { mbid: 'MA', listeners: 42 } } } };
-  const out = (await run({ festivals: [festival], fetchImpl: f, wait: noWait, log: () => {}, write: false, cachePath: '/nonexistent/cache.json', day: '2027-03-01' })).f;
-  assert.equal(out.schema, 2);
+  const out = (await run({ festivals: [festival], fetchImpl: f, wait: noWait, log: () => {}, write: false, cachePath: '/nonexistent/cache.json', overridesPath: '/nonexistent/o.json', day: '2027-03-01', wikidata: false })).f;
+  assert.equal(out.schema, 3);
   assert.deepEqual(Object.fromEntries(Object.entries(out.artists).map(([k, v]) => [k, v.status])), { a: 'ok', b: 'failed', c: 'ambiguous', d: 'no-mbid' });
   assert.equal(out.artists.a.listeners, 42); assert.equal(out.artists.a.listenersStale, true);
   assert.equal(out.artists.b.listeners, undefined, 'unknown stays unknown');
   assert.equal(out.links[0].ab, 30); assert.equal(out.links[0].ba, null);
-  assert.deepEqual(out.artists.a.genres[0], ['death metal', 1]);
+  assert.deepEqual(out.artists.a.genres[0], ['death metal', 1, 'mb'], 'MusicBrainz genres of the identity, with their source');
+  assert.equal(out.artists.a.genreQuality, 'documented');
+  assert.ok(Array.isArray(out.musical));
 });
 
 test('genreWeights: MusicBrainz votes and lineup genres, weighted', () => {
@@ -287,7 +289,8 @@ const PAIRS = JSON.parse(readFileSync('tests/fixtures/network/pairs.json', 'utf8
 for (const id of ['copenhell', 'roskilde']) {
   test(`${id} 2027: relate() reproduces related.json from the frozen lists`, { skip: !existsSync(FX(id)) }, () => {
     const fx = fixture(id);
-    assert.deepEqual(relate(fx.artists.map((a) => ({ ...a, similar: a.similar && a.similar.map(([mbid, score]) => ({ mbid, score })) }))), fx.related.links);
+    const lists = (field) => fx.artists.map((a) => ({ ...a, similar: a[field] && a[field].map(([mbid, score]) => ({ mbid, score })) }));
+    assert.deepEqual(mergeWindows(relate(lists('similar')), relate(lists('recent'))), fx.related.links);
   });
 
   test(`${id} 2027: model, coverage and layout quality`, { skip: !existsSync(FX(id)) }, () => {

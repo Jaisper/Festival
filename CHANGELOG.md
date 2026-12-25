@@ -1,6 +1,15 @@
 # Changelog
 
 ## Ikke udgivet
+- 022 v4: datagrundlaget for band-netværket (FR-027…FR-035). Identitet med evidens (land og genre fra festivalens
+  egen tekst – aldrig en navnematchet Wikipedia-tekst) og dom pr. kunstner (verificeret/konsistent/uverificeret/
+  konflikt); verificerede rettelser i `data/identity-overrides.json` (Angel Du$t, Atarashii Gakko!, Bloodstain,
+  Haywire, Ladrones, Kundo, Rigmor, Picture, bed; G Jones B2B Eprom som fælles optræden). Kanonisk profil pr. MBID i
+  `data/artist-profiles.json` (MusicBrainz + Wikidata via MBID). Genrer vægtet efter kilde og specificitet (MusicBrainz,
+  Wikidata, festivalens egen tekst, en Wikipedia-tekst bekræftet via Wikidata) med synonymnormalisering; navnebaserede programgenrer kun som sidste
+  udvej. Lyttedata fra to tidsvinduer (20 og 5 år) med proveniens; musikalsk lighed (genre) som separat dimension og
+  i kunstnerpanelet tydeligt mærket »ikke lyttedata«.
+  `scripts/network-quality.mjs` måler målene. `related.json` schema 3 (kun tilføjelser). SW v81.
 - Kortmenuen (»⋯«) er en rigtig dropdown: fire rækker med ikon og tekst (Tilføj til plan, Favorit, Spotify,
   Relaterede bands), der svæver over programmet under knappen – intet rykker. Piletaster, Escape og tryk udenfor. SW v80.
 - 022 v3: tre ægte forskellige visninger (FR-022…FR-026). Genrekort med eget genre-layout: adskilte, navngivne

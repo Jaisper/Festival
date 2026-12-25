@@ -125,13 +125,13 @@ Wikidata-opslag: **Krøyer** (»portrait« – maleren P.S. Krøyer), Angel Dust
 - **FR-028 Sammensatte optrædener.** »A B2B B«, »A & B« o.l. kan angives som flere identiteter (`members`); lyttedata og
   genrer lægges sammen fra medlemmerne og markeres som sammensatte.
 - **FR-029 Kanonisk kunstnerprofil.** Én profil pr. MusicBrainz-id (`data/artist-profiles.json`), genbrugt på tværs af
-  festivaler og år: navn, aliasser, land, type, eksterne id'er (Wikidata, Discogs, Spotify, Last.fm), genrer pr. kilde
+  festivaler og år: navn, aliasser, land, type, eksterne id'er (Wikidata, Discogs, Spotify), genrer pr. kilde
   med proveniens og dato. Berigelsen sker i pipelinen, aldrig i browseren.
 - **FR-030 Kilder.** ListenBrainz forbliver primær kilde til lytterelationer, nu med to tidsvinduer (≈ 20 år og 5 år).
   MusicBrainz (genrer med stemmer, tags) og Wikidata (genrer, land og eksterne id'er for **den verificerede identitet**,
   ikke et navneopslag). Festivalens egen beskrivelse (kun festivalens tekst) som kurateret genrekilde via en eksplicit
-  dansk ordliste. Last.fm (`artist.getSimilar`, `artist.getTopTags`) når en API-nøgle er sat (`LASTFM_API_KEY`) – ellers
-  springes kilden over. Discogs undersøges og dokumenteres (plan).
+  dansk ordliste; en Wikipedia-tekst kun, når dens Wikidata-post er identitetens egen. Last.fm undersøgt og fravalgt
+  (ejerens beslutning 2026-12-25: kræver betaling); Discogs undersøgt og dokumenteret (plan).
 - **FR-031 Genrer.** Synonymer og stavemåder normaliseres; kilder vægtes efter kvalitet og specificitet; brede tags
   (»rock«, »metal«, »electronic«) dæmpes, når en mere præcis undergenre i samme familie findes; tags uden
   musikgenre-betydning ignoreres. Programmets navnebaserede genrer bruges ikke, når identitetens egne kilder findes.

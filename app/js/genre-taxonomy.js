@@ -121,7 +121,40 @@ const MAP = {
   afrobeat: 'world/afro', afrobeats: 'world/afro', singeli: 'world/afro', highlife: 'world/afro', amapiano: 'world/afro',
   reggae: 'world/reggae', dub: 'world/reggae', ska: 'world/reggae', dancehall: 'world/reggae',
   experimental: 'experimental', noise: 'experimental', drone: 'experimental', 'avant-garde': 'experimental',
+  // v4 (FR-031): genres seen in the sources for the festivals' artists that the dictionary did not know.
+  'technical brutal death metal': 'metal/extreme/death', 'slamming brutal death metal': 'metal/extreme/death', 'comedy metal': 'metal',
+  'technical deathcore': 'metal/core', rapcore: 'metal/groove', 'trap metal': [['hiphop/trap', 0.5], ['metal/groove', 0.5]],
+  'peasant metal': 'metal/symphonic', 'pop screamo': 'punk/post', skacore: [['punk/hardcore', 0.6], ['world/reggae', 0.4]],
+  'art punk': 'punk/punk', 'punk revival': 'punk/punk', 'third wave ska': 'world/reggae',
+  'roots rock': 'rock/roots', 'country rock': [['rock/roots', 0.5], ['folk', 0.5]], 'boogie rock': 'rock/classic', 'soft rock': 'rock/classic',
+  'yacht rock': 'rock/classic', 'symphonic rock': 'rock/prog', 'experimental rock': [['rock/alt', 0.6], ['experimental', 0.4]],
+  'acid rock': 'rock/psych', psychedelia: 'rock/psych', 'j-rock': 'rock', 'jazz rock': [['jazz', 0.5], ['rock/prog', 0.5]],
+  'alt-pop': 'pop/indie', 'avant-garde pop': 'pop/indie', 'dark pop': 'pop/indie', 'indietronica': [['pop/indie', 0.5], ['electronic', 0.5]],
+  'indie electronic': [['electronic', 0.5], ['pop/indie', 0.5]], chillwave: 'pop/synth', 'jazz pop': [['jazz', 0.5], ['pop/pop', 0.5]],
+  'pop soul': 'rnb', 'psychedelic soul': 'rnb', 'indie soul': 'rnb', 'progressive r&b': 'rnb',
+  'southern hip hop': 'hiphop', 'memphis rap': 'hiphop/trap', turntablism: 'hiphop/alt',
+  'alternative dance': [['electronic/dance', 0.5], ['rock/alt', 0.5]], 'nu-disco': 'electronic/dance', 'dub techno': 'electronic/dance',
+  'minimal techno': 'electronic/dance', 'future bass': 'electronic/bass', breaks: 'electronic/bass', leftfield: 'electronic/experimental',
+  'acid jazz': 'jazz', 'contemporary jazz': 'jazz', 'astral jazz': 'jazz', 'electric jazz': 'jazz', 'avant-jazz': 'jazz',
+  ebm: 'electronic/experimental', 'regional mexican': 'world/latin', electrocumbia: [['world/latin', 0.6], ['electronic', 0.4]], 'world fusion': 'world',
 };
+
+// Synonyms, spellings and typos → the dictionary's name (FR-031). Applied before the dictionary; never a fuzzy match.
+const SYNONYMS = {
+  'neo-soul': 'neo soul', protopunk: 'proto-punk', 'ska-punk': 'ska punk', 'neo-psychedelic': 'neo-psychedelia', 'psychedellic rock': 'psychedelic rock',
+  'sluedge metal': 'sludge metal', sludge: 'sludge metal', 'doom death': 'death-doom', 'doom death metal': 'death-doom metal',
+  'alternative/indie rock': 'alternative rock', 'post punk': 'post-punk', 'synth pop': 'synth-pop', 'electro-pop': 'electropop', 'electro pop': 'electropop',
+  'hip-hop': 'hip hop', 'r and b': 'r&b', rnb: 'r&b', 'drum & bass': 'drum and bass', "drum 'n' bass": 'drum and bass', dnb: 'drum and bass',
+  'post hardcore': 'post-hardcore', 'pop punk': 'pop-punk', 'nu-metal': 'nu metal', 'black-metal': 'black metal', 'death-metal': 'death metal',
+  'third wave ska revival': 'third wave ska', 'left-field pop': 'avant-garde pop', 'neo-disco': 'nu-disco', 'heavy metal music': 'heavy metal',
+  'rock music': 'rock', 'pop music': 'pop', 'electronic music': 'electronic', 'dance music': 'dance', 'hip hop music': 'hip hop',
+};
+
+// → the dictionary's spelling of a genre name: lower case, typographic hyphens and »… music« removed, synonyms applied.
+export function normalizeGenre(name) {
+  const n = String(name).toLowerCase().normalize('NFC').replace(/[\u2010-\u2015\u2212]/g, '-').replace(/\s+/g, ' ').trim();
+  return SYNONYMS[n] ?? SYNONYMS[n.replace(/ music$/, '')] ?? n.replace(/ music$/, '');
+}
 
 export const UNKNOWN = 'ukendt';
 export const label = (path) => (path === UNKNOWN ? 'Ukendt genre' : LABELS[path.replace(/\/\*$/, '')]
@@ -131,7 +164,7 @@ const ancestors = (path) => path.split('/').map((_, i, a) => a.slice(0, i + 1).j
 
 // → [[node, share]] for one genre name, [] if the dictionary does not know it (it is then not guessed).
 export function nodesOf(name) {
-  const hit = MAP[String(name).toLowerCase().trim().replace(/ music$/, '')];
+  const hit = MAP[normalizeGenre(name)];
   if (!hit) return [];
   return typeof hit === 'string' ? [[hit, 1]] : hit;
 }

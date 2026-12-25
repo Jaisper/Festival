@@ -27,9 +27,9 @@
 - [X] T22 Browser-tjek iPhone/iPad, Copenhell/Roskilde; SW, CHANGELOG
 
 ## v4
-- [ ] T23 Spec og plan (FR-027…FR-035), kildeundersøgelse
-- [ ] T24 Identitet: verifikation, overrides-fil med evidens, sammensatte optrædener; tests
-- [ ] T25 Kanonisk profil og Wikidata via MBID; tests
-- [ ] T26 Genrer: normalisering, ordliste, kildevægte, specificitet; tests (Thundercat, I Prevail, Haywire, Krøyer, Angel Du$t)
-- [ ] T27 Relationer: to tidsvinduer, musikalsk lighed, proveniens; Last.fm (valgfri); tests
-- [ ] T28 Kvalitetsmål, bias-målinger, fuld gennemgang af begge festivaler; før/efter i plan.md
+- [X] T23 Spec og plan (FR-027…FR-035), kildeundersøgelse
+- [X] T24 Identitet: verifikation, overrides-fil med evidens, sammensatte optrædener; tests
+- [X] T25 Kanonisk profil og Wikidata via MBID; tests
+- [X] T26 Genrer: normalisering, ordliste, kildevægte, specificitet; tests (Thundercat, I Prevail, Haywire, Krøyer, Angel Du$t)
+- [X] T27 Relationer: to tidsvinduer, musikalsk lighed, proveniens (Last.fm fravalgt: betaling); tests
+- [ ] T28 Kvalitetsmål, bias-målinger, fuld gennemgang af begge festivaler; før/efter i plan.md (målt og dokumenteret; åbent: Pond – Portrayal of Guilt i layoutet)

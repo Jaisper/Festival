@@ -1,0 +1,66 @@
+{
+  "$comment": "Verificerede identiteter pr. festival og navn (spec 022, FR-027/FR-028). Gælder alle årgange. mbid: MusicBrainz-id; members: flere id'er for en fælles optræden; null: ikke identificeret – bruges ikke. evidence skal sige, hvorfor. confidence: »medium« = rimeligt underbygget, men ikke bekræftet af festivalen selv (tæller som konsistent, ikke verificeret).",
+  "copenhell": {
+    "Angel Dust": {
+      "mbid": "36c8b01c-cd8b-4ecd-b3fd-9f4f73371d2b",
+      "evidence": "Angel Du$t (hardcore punk, Baltimore; MusicBrainz-alias »Angel Dust«) – ikke det tyske metalband. Påpeget af ejeren og kontrolleret på MusicBrainz.",
+      "checked": "2026-12-25"
+    },
+    "Bloodstain": {
+      "mbid": "de866041-9155-4ffc-a89a-ae1bbc5fb533",
+      "evidence": "Copenhells side: svensk thrash metal-band dannet i slutningen af 2023. MusicBrainz: »thrash metal from Sweden«, begyndt 2023 – ikke bandet fra Zaragoza.",
+      "checked": "2026-12-25"
+    },
+    "Haywire": {
+      "mbid": "9b28f7ce-ba5b-4220-b1f3-ebaa9e2d1b70",
+      "evidence": "Copenhells side: amerikansk hardcore-band fra Boston. MusicBrainz: »hardcore band from Boston, MA«, begyndt 2023 – ikke thrash-bandet fra 1990 eller det canadiske hard rock-band.",
+      "checked": "2026-12-25"
+    },
+    "Ladrones": {
+      "mbid": "858efc10-9a72-410c-af11-ebc712775e2f",
+      "evidence": "Programmets tekst (Wikipedia) og dens Wikidata-post (Q139375216, som peger på dette MBID) beskriver det mexicanske metalband fra Guadalajara (2024–). Det tidligere valg – garage-punk fra Puerto Rico – var truffet ud fra festivalens samlede genreprofil alene. Middel sikkerhed: teksten er selv fundet ved navneopslag.",
+      "confidence": "medium",
+      "checked": "2026-12-25"
+    }
+  },
+  "roskilde": {
+    "Atarashii Gakko!": {
+      "mbid": "12a43a61-e31a-4cac-92a6-c95ce9cdfe3c",
+      "evidence": "Står på MusicBrainz under det japanske navn 新しい学校のリーダーズ med aliaset ATARASHII GAKKO!; japansk pigegruppe som i Roskildes beskrivelse. Påpeget af ejeren.",
+      "checked": "2026-12-25"
+    },
+    "Kundo": {
+      "mbid": "5c0ae43e-667b-4f13-90eb-f2a8e22209af",
+      "evidence": "Roskilde: »en af dansk hiphops mest originale stemmer«, land DK. MusicBrainz: »Danish Rapper« – ikke den amerikanske DJ.",
+      "checked": "2026-12-25"
+    },
+    "Rigmor": {
+      "mbid": "4680dbff-fc4e-4446-acf9-4c96e26c6ae5",
+      "evidence": "Roskilde: indiepop, land DK. MusicBrainz: »Danish indie band« fra Aarhus.",
+      "checked": "2026-12-25"
+    },
+    "Picture": {
+      "mbid": "7c52dc5d-9c3e-4abc-a313-5ed9977d3476",
+      "evidence": "Roskilde: DJ og producer med dubbet techno, land DK. MusicBrainz: »Danish minimal techno producer«.",
+      "checked": "2026-12-25"
+    },
+    "bed": {
+      "mbid": "639ed604-3e0b-4db4-8158-b6862275f486",
+      "evidence": "Roskilde: nyere Tokyo-band (postpunk/indierock), land JP. MusicBrainz: »Japanese rock band«, begyndt 2022 – den anden japanske navnefælle er fra Kyoto/Osaka (2005).",
+      "checked": "2026-12-25"
+    },
+    "G Jones B2B Eprom": {
+      "members": [
+        "20bb2a85-e6ab-42e2-bfa8-ec048b60bbdb",
+        "afff372b-53cc-4ffb-a792-a072da56b5ad"
+      ],
+      "evidence": "Fælles DJ-sæt (B2B) af G Jones (elektronisk, Santa Cruz) og EPROM (elektronisk, Sander Dennis), begge amerikanske som i Roskildes land US.",
+      "checked": "2026-12-25"
+    },
+    "Putumayo": {
+      "mbid": null,
+      "evidence": "MusicBrainz' »Putumayo« er pladeselskabet Putumayo World Musics opsamlinger, ikke en optrædende kunstner; festivalens Putumayo har ingen beskrivelse endnu og kan ikke identificeres.",
+      "checked": "2026-12-25"
+    }
+  }
+}
