@@ -54,6 +54,21 @@ export async function findMbid(name, words, fetchImpl) {
   return { ambiguous: true };
 }
 
+// → Map mbid → number of ListenBrainz users who listened to the artist (how widely heard, for the bubble size).
+export async function popularity(mbids, fetchImpl = fetch) {
+  const out = new Map();
+  for (let i = 0; i < mbids.length; i += 100) {
+    const res = await fetchImpl('https://api.listenbrainz.org/1/popularity/artist', {
+      method: 'POST', headers: { 'User-Agent': UA, 'Content-Type': 'application/json', Accept: 'application/json' },
+      body: JSON.stringify({ artist_mbids: mbids.slice(i, i + 100) }), signal: AbortSignal.timeout(20000),
+    });
+    if (!res.ok) throw new Error(`api.listenbrainz.org: HTTP ${res.status}`);
+    for (const r of await res.json()) if (r.artist_mbid && Number.isFinite(r.total_user_count)) out.set(r.artist_mbid, r.total_user_count);
+    await sleep(1000);
+  }
+  return out;
+}
+
 const norm = (v) => Math.sqrt([...v.values()].reduce((s, x) => s + x * x, 0));
 function cosine(a, b) {
   let dot = 0;
@@ -143,10 +158,14 @@ export async function run({ only = null, fetchImpl = fetch, log = console.log } 
       artists.push({ id: a.id, mbid: hit.mbid ?? null, similar });
     }
     const links = relate(artists);
+    let listeners = new Map();
+    try { listeners = await popularity(artists.map((a) => a.mbid).filter(Boolean), fetchImpl); } catch (err) { log(`  lyttere: ${err.message}`); }
     const out = {
       festival: festival.id, year: festival.edition.year, checked: day,
       source: { label: 'ListenBrainz – lignende kunstnere (lyttedata)', url: 'https://listenbrainz.org/', algorithm: ALGORITHM },
-      artists: Object.fromEntries(artists.map((a) => [a.id, { mbid: a.mbid, data: a.similar.length > 0 }])),
+      artists: Object.fromEntries(artists.map((a) => [a.id, {
+        mbid: a.mbid, data: a.similar.length > 0, ...(listeners.has(a.mbid) ? { listeners: listeners.get(a.mbid) } : {}),
+      }])),
       links,
     };
     const path = join(dirname(lineupPath(festival)), 'related.json');

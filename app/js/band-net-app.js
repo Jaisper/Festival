@@ -6,7 +6,7 @@ import { BASE, loadFestivals, applyTheme, el, registerServiceWorker } from './co
 import { plainName } from './search.js';
 import { planKey } from './schedule.js';
 import { likesKey } from './recommend.js';
-import { layout3d, neighbours, project, CUBE_EDGES } from './network.js';
+import { layout3d, neighbours, project, bubbleRadius, CUBE_EDGES } from './network.js';
 
 const read = (k, fallback) => { try { return JSON.parse(localStorage.getItem(k)) ?? fallback; } catch { return fallback; } };
 const reduced = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -34,8 +34,12 @@ async function main() {
   const pos = layout3d([...names.keys()], links);
   const ids = [...pos.keys()];
   const degree = new Map(ids.map((i) => [i, neighbours(i, links).length]));
+  // Bubble size: how many listen to the artist (ListenBrainz users), relative to the festival's most heard name.
+  const listeners = new Map(Object.entries(related.artists ?? {}).map(([k, v]) => [k, v.listeners ?? 0]));
+  const maxListeners = Math.max(0, ...ids.map((i) => listeners.get(i) ?? 0));
+  const fmt = new Intl.NumberFormat('da-DK');
   // Without a choice, only the best-connected names carry a label (more when zoomed in); tap or zoom for the rest.
-  const hubs = new Set([...ids].sort((a, b) => degree.get(b) - degree.get(a)).slice(0, 10));
+  const hubs = new Set([...ids].sort((a, b) => (listeners.get(b) ?? 0) - (listeners.get(a) ?? 0) || degree.get(b) - degree.get(a)).slice(0, 10));
   const perfArtist = new Map((lineup.performances ?? []).map((p) => [p.id, p.artistId]));
   const planned = new Set(read(planKey(festival.id, year), []).map((p) => perfArtist.get(p)).filter(Boolean));
   const liked = new Set(read(likesKey(festival.id, year), []));
@@ -55,7 +59,7 @@ async function main() {
     el('div', { class: 'net-stage' }, canvas),
     el('div', { class: 'net-legend small' },
       el('span', {}, el('i', { class: 'dot dot-plan' }), ' i din plan'), el('span', {}, el('i', { class: 'dot dot-like' }), ' ♥'),
-      el('span', {}, el('i', { class: 'line' }), ' fans lytter til begge')),
+      el('span', {}, el('i', { class: 'line' }), ' fans lytter til begge'), el('span', {}, '● størrelse = antal lyttere')),
     picker,
     panel,
     unlinked.length ? el('details', { class: 'net-unlinked small' }, el('summary', {}, `Uden lyttedata (${unlinked.length})`), el('p', {}, unlinked.join(' · '))) : null,
@@ -85,6 +89,7 @@ async function main() {
     const near = neighbours(i, links);
     panel.replaceChildren(
       el('h2', { class: 'net-band' }, names.get(i)),
+      listeners.get(i) ? el('p', { class: 'small muted' }, `${fmt.format(listeners.get(i))} lyttere på ListenBrainz`) : null,
       ...(near.length
         ? [el('p', { class: 'small muted' }, `Lytter man til ${names.get(i)}, lytter man også til:`),
           el('ol', { class: 'net-near' }, near.slice(0, 12).map((n) => el('li', {},
@@ -123,7 +128,7 @@ async function main() {
       const p = P.get(i);
       const depth = (p.z + 1.2) / 2.4;
       const dim = selected && i !== selected && !near.has(i);
-      const r = (3 + Math.sqrt(degree.get(i)) * 1.6) * (p.s / (Math.min(w, h) * 0.3));
+      const r = bubbleRadius(listeners.get(i), maxListeners) * (p.s / (Math.min(w, h) * 0.3));
       ctx.globalAlpha = dim ? 0.18 : 0.45 + depth * 0.55;
       ctx.fillStyle = liked.has(i) ? highlight : text;
       ctx.beginPath(); ctx.arc(p.x, p.y, r, 0, Math.PI * 2); ctx.fill();

@@ -19,4 +19,7 @@ adgang til ListenBrainz og kør på« og »Listenbrainz kan også anvendes samme
 - **FR-006** AI-anbefaleren får lyttedata for de ♥-markerede navne med (både egen nøgle og den fælles Worker).
 - **FR-008** Opdateres ugentligt i den ugentlige kørsel (`news.yml`): nye navne slås op, og lyttedata for kendte navne
   hentes igen efter 30 dage (ejeren: »Husk at opdatere med nye navne – check op ugentligt«).
+- **FR-009** Boblens størrelse viser, hvor hørt navnet er: antal lyttere på ListenBrainz (popularity-API'et), arealet
+  proportionalt med antallet i forhold til festivalens mest hørte (ejeren: »Str på de enkelte bobler afh af hvor stort
+  navnet er relativt til andre ift f.eks antal lyttere«).
 - **FR-007** Slås til pr. festival med `bandMap: true`; først Copenhell.

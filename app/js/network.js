@@ -87,3 +87,10 @@ export const CUBE_EDGES = (() => {
   }
   return e;
 })();
+
+// Bubble radius from the number of listeners, relative to the festival's most heard name: the area grows with the
+// listeners (radius ∝ √), so a band with a quarter of the listeners is half as wide. No number → the smallest size.
+export function bubbleRadius(listeners, max, { min = 2.5, span = 15.5 } = {}) {
+  if (!listeners || !max) return min;
+  return min + span * Math.sqrt(Math.min(1, listeners / max));
+}
