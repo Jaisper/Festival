@@ -1,6 +1,7 @@
 # Changelog
 
 ## Ikke udgivet
+- Knappen »Vis hele programmet« hedder nu »Vis program«. SW v69.
 - Copenhell (`plainType`): kompakt hoved – kildelinjen under vejret er flyttet til vejr-chippens tooltip, mindre luft.
   SW v68.
 - Copenhell (`plainType`): sted og datoer under navnet er fjernet – de står på forsiden. SW v67.
