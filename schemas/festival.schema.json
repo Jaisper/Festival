@@ -313,7 +313,7 @@
     },
     "plainType": {
       "type": "boolean",
-      "description": "Almindelig skrift med små og store bogstaver i programmet (kun festivalnavnet i display-skrift) – læsbarhed og plads. Ejeren 2026-12-25."
+      "description": "Almindelig skrift med små og store bogstaver i programmet (kun festivalnavnet i display-skrift, mindre og uden emblem; flade kort) – læsbarhed, plads og minimalisme. Ejeren 2026-12-25."
     },
     "dayPager": {
       "type": "boolean",
