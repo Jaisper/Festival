@@ -834,3 +834,6 @@ body[data-type="plain"] .band-list { align-items: start; }
 .timeline .band-menu-inner { background: var(--surface); }
 @media (prefers-reduced-motion: reduce) { .band-menu, .band.menu-open .band-menu { transition: none; } }
 .timeline .band-menu-inner { flex-direction: row; }
+.band-net { color: var(--text); }
+.band-net svg { display: block; }
+.band-menu .band-spotify { color: var(--text); }

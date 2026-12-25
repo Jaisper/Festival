@@ -385,7 +385,7 @@ export function renderProgram({ festival, lineup, likes = null, timeZone = 'Euro
       likes ? el('button', { class: 'band-like', type: 'button', onclick: () => like(item) }) : null,
       el('a', { class: 'band-spotify', href: spotifySearch(item.name), target: '_blank', rel: 'noopener', 'aria-label': `Søg efter ${item.name} på Spotify`, title: 'Spotify' }, '♫'),
       folded && festival.bandMap === true
-        ? el('a', { class: 'band-net', href: `${BASE}netvaerk/?f=${encodeURIComponent(festival.id)}&a=${encodeURIComponent(item.artistId)}`, 'aria-label': `Se ${item.name} i band-netværket`, title: 'Band-netværk' }, '🕸')
+        ? netLink(item)
         : null,
     ];
     if (!folded) return el('div', { class: 'band-actions' }, buttons[1], buttons[2], buttons[0]);
@@ -393,6 +393,17 @@ export function renderProgram({ festival, lineup, likes = null, timeZone = 'Euro
     menu.inert = true; // closed: out of reach for keyboard and screen readers
     const more = el('button', { class: 'band-more', type: 'button', 'aria-expanded': 'false', 'aria-label': `Valg for ${item.name}`, onclick: () => openMenu(more.closest('.band'), menu.inert) }, '⋯');
     return [menu, more];
+  }
+
+  // A small cube with linked dots (our own drawing, in the text colour) – clearer than an emoji.
+  const CUBE_ICON = '<svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round">'
+    + '<path d="M12 2.5 20.5 7v10L12 21.5 3.5 17V7z"/><path d="M3.5 7 12 11.5 20.5 7M12 11.5v10" opacity=".55"/>'
+    + '<circle cx="12" cy="11.5" r="1.9" fill="currentColor"/><circle cx="7" cy="15" r="1.5" fill="currentColor"/>'
+    + '<circle cx="16.5" cy="7.6" r="1.5" fill="currentColor"/><path d="M7 15 12 11.5 16.5 7.6" stroke-width="1.3"/></svg>';
+  function netLink(item) {
+    const a = el('a', { class: 'band-net', href: `${BASE}netvaerk/?f=${encodeURIComponent(festival.id)}&a=${encodeURIComponent(item.artistId)}`, 'aria-label': `Se ${item.name} i band-netværket`, title: 'Band-netværk' });
+    a.innerHTML = CUBE_ICON; // static markup from this file, no data
+    return a;
   }
 
   let openCard = null;
