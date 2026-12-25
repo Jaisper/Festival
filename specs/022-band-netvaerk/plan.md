@@ -142,3 +142,33 @@ i forhold til v2-layoutet; genrekortet identisk før og efter valg af bands; ing
 men flytter ikke; hvert band nærmere egen klynges centrum end nogen anden (Copenhell ≥ 5 metal-klynger); 1–15 naboer
 for hvert band med lyttedata og radius faldende med styrken; forslag kun fra valg og placeret uden for dem. Browser:
 iPhone 13 og iPad Pro 11, begge festivaler, alle tre visninger, ingen fejl; tegning ≈ 2 ms pr. frame (iPhone, CPU × 4).
+
+## v4 – plan (FR-027…FR-035)
+**Constitution Check:** II (ingen opfundne fakta) styrer: en identitet afgøres kun med evidens; usikre forbliver
+uafgjorte. III/VIII: alt beriges i pipelinen; siden læser statiske filer. IV: kun offentlige metadata om kunstnere. V:
+ingen tredjepartsscripts. VII: høflige kald (MusicBrainz ≤ 1/s med User-Agent, Wikidata i samlede SPARQL-forespørgsler,
+ListenBrainz med pause, Last.fm ≤ 1/s), cache og sidst kendte gode data. I: genrenavne med festival-id holdes ude af
+app-koden (aliaser i pipelinen). IX: tests før commit.
+
+**Moduler:** `scripts/artist-identity.mjs` (nationalitet fra dansk tekst, landekoder, verifikation), `scripts/
+artist-profiles.mjs` (kanonisk profil, Wikidata via SPARQL på MBID), `scripts/genre-sources.mjs` (normalisering,
+dansk ordliste, kildevægte, specificitet), `scripts/lastfm.mjs` (valgfri), `scripts/network-quality.mjs` (mål).
+`relate()` får to tidsvinduer; `musical()` er ny.
+
+**Kildeundersøgelse (2026-12-25):**
+- *ListenBrainz labs* tilbyder bl.a. vinduerne 7500, 1825 og 75 dage. Målt på alle 104 MBID'er: 65/63/51 med data,
+  89/97/55 par inden for festivalerne, top-20-overlap 7500↔1825 = 0,78; foreningen 7500+1825 giver 103 par. 75 dage er
+  for tyndt. Valg: 7500 + 1825, ligeligt vægtet (historisk stabilitet + nyere smag).
+- *Last.fm* kræver en API-nøgle (gratis, ikke-kommerciel brug, kreditering); nøglen sendes som URL-parameter og skal
+  derfor ligge som GitHub-hemmelighed (`LASTFM_API_KEY`) til den ugentlige kørsel. Værtsnavnet er ikke tilladt i dette
+  arbejdsmiljø, så kilden er implementeret og testet med mock, men ikke målt live. Vilkårene skal læses af ejeren.
+- *Discogs*: genrer/stilarter ligger på udgivelser, ikke på kunstneren; søgning kræver token, 60 kald/min. MusicBrainz
+  dækker de samme stilarter med stemmer, og Discogs-id'et fås allerede gratis via MusicBrainz/Wikidata (bruges til
+  identitetskontrol). Merværdien kan ikke dokumenteres her → ikke implementeret.
+- *Festivalernes sider*: copenhell.dk og roskilde-festival.dk kan ikke nås herfra; deres tekster ligger allerede i
+  programmet (`descriptionSource`/`descriptionUrl`) og bruges, når kilden er festivalen selv.
+
+**Afvejninger:** Wikidata-genrer hentes via identitetens MBID (P434) i stedet for navneopslag – færre genrer for små
+navne, men ingen forvekslinger. Den danske ordliste er eksplicit (»støjrock« → noise rock) og matcher kun hele ord;
+den giver ikke lighed mellem ord. To tidsvinduer giver flere og mere aktuelle par, men korrelerer (0,78) – de tæller som
+én kilde i tilliden, ikke to uafhængige.

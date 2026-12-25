@@ -100,3 +100,49 @@ uændret og deles af alle tre.
 - **FR-026 Validering.** Tests: visningerne giver forskellige koordinater; Genrekortets scene er den samme uanset valg;
   klyngerne er adskilte; Kunstner-radius falder med styrken og viser 5–15 naboer; Min opdagelse viser kun valg og
   forslag – på Copenhell og Roskilde 2027. Browser-tjek på iPhone og iPad.
+
+## v4 – datagrundlag (2026-12-25)
+Ejeren: en grundig forbedring af datagrundlaget – kunstneridentifikation, genreklassifikation og relationsalgoritmer –
+uden ændringer af 3D-visualiseringen eller anden festivalfunktionalitet. Dækning må aldrig købes med validitet.
+
+### Gennemgang før arbejdet (alle 110 kunstnere, Copenhell og Roskilde 2027)
+Hver identitet blev slået op på MusicBrainz (land, område, type, udgivelsesår, aliasser, links til Wikidata/Discogs/
+Spotify/Bandcamp) og holdt op mod festivalens egen beskrivelse (Roskilde: festivalens tekst og land; Copenhell: tekst
+sammenfattet fra copenhell.dk – men for nogle navne fra en Wikipedia-artikel, der kan handle om en anden).
+Fundne fejl: **Angel Dust** (tysk metal i stedet for Angel Du$t, Baltimore), **Bloodstain** (spansk i stedet for svensk
+thrash fra 2023), **Haywire** (amerikansk thrash fra 1990 i stedet for Boston-hardcore fra 2023), **Putumayo**
+(pladeselskabet Putumayo World Musics opsamlinger), **Atarashii Gakko!** (ikke fundet – står under sit japanske navn).
+Uafgjorte: **bed, Kundo, Picture, Rigmor** (navnefæller) og **G Jones B2B Eprom** (to kunstnere). Genrer fra et forkert
+Wikidata-opslag: **Krøyer** (»portrait« – maleren P.S. Krøyer), Angel Dust, Haywire (»hard rock« – et canadisk band).
+Årsag: programmets genrer kommer fra et Wikidata-opslag på navnet alene, uafhængigt af MusicBrainz-identiteten.
+
+### Krav
+- **FR-027 Verificerede identiteter.** Hver identitet får en verifikationsstatus med evidens: `verified` (land/by/
+  stil/år passer med festivalens beskrivelse eller en kurateret override med kilde), `consistent` (eneste kandidat,
+  intet i strid), `conflict` (fx land i strid med festivalens beskrivelse – bruges ikke) og `unverified`. Overrides
+  ligger i én fil for alle festivaler og årgange (`data/identity-overrides.json`) med begrundelse; `bandMapIdentities`
+  i festivalens konfiguration virker fortsat.
+- **FR-028 Sammensatte optrædener.** »A B2B B«, »A & B« o.l. kan angives som flere identiteter (`members`); lyttedata og
+  genrer lægges sammen fra medlemmerne og markeres som sammensatte.
+- **FR-029 Kanonisk kunstnerprofil.** Én profil pr. MusicBrainz-id (`data/artist-profiles.json`), genbrugt på tværs af
+  festivaler og år: navn, aliasser, land, type, eksterne id'er (Wikidata, Discogs, Spotify, Last.fm), genrer pr. kilde
+  med proveniens og dato. Berigelsen sker i pipelinen, aldrig i browseren.
+- **FR-030 Kilder.** ListenBrainz forbliver primær kilde til lytterelationer, nu med to tidsvinduer (≈ 20 år og 5 år).
+  MusicBrainz (genrer med stemmer, tags) og Wikidata (genrer, land og eksterne id'er for **den verificerede identitet**,
+  ikke et navneopslag). Festivalens egen beskrivelse (kun festivalens tekst) som kurateret genrekilde via en eksplicit
+  dansk ordliste. Last.fm (`artist.getSimilar`, `artist.getTopTags`) når en API-nøgle er sat (`LASTFM_API_KEY`) – ellers
+  springes kilden over. Discogs undersøges og dokumenteres (plan).
+- **FR-031 Genrer.** Synonymer og stavemåder normaliseres; kilder vægtes efter kvalitet og specificitet; brede tags
+  (»rock«, »metal«, »electronic«) dæmpes, når en mere præcis undergenre i samme familie findes; tags uden
+  musikgenre-betydning ignoreres. Programmets navnebaserede genrer bruges ikke, når identitetens egne kilder findes.
+- **FR-032 To dimensioner.** *Publikumslighed* (lyttedata: direkte/afledt, som før) og *musikalsk lighed* (genrer og
+  dokumenterede stiltræk) holdes adskilt i `related.json`: `links` (publikum, uændret format) og `musical` (genre). Hver
+  relation har proveniens (`src`), evidenstype og tillid. Et band uden lyttedata kan få musikalske forslag, som aldrig
+  vises som observerede lytterelationer.
+- **FR-033 Bias og kalibrering.** Popularitetsbias, historiske vs. nyere data, store kunstneres overrepræsentation og
+  kalibrering mellem kilder undersøges og dokumenteres med målinger; færre, bedre relationer foretrækkes.
+- **FR-034 Drift.** Cache, høflig hastighed, proveniens og sidst kendte gode data for alle kilder; bagudkompatibelt
+  `related.json` (`schema: 3`, nye felter kun tilføjet).
+- **FR-035 Kvalitetsmål** (uden at forcere usikre match): 100 % af navnene i datamodellen; > 95 % validerede identiteter;
+  > 95 % med meningsfuld genre; > 80 % med mindst én dokumenteret, relevant anbefaling; ingen kendte sammenblandinger.
+  Måles af `scripts/network-quality.mjs`.
