@@ -366,7 +366,9 @@ export function renderProgram({ festival, lineup, likes = null, timeZone = 'Euro
     el('div', { class: 'band-main' },
       item.start ? el('span', { class: 'band-time' }, until ? `${item.start}–${endClock(item)}` : item.start) : null,
       el('a', { class: 'band-name', href: item.url, target: '_blank', rel: 'noopener' }, item.name,
-        item.unconfirmed ? el('span', { class: 'unconfirmed', title: UNCONFIRMED }, ' ?', el('span', { class: 'sr-only' }, ` (${UNCONFIRMED})`)) : null),
+        item.unconfirmed ? el('span', { class: 'unconfirmed', title: UNCONFIRMED }, ' ?', el('span', { class: 'sr-only' }, ` (${UNCONFIRMED})`)) : null,
+        // With the card menu (plainType) the ♥ shows next to the name, as the plan shows in the frame.
+        festival.plainType === true && likes ? el('span', { class: 'band-heart', hidden: true }, ' ♥', el('span', { class: 'sr-only' }, ' (kan lide)')) : null),
       el('span', { class: 'band-friends', hidden: true }),
       showStage && item.stage ? el('span', { class: 'band-stage' }, item.stage.name) : null),
     actions(item));
@@ -432,6 +434,8 @@ export function renderProgram({ festival, lineup, likes = null, timeZone = 'Euro
     btn.setAttribute('aria-pressed', String(on));
     btn.setAttribute('aria-label', `${on ? 'Fjern' : 'Marker'} ${item.name} ${on ? 'fra' : 'som'} kan lide`);
     btn.textContent = on ? '♥' : '♡';
+    const heart = card.querySelector('.band-heart');
+    if (heart) heart.hidden = !on;
   }
 
   function like(item) {

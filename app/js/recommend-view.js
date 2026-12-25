@@ -141,6 +141,8 @@ export function recommendSection({ festival, lineup, likes, programRoot, endpoin
       const b = n.querySelector('.band-like');
       b.setAttribute('aria-pressed', 'false');
       b.textContent = '♡';
+      const heart = n.querySelector('.band-heart');
+      if (heart) heart.hidden = true;
     }
     mark([]);
     results.replaceChildren();

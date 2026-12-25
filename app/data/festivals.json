@@ -93,6 +93,8 @@
       "favicon": "roskilde-favicon.png",
       "city": "Roskilde (Dyrskuepladsen)",
       "dayPager": true,
+      "plainType": true,
+      "bandMap": true,
       "weather": {
         "lat": 55.6417,
         "lon": 12.0808,
