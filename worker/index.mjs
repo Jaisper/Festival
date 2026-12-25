@@ -57,11 +57,15 @@ export async function handle(request, env, ctx = {}, { fetchImpl = fetch, cache 
   const festival = (await siteJson(env, 'data/festivals.json', fetchImpl))?.festivals?.find((f) => f.id === req.festivalId);
   const lineup = festival && await siteJson(env, `data/${req.festivalId}/${req.year}/lineup.json`, fetchImpl);
   if (!lineup) return reply(404, { error: 'Programmet findes ikke.' }, origin);
+  // Listening data (spec 022) when the pipeline has it – a bonus, never a reason to fail.
+  const related = festival.bandMap === true
+    ? await siteJson(env, `data/${req.festivalId}/${req.year}/related.json`, fetchImpl).catch(() => null)
+    : null;
 
   let content;
   let model;
   try {
-    ({ content, model } = await askGroq(buildMessages({ festival, lineup, liked: req.liked, genres: req.genres, own: req.own }),
+    ({ content, model } = await askGroq(buildMessages({ festival, lineup, liked: req.liked, genres: req.genres, own: req.own, related }),
       { key: env.GROQ_API_KEY, fetchImpl, ...(wait ? { wait } : {}) }));
   } catch (err) {
     const busy = /forespørgsler|429/.test(err.message);

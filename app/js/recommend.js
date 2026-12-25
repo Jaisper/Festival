@@ -24,7 +24,23 @@ export function genreOptions(lineup, max = 14, preset = []) {
 
 export const ownFavorites = (text) => [...new Set(String(text ?? '').split(',').map((s) => s.trim().slice(0, 60)).filter(Boolean))].slice(0, MAX_OWN);
 
-export function buildMessages({ festival, lineup, liked = [], genres = [], own = [] }) {
+// Listening data (spec 022): for each liked artist, the festival's other names its fans also listen to (ListenBrainz,
+// related.json from the pipeline), strongest first. → ['Fans af X lytter også til: Y, Z', …]
+export function listeningHints(liked, related, byId, { per = 6, max = 8 } = {}) {
+  const links = related?.links ?? [];
+  if (!links.length) return [];
+  const likedSet = new Set(liked);
+  return liked.filter((id) => byId.has(id)).slice(0, max).map((id) => {
+    const near = links.filter((l) => l[0] === id || l[1] === id)
+      .map((l) => [l[0] === id ? l[1] : l[0], l[2]])
+      .filter(([o]) => byId.has(o) && !likedSet.has(o))
+      .sort((a, b) => b[1] - a[1]).slice(0, per)
+      .map(([o]) => byId.get(o).name);
+    return near.length ? `Fans af ${byId.get(id).name} lytter også til: ${near.join(', ')}` : '';
+  }).filter(Boolean);
+}
+
+export function buildMessages({ festival, lineup, liked = [], genres = [], own = [], related = null }) {
   const byId = new Map(active(lineup).map((a) => [a.id, a]));
   const likedNames = liked.map((id) => byId.get(id)?.name).filter(Boolean);
   const list = [...byId.values()].filter((a) => !liked.includes(a.id))
@@ -34,12 +50,14 @@ export function buildMessages({ festival, lineup, liked = [], genres = [], own =
     own.length ? `Yndlingskunstnere generelt (ikke nødvendigvis på festivalen): ${own.join(', ')}` : '',
     genres.length ? `Foretrukne genrer (inkl. beslægtede subgenrer – brug din viden om kunstnerne): ${genres.join(', ')}` : '',
   ].filter(Boolean).join('\n');
+  const hints = listeningHints(liked, related, byId);
+  const heard = hints.length ? `\n\nLyttedata (ListenBrainz – hvad fans af de valgte faktisk også lytter til, stærkest først):\n${hints.join('\n')}` : '';
   return [
     { role: 'system', content: 'Du er koncertanbefaler på en festival. Du vælger KUN blandt kunstnerne på listen og bruger deres id præcist som skrevet. '
       + 'Begrundelsen er 1–2 sætninger på dansk om lyd og stil i forhold til brugerens ønsker. Opfind aldrig fakta (årstal, albums, priser); '
-      + 'er du i tvivl om en kunstner, så lad den være. Svar kun med JSON: {"recommendations":[{"id":"…","reason":"…"}]} med 5–'
+      + 'er du i tvivl om en kunstner, så lad den være. Får du lyttedata, så vægt dem højt: de viser, hvad fans faktisk også hører. Svar kun med JSON: {"recommendations":[{"id":"…","reason":"…"}]} med 5–'
       + `${MAX_RECS} forslag, bedste først.` },
-    { role: 'user', content: `${festival.name} ${lineup.year}.\n${wishes}\n\nKunstnere (id | navn | genrer):\n${list}` },
+    { role: 'user', content: `${festival.name} ${lineup.year}.\n${wishes}${heard}\n\nKunstnere (id | navn | genrer):\n${list}` },
   ];
 }
 
