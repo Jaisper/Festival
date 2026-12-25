@@ -357,7 +357,7 @@ export function renderProgram({ festival, lineup, likes = null, timeZone = 'Euro
     const btn = card.querySelector('.band-plan');
     btn.setAttribute('aria-pressed', String(on));
     btn.setAttribute('aria-label', `${on ? 'Fjern' : 'Læg'} ${item.name} ${on ? 'fra' : 'i'} min plan`);
-    btn.textContent = on ? '📅' : '+';
+    setRow(btn, on ? '📅' : '+', on ? 'Fjern fra plan' : 'Tilføj til plan');
   }
 
   function card(item, { showStage = false, style, until = false } = {}) {
@@ -377,24 +377,41 @@ export function renderProgram({ festival, lineup, likes = null, timeZone = 'Euro
     return node;
   }
 
-  // The card's buttons. With `plainType` (the compact look) they sit in a menu behind »⋯« that slides open below the name
-  // – narrower cards – and
-  // the menu also leads to the band network (spec 022), opened on this artist. Plan and ♥ still show on the card itself.
+  // The card's buttons. With `plainType` (the compact look) they sit in a dropdown behind »⋯«: a list of rows with icon
+  // and a short text (plan, favourite, Spotify, related bands – the band network, spec 022) that floats over the
+  // programme below the button, so nothing else moves. Plan and ♥ still show on the card itself.
   const folded = festival.plainType === true;
+  const row = (tag, attrs, icon, text) => el(tag, { ...attrs, class: `${attrs.class} menu-row`, role: 'menuitem' },
+    el('span', { class: 'menu-icon', 'aria-hidden': 'true' }, icon), el('span', { class: 'menu-text' }, text));
   function actions(item) {
-    const buttons = [
-      el('button', { class: 'band-plan', type: 'button', onclick: () => toggle(item) }),
-      likes ? el('button', { class: 'band-like', type: 'button', onclick: () => like(item) }) : null,
-      el('a', { class: 'band-spotify', href: spotifySearch(item.name), target: '_blank', rel: 'noopener', 'aria-label': `Søg efter ${item.name} på Spotify`, title: 'Spotify' }, '♫'),
-      folded && festival.bandMap === true
-        ? netLink(item)
-        : null,
-    ];
-    if (!folded) return el('div', { class: 'band-actions' }, buttons[1], buttons[2], buttons[0]);
-    const menu = el('div', { class: 'band-menu' }, el('div', { class: 'band-actions band-menu-inner' }, buttons));
+    if (!folded) {
+      return el('div', { class: 'band-actions' },
+        likes ? el('button', { class: 'band-like', type: 'button', onclick: () => like(item) }) : null,
+        el('a', { class: 'band-spotify', href: spotifySearch(item.name), target: '_blank', rel: 'noopener', 'aria-label': `Søg efter ${item.name} på Spotify`, title: 'Spotify' }, '♫'),
+        el('button', { class: 'band-plan', type: 'button', onclick: () => toggle(item) }));
+    }
+    const close = () => openMenu(menu.closest('.band'), false);
+    const net = festival.bandMap === true ? row('a', { class: 'band-net', href: `${BASE}netvaerk/?f=${encodeURIComponent(festival.id)}&a=${encodeURIComponent(item.artistId)}` }, '', 'Relaterede bands') : null;
+    if (net) net.querySelector('.menu-icon').innerHTML = CUBE_ICON; // static markup from this file, no data
+    const menu = el('div', { class: 'band-menu', role: 'menu', 'aria-label': `Valg for ${item.name}` },
+      row('button', { class: 'band-plan', type: 'button', onclick: () => toggle(item) }, '+', 'Tilføj til plan'),
+      likes ? row('button', { class: 'band-like', type: 'button', onclick: () => like(item) }, '♡', 'Favorit') : null,
+      row('a', { class: 'band-spotify', href: spotifySearch(item.name), target: '_blank', rel: 'noopener', onclick: close }, '♫', 'Spotify'),
+      net);
     menu.inert = true; // closed: out of reach for keyboard and screen readers
-    const more = el('button', { class: 'band-more', type: 'button', 'aria-expanded': 'false', 'aria-label': `Valg for ${item.name}`, onclick: () => openMenu(more.closest('.band'), menu.inert) }, '⋯');
-    return [menu, more];
+    menu.addEventListener('keydown', (e) => {
+      const items = [...menu.querySelectorAll('.menu-row')];
+      const i = items.indexOf(document.activeElement);
+      const to = { ArrowDown: i + 1, ArrowUp: i - 1, Home: 0, End: items.length - 1 }[e.key];
+      if (to !== undefined) { e.preventDefault(); items[(to + items.length) % items.length].focus(); }
+    });
+    const more = el('button', { class: 'band-more', type: 'button', 'aria-haspopup': 'menu', 'aria-expanded': 'false', 'aria-label': `Valg for ${item.name}`, onclick: () => openMenu(more.closest('.band'), menu.inert) }, '⋯');
+    return [more, menu];
+  }
+  // A menu row keeps its text; the plain buttons show only the icon.
+  function setRow(btn, icon, text) {
+    const i = btn.querySelector('.menu-icon');
+    if (i) { i.textContent = icon; btn.querySelector('.menu-text').textContent = text; } else btn.textContent = icon;
   }
 
   // A small cube with linked dots (our own drawing, in the text colour) – clearer than an emoji.
@@ -402,30 +419,48 @@ export function renderProgram({ festival, lineup, likes = null, timeZone = 'Euro
     + '<path d="M12 2.5 20.5 7v10L12 21.5 3.5 17V7z"/><path d="M3.5 7 12 11.5 20.5 7M12 11.5v10" opacity=".55"/>'
     + '<circle cx="12" cy="11.5" r="1.9" fill="currentColor"/><circle cx="7" cy="15" r="1.5" fill="currentColor"/>'
     + '<circle cx="16.5" cy="7.6" r="1.5" fill="currentColor"/><path d="M7 15 12 11.5 16.5 7.6" stroke-width="1.3"/></svg>';
-  function netLink(item) {
-    const a = el('a', { class: 'band-net', href: `${BASE}netvaerk/?f=${encodeURIComponent(festival.id)}&a=${encodeURIComponent(item.artistId)}`, 'aria-label': `Se ${item.name} i band-netværket`, title: 'Band-netværk' });
-    a.innerHTML = CUBE_ICON; // static markup from this file, no data
-    return a;
-  }
 
+  // The open dropdown is fixed to the screen under its »⋯« (above it when there is no room below), follows it when
+  // the page or the timeline scrolls, and scrolls itself if it is taller than the room left.
   let openCard = null;
+  function place(card) {
+    const menu = card.querySelector('.band-menu');
+    const b = card.querySelector('.band-more').getBoundingClientRect();
+    const vw = document.documentElement.clientWidth; const vh = window.innerHeight;
+    const width = Math.min(240, vw - 16);
+    const below = vh - b.bottom - 8; const above = b.top - 8;
+    const up = below < 180 && above > below;
+    menu.style.width = `${width}px`;
+    menu.style.left = `${Math.max(8, Math.min(vw - width - 8, b.right - width))}px`;
+    menu.style.maxHeight = `${Math.max(120, (up ? above : below) - 4)}px`;
+    menu.style.top = up ? '' : `${b.bottom + 4}px`;
+    menu.style.bottom = up ? `${vh - b.top + 4}px` : '';
+    menu.classList.toggle('menu-up', up);
+    // Scrolled out of sight: close.
+    if (b.bottom < 0 || b.top > vh) openMenu(card, false);
+  }
+  let raf = 0;
+  const follow = () => { if (openCard && !raf) raf = requestAnimationFrame(() => { raf = 0; if (openCard) place(openCard); }); };
   function openMenu(card, on) {
     if (openCard && openCard !== card) openMenu(openCard, false);
     const menu = card.querySelector('.band-menu');
     const more = card.querySelector('.band-more');
+    if (on) place(card);
     menu.inert = !on;
     card.classList.toggle('menu-open', on);
     more.setAttribute('aria-expanded', String(on));
     more.textContent = on ? '✕' : '⋯';
     openCard = on ? card : null;
-    if (on) menu.querySelector('button, a')?.focus({ preventScroll: true });
+    if (on) menu.querySelector('.menu-row')?.focus({ preventScroll: true });
   }
   if (folded) {
-    // A tap anywhere else, or Escape, closes the open menu.
+    // A tap anywhere else, or Escape, closes the open menu; scrolling and resizing move it along.
     document.addEventListener('pointerdown', (e) => { if (openCard && !openCard.contains(e.target)) openMenu(openCard, false); });
     document.addEventListener('keydown', (e) => {
       if (e.key === 'Escape' && openCard) { const c = openCard; openMenu(c, false); c.querySelector('.band-more').focus(); }
     });
+    document.addEventListener('scroll', follow, { capture: true, passive: true });
+    window.addEventListener('resize', follow);
   }
 
   function setLiked(card, on, item) {
@@ -433,7 +468,7 @@ export function renderProgram({ festival, lineup, likes = null, timeZone = 'Euro
     const btn = card.querySelector('.band-like');
     btn.setAttribute('aria-pressed', String(on));
     btn.setAttribute('aria-label', `${on ? 'Fjern' : 'Marker'} ${item.name} ${on ? 'fra' : 'som'} kan lide`);
-    btn.textContent = on ? '♥' : '♡';
+    setRow(btn, on ? '♥' : '♡', on ? 'Fjern favorit' : 'Favorit');
     const heart = card.querySelector('.band-heart');
     if (heart) heart.hidden = !on;
   }
