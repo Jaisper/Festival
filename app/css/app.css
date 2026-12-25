@@ -837,3 +837,5 @@ body[data-type="plain"] .band-list { align-items: start; }
 .band-net { color: var(--text); }
 .band-net svg { display: block; }
 .band-menu .band-spotify { color: var(--text); }
+.band-heart { color: var(--time); font-size: .9em; }
+.band-heart[hidden] { display: none; }

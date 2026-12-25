@@ -1,6 +1,8 @@
 # Changelog
 
 ## Ikke udgivet
+- Roskilde: samme kompakte look som Copenhell (`plainType`) og band-netværk (`bandMap`, ListenBrainz). ♥ vises ved
+  navnet på kortet, når menuen er slået til. SW v76.
 - Copenhell: tydeligere ikon for band-netværket i menuen (egen kube-tegning i tekstfarven i stedet for 🕸). SW v75.
 - Copenhell: menuen bag »⋯« glider op under navnet i stedet for at lægge sig over det. SW v74.
 - 022: boblerne i band-netværket er så store, som navnet er hørt (antal lyttere på ListenBrainz – arealet følger
