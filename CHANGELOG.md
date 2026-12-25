@@ -1,6 +1,7 @@
 # Changelog
 
 ## Ikke udgivet
+- Copenhell (`plainType`): sted og datoer under navnet er fjernet – de står på forsiden. SW v67.
 - Copenhell (`plainType`): plan-linjen kan foldes ud – én linje med antal, og »Vis min plan«, »Del plan« og »Importér«
   når den åbnes. SW v66.
 - Copenhell (`plainType`): endnu mere minimalistisk – ingen dødningehoveder, mindre festivalnavn, flade kort. SW v65.
