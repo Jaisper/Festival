@@ -6,3 +6,15 @@
 - [X] T5 AI-anbefaler: lyttedata i prompten (egen nøgle og Worker) + link til netværket
 - [X] T7 Ugentlig opdatering i `news.yml` (nye navne, cache committes)
 - [X] T6 SW-skal, build-test, CHANGELOG
+
+## v2
+- [ ] T8 Spec, plan, tasks (FR-011…FR-021)
+- [ ] T9 Regressionsdata (Copenhell/Roskilde 2027) + målinger før (`scripts/network-metrics.mjs`)
+- [ ] T10 Tests først: identitet/flertydighed, API-fejl, asymmetri, sparsomme data, genre-placerede, taksonomi, layout
+- [ ] T11 `related.mjs`: identitet, overrides, validering, sidst kendte gode data, status, relationsmodel v2
+- [ ] T12 `related-links.js` + AI-prompt (direkte/afledt)
+- [ ] T13 `genre-taxonomy.js` (træ, vægtet medlemskab, tilpasset granularitet)
+- [ ] T14 `network.js` v2 (layout, etiketter, opdagelse, størrelse)
+- [ ] T15 Siden: tre visninger, filtre, søgning, knapper, kanter, evidens, dækning
+- [ ] T16 Kør pipelinen for Copenhell/Roskilde; målinger efter; benchmark på mobil
+- [ ] T17 SW, build-test, CHANGELOG
