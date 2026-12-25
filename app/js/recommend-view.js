@@ -1,7 +1,8 @@
 // The recommender section under the program (spec 006): ♥ bands in the program, pick genres from the festival's own
 // lineup, add up to three favourite artists, and ask Groq – with your own key (kept only in this browser) if you have
 // one, else through the platform's Worker with the shared key (`endpoint` from site.json), else ask for a key.
-import { el } from './core.js';
+import { el, BASE } from './core.js';
+import { loadJson } from './news-view.js';
 import { genreOptions, ownFavorites, buildMessages, parseRecommendations, askGroq, askWorker, cleanRequest, likesKey, MAX_OWN } from './recommend.js';
 import { readKey, keySettings } from './ai-key.js';
 
@@ -103,7 +104,8 @@ export function recommendSection({ festival, lineup, likes, programRoot, endpoin
       const wishes = { liked, genres: [...chosen], own: ownFavorites(ownInput.value) };
       let recs;
       if (ownKey) {
-        const { content } = await askGroq(buildMessages({ festival, lineup, ...wishes }), { key: ownKey, onStatus: (m) => (status.textContent = m) });
+        const related = festival.bandMap === true ? await loadJson(`data/${festival.id}/${lineup.year}/related.json`).catch(() => null) : null;
+        const { content } = await askGroq(buildMessages({ festival, lineup, ...wishes, related }), { key: ownKey, onStatus: (m) => (status.textContent = m) });
         recs = parseRecommendations(content, lineup, liked);
       } else {
         const request = cleanRequest({ festivalId: festival.id, year: lineup.year, ...wishes });
@@ -150,6 +152,9 @@ export function recommendSection({ festival, lineup, likes, programRoot, endpoin
   return el('section', { class: 'recommend', 'aria-labelledby': 'rec-h' },
     el('h2', { id: 'rec-h', class: 'section-label' }, 'AI-anbefalinger'),
     el('p', { class: 'program-note' }, 'Tryk ♡ på de navne, du kender og kan lide. Vælg genrer og egne favoritter – så foreslår AI’en, hvem du også bør opleve.'),
+    festival.bandMap === true
+      ? el('p', { class: 'program-note rec-net' }, el('a', { href: `${BASE}netvaerk/?f=${encodeURIComponent(festival.id)}` }, '🕸 Se band-netværket'), ' – hvem fans af dine ♥ også lytter til (AI’en får det med).')
+      : null,
     genres.length ? [el('h3', { class: 'rec-sub' }, 'Favoritgenrer', el('span', {}, ' (valgfrit)')), el('div', { class: 'genre-grid' }, chips)] : null,
     el('h3', { class: 'rec-sub' }, 'Egne favoritkunstnere', el('span', {}, ` (valgfrit – op til ${MAX_OWN}, adskilt med komma)`)),
     ownInput,

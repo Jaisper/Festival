@@ -9,6 +9,7 @@
   "city": "København (Refshaleøen)",
   "dayPager": true,
   "plainType": true,
+  "bandMap": true,
   "weather": {
     "lat": 55.6934,
     "lon": 12.6164,

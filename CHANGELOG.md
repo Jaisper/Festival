@@ -1,6 +1,9 @@
 # Changelog
 
 ## Ikke udgivet
+- 022: Band-netværk i 3D (Copenhell): festivalens navne i en kube, der kan drejes og zoomes – tæt på hinanden, når
+  de samme folk lytter til dem (ListenBrainz). Tryk på et band for at se, hvem fans også hører. AI-anbefaleren får de
+  samme lyttedata med. `scripts/related.mjs` henter data, ugentligt. SW v71.
 - Copenhell (`plainType`): navne skrevet med kun store bogstaver vises i almindelig skrift (»BAD BREEDING« → »Bad
   Breeding«); korte forkortelser som D-A-D og AC/DC beholdes.
 - Knappen »Vis hele programmet« hedder nu »Vis program«. SW v69.
