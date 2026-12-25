@@ -78,3 +78,25 @@ data (cache, 2026-12-25):
 - **FR-021 Validering.** Copenhell og Roskilde 2027 som regressionsdata; tests for flertydighed, API-fejl,
   asymmetri, sparsomme data og genre-placerede navne; målinger af naboskabsbevarelse, genre-samhørighed, stabilitet,
   etiket-overlap, plausible/usandsynlige par og ydelse på mobil – før/efter i `plan.md`.
+
+## v3 – tre ægte forskellige visninger (2026-12-25)
+Ejeren: Genrekort og Kunstner var næsten ens (samme koordinater, kamera, størrelser og fokuslogik; skift af visning
+nulstillede ikke valget). Krav herunder erstatter FR-020's beskrivelse af visningerne; datamodellen (FR-011…FR-019) er
+uændret og deles af alle tre.
+
+- **FR-022 Genrekort.** Eget genre-drevet 3D-layout: hver genregruppe (festivalens tilpassede grupper – Copenhell:
+  metal-undergenrer) er en tydeligt adskilt klynge med navn, også på mobil. Inden for en klynge ligger de mest
+  genre-lige tættest. Lytteforbindelser er skjult som standard (kan slås til). Tryk på et band åbner Kunstner med
+  det band i centrum. Genrekortet påvirkes aldrig af, hvilket band der er valgt i Kunstner.
+- **FR-023 Kunstner.** Eget radialt 3D-layout ud fra lyttedata alene: det valgte band i centrum, dets 5–15 mest
+  relevante naboer omkring (stærkere = tættere på centrum); direkte (fuld linje) og afledte (stiplet) adskilt;
+  genrefarven bevares som sekundær information. Vælges et andet band (tryk, søgning, liste), beregnes det lokale
+  netværk på ny med det i centrum.
+- **FR-024 Min opdagelse.** Viser kun ♥-markerede, planlagte og foreslåede bands: valgene i en indre ring, forslagene
+  udenfor, nærmest de valg, der begrunder dem; hvert forslag forklares (hvilke valg, direkte/afledt, styrke).
+- **FR-025 Tilstand og kamera pr. visning.** Hver visning har sin egen tilstand (Genrekort: filtre og
+  forbindelser til/fra; Kunstner: centrum; Min opdagelse: ingen) og sit eget kamera, som huskes, når man skifter frem
+  og tilbage. Nyt centrum i Kunstner nulstiller dets kamera.
+- **FR-026 Validering.** Tests: visningerne giver forskellige koordinater; Genrekortets scene er den samme uanset valg;
+  klyngerne er adskilte; Kunstner-radius falder med styrken og viser 5–15 naboer; Min opdagelse viser kun valg og
+  forslag – på Copenhell og Roskilde 2027. Browser-tjek på iPhone og iPad.
