@@ -1,6 +1,8 @@
 # Changelog
 
 ## Ikke udgivet
+- Kortmenuen (»⋯«) er en rigtig dropdown: fire rækker med ikon og tekst (Tilføj til plan, Favorit, Spotify,
+  Relaterede bands), der svæver over programmet under knappen – intet rykker. Piletaster, Escape og tryk udenfor. SW v80.
 - 022 v3: tre ægte forskellige visninger (FR-022…FR-026). Genrekort med eget genre-layout: adskilte, navngivne
   genreklynger (også på mobil), lytteforbindelser skjult som standard. Kunstner: det valgte band i midten og de 5–15
   mest relevante naboer radialt efter lyttestyrke. Min opdagelse: kun dine valg og forslag med begrundelse. Egen

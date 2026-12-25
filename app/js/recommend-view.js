@@ -140,7 +140,8 @@ export function recommendSection({ festival, lineup, likes, programRoot, endpoin
       n.classList.remove('liked');
       const b = n.querySelector('.band-like');
       b.setAttribute('aria-pressed', 'false');
-      b.textContent = '♡';
+      const icon = b.querySelector('.menu-icon');
+      if (icon) { icon.textContent = '♡'; b.querySelector('.menu-text').textContent = 'Favorit'; } else b.textContent = '♡';
       const heart = n.querySelector('.band-heart');
       if (heart) heart.hidden = true;
     }

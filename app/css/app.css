@@ -819,24 +819,31 @@ body[data-type="plain"] .band { position: relative; }
 body[data-type="plain"] .band-list { grid-template-columns: repeat(auto-fill, minmax(min(10.5rem, 100%), 1fr)); }
 body[data-type="plain"] .mine-list { grid-template-columns: 1fr; }
 body[data-type="plain"] .band { padding: 6px 6px 6px 10px; gap: 6px; }
-body[data-type="plain"] .band { flex-wrap: wrap; row-gap: 0; }
-body[data-type="plain"] .band-list { align-items: start; }
+/* The dropdown: rows with icon and text, floating over the programme (fixed, placed by program.js) – nothing moves. */
 .band-menu {
-  flex-basis: 100%; order: 3; display: grid; grid-template-rows: 0fr; visibility: hidden;
-  transition: grid-template-rows .18s ease, visibility 0s linear .18s;
+  position: fixed; z-index: 30; display: grid; padding: 6px; overflow-y: auto; overscroll-behavior: contain;
+  background: var(--surface); color: var(--text); border-radius: 10px;
+  border: 1px solid color-mix(in srgb, var(--text) 18%, transparent); box-shadow: 0 10px 30px rgb(0 0 0 / .45);
+  visibility: hidden; opacity: 0; transform: translateY(-6px) scale(.98); transform-origin: top right;
+  transition: opacity .14s ease, transform .14s ease, visibility 0s linear .14s;
 }
-.band.menu-open .band-menu { grid-template-rows: 1fr; visibility: visible; transition: grid-template-rows .18s ease; }
-.band-menu-inner {
-  min-height: 0; overflow: hidden; display: flex; align-items: center; justify-content: space-evenly; gap: 4px;
+.band-menu.menu-up { transform-origin: bottom right; transform: translateY(6px) scale(.98); }
+.band.menu-open .band-menu { visibility: visible; opacity: 1; transform: none; transition: opacity .14s ease, transform .14s ease; }
+/* Beats the card's own icon-button styles (.band-plan, .band-like …), which the rows also carry. */
+body .band .band-menu .menu-row, body .band.planned .band-menu .menu-row {
+  appearance: none; display: grid; place-items: center start; justify-content: stretch; height: auto; box-shadow: none; grid-template-columns: 32px 1fr; align-items: center; gap: 10px; width: 100%;
+  min-height: 46px; padding: 6px 10px; border: 0; border-radius: 7px; background: none; color: var(--text);
+  font: inherit; font-size: .95rem; font-weight: 600; text-align: left; text-decoration: none; cursor: pointer;
 }
-.band.menu-open .band-menu-inner { border-top: 1px solid color-mix(in srgb, var(--text) 14%, transparent); margin-top: 6px; padding-top: 4px; }
-.timeline .band.menu-open { z-index: 7; overflow: visible; height: auto !important; min-height: var(--h, auto); }
-.timeline .band-menu-inner { background: var(--surface); }
-@media (prefers-reduced-motion: reduce) { .band-menu, .band.menu-open .band-menu { transition: none; } }
-.timeline .band-menu-inner { flex-direction: row; }
-.band-net { color: var(--text); }
-.band-net svg { display: block; }
-.band-menu .band-spotify { color: var(--text); }
+body .band .band-menu .menu-row + .menu-row { border-top: 1px solid color-mix(in srgb, var(--text) 9%, transparent); }
+body .band .band-menu .menu-row:hover, body .band .band-menu .menu-row:focus-visible { background: color-mix(in srgb, var(--text) 10%, transparent); outline: none; }
+body .band .band-menu .menu-row:focus-visible { box-shadow: inset 0 0 0 2px var(--highlight); }
+.menu-icon { display: grid; place-items: center; width: 32px; height: 32px; font-size: 1.15rem; line-height: 1; }
+.menu-icon svg { display: block; }
+.band-menu .band-plan .menu-icon { border-radius: 50%; border: 1px solid color-mix(in srgb, var(--text) 35%, transparent); font-weight: 800; }
+.band.planned .band-menu .band-plan .menu-icon { background: var(--mark, var(--accent)); color: var(--surface); border-color: transparent; font-size: 1rem; }
+.band.liked .band-menu .band-like .menu-icon { color: var(--time); }
+@media (prefers-reduced-motion: reduce) { .band-menu, .band.menu-open .band-menu { transition: none; transform: none; } }
 .band-heart { color: var(--time); font-size: .9em; }
 .band-heart[hidden] { display: none; }
 .net-stage { background: color-mix(in srgb, #000 62%, var(--surface, #111)); }
