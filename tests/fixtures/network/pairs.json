@@ -1,0 +1,11 @@
+{
+  "_note": "Par vurderet efter øret (spec 022, FR-021): plausible bør ligge tæt i kuben, usandsynlige langt fra hinanden.",
+  "copenhell": {
+    "plausible": [["Cryptopsy", "Nile"], ["Kansas", "Lynyrd Skynyrd"], ["Sevendust", "Static-X"], ["Faith No More", "Primus"], ["I Prevail", "Motionless in White"], ["Clutch", "Fu Manchu"]],
+    "implausible": [["Kansas", "Cryptopsy"], ["Lynyrd Skynyrd", "Watain"], ["Pierce the Veil", "Nile"], ["Fu Manchu", "Motionless in White"]]
+  },
+  "roskilde": {
+    "plausible": [["Pond", "Tame Impala"], ["Tame Impala", "The War On Drugs"], ["Denzel Curry", "Thundercat"], ["Neurosis", "Portrayal of Guilt"]],
+    "implausible": [["Billie Eilish", "Neurosis"], ["Thundercat", "Neurosis"], ["Pond", "Portrayal of Guilt"]]
+  }
+}

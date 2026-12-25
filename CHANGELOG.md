@@ -1,6 +1,13 @@
 # Changelog
 
 ## Ikke udgivet
+- 022 v2: band-netværket gennemarbejdet (spec 022, FR-011…FR-021). Identitet pr. festival-kunstner med overrides
+  (`bandMapIdentities`) og månedlig validering; sidst kendte gode data ved API-fejl; status pr. kunstner. Ny
+  relationsmodel: rå score begge veje, direkte styrke √-normaliseret for popularitet, fælles naboer og tillid hver for
+  sig; direkte/afledt adskilt i UI og AI-prompt; ingen procenter. Hierarkisk genre-taksonomi med vægtet medlemskab og
+  tilpasset granularitet (Copenhell: metal-undergenrer, Roskilde: familier). Stabilt, isotropt layout; etiketter uden
+  overlap; knapper til drej/zoom/nulstil; visningerne Genrekort, Kunstner og Min opdagelse; genrefiltre, søgning og
+  dækning. Regressionsdata og målinger (før/efter i plan.md). SW v78.
 - 022: kuben er organiseret efter genre – samme genrefamilie bor i samme kvarter (farve), og navne uden lyttedata
   placeres efter deres genre. Genrer fra Wikidata og MusicBrainz. SW v77.
 - Roskilde: samme kompakte look som Copenhell (`plainType`) og band-netværk (`bandMap`, ListenBrainz). ♥ vises ved

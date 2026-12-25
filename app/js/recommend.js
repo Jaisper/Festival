@@ -2,6 +2,7 @@
 // (FR-001, worker/). No DOM here, so it is used by the app, the Worker and the tests in Node. Knows no festival by name (constitution I); the model may only pick artists from the
 // lineup, by id, and anything else is dropped (constitution II, FR-003). Nothing personal goes into the prompt –
 // only the bands, genres and artists the visitor chose (constitution IV).
+import { readLinks } from './related-links.js';
 export const MODELS = ['openai/gpt-oss-120b', 'openai/gpt-oss-20b'];
 export const MAX_RECS = 15;
 export const MAX_OWN = 3;
@@ -26,17 +27,21 @@ export const ownFavorites = (text) => [...new Set(String(text ?? '').split(',').
 
 // Listening data (spec 022): for each liked artist, the festival's other names its fans also listen to (ListenBrainz,
 // related.json from the pipeline), strongest first. → ['Fans af X lytter også til: Y, Z', …]
+// Listening data for the prompt (spec 022, FR-015): per liked artist the festival names its fans also hear – direct
+// evidence (both on each other's ListenBrainz lists) kept apart from inferred (they only share similar artists).
 export function listeningHints(liked, related, byId, { per = 6, max = 8 } = {}) {
-  const links = related?.links ?? [];
+  const links = readLinks(related);
   if (!links.length) return [];
   const likedSet = new Set(liked);
   return liked.filter((id) => byId.has(id)).slice(0, max).map((id) => {
-    const near = links.filter((l) => l[0] === id || l[1] === id)
-      .map((l) => [l[0] === id ? l[1] : l[0], l[2]])
-      .filter(([o]) => byId.has(o) && !likedSet.has(o))
-      .sort((a, b) => b[1] - a[1]).slice(0, per)
-      .map(([o]) => byId.get(o).name);
-    return near.length ? `Fans af ${byId.get(id).name} lytter også til: ${near.join(', ')}` : '';
+    const near = links.filter((l) => l.a === id || l.b === id)
+      .map((l) => ({ o: l.a === id ? l.b : l.a, w: l.w, kind: l.kind }))
+      .filter(({ o }) => byId.has(o) && !likedSet.has(o))
+      .sort((a, b) => b.w - a.w).slice(0, per);
+    const direct = near.filter((x) => x.kind === 'direct').map((x) => byId.get(x.o).name);
+    const inferred = near.filter((x) => x.kind !== 'direct').map((x) => byId.get(x.o).name);
+    const parts = [direct.length ? `direkte: ${direct.join(', ')}` : '', inferred.length ? `afledt (svagere): ${inferred.join(', ')}` : ''].filter(Boolean);
+    return parts.length ? `Fans af ${byId.get(id).name} lytter også til – ${parts.join('; ')}` : '';
   }).filter(Boolean);
 }
 
@@ -51,11 +56,11 @@ export function buildMessages({ festival, lineup, liked = [], genres = [], own =
     genres.length ? `Foretrukne genrer (inkl. beslægtede subgenrer – brug din viden om kunstnerne): ${genres.join(', ')}` : '',
   ].filter(Boolean).join('\n');
   const hints = listeningHints(liked, related, byId);
-  const heard = hints.length ? `\n\nLyttedata (ListenBrainz – hvad fans af de valgte faktisk også lytter til, stærkest først):\n${hints.join('\n')}` : '';
+  const heard = hints.length ? `\n\nLyttedata (ListenBrainz, stærkest først; »direkte« = de lyttes til i de samme sessioner, »afledt« = de deler blot lignende kunstnere – svagere evidens):\n${hints.join('\n')}` : '';
   return [
     { role: 'system', content: 'Du er koncertanbefaler på en festival. Du vælger KUN blandt kunstnerne på listen og bruger deres id præcist som skrevet. '
       + 'Begrundelsen er 1–2 sætninger på dansk om lyd og stil i forhold til brugerens ønsker. Opfind aldrig fakta (årstal, albums, priser); '
-      + 'er du i tvivl om en kunstner, så lad den være. Får du lyttedata, så vægt dem højt: de viser, hvad fans faktisk også hører. Svar kun med JSON: {"recommendations":[{"id":"…","reason":"…"}]} med 5–'
+      + 'er du i tvivl om en kunstner, så lad den være. Får du lyttedata, så vægt de direkte højt (det, fans faktisk også hører) og de afledte lavere; styrken er ikke en procent eller sandsynlighed. Svar kun med JSON: {"recommendations":[{"id":"…","reason":"…"}]} med 5–'
       + `${MAX_RECS} forslag, bedste først.` },
     { role: 'user', content: `${festival.name} ${lineup.year}.\n${wishes}${heard}\n\nKunstnere (id | navn | genrer):\n${list}` },
   ];

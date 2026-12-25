@@ -842,3 +842,37 @@ body[data-type="plain"] .band-list { align-items: start; }
 .net-stage { background: color-mix(in srgb, #000 62%, var(--surface, #111)); }
 .net-families { margin-top: -4px; }
 .net-families .dot { border: 0; }
+/* 022 v2: views, search, genre filters, controls, evidence */
+.net-modes { display: flex; flex-wrap: wrap; gap: 6px; margin: 8px 0; }
+.net-mode, .net-chip, .net-ctl { appearance: none; font: inherit; color: var(--text); background: color-mix(in srgb, var(--surface, #111) 70%, transparent); border: 1px solid color-mix(in srgb, var(--text) 28%, transparent); border-radius: 999px; cursor: pointer; }
+.net-mode { min-height: 40px; padding: 6px 14px; font-weight: 600; }
+.net-mode[aria-pressed="true"], .net-chip[aria-pressed="true"] { background: var(--text); color: var(--bg, #000); border-color: var(--text); }
+.net-find { margin: 6px 0; }
+.net-search { width: 100%; max-width: 420px; min-height: 44px; padding: 8px 12px; font: inherit; color: var(--text); background: var(--surface); border: 1px solid color-mix(in srgb, var(--text) 30%, transparent); border-radius: 6px; }
+.net-chips { display: flex; flex-wrap: wrap; gap: 6px; margin: 6px 0; }
+.net-chip { min-height: 34px; padding: 4px 10px; font-size: .85rem; }
+.net-chip .dot { display: inline-block; width: 9px; height: 9px; border-radius: 50%; vertical-align: middle; }
+.net-chip[aria-pressed="true"] .muted { color: inherit; }
+.net-controls { position: absolute; right: 8px; bottom: 8px; display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 4px; max-width: calc(100% - 16px); }
+.net-ctl { min-width: 40px; min-height: 40px; padding: 0 10px; border-radius: 8px; font-size: 1rem; background: color-mix(in srgb, #000 55%, transparent); }
+.net-canvas:focus-visible { outline: 2px solid var(--highlight); outline-offset: -2px; }
+.net-legend .line-dash { background: none; border-top: 2px dashed var(--text); height: 0; }
+.net-legend .dot-genre { background: transparent; border: 2px solid var(--text); }
+.net-legend .dot-unknown { background: transparent; border: 1.5px dashed var(--text); }
+.net-near li { grid-template-columns: minmax(0, 1fr) minmax(0, 1.4fr); align-items: start; }
+.net-why { display: block; padding-top: 8px; }
+.net-evidence { display: block; margin-top: 2px; }
+.net-tier { font-weight: 700; }
+.net-tier::before { letter-spacing: 1px; margin-right: 4px; }
+.net-tier-3::before { content: '●●●'; } .net-tier-2::before { content: '●●○'; } .net-tier-1::before { content: '●○○'; }
+.net-coverage { margin-top: 14px; max-width: 70ch; }
+.net-coverage summary { cursor: pointer; min-height: 36px; font-weight: 600; }
+@media (max-width: 640px) {
+  .net-modes { flex-wrap: nowrap; gap: 4px; }
+  .net-mode { flex: 1 1 0; min-height: 40px; padding: 4px 6px; font-size: .9rem; }
+  .net-chips { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; padding-bottom: 2px; -webkit-overflow-scrolling: touch; }
+  .net-chips::-webkit-scrollbar { display: none; }
+  .net-chip { flex: 0 0 auto; white-space: nowrap; }
+  .net-intro { font-size: .9rem; margin-bottom: 4px; }
+  .net-search { min-height: 40px; }
+}

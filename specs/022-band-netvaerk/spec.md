@@ -27,3 +27,54 @@ adgang til ListenBrainz og kør på« og »Listenbrainz kan også anvendes samme
   navne uden lyttedata placeres efter genren alene. Ukendt genre → intet kvarter. Genrer: programmets (Wikidata) +
   MusicBrainz (ejeren: »Cubes skal organiseres så kunstnere indenfor samme genre bor tæt på hinanden«).
 - **FR-007** Slås til pr. festival med `bandMap: true`; først Copenhell, så Roskilde (2026-12-25).
+
+## v2 – arkitektur og algoritmer (2026-12-25)
+Ejeren bad om en kritisk forbedring af datakvalitet, relationsmodel, genre-intelligens, layout og opdagelse – med
+kuben, den statiske PWA, ListenBrainz og nul afhængigheder bevaret. Krav herunder erstatter FR-002, FR-003 og FR-010,
+hvor de er i strid.
+
+### Undersøgelse: hvad betyder ListenBrainz' score?
+Algoritmen `session_based_days_7500_session_300_contribution_5_threshold_10_limit_100…` tæller, i hvor mange
+lyttesessioner (300 s vindue, højst 5 bidrag pr. bruger, 7500 dage) to kunstnere optræder sammen. Målt på vores egne
+data (cache, 2026-12-25):
+- Scoren er **symmetrisk**: i alle 52 par, hvor begge lister indeholder hinanden, er scoren ens begge veje.
+  Tilsyneladende asymmetri skyldes kun, at listerne er skåret ved 100 navne eller score 10.
+- Scoren er **popularitetsfarvet**: log(topscore) og log(lyttere) korrelerer 0,93. Den gamle normalisering
+  (score / kunstnerens egen topscore, max af de to retninger) gjorde derfor et par stærkt, blot fordi den ene part er
+  lille, og vægten afhang af retningen.
+- Scoren er ikke en sandsynlighed og ikke en andel af fælles lyttere og må aldrig vises som procent.
+
+### Krav
+- **FR-011 Identitet.** MBID-opløsning er identitetsbevidst: nøgle `festival/kunstner-id` (ikke navn alene), med
+  kandidater, metode (`override`, `unik`, `genre-kontekst`, `arv`) og datoer. Eksplicitte overrides i festivalens
+  config (`bandMapIdentities`: navn → MBID eller `null` = »ikke på MusicBrainz«). Identiteter valideres hver 30. dag
+  ved opslag på MBID: fusionerede id'er følges, og et id, hvis navn/aliasser ikke længere matcher, kasseres.
+- **FR-012 Sidst kendte gode data.** Fejler et kald, bruges sidst hentede liste/genrer/lyttertal (markeret
+  forældet); intet overskrives med tomt ved fejl.
+- **FR-013 Status pr. kunstner** i `related.json`: `ok`, `forældet` (`stale`), `ingen-relationer` (hentet, tom),
+  `fejl` (hentning fejlede, intet kendt), `intet-mbid`, `flertydigt`. Appen viser dækningen.
+- **FR-014 Relationsmodel.** Pr. par gemmes separat: rå score i hver retning (`ab`, `ba`; `0` = hentet, ikke på
+  listen; `null` = ukendt), direkte styrke `d` = rå / √(topA·topB) (symmetrisk, popularitetskorrigeret), fælles
+  naboer `s` (cosinus over naboer, parret selv udeladt) med antal fælles `n`, tillid `conf` og `kind`
+  (`direct`/`inferred`). Samlet vægt `w = 1 − (1 − d)(1 − ½·s)` (evidens lægges sammen; afledt tæller halvt) i stedet
+  for `max`. I stedet for fast tærskel 0,08: alle direkte par, og afledte par kun blandt hvert navns 6 stærkeste med
+  `n ≥ 3`.
+- **FR-015 Direkte og afledt adskilles** i UI (fuld/stiplet linje, tekst) og i AI-prompten (»direkte lyttedata« vs.
+  »afledt, svagere«). Styrke vises som stærk/middel/svag – aldrig procent.
+- **FR-016 Genre-taksonomi.** Hierarkisk (familie → undergenre → genre), eksplicit ordbog over genrenavne – ingen
+  ordlighed (»death metal« og »death rock« deler intet). Vægtet medlemskab ud fra MusicBrainz-stemmer (og
+  programmets genrer); en kunstner kan høre til flere grupper.
+- **FR-017 Tilpasset granularitet.** Grupperne vælges pr. festival: start med familier; dominerer én (> 40 %),
+  splittes den i sine undergenrer (gentages). Copenhell bliver derved grupperet efter metal-undergenrer, Roskilde
+  efter brede familier – uden festivalnavne i koden.
+- **FR-018 Genre-placerede navne** (uden lyttedata) bevares, men vises tydeligt anderledes (hul boble) og forklares.
+- **FR-019 Layout.** Layout-kanter adskilt fra viste kanter; genre-træk svækkes for navne med stærke lyttebånd; ingen
+  dobbelte fjedre; isotrop skalering (samme faktor på alle akser); stabil placering, når navne kommer til
+  (startposition og gruppeankre ud fra hash af id); etiketter uden overlap; knapper til drej, zoom og nulstil; ingen
+  automatisk drejning efter et valg.
+- **FR-020 Opdagelse.** Tre visninger af samme graf: **Genrekort**, **Kunstner** og **Min opdagelse** (forslag ud fra
+  plan og ♥). Genrefiltre, søgning, få kanter som standard (alle for det valgte), forklaring af evidens og dækning.
+  Boblens areal ∝ lyttere (med gulv), og ukendt lyttertal vises anderledes end nul.
+- **FR-021 Validering.** Copenhell og Roskilde 2027 som regressionsdata; tests for flertydighed, API-fejl,
+  asymmetri, sparsomme data og genre-placerede navne; målinger af naboskabsbevarelse, genre-samhørighed, stabilitet,
+  etiket-overlap, plausible/usandsynlige par og ydelse på mobil – før/efter i `plan.md`.
