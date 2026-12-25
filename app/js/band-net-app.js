@@ -194,6 +194,14 @@ async function main() {
   const turn = () => {
     if (spin) { yaw += 0.003; draw(); requestAnimationFrame(turn); }
   };
+  // Opened from a card's menu (?a=<artist>): start on that artist.
+  const start = new URLSearchParams(location.search).get('a');
+  if (start && pos.has(start)) select(start);
+  else if (start && names.has(start)) {
+    panel.replaceChildren(el('h2', { class: 'net-band' }, names.get(start)),
+      el('p', { class: 'small muted' }, 'Der er ingen lyttedata for dette navn endnu – det er ikke i kuben. Vælg et andet band.'));
+  }
+
   if ('ResizeObserver' in window) new ResizeObserver(resize).observe(canvas); else window.addEventListener('resize', resize);
   resize();
   requestAnimationFrame(turn);

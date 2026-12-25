@@ -806,3 +806,25 @@ body.bandnet main { max-width: 1100px; }
 .net-unlinked summary { cursor: pointer; min-height: 32px; }
 .net-source { margin-top: 18px; }
 .rec-net { margin: 6px 0 0; }
+
+/* Card menu (with plainType): plan, ♥, Spotify and the band network behind »⋯«, laid over the card's right side. */
+body[data-type="plain"] .band { position: relative; }
+.band-more {
+  appearance: none; display: grid; place-items: center; width: 34px; height: 34px; flex-shrink: 0; padding: 0; cursor: pointer;
+  background: none; border: 1px solid color-mix(in srgb, var(--text) 25%, transparent); border-radius: 50%;
+  color: var(--text); font: inherit; font-size: 1.1rem; line-height: 1;
+}
+.band-more:focus-visible, .band-net:focus-visible { outline: 3px solid var(--highlight); outline-offset: 2px; }
+.band-menu {
+  position: absolute; top: 2px; bottom: 2px; right: 44px; z-index: 6; padding: 0 6px; gap: 6px;
+  background: var(--surface); border-radius: 3px; box-shadow: -10px 0 12px -6px rgba(0, 0, 0, .55);
+}
+.band-menu[hidden] { display: none; }
+.band.menu-open { z-index: 7; overflow: visible; }
+.band-net { display: grid; place-items: center; width: 34px; height: 36px; text-decoration: none; font-size: 1.05rem; }
+.timeline .band-menu { flex-direction: row; top: auto; bottom: auto; min-height: 40px; right: 40px; }
+body[data-type="plain"] .band-list { grid-template-columns: repeat(auto-fill, minmax(min(10.5rem, 100%), 1fr)); }
+body[data-type="plain"] .mine-list { grid-template-columns: 1fr; }
+body[data-type="plain"] .band { padding: 6px 6px 6px 10px; gap: 6px; }
+.band-menu { left: 4px; right: 44px; justify-content: space-evenly; box-shadow: none; padding: 0 2px; gap: 2px; }
+.timeline .band-menu { left: 2px; right: 38px; }
