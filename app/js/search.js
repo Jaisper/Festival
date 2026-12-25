@@ -4,6 +4,16 @@
 
 const FOLD = { æ: 'ae', ø: 'o', ß: 'ss', đ: 'd', ł: 'l', œ: 'oe' };
 
+// A name written in capitals only, shown in ordinary type (config `plainType`): »BAD BREEDING« → »Bad Breeding«.
+// Names with any small letter are left as the festival writes them, and so are short initialisms where no run of
+// letters is longer than 3 (»D-A-D«, »AC/DC«, »UFO«).
+export function plainName(name) {
+  if (/\p{Ll}/u.test(name)) return name;
+  const runs = name.match(/\p{L}+/gu) ?? [];
+  if (!runs.some((r) => r.length > 3)) return name;
+  return name.replace(/\p{L}+/gu, (r) => r[0] + r.slice(1).toLowerCase());
+}
+
 export function normalize(s) {
   return String(s).toLowerCase()
     .replace(/[æøßđłœ]/g, (c) => FOLD[c])

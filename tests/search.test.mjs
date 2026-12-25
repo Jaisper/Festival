@@ -64,3 +64,15 @@ test('søgeår: årets udgave, ellers nyeste år, ellers ingen', () => {
   assert.equal(searchYear(beta), 2026);
   assert.equal(searchYear(gamma), null);
 });
+
+test('plainName: capitals-only names in ordinary type, initialisms and mixed case kept', async () => {
+  const { plainName } = await import('../app/js/search.js');
+  assert.equal(plainName('BAD BREEDING'), 'Bad Breeding');
+  assert.equal(plainName('THE MAINLINERS'), 'The Mainliners');
+  assert.equal(plainName('GUTTURAL DISGORGE'), 'Guttural Disgorge');
+  assert.equal(plainName('KRØYER'), 'Krøyer');
+  assert.equal(plainName('D-A-D'), 'D-A-D');
+  assert.equal(plainName('AC/DC'), 'AC/DC');
+  assert.equal(plainName('Amon Amarth'), 'Amon Amarth');
+  assert.equal(plainName('MØ'), 'MØ');
+});

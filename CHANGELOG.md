@@ -1,6 +1,8 @@
 # Changelog
 
 ## Ikke udgivet
+- Copenhell (`plainType`): navne skrevet med kun store bogstaver vises i almindelig skrift (»BAD BREEDING« → »Bad
+  Breeding«); korte forkortelser som D-A-D og AC/DC beholdes.
 - Knappen »Vis hele programmet« hedder nu »Vis program«. SW v69.
 - Copenhell (`plainType`): kompakt hoved – kildelinjen under vejret er flyttet til vejr-chippens tooltip, mindre luft.
   SW v68.

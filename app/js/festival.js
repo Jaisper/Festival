@@ -1,5 +1,6 @@
 // Festival page (app/f/<id>/index.html). Theme comes from the page's inline CSS variables (generated)
 // and is re-applied from data so a config change is reflected without a rebuild of cached pages.
+import { plainName } from './search.js';
 import { BASE, loadFestivals, applyTheme, dateRange, el, registerServiceWorker } from './core.js';
 import { installCard } from './install.js';
 import { weatherChip } from './weather-chip.js';
@@ -113,6 +114,7 @@ async function programSection(festival, festivals = []) {
     const res = await fetch(`${BASE}data/${festival.id}/${year}/lineup.json`);
     if (!res.ok) throw new Error(String(res.status));
     const lineup = await res.json();
+    if (festival.plainType === true) lineup.artists?.forEach((a) => { a.name = plainName(a.name); }); // no all-capitals names
     const older = year !== festival.edition.year;
     return el('section', { class: 'program-section', 'aria-labelledby': 'program-h' },
       // Kept short (owner's wish): the heading is for screen readers; the official program is the headline's link.
