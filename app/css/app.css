@@ -741,6 +741,21 @@ body.mejer .topbar { display: flex; justify-content: space-between; align-items:
 .day-pager.all .pager-track > .day { margin: 0 0 28px; padding-bottom: 0; }
 .pager-all { margin-right: 6px; }
 .pager-track > .day.pager-off { overflow: hidden; }
+/* »Mine dage« (FR-010): the days you chose, under each other; the row of days to tick folds out under the tabs. */
+.day-pager.all .pager-track > .day.pager-skip { display: none; }
+.pager-mine { margin-right: 6px; }
+.pager-pick {
+  position: sticky; top: calc(var(--pager-top, 0px) + 53px); z-index: 4; display: flex; flex-wrap: wrap; align-items: center; gap: 6px;
+  padding: 8px 2px 10px; margin: -10px 0 10px; background: var(--bar-bg, var(--bg));
+  -webkit-backdrop-filter: blur(14px); backdrop-filter: blur(14px);
+  border-bottom: 1px solid color-mix(in srgb, var(--text) 15%, transparent);
+}
+.pager-pick[hidden] { display: none; }
+.pager-pick-label { margin-right: 2px; }
+.pager-chip[aria-pressed="true"] { background: var(--accent); color: var(--on-accent); border-color: var(--accent); }
+.pager-chip[aria-pressed="true"]::before { content: "✓ "; }
+.pager-done { min-height: 36px; margin-left: auto; }
+.pager-done:disabled { opacity: .45; cursor: default; }
 
 /* Ordinary type (config `plainType`): system font in mixed case for the programme – easier to read, more names per
    screen. Only the festival name keeps the display face. */

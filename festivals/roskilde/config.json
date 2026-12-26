@@ -7,6 +7,7 @@
   "favicon": "roskilde-favicon.png",
   "city": "Roskilde (Dyrskuepladsen)",
   "dayPager": true,
+  "dayPick": true,
   "plainType": true,
   "bandMap": true,
   "weather": {

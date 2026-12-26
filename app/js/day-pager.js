@@ -6,35 +6,87 @@ import { el } from './core.js';
 const reduced = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
 
 // pages: elements with data-tab (the tab's text) and data-key (the day: ISO date or 'senere'). start: the page to open
-// on; all: open on »Alle« (every day under each other). onChange({ all, key }) tells the caller what is on screen, so
-// it can keep the programme and »Min plan« on the same choice; node.pager.select({ all, key }) moves there.
-export function dayPager(pages, { start = 0, all: startAll = false, label = 'Dage', onChange = () => {} } = {}) {
+// on; all: open on »Alle« (every day under each other). onChange({ all, mine, key }) tells the caller what is on screen,
+// so it can keep the programme and »Min plan« on the same choice; node.pager.select({ all, mine, key }) moves there.
+// pick (FR-010, for tickets to days of your own choice): { keys: [day keys], onPick(keys) } adds the tab »Mine dage« –
+// the chosen days under each other; mine: open on it.
+export function dayPager(pages, { start = 0, all: startAll = false, mine: startMine = false, pick = null, label = 'Dage', onChange = () => {} } = {}) {
   const track = el('div', { class: 'pager-track' }, pages);
   const tabs = pages.map((p, i) => {
     const b = el('button', { class: 'pager-tab', type: 'button' }, p.dataset.tab ?? String(i + 1));
     b.addEventListener('click', () => {
-      if (all) { showAll(false); go(i, false); } else go(i);
+      if (all) { closePick(); showAll(false); go(i, false); } else go(i);
     });
     return b;
   });
   const allTab = el('button', { class: 'pager-tab pager-all', type: 'button', 'aria-current': 'false' }, 'Alle');
-  allTab.addEventListener('click', () => showAll(true));
-  const bar = el('nav', { class: 'pager-tabs', 'aria-label': label }, allTab, tabs);
-  const node = el('div', { class: 'day-pager' }, bar, track);
+  allTab.addEventListener('click', () => { closePick(); showAll(true); });
+  const keyOf = (i) => pages[i]?.dataset.key ?? String(i);
+
+  // »Mine dage«: the days you have tickets for. The first tap (nothing chosen yet), or a tap on the tab while it is
+  // showing, opens a row of the days to tick; »Vis« shows the ticked days under each other.
+  const picked = new Set((pick?.keys ?? []).filter((k) => pages.some((_, i) => keyOf(i) === k)));
+  const mineTab = pick ? el('button', { class: 'pager-tab pager-all pager-mine', type: 'button', 'aria-current': 'false', 'aria-expanded': 'false' }) : null;
+  const chips = pick ? pages.map((p, i) => {
+    const b = el('button', { class: 'pager-tab pager-chip', type: 'button', 'aria-pressed': String(picked.has(keyOf(i))) }, p.dataset.tab ?? String(i + 1));
+    b.addEventListener('click', () => {
+      const k = keyOf(i);
+      if (picked.has(k)) picked.delete(k); else picked.add(k);
+      b.setAttribute('aria-pressed', String(picked.has(k)));
+      done.disabled = !picked.size;
+    });
+    return b;
+  }) : [];
+  const done = el('button', { class: 'btn pager-done', type: 'button' }, 'Vis');
+  const picker = pick ? el('div', { class: 'pager-pick', role: 'group', 'aria-label': 'Vælg dine dage', hidden: true },
+    el('span', { class: 'small pager-pick-label' }, 'Dine dage:'), chips, done) : null;
+  const mineLabel = () => {
+    const names = pages.filter((_, i) => picked.has(keyOf(i))).map((p) => p.dataset.tab?.split(' ')[0]);
+    return names.length ? `Mine dage: ${names.join(' + ')}` : 'Mine dage';
+  };
+  function openPick(on) {
+    if (!picker) return;
+    picker.hidden = !on;
+    mineTab.setAttribute('aria-expanded', String(on));
+    done.disabled = !picked.size;
+    if (on) chips.find((c) => c.getAttribute('aria-pressed') === 'true')?.focus?.();
+  }
+  function closePick() { if (picker && !picker.hidden) openPick(false); }
+  if (pick) {
+    mineTab.textContent = mineLabel();
+    mineTab.addEventListener('click', () => {
+      if (!picker.hidden) { openPick(false); return; }
+      if (!picked.size || mine) { openPick(true); return; }
+      showAll(true, true);
+    });
+    done.addEventListener('click', () => {
+      openPick(false);
+      pick.onPick?.([...picked].sort());
+      mineTab.textContent = mineLabel();
+      showAll(true, true);
+    });
+  }
+
+  const bar = el('nav', { class: 'pager-tabs', 'aria-label': label }, allTab, mineTab, tabs);
+  const node = el('div', { class: 'day-pager' }, bar, picker, track);
   let cur = -1;
   let all = false;
-  const keyOf = (i) => pages[i]?.dataset.key ?? String(i);
-  const tell = () => onChange({ all, key: all ? null : keyOf(cur) });
+  let mine = false; // the stacked view shows only the chosen days
+  const tell = () => onChange({ all: all && !mine, mine: all && mine, key: all ? null : keyOf(cur) });
 
   // »Alle«: every day under each other – the whole programme at once (e.g. to go through it for the AI picks).
-  function showAll(on) {
+  // »Mine dage« (onlyMine): the same, but only the days you chose.
+  function showAll(on, onlyMine = false) {
     all = on;
+    mine = on && onlyMine;
     if (on) tell();
     node.classList.toggle('all', on);
-    allTab.setAttribute('aria-current', String(on));
+    allTab.setAttribute('aria-current', String(on && !mine));
+    mineTab?.setAttribute('aria-current', String(mine));
+    pages.forEach((p, k) => p.classList.toggle('pager-skip', mine && !picked.has(keyOf(k))));
     if (on) {
       tabs.forEach((t) => t.setAttribute('aria-current', 'false'));
-      pages.forEach((p) => { p.inert = false; });
+      pages.forEach((p) => { p.inert = p.classList.contains('pager-skip'); });
       fit();
       bar.scrollTo({ left: 0 });
     } else {
@@ -123,23 +175,36 @@ export function dayPager(pages, { start = 0, all: startAll = false, label = 'Dag
 
   // Show a choice; waits until the pager is on screen (built before it is attached, or in a hidden view). Always
   // places the track again: Safari forgets the horizontal scroll of a view that was hidden.
-  let want = { all: startAll, key: null, first: true };
+  let want = { all: startAll, mine: startMine, key: null, first: true };
   let waiting = false;
   function apply() {
     waiting = false;
     if (!track.clientWidth) { waiting = true; requestAnimationFrame(apply); return; }
-    const { all: a, key, first } = want;
+    const { all: a, mine: m, key, first } = want;
     const i = first ? Math.min(start, pages.length - 1) : indexOf(key);
+    if (m && picked.size) { cur = i; showAll(true, true); return; }
     if (a) { cur = i; showAll(true); return; }
-    if (all) { all = false; node.classList.remove('all'); allTab.setAttribute('aria-current', 'false'); }
+    if (all) {
+      all = false; mine = false; node.classList.remove('all');
+      allTab.setAttribute('aria-current', 'false'); mineTab?.setAttribute('aria-current', 'false');
+      pages.forEach((p) => p.classList.remove('pager-skip'));
+    }
     cur = -1; // mark() again, so tabs, inert and height are set
     go(i, false);
   }
   function select(choice) {
-    want = { all: !!choice?.all, key: choice?.key ?? null };
+    want = { all: !!choice?.all, mine: !!choice?.mine, key: choice?.key ?? null };
     if (!waiting) apply();
   }
-  node.pager = { select };
+  // The other view (programme / »Min plan«) chose days: the same days here.
+  function setPicked(keys) {
+    if (!pick) return;
+    picked.clear(); keys.forEach((k) => picked.add(k));
+    chips.forEach((c, i) => c.setAttribute('aria-pressed', String(picked.has(keyOf(i)))));
+    mineTab.textContent = mineLabel();
+    if (mine) showAll(true, true);
+  }
+  node.pager = { select, setPicked };
   requestAnimationFrame(apply);
   waiting = true;
   return node;
