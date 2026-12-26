@@ -83,7 +83,7 @@ async function main() {
     type: 'button', class: 'net-chip', 'aria-pressed': 'false', 'data-group': g, onclick: () => act({ type: 'filter', group: g }),
   }, el('i', { class: 'dot', style: `background:${m.colors.get(g)}` }), ` ${groupLabel(g)} `, el('span', { class: 'muted' }, String(groupCount.get(g)))));
   const allChip = el('button', { type: 'button', class: 'net-chip', 'aria-pressed': 'true', onclick: () => act({ type: 'clear-filter' }) }, 'Alle genrer');
-  const linksBtn = el('button', { type: 'button', class: 'net-chip net-links', 'aria-pressed': 'false', onclick: () => act({ type: 'links', on: !state.genre.showLinks }) }, 'Vis lytteforbindelser');
+  const linksBtn = el('button', { type: 'button', class: 'net-chip net-links', 'aria-pressed': 'true', onclick: () => act({ type: 'links', on: !state.genre.showLinks }) }, 'Skjul lytteforbindelser');
   const chipRow = el('div', { class: 'net-chips', role: 'group', 'aria-label': 'Filtrér på genre' }, allChip, chips, linksBtn);
   const stop = () => { spin = false; spinBtn.textContent = '▶'; spinBtn.setAttribute('aria-label', 'Drej kuben automatisk'); };
   const nudge = (dy, dp, dz = 1) => {
@@ -179,7 +179,7 @@ async function main() {
       const f = state.genre.filter;
       panel.replaceChildren(el('p', { class: 'small muted' }, f.size
         ? `Viser ${[...f].map(groupLabel).join(', ')}. ${ids.filter((i) => f.has(m.group.get(i))).length} navne.`
-        : `${scene.groups.length} genregrupper, ${ids.length} navne. Lytteforbindelserne er skjult – slå dem til ovenfor, eller tryk på et band.`));
+        : `${scene.groups.length} genregrupper, ${ids.length} navne. ${state.genre.showLinks ? 'Stregerne er lytteforbindelser – skjul dem ovenfor, eller tryk på et band.' : 'Lytteforbindelserne er skjult – slå dem til ovenfor, eller tryk på et band.'}`));
     } else if (mode === 'artist') {
       const i = scene.centre;
       if (!i) { panel.replaceChildren(el('p', { class: 'small muted' }, 'Søg efter et band, eller vælg et i genrekortet.')); draw(); return; }
@@ -245,7 +245,7 @@ async function main() {
       ctx.globalAlpha = 0.1; ctx.fillStyle = m.colors.get(g.key);
       ctx.beginPath(); ctx.arc(p.x, p.y, r, 0, Math.PI * 2); ctx.fill();
     }
-    // Lines: none by default in the genre map; the centre's neighbours in the artist view; choices→suggestions in mine.
+    // Lines: listening links in the genre map (on by default, can be hidden); the centre's neighbours in the artist view; choices→suggestions in mine.
     for (const l of scene.edges) {
       const p = P.get(l.a); const q = P.get(l.b);
       if (!p || !q) continue;

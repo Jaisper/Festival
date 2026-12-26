@@ -134,7 +134,7 @@ export function discoveryLayout(model, seeds, { limit = 10 } = {}) {
 export function createState({ centre = null } = {}) {
   return {
     mode: 'genre',
-    genre: { camera: { ...DEFAULT_CAMERA.genre }, filter: new Set(), showLinks: false },
+    genre: { camera: { ...DEFAULT_CAMERA.genre }, filter: new Set(), showLinks: true },
     artist: { camera: { ...DEFAULT_CAMERA.artist }, centre },
     mine: { camera: { ...DEFAULT_CAMERA.mine } },
   };

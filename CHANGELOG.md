@@ -1,6 +1,7 @@
 # Changelog
 
 ## Ikke udgivet
+- Band-netværket: genrekortet viser lytteforbindelserne fra start (kan skjules). SW v83.
 - Kortmenuen (»⋯«) er en rigtig dropdown: fire rækker med ikon og tekst (Tilføj til plan, Favorit, Spotify,
   Relaterede bands), der svæver over programmet under knappen – intet rykker. Piletaster, Escape og tryk udenfor. SW v80.
 - 022 v3: tre ægte forskellige visninger (FR-022…FR-026). Genrekort med eget genre-layout: adskilte, navngivne
