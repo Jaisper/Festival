@@ -8,6 +8,7 @@
   "favicon": "copenhell-favicon.svg",
   "city": "København (Refshaleøen)",
   "dayPager": true,
+  "dayPick": true,
   "plainType": true,
   "bandMap": true,
   "weather": {

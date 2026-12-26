@@ -328,6 +328,10 @@
       "type": "boolean",
       "description": "Valgfrit forsøg (spec 021): dagene som sider, man swiper imellem, med dag-faner foroven"
     },
+    "dayPick": {
+      "type": "boolean",
+      "description": "Valgfrit (spec 021 FR-010, kræver dayPager): fanen »Mine dage«, hvor man vælger sine billetdage (fx 2-dagesbillet med valgfri dage) og ser dem under hinanden"
+    },
     "emblem": {
       "type": "string",
       "pattern": "^[a-z0-9-]+\\.(png|svg)$",

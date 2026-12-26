@@ -18,3 +18,11 @@ egne dagsplaner etc.«
   vises ift ai anbefalinger«).
 - **FR-008** Kun dagen på skærmen kan nås med tastatur/skærmlæser (`inert` på de andre); fanerne er knapper med
   `aria-current`.
+- **FR-010** Fanen »Mine dage« (efter »Alle«, slås til med `dayPick: true`; Copenhell og Roskilde): til billetter med
+  valgfri dage. Første tryk folder en række ud under fanerne med festivalens dage som afkrydsningsknapper
+  (`aria-pressed`) og »Færdig«. Hvert tryk slår igennem med det samme: de valgte dage står under hinanden, fanens
+  tekst bliver fx »Mine dage: Tor + Lør«, og slås alle dage fra, vises »Alle« (ejeren 2026-12-26: »Når dage slås fra
+  forsvinder de ikke..«). Et tryk på fanen, mens den vises, åbner valget igen. Et tryk på en enkelt dag virker som før. Valget
+  huskes på telefonen pr. festival og år og deles af »Vis program« og »Vis min plan« (ejeren 2026-12-26: »der sælges
+  2 dages billetter – valgfri dage. Så man skal kunne vælge mere end en dag i top bar med dage!« og »Det samme kan
+  man sgu nu på roskilde!«).

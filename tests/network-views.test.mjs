@@ -75,17 +75,18 @@ for (const [id, { fx, m }] of Object.entries(models)) {
     assert.ok(mine.nodes.every((n) => seeds.includes(n.id) || mine.recs.some((r) => r.id === n.id)), 'mine shows only choices and suggestions');
   });
 
-  test(`${id} 2027: selection never changes the genre map; links hidden by default`, () => {
+  test(`${id} 2027: selection never changes the genre map; links shown by default`, () => {
     const s = createState();
     const before = buildScene(m, s, { cache: {} });
-    assert.equal(before.edges.length, 0, 'no listening edges by default');
+    assert.ok(before.edges.length > 0, 'listening edges shown by default (owner 2026-12-26)');
     assert.ok(before.nodes.every((n) => !n.dim));
     const cache = {};
     for (const a of [...m.linked].sort().slice(0, 4)) { update(s, { type: 'open-artist', id: a }); buildScene(m, s, { cache }); }
     update(s, { type: 'mode', mode: 'genre' });
     const after = buildScene(m, s, { cache });
     assert.equal(snapshot(after), snapshot(before), 'genre map identical after selecting artists');
-    assert.equal(after.edges.length, 0);
+    update(s, { type: 'links', on: false });
+    assert.equal(buildScene(m, s, { cache }).edges.length, 0, 'can be hidden');
     update(s, { type: 'links', on: true });
     assert.ok(buildScene(m, s, { cache }).edges.length > 0);
     update(s, { type: 'filter', group: m.group.get(hubOf(m)) });

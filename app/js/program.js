@@ -44,7 +44,14 @@ export function renderProgram({ festival, lineup, likes = null, timeZone = 'Euro
   // One choice for both views – a day (its key) or »Alle« – so »Vis min plan« / »Vis program« keep the day you
   // are on. »Alle« is remembered on this phone; the day starts from today each visit.
   const choiceKey = `daypager:${festival.id}`;
-  const choice = { all: read(choiceKey, null) === 'alle', key: null };
+  const stored = read(choiceKey, null);
+  const choice = { all: stored === 'alle', mine: stored === 'mine', key: null };
+  // »Mine dage« (spec 021 FR-010, `dayPick` in config): the days of a ticket for days of your own choice, kept on this phone.
+  const pickKey = `daypick:${festival.id}:${lineup.year}`;
+  const pick = festival.dayPick === true ? {
+    keys: read(pickKey, []),
+    onPick: (keys) => { write(pickKey, keys); Object.values(pagers).forEach((pg) => pg?.setPicked(keys)); },
+  } : null;
   const pagers = { full: null, mine: null };
   const atOrAfter = (sections, key) => { const i = sections.findIndex((s) => s.dataset.key >= key); return i < 0 ? sections.length - 1 : i; };
   const pagesOf = (sections, dates, name, label) => {
@@ -53,9 +60,11 @@ export function renderProgram({ festival, lineup, likes = null, timeZone = 'Euro
       label,
       start: choice.key == null ? todayIndex(dates, timeZone) : atOrAfter(sections, choice.key),
       all: choice.all,
+      mine: choice.mine,
+      pick,
       onChange: (c) => {
-        if (c.all !== choice.all) write(choiceKey, c.all ? 'alle' : 'dag');
-        choice.all = c.all;
+        if (c.all !== choice.all || !!c.mine !== choice.mine) write(choiceKey, c.mine ? 'mine' : c.all ? 'alle' : 'dag');
+        choice.all = c.all; choice.mine = !!c.mine;
         if (c.key != null) choice.key = c.key;
       },
     });
