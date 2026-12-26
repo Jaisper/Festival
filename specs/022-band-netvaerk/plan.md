@@ -226,3 +226,4 @@ den giver ikke lighed mellem ord. To tidsvinduer giver flere og mere aktuelle pa
   - Både de nye genrer og det rigere relationsgrundlag skubber parret sammen (hver for sig 0,12–0,14).
   - Svage afledte par (w ≈ 0,01) til The Avalanches trækker også. At fjerne dem løfter parret til 0,24, men koster nabobevarelse (0,59 → 0,45).
   - Ingen datakalibrering løser det uden at skade andre mål. Det er et layoutspørgsmål og uden for v4's afgrænsning.
+  - Ejeren accepterede hullet 2026-12-26. Det står som `known` i `tests/fixtures/network/pairs.json` med gulv 0,1: parret må ikke blive værre, og T28 er åben, til layoutet er rettet.

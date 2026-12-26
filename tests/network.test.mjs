@@ -319,6 +319,11 @@ for (const id of ['copenhell', 'roskilde']) {
     const far = M.pairPercentiles(m.pos, PAIRS[id].implausible.map(([a, b]) => [n.get(a), n.get(b)]));
     near.forEach((p, i) => assert.ok(p !== null && p <= 0.2, `${PAIRS[id].plausible[i].join(' – ')} at ${p}`));
     far.forEach((p, i) => assert.ok(p !== null && p >= 0.3, `${PAIRS[id].implausible[i].join(' – ')} at ${p}`));
+    // Known gaps the owner accepted (pairs.json »known«, with reason and date): documented, and never allowed to get worse.
+    for (const k of PAIRS[id].known ?? []) {
+      const [p] = M.pairPercentiles(m.pos, [[n.get(k.pair[0]), n.get(k.pair[1])]]);
+      assert.ok(p !== null && p >= k.floor, `${k.pair.join(' – ')} at ${p} – worse than the accepted ${k.floor}`);
+    }
   });
 }
 
