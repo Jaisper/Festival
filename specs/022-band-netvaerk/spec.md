@@ -86,7 +86,8 @@ uændret og deles af alle tre.
 
 - **FR-022 Genrekort.** Eget genre-drevet 3D-layout: hver genregruppe (festivalens tilpassede grupper – Copenhell:
   metal-undergenrer) er en tydeligt adskilt klynge med navn, også på mobil. Inden for en klynge ligger de mest
-  genre-lige tættest. Lytteforbindelser vises som standard og kan skjules (ejeren 2026-12-26: »På genrekort.. start med at vise lytteforbindelser default«). Tryk på et band åbner Kunstner med
+  genre-lige tættest. Musikalsk beslægtede familier (fx metal–punk, hiphop–r&b) ligger side om side, og fjerne
+  familier (fx black metal og psykedelisk rock) på hver sin side af kuben (T28). Lytteforbindelser vises som standard og kan skjules (ejeren 2026-12-26: »På genrekort.. start med at vise lytteforbindelser default«). Tryk på et band åbner Kunstner med
   det band i centrum. Genrekortet påvirkes aldrig af, hvilket band der er valgt i Kunstner.
 - **FR-023 Kunstner.** Eget radialt 3D-layout ud fra lyttedata alene: det valgte band i centrum, dets 5–15 mest
   relevante naboer omkring (stærkere = tættere på centrum); direkte (fuld linje) og afledte (stiplet) adskilt;

@@ -227,3 +227,42 @@ den giver ikke lighed mellem ord. To tidsvinduer giver flere og mere aktuelle pa
   - Svage afledte par (w ≈ 0,01) til The Avalanches trækker også. At fjerne dem løfter parret til 0,24, men koster nabobevarelse (0,59 → 0,45).
   - Ingen datakalibrering løser det uden at skade andre mål. Det er et layoutspørgsmål og uden for v4's afgrænsning.
   - Ejeren accepterede hullet 2026-12-26. Det står som `known` i `tests/fixtures/network/pairs.json` med gulv 0,1: parret må ikke blive værre, og T28 er åben, til layoutet er rettet.
+
+### T28: genrekortet holder fjerne familier fra hinanden (2026-12-26)
+
+**Problem:** Pond – Portrayal of Guilt lå ved 11 %-percentilen. Målet var ≥ 30 %.
+- Testen målte i kraftlayoutet (`model.pos`). Det layout bruges kun som datagrundlag; besøgende ser det ikke.
+- Ingen indstilling af kraftlayoutet nåede 0,3, heller ikke stærkere genretræk, ankre efter delte lyttere eller ekstra frastødning mellem grupper (højst 0,23).
+- Årsagen er, at Pond er stærkt knyttet til lyttecentret (Tame Impala, The Avalanches) og derfor trækkes ind mod midten.
+
+**Hvad den besøgende ser:**
+- Genrekortet (`genreLayout`) lagde klyngerne på en Fibonacci-kugle i alfabetisk rækkefølge. Hvem der blev naboer, var derfor tilfældigt: R&B lå ved metal, og Thundercat – Neurosis lå ved 0,26.
+
+**Løsning:** `familyAnchors` i `app/js/net-views.js`.
+- Klyngernes ankre starter jævnt fordelt på kuglen.
+- Derefter frastøder alle par hinanden, mens musikalsk beslægtede familier (`RELATED_FAMILIES`) trækker sammen. Eksempler: metal–punk, punk–rock, rock–pop, hiphop–rnb, rnb–jazz.
+- Undergenrer i samme familie trækker også sammen.
+- Listen er ren genretaksonomi; den indeholder ingen festivalnavne og ingen påståede relationer mellem kunstnere.
+
+**Før og efter** (percentil på genrekortet, ≥ 0,3 = langt fra hinanden):
+
+| Par | Før | Efter |
+|---|---|---|
+| Pond – Portrayal of Guilt | 0,96* / 0,11** | 0,42 |
+| Thundercat – Neurosis | 0,26 | 0,91 |
+| Billie Eilish – Neurosis | 0,74 | 0,77 |
+| Kansas – Cryptopsy | 0,39 | 0,95 |
+| Lynyrd Skynyrd – Watain | 0,53 | 0,98 |
+| Pierce the Veil – Nile | 0,90 | 0,84 |
+| Fu Manchu – Motionless in White | 0,76 | 0,72 |
+
+\* tilfældigt på det gamle genrekort. \** i kraftlayoutet, som testen målte før.
+
+**Plausible par:**
+- Par i samme genrefamilie ligger fortsat inden for 0,1 på genrekortet.
+- Par på tværs af familier (Faith No More – Primus, Denzel Curry – Thundercat) ses i Kunstner-visningen. Der er de hinandens nærmeste eller næstnærmeste lyttenabo.
+
+**Test:**
+- `tests/network.test.mjs` måler nu parrene i de visninger, der faktisk vises: implausible par ≥ 0,3 på genrekortet; plausible par ≤ 0,2, når de er i samme familie, og altid blandt de tre nærmeste i Kunstner-visningen.
+- `known`-undtagelsen er fjernet.
+- Kraftlayoutets mål (nabobevarelse, styrke–afstand, silhuet, løft, stabilitet) er uændrede og testes som før.

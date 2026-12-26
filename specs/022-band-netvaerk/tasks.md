@@ -32,4 +32,4 @@
 - [X] T25 Kanonisk profil og Wikidata via MBID; tests
 - [X] T26 Genrer: normalisering, ordliste, kildevægte, specificitet; tests (Thundercat, I Prevail, Haywire, Krøyer, Angel Du$t)
 - [X] T27 Relationer: to tidsvinduer, musikalsk lighed, proveniens (Last.fm fravalgt: betaling); tests
-- [ ] T28 Kvalitetsmål, bias-målinger, fuld gennemgang af begge festivaler; før/efter i plan.md (målt og dokumenteret; åbent: Pond – Portrayal of Guilt i layoutet)
+- [X] T28 Kvalitetsmål, bias-målinger, fuld gennemgang af begge festivaler; før/efter i plan.md (Pond – Portrayal of Guilt rettet via familieankre på genrekortet)
