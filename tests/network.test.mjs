@@ -7,6 +7,7 @@ import { layout3d, readLinks, neighbours, project, CUBE_EDGES, bubbleRadius, pla
 import { relate, mergeWindows, chooseIdentity, resolveIdentity, similarFor, genreWeights, genreContext, run } from '../scripts/related.mjs';
 import { nodesOf, membership, genreSimilarity, chooseClusters, primary } from '../app/js/genre-taxonomy.js';
 import { buildModel, coverage } from '../app/js/net-model.js';
+import { genreLayout, artistLayout } from '../app/js/net-views.js';
 import * as M from '../scripts/network-metrics.mjs';
 
 const L = (a, b, w, kind = 'direct', extra = {}) => ({ a, b, w, kind, d: kind === 'direct' ? w : 0, s: 0, n: 0, conf: 1, ab: null, ba: null, ...extra });
@@ -312,17 +313,24 @@ for (const id of ['copenhell', 'roskilde']) {
     assert.ok(st <= 0.75, `more stable than before v2 (0.85–0.88) when artists are added (${st.toFixed(2)})`);
   });
 
-  test(`${id} 2027: musically plausible pairs closer than implausible ones`, { skip: !existsSync(FX(id)) }, () => {
+  // What the visitor sees (spec 022 T28): the genre map keeps unrelated artists apart and related ones of one family
+  // together; the artist view puts musically plausible pairs among each other's nearest listening neighbours.
+  test(`${id} 2027: musically plausible pairs together, implausible apart – in the views that are shown`, { skip: !existsSync(FX(id)) }, () => {
     const fx = fixture(id); const n = byName(fx);
     const m = buildModel({ lineup: fx.lineup, related: fx.related });
+    const { pos } = genreLayout(m);
     const near = M.pairPercentiles(m.pos, PAIRS[id].plausible.map(([a, b]) => [n.get(a), n.get(b)]));
-    const far = M.pairPercentiles(m.pos, PAIRS[id].implausible.map(([a, b]) => [n.get(a), n.get(b)]));
-    near.forEach((p, i) => assert.ok(p !== null && p <= 0.2, `${PAIRS[id].plausible[i].join(' – ')} at ${p}`));
-    far.forEach((p, i) => assert.ok(p !== null && p >= 0.3, `${PAIRS[id].implausible[i].join(' – ')} at ${p}`));
-    // Known gaps the owner accepted (pairs.json »known«, with reason and date): documented, and never allowed to get worse.
-    for (const k of PAIRS[id].known ?? []) {
-      const [p] = M.pairPercentiles(m.pos, [[n.get(k.pair[0]), n.get(k.pair[1])]]);
-      assert.ok(p !== null && p >= k.floor, `${k.pair.join(' – ')} at ${p} – worse than the accepted ${k.floor}`);
+    near.forEach((p, i) => assert.ok(p !== null && p <= 0.2, `listening layout: ${PAIRS[id].plausible[i].join(' – ')} at ${p}`));
+    const far = M.pairPercentiles(pos, PAIRS[id].implausible.map(([a, b]) => [n.get(a), n.get(b)]));
+    far.forEach((p, i) => assert.ok(p !== null && p >= 0.3, `genre map: ${PAIRS[id].implausible[i].join(' – ')} at ${p}`));
+    const family = (x) => (m.group.get(n.get(x)) ?? '').split('/')[0];
+    for (const [a, b] of PAIRS[id].plausible) {
+      if (family(a) === family(b)) {
+        const [p] = M.pairPercentiles(pos, [[n.get(a), n.get(b)]]);
+        assert.ok(p !== null && p <= 0.2, `genre map: ${a} – ${b} at ${p}`);
+      }
+      const rank = (x, y) => artistLayout(m, n.get(x)).neighbours.findIndex((v) => v.id === n.get(y));
+      assert.ok([rank(a, b), rank(b, a)].some((r) => r >= 0 && r < 3), `artist view: ${a} – ${b} not among the nearest`);
     }
   });
 }

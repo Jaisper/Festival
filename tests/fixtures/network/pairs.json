@@ -1,5 +1,5 @@
 {
- "_note": "Par vurderet efter øret (spec 022, FR-021): plausible bør ligge tæt i kuben, usandsynlige langt fra hinanden.",
+ "_note": "Par vurderet efter øret (spec 022, FR-021 og T28): usandsynlige par skal ligge langt fra hinanden på genrekortet; plausible par skal være hinandens nærmeste lyttenaboer i Kunstner-visningen og, når de er i samme genrefamilie, ligge tæt på genrekortet.",
  "copenhell": {
   "plausible": [
    [
@@ -73,18 +73,11 @@
    [
     "Thundercat",
     "Neurosis"
+   ],
+   [
+    "Pond",
+    "Portrayal of Guilt"
    ]
-  ],
-  "known": [
-   {
-    "pair": [
-     "Pond",
-     "Portrayal of Guilt"
-    ],
-    "floor": 0.1,
-    "since": "2026-12-26",
-    "why": "Kendt hul accepteret af ejeren 2026-12-26 (»Ja« til at merge v4 med det): med v4-data ligger parret ved 11 %-percentilen (mål ≥ 30 %). Et layoutspørgsmål – se plan.md v4. Må ikke blive værre."
-   }
   ]
  }
 }

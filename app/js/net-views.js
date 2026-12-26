@@ -25,6 +25,35 @@ function jitter(id, k = 1) {
 }
 
 // ---------- Genre map (FR-022) ----------
+// Which genre families are musical neighbours (spec 022 T28): their clusters are drawn towards each other, all others
+// push apart – so metal sits by punk but away from rock's indie side, and r&b by hip-hop and jazz, far from metal.
+export const FAMILY_ORDER = ['metal', 'punk', 'rock', 'folk', 'world', 'jazz', 'rnb', 'hiphop', 'electronic', 'pop', 'experimental'];
+export const RELATED_FAMILIES = [['metal', 'punk'], ['punk', 'rock'], ['rock', 'folk'], ['rock', 'pop'], ['pop', 'electronic'], ['electronic', 'hiphop'],
+  ['hiphop', 'rnb'], ['rnb', 'jazz'], ['jazz', 'world'], ['folk', 'world'], ['experimental', 'electronic'], ['rnb', 'pop']];
+const familyRank = (key) => { const i = FAMILY_ORDER.indexOf(key.split('/')[0]); return i < 0 ? FAMILY_ORDER.length : i; };
+const related = (a, b) => { const x = a.split('/')[0]; const y = b.split('/')[0]; return x === y || RELATED_FAMILIES.some(([p, q]) => (p === x && q === y) || (p === y && q === x)); };
+
+// Anchors for the clusters: start evenly on a sphere, then relax – every pair pushes apart, related families (and
+// sub-genres of one family) pull together – and stay on the sphere.
+function familyAnchors(keys) {
+  if (keys.length === 1) return new Map([[keys[0], [0, 0, 0]]]);
+  const p = fib(keys.length);
+  for (let it = 0; it < 300; it++) {
+    const t = 0.05 * (1 - it / 300) + 0.002;
+    const move = p.map(() => [0, 0, 0]);
+    for (let i = 0; i < p.length; i++) for (let j = i + 1; j < p.length; j++) {
+      const d = p[i].map((v, c) => v - p[j][c]); const l = len(d) || 1e-3;
+      const f = 0.06 / (l * l) - (related(keys[i], keys[j]) ? 0.25 * l : 0);
+      for (let c = 0; c < 3; c++) { move[i][c] += (d[c] / l) * f; move[j][c] -= (d[c] / l) * f; }
+    }
+    for (let i = 0; i < p.length; i++) {
+      const l = len(move[i]); const s2 = l > t ? t / l : 1;
+      const q = p[i].map((v, c) => v + move[i][c] * s2); const ql = len(q) || 1;
+      p[i] = q.map((v) => v / ql);
+    }
+  }
+  return new Map(keys.map((k, i) => [k, p[i]]));
+}
 // Every artist that has a place (listening data or a known genre) in the cluster of its main group; artists with
 // listening data but no known genre form their own grey cluster. Clusters are spheres around anchors that are pushed
 // apart until no two overlap; inside a cluster the most genre-alike sit closest. Never depends on a selection.
@@ -32,12 +61,11 @@ export function genreLayout(model, { iterations = 160 } = {}) {
   const ids = model.ids.filter((i) => model.pos.has(i));
   const groups = new Map();
   for (const i of ids) { const g = model.group.get(i); (groups.get(g) ?? groups.set(g, []).get(g)).push(i); }
-  const keys = [...groups.keys()].sort();
+  const keys = [...groups.keys()].sort((x, y) => familyRank(x) - familyRank(y) || x.localeCompare(y));
   const radius = new Map(keys.map((k) => [k, 0.05 + 0.032 * Math.sqrt(groups.get(k).length)]));
-  // Anchors evenly on a sphere (Fibonacci), in key order, so sub-genres of one family (metal/…) get neighbouring
-  // places on the same band of the sphere; then pushed apart until no two clusters come close.
-  const dirs = fib(keys.length);
-  const anchors = new Map(keys.map((k, i) => [k, keys.length === 1 ? [0, 0, 0] : dirs[i].map((v) => v * 0.8)]));
+  // Anchors from familyAnchors (related families side by side), then pushed apart until no two clusters come close.
+  const dirs = familyAnchors(keys);
+  const anchors = new Map(keys.map((k) => [k, dirs.get(k).map((v) => v * 0.8)]));
   for (let it = 0; it < 200; it++) {
     let moved = false;
     for (let i = 0; i < keys.length; i++) for (let j = i + 1; j < keys.length; j++) {
