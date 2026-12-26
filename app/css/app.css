@@ -755,7 +755,6 @@ body.mejer .topbar { display: flex; justify-content: space-between; align-items:
 .pager-chip[aria-pressed="true"] { background: var(--accent); color: var(--on-accent); border-color: var(--accent); }
 .pager-chip[aria-pressed="true"]::before { content: "✓ "; }
 .pager-done { min-height: 36px; margin-left: auto; }
-.pager-done:disabled { opacity: .45; cursor: default; }
 
 /* Ordinary type (config `plainType`): system font in mixed case for the programme – easier to read, more names per
    screen. Only the festival name keeps the display face. */
