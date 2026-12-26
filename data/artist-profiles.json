@@ -1,0 +1,6719 @@
+{
+ "044fd265-79dd-43eb-afc4-8b20becf7e17": {
+  "name": "Thundercat",
+  "disambiguation": "US singer-songwriter & bassist",
+  "type": "Person",
+  "country": "US",
+  "area": "United States",
+  "begin": "1984-10-19",
+  "aliases": [
+   "Stephen \"Thundercat\" Bruner",
+   "Stephen Bruner",
+   "Stephen Lee Bruner",
+   "Steve Bruner",
+   "サンダーキャット",
+   "雷猫"
+  ],
+  "ids": {
+   "bandcamp": "thundercat",
+   "discogs": "1573878",
+   "spotify": "4frXpPxQQZwbCu3eTGnZEw",
+   "lastfm": "Thundercat",
+   "wikidata": "Q15285290"
+  },
+  "genres": {
+   "musicbrainz": [
+    [
+     "jazz fusion",
+     7
+    ],
+    [
+     "funk",
+     5
+    ],
+    [
+     "electronica",
+     3
+    ],
+    [
+     "funktronica",
+     3
+    ],
+    [
+     "nu jazz",
+     3
+    ],
+    [
+     "soul",
+     3
+    ],
+    [
+     "electronic",
+     2
+    ],
+    [
+     "psychedelic soul",
+     2
+    ],
+    [
+     "acid jazz",
+     1
+    ],
+    [
+     "alternative r&b",
+     1
+    ]
+   ],
+   "tags": [
+    [
+     "jazz fusion",
+     7
+    ],
+    [
+     "funk",
+     5
+    ],
+    [
+     "electronica",
+     3
+    ],
+    [
+     "funktronica",
+     3
+    ],
+    [
+     "nu jazz",
+     3
+    ],
+    [
+     "soul",
+     3
+    ],
+    [
+     "electronic",
+     2
+    ],
+    [
+     "indie soul",
+     2
+    ],
+    [
+     "psychedelic soul",
+     2
+    ],
+    [
+     "acid jazz",
+     1
+    ]
+   ],
+   "wikidata": [
+    "neo soul",
+    "electronic music"
+   ]
+  },
+  "checked": {
+   "musicbrainz": "2026-12-25",
+   "wikidata": "2026-12-25"
+  },
+  "festivals": [
+   "roskilde/2027"
+  ]
+ },
+ "089ffac7-9fe1-4c44-ac9c-27dee0701099": {
+  "name": "Feral Nature",
+  "type": "Group",
+  "country": "NO",
+  "area": "Norway",
+  "begin": "2022",
+  "aliases": [],
+  "ids": {
+   "spotify": "6GWAz8O11jtULZ4XDpuot1"
+  },
+  "genres": {
+   "musicbrainz": [],
+   "tags": [
+    [
+     "vill vill vest 2025",
+     1
+    ]
+   ]
+  },
+  "checked": {
+   "musicbrainz": "2026-12-25",
+   "wikidata": "2026-12-25"
+  },
+  "festivals": [
+   "copenhell/2027"
+  ]
+ },
+ "0cdb0359-5698-487d-9aae-a25fb4dcdc4d": {
+  "name": "Clutch",
+  "disambiguation": "US rock band",
+  "type": "Group",
+  "country": "US",
+  "area": "United States",
+  "begin": "1990",
+  "aliases": [],
+  "ids": {
+   "bandcamp": "clutchband",
+   "discogs": "289116",
+   "spotify": "161AC1AVRkIGIMxyj5djFQ",
+   "wikidata": "Q578376"
+  },
+  "genres": {
+   "musicbrainz": [
+    [
+     "hard rock",
+     5
+    ],
+    [
+     "stoner rock",
+     4
+    ],
+    [
+     "blues rock",
+     2
+    ],
+    [
+     "rock",
+     2
+    ]
+   ],
+   "tags": [
+    [
+     "hard rock",
+     5
+    ],
+    [
+     "stoner rock",
+     4
+    ],
+    [
+     "blues rock",
+     2
+    ],
+    [
+     "rock",
+     2
+    ]
+   ],
+   "wikidata": [
+    "stoner rock",
+    "blues rock",
+    "hard rock"
+   ]
+  },
+  "checked": {
+   "musicbrainz": "2026-12-25",
+   "wikidata": "2026-12-25"
+  },
+  "festivals": [
+   "copenhell/2027"
+  ]
+ },
+ "0dcd4b84-8c8d-4aab-92bb-2c59cba111ae": {
+  "name": "Prostitute",
+  "disambiguation": "noise rock",
+  "type": "Group",
+  "country": "US",
+  "area": "Dearborn",
+  "begin": "2020",
+  "aliases": [],
+  "ids": {
+   "bandcamp": "prostituteband",
+   "discogs": "15544089",
+   "spotify": "7fY4LrglQCCiDGUpz4ts47"
+  },
+  "genres": {
+   "musicbrainz": [
+    [
+     "noise rock",
+     2
+    ],
+    [
+     "post-punk",
+     2
+    ]
+   ],
+   "tags": [
+    [
+     "noise rock",
+     2
+    ],
+    [
+     "post-punk",
+     2
+    ]
+   ]
+  },
+  "checked": {
+   "musicbrainz": "2026-12-25",
+   "wikidata": "2026-12-25"
+  },
+  "festivals": [
+   "roskilde/2027"
+  ]
+ },
+ "0f3f7357-73d3-42a3-81a5-b359bc4e8a56": {
+  "name": "portrayal of guilt",
+  "type": "Group",
+  "country": "US",
+  "area": "United States",
+  "begin": "2017",
+  "aliases": [],
+  "ids": {
+   "bandcamp": "portrayalofguilt",
+   "discogs": "5776784",
+   "spotify": "1Uwe1MbiKnPHAFh3qMWuNp",
+   "lastfm": "Portrayal+Of+Guilt",
+   "wikidata": "Q65074488"
+  },
+  "genres": {
+   "musicbrainz": [
+    [
+     "black metal",
+     4
+    ],
+    [
+     "screamo",
+     3
+    ],
+    [
+     "metal",
+     2
+    ]
+   ],
+   "tags": [
+    [
+     "black metal",
+     4
+    ],
+    [
+     "hardcore",
+     3
+    ],
+    [
+     "screamo",
+     3
+    ],
+    [
+     "metal",
+     2
+    ]
+   ]
+  },
+  "checked": {
+   "musicbrainz": "2026-12-25",
+   "wikidata": "2026-12-25"
+  },
+  "festivals": [
+   "roskilde/2027"
+  ]
+ },
+ "107fe9d9-903d-4bdc-ba88-d1df3c2fa32c": {
+  "name": "Feuerschwanz",
+  "type": "Group",
+  "country": "DE",
+  "area": "Germany",
+  "begin": "2004",
+  "aliases": [],
+  "ids": {
+   "bandcamp": "feuerschwanz",
+   "discogs": "1300240",
+   "spotify": "2Ct54gNxKnYLnXk9HhviMI",
+   "lastfm": "Feuerschwanz",
+   "wikidata": "Q1409688"
+  },
+  "genres": {
+   "musicbrainz": [
+    [
+     "folk rock",
+     2
+    ],
+    [
+     "medieval rock",
+     2
+    ],
+    [
+     "folk metal",
+     1
+    ],
+    [
+     "medieval metal",
+     1
+    ]
+   ],
+   "tags": [
+    [
+     "folk rock",
+     2
+    ],
+    [
+     "medieval rock",
+     2
+    ],
+    [
+     "folk metal",
+     1
+    ],
+    [
+     "medieval metal",
+     1
+    ]
+   ],
+   "wikidata": [
+    "medieval metal",
+    "folk metal",
+    "power metal"
+   ]
+  },
+  "checked": {
+   "musicbrainz": "2026-12-25",
+   "wikidata": "2026-12-25"
+  },
+  "festivals": [
+   "copenhell/2027"
+  ]
+ },
+ "10bf95b6-30e3-44f1-817f-45762cdc0de0": {
+  "name": "Paradise Lost",
+  "disambiguation": "British metal / hard rock band",
+  "type": "Group",
+  "country": "GB",
+  "area": "United Kingdom",
+  "begin": "1988-03-26",
+  "aliases": [
+   "파라다이스 로스트"
+  ],
+  "ids": {
+   "bandcamp": "paradiselostofficial",
+   "discogs": "77847",
+   "spotify": "0gIo6kGl4KsCeIbqtZVHYp",
+   "lastfm": "Paradise+Lost",
+   "wikidata": "Q750593"
+  },
+  "genres": {
+   "musicbrainz": [
+    [
+     "gothic metal",
+     15
+    ],
+    [
+     "doom metal",
+     8
+    ],
+    [
+     "death-doom metal",
+     5
+    ],
+    [
+     "metal",
+     5
+    ],
+    [
+     "death metal",
+     3
+    ],
+    [
+     "gothic rock",
+     2
+    ]
+   ],
+   "tags": [
+    [
+     "gothic metal",
+     15
+    ],
+    [
+     "doom metal",
+     8
+    ],
+    [
+     "death-doom metal",
+     5
+    ],
+    [
+     "metal",
+     5
+    ],
+    [
+     "death metal",
+     3
+    ],
+    [
+     "gothic rock",
+     2
+    ],
+    [
+     "dark synth rock",
+     1
+    ]
+   ],
+   "wikidata": [
+    "death-doom",
+    "doom metal",
+    "gothic metal"
+   ]
+  },
+  "checked": {
+   "musicbrainz": "2026-12-25",
+   "wikidata": "2026-12-25"
+  },
+  "festivals": [
+   "copenhell/2027"
+  ]
+ },
+ "12a43a61-e31a-4cac-92a6-c95ce9cdfe3c": {
+  "name": "新しい学校のリーダーズ",
+  "type": "Group",
+  "country": "JP",
+  "area": "Japan",
+  "begin": "2015",
+  "aliases": [
+   "ATARASHII GAKKO!",
+   "Atarashii Gakkou no Leaders"
+  ],
+  "ids": {
+   "discogs": "8865106",
+   "spotify": "0AHigF4jwyhAZhWGGWeN98",
+   "lastfm": "ATARASHII+GAKKO!",
+   "wikidata": "Q30937273"
+  },
+  "genres": {
+   "musicbrainz": [
+    [
+     "j-pop",
+     3
+    ],
+    [
+     "j-rock",
+     1
+    ],
+    [
+     "jazz pop",
+     1
+    ],
+    [
+     "jazz rock",
+     1
+    ],
+    [
+     "pop rock",
+     1
+    ]
+   ],
+   "tags": [
+    [
+     "j-pop",
+     3
+    ],
+    [
+     "j-rock",
+     1
+    ],
+    [
+     "jazz pop",
+     1
+    ],
+    [
+     "jazz rock",
+     1
+    ],
+    [
+     "pop rock",
+     1
+    ]
+   ],
+   "wikidata": [
+    "j-pop"
+   ]
+  },
+  "checked": {
+   "musicbrainz": "2026-12-25",
+   "wikidata": "2026-12-25"
+  },
+  "festivals": [
+   "roskilde/2027"
+  ]
+ },
+ "155c8121-dba6-4846-a23b-b76413e1acc2": {
+  "name": "Krøyer",
+  "disambiguation": "Ditte Krøyer's solo project",
+  "type": "Person",
+  "country": "DK",
+  "area": "Copenhagen",
+  "begin": "1990-02-16",
+  "aliases": [],
+  "ids": {
+   "bandcamp": "kroyer"
+  },
+  "genres": {
+   "musicbrainz": [],
+   "tags": []
+  },
+  "checked": {
+   "musicbrainz": "2026-12-25",
+   "wikidata": "2026-12-25"
+  },
+  "festivals": [
+   "copenhell/2027"
+  ]
+ },
+ "177a4baa-9033-4bc2-8d00-15dbb80dbe6f": {
+  "name": "Hekt",
+  "disambiguation": "Jesper Nørbæk",
+  "type": "Person",
+  "aliases": [],
+  "ids": {},
+  "genres": {
+   "musicbrainz": [],
+   "tags": []
+  },
+  "checked": {
+   "musicbrainz": "2026-12-25",
+   "wikidata": "2026-12-25"
+  },
+  "festivals": [
+   "roskilde/2027"
+  ]
+ },
+ "1921c28c-ec61-4725-8e35-38dd656f7923": {
+  "name": "I Prevail",
+  "type": "Group",
+  "country": "US",
+  "area": "United States",
+  "begin": "2013",
+  "aliases": [],
+  "ids": {
+   "bandcamp": "iprevail",
+   "discogs": "4483569",
+   "spotify": "3Uobr6LgQpBbk6k4QGAb3V",
+   "lastfm": "I+Prevail",
+   "wikidata": "Q19286002"
+  },
+  "genres": {
+   "musicbrainz": [
+    [
+     "metalcore",
+     6
+    ],
+    [
+     "alternative metal",
+     3
+    ],
+    [
+     "post-hardcore",
+     3
+    ],
+    [
+     "hard rock",
+     2
+    ],
+    [
+     "metal",
+     2
+    ],
+    [
+     "nu metal",
+     2
+    ],
+    [
+     "rock",
+     2
+    ],
+    [
+     "melodic metalcore",
+     1
+    ],
+    [
+     "pop rock",
+     1
+    ]
+   ],
+   "tags": [
+    [
+     "metalcore",
+     6
+    ],
+    [
+     "alternative metal",
+     3
+    ],
+    [
+     "post-hardcore",
+     3
+    ],
+    [
+     "hard rock",
+     2
+    ],
+    [
+     "metal",
+     2
+    ],
+    [
+     "nu metal",
+     2
+    ],
+    [
+     "rock",
+     2
+    ],
+    [
+     "melodic metalcore",
+     1
+    ],
+    [
+     "pop rock",
+     1
+    ],
+    [
+     "pop-punk",
+     1
+    ]
+   ],
+   "wikidata": [
+    "pop-punk",
+    "post-hardcore",
+    "nu metal",
+    "metalcore",
+    "hard rock",
+    "emo"
+   ]
+  },
+  "checked": {
+   "musicbrainz": "2026-12-25",
+   "wikidata": "2026-12-25"
+  },
+  "festivals": [
+   "copenhell/2027"
+  ]
+ },
+ "19991eaf-c64b-4db7-bc06-12cade54bfe5": {
+  "name": "MUNA",
+  "disambiguation": "Dark Pop band from LA",
+  "type": "Group",
+  "country": "US",
+  "area": "United States",
+  "begin": "2013",
+  "aliases": [],
+  "ids": {
+   "bandcamp": "muna",
+   "discogs": "1792025",
+   "spotify": "4URLjSfWtdArslMrlA5suJ",
+   "lastfm": "MUNA",
+   "wikidata": "Q28452770"
+  },
+  "genres": {
+   "musicbrainz": [
+    [
+     "pop",
+     3
+    ],
+    [
+     "indie pop",
+     1
+    ],
+    [
+     "pop rock",
+     1
+    ]
+   ],
+   "tags": [
+    [
+     "pop",
+     3
+    ],
+    [
+     "queer",
+     2
+    ],
+    [
+     "indie",
+     1
+    ],
+    [
+     "indie pop",
+     1
+    ],
+    [
+     "pop rock",
+     1
+    ],
+    [
+     "synthpop",
+     1
+    ]
+   ]
+  },
+  "checked": {
+   "musicbrainz": "2026-12-25",
+   "wikidata": "2026-12-25"
+  },
+  "festivals": [
+   "roskilde/2027"
+  ]
+ },
+ "1b1ecf77-6435-4c3f-9570-9ae941112ade": {
+  "name": "james K",
+  "disambiguation": "experimental electronic producer Jamie Krasner",
+  "type": "Person",
+  "country": "US",
+  "area": "New York",
+  "aliases": [
+   "Jamie Krasner"
+  ],
+  "ids": {
+   "bandcamp": "jameskmusic",
+   "discogs": "1588097",
+   "spotify": "25BObiRSDCMwVrBGIVaLIf"
+  },
+  "genres": {
+   "musicbrainz": [
+    [
+     "electronic",
+     1
+    ]
+   ],
+   "tags": [
+    [
+     "electronic",
+     1
+    ]
+   ]
+  },
+  "checked": {
+   "musicbrainz": "2026-12-25",
+   "wikidata": "2026-12-25"
+  },
+  "festivals": [
+   "roskilde/2027"
+  ]
+ },
+ "1c5b9bd6-76e8-4fe7-a6df-3bc0b5a452cc": {
+  "name": "Motionless in White",
+  "type": "Group",
+  "country": "US",
+  "area": "United States",
+  "begin": "2005",
+  "aliases": [],
+  "ids": {
+   "bandcamp": "motionlessinwhite",
+   "discogs": "1319037",
+   "spotify": "6MwPCCR936cYfM1dLsGVnl",
+   "wikidata": "Q1583306"
+  },
+  "genres": {
+   "musicbrainz": [
+    [
+     "metalcore",
+     11
+    ],
+    [
+     "industrial metal",
+     6
+    ],
+    [
+     "gothic metal",
+     5
+    ],
+    [
+     "alternative metal",
+     3
+    ],
+    [
+     "metal",
+     3
+    ],
+    [
+     "nu metal",
+     3
+    ],
+    [
+     "post-hardcore",
+     2
+    ],
+    [
+     "electronic",
+     1
+    ],
+    [
+     "emocore",
+     1
+    ],
+    [
+     "screamo",
+     1
+    ]
+   ],
+   "tags": [
+    [
+     "metalcore",
+     11
+    ],
+    [
+     "industrial metal",
+     6
+    ],
+    [
+     "gothic metal",
+     5
+    ],
+    [
+     "alternative metal",
+     3
+    ],
+    [
+     "metal",
+     3
+    ],
+    [
+     "nu metal",
+     3
+    ],
+    [
+     "post-hardcore",
+     2
+    ],
+    [
+     "electronic",
+     1
+    ],
+    [
+     "emocore",
+     1
+    ],
+    [
+     "hardcore",
+     1
+    ]
+   ],
+   "wikidata": [
+    "metalcore"
+   ]
+  },
+  "checked": {
+   "musicbrainz": "2026-12-25",
+   "wikidata": "2026-12-25"
+  },
+  "festivals": [
+   "copenhell/2027"
+  ]
+ },
+ "1dddf6a2-2f46-4fce-8894-0462f6a08dad": {
+  "name": "THE DARK.FM",
+  "disambiguation": "heavy metal and industrial-infused rock band based in Los Angeles",
+  "type": "Group",
+  "country": "US",
+  "area": "Los Angeles",
+  "begin": "2023",
+  "aliases": [
+   "THE DARK"
+  ],
+  "ids": {
+   "spotify": "5znD0r3Xk7dZ7QrhoRb1HD"
+  },
+  "genres": {
+   "musicbrainz": [],
+   "tags": []
+  },
+  "checked": {
+   "musicbrainz": "2026-12-25",
+   "wikidata": "2026-12-25"
+  },
+  "festivals": [
+   "copenhell/2027"
+  ]
+ },
+ "1e1a643e-30f4-4b8b-8565-ba43a7212d82": {
+  "name": "Ashes of Billy",
+  "disambiguation": "Danish rock band",
+  "type": "Group",
+  "country": "DK",
+  "area": "Roskilde",
+  "begin": "2020",
+  "aliases": [],
+  "ids": {
+   "spotify": "08MmGKkyLtxt58LQrBMwUT"
+  },
+  "genres": {
+   "musicbrainz": [
+    [
+     "alternative rock",
+     1
+    ],
+    [
+     "heavy metal",
+     1
+    ],
+    [
+     "post-grunge",
+     1
+    ]
+   ],
+   "tags": [
+    [
+     "alternative rock",
+     1
+    ],
+    [
+     "heavy metal",
+     1
+    ],
+    [
+     "post-grunge",
+     1
+    ]
+   ]
+  },
+  "checked": {
+   "musicbrainz": "2026-12-25",
+   "wikidata": "2026-12-25"
+  },
+  "festivals": [
+   "copenhell/2027"
+  ]
+ },
+ "20bb2a85-e6ab-42e2-bfa8-ec048b60bbdb": {
+  "name": "G Jones",
+  "disambiguation": "electronic artist",
+  "type": "Person",
+  "country": "US",
+  "area": "Santa Cruz",
+  "aliases": [
+   "Gregory Jones"
+  ],
+  "ids": {
+   "bandcamp": "gjonesbass",
+   "discogs": "1566805",
+   "spotify": "0gXx2aQ2mfovDfqCw10MQC",
+   "lastfm": "G Jones"
+  },
+  "genres": {
+   "musicbrainz": [
+    [
+     "breakbeat",
+     2
+    ],
+    [
+     "breaks",
+     2
+    ],
+    [
+     "dubstep",
+     2
+    ],
+    [
+     "electronic",
+     2
+    ],
+    [
+     "future bass",
+     2
+    ],
+    [
+     "glitch",
+     2
+    ],
+    [
+     "slimepunk",
+     2
+    ],
+    [
+     "trap",
+     2
+    ],
+    [
+     "bassline",
+     1
+    ],
+    [
+     "breakcore",
+     1
+    ]
+   ],
+   "tags": [
+    [
+     "breakbeat",
+     2
+    ],
+    [
+     "breaks",
+     2
+    ],
+    [
+     "dubstep",
+     2
+    ],
+    [
+     "electronic",
+     2
+    ],
+    [
+     "future bass",
+     2
+    ],
+    [
+     "glitch",
+     2
+    ],
+    [
+     "slimepunk",
+     2
+    ],
+    [
+     "trap",
+     2
+    ],
+    [
+     "bass music",
+     1
+    ],
+    [
+     "bassline",
+     1
+    ]
+   ]
+  },
+  "checked": {
+   "musicbrainz": "2026-12-25",
+   "wikidata": "2026-12-25"
+  },
+  "festivals": [
+   "roskilde/2027"
+  ]
+ },
+ "2367fff3-4d28-4a3a-bae5-769186b85a1d": {
+  "name": "Celso Piña",
+  "disambiguation": "Mexican singer and accordionist",
+  "type": "Person",
+  "country": "MX",
+  "area": "Mexico",
+  "begin": "1953-04-06",
+  "aliases": [
+   "Cacique de la Campana",
+   "Celso Pina",
+   "Celso Piña Arvizu",
+   "El Rebelde del acordeón"
+  ],
+  "ids": {
+   "discogs": "182508",
+   "spotify": "6PmfbeAL7jAauFPNyQ5UPi",
+   "wikidata": "Q5058467"
+  },
+  "genres": {
+   "musicbrainz": [
+    [
+     "cumbia",
+     3
+    ],
+    [
+     "cumbia sonidera",
+     3
+    ],
+    [
+     "latin",
+     3
+    ],
+    [
+     "cumbia colombiana",
+     1
+    ],
+    [
+     "vallenato",
+     1
+    ]
+   ],
+   "tags": [
+    [
+     "accordion",
+     3
+    ],
+    [
+     "cumbia",
+     3
+    ],
+    [
+     "cumbia sonidera",
+     3
+    ],
+    [
+     "latin",
+     3
+    ],
+    [
+     "electrocumbia",
+     2
+    ],
+    [
+     "cumbia colombiana",
+     1
+    ],
+    [
+     "male vocalists",
+     1
+    ],
+    [
+     "mexico",
+     1
+    ],
+    [
+     "regional mexican",
+     1
+    ],
+    [
+     "vallenato",
+     1
+    ]
+   ],
+   "wikidata": [
+    "cumbia"
+   ]
+  },
+  "checked": {
+   "musicbrainz": "2026-12-25",
+   "wikidata": "2026-12-25"
+  },
+  "festivals": [
+   "roskilde/2027"
+  ]
+ },
+ "243e9a4d-f824-4ec2-8967-09907f954c56": {
+  "name": "Westside Cowboy",
+  "disambiguation": "UK rock band",
+  "type": "Group",
+  "country": "GB",
+  "area": "United Kingdom",
+  "begin": "2023",
+  "aliases": [
+   "West Side Cowboy"
+  ],
+  "ids": {
+   "bandcamp": "westsidecowboy",
+   "discogs": "15728823",
+   "spotify": "5LfO4rbJarBvHjB34mU9m2",
+   "lastfm": "Westside+Cowboy",
+   "wikidata": "Q137258770"
+  },
+  "genres": {
+   "musicbrainz": [
+    [
+     "indie rock",
+     2
+    ],
+    [
+     "alternative country",
+     1
+    ],
+    [
+     "americana",
+     1
+    ],
+    [
+     "shoegaze",
+     1
+    ]
+   ],
+   "tags": [
+    [
+     "indie rock",
+     2
+    ],
+    [
+     "alternative country",
+     1
+    ],
+    [
+     "americana",
+     1
+    ],
+    [
+     "shoegaze",
+     1
+    ]
+   ]
+  },
+  "checked": {
+   "musicbrainz": "2026-12-25",
+   "wikidata": "2026-12-25"
+  },
+  "festivals": [
+   "roskilde/2027"
+  ]
+ },
+ "2f6cf231-c233-406a-bf30-76d0fc4cfe66": {
+  "name": "The Barbarians of California",
+  "type": "Group",
+  "country": "US",
+  "area": "Los Angeles",
+  "begin": "2024",
+  "aliases": [],
+  "ids": {
+   "discogs": "15189962",
+   "spotify": "4ssLjypWLLQ2kP9aHRMraO",
+   "wikidata": "Q139329112"
+  },
+  "genres": {
+   "musicbrainz": [
+    [
+     "hardcore punk",
+     1
+    ],
+    [
+     "punk",
+     1
+    ],
+    [
+     "rock",
+     1
+    ]
+   ],
+   "tags": [
+    [
+     "hardcore",
+     1
+    ],
+    [
+     "hardcore punk",
+     1
+    ],
+    [
+     "punk",
+     1
+    ],
+    [
+     "rock",
+     1
+    ]
+   ]
+  },
+  "checked": {
+   "musicbrainz": "2026-12-25",
+   "wikidata": "2026-12-25"
+  },
+  "festivals": [
+   "copenhell/2027"
+  ]
+ },
+ "3432cfdf-9d9a-4e0f-b561-2e6882db84da": {
+  "name": "Wyatt E.",
+  "disambiguation": "Belgian doom / postrock",
+  "type": "Group",
+  "country": "BE",
+  "area": "Belgium",
+  "begin": "2015",
+  "aliases": [],
+  "ids": {
+   "bandcamp": "wyattdoom",
+   "discogs": "4593226",
+   "spotify": "70x6QVPo3xBIDNkxzkngdh",
+   "lastfm": "Wyatt+E."
+  },
+  "genres": {
+   "musicbrainz": [
+    [
+     "doom metal",
+     1
+    ],
+    [
+     "drone",
+     1
+    ],
+    [
+     "post-metal",
+     1
+    ],
+    [
+     "post-rock",
+     1
+    ]
+   ],
+   "tags": [
+    [
+     "doom metal",
+     1
+    ],
+    [
+     "drone",
+     1
+    ],
+    [
+     "post-metal",
+     1
+    ],
+    [
+     "post-rock",
+     1
+    ]
+   ]
+  },
+  "checked": {
+   "musicbrainz": "2026-12-25",
+   "wikidata": "2026-12-25"
+  },
+  "festivals": [
+   "copenhell/2027"
+  ]
+ },
+ "34ebe14b-113c-4004-9625-77cb6b13b27d": {
+  "name": "John Glacier",
+  "type": "Person",
+  "country": "GB",
+  "area": "United Kingdom",
+  "aliases": [],
+  "ids": {
+   "bandcamp": "johnglacier",
+   "discogs": "6614632",
+   "spotify": "0FNfiTQCR5o3ounOlWzm1d",
+   "lastfm": "John+Glacier",
+   "wikidata": "Q125491151"
+  },
+  "genres": {
+   "musicbrainz": [
+    [
+     "abstract hip hop",
+     1
+    ],
+    [
+     "cloud rap",
+     1
+    ],
+    [
+     "dance",
+     1
+    ],
+    [
+     "electronica",
+     1
+    ],
+    [
+     "experimental hip hop",
+     1
+    ],
+    [
+     "glitch hop",
+     1
+    ],
+    [
+     "hip hop",
+     1
+    ],
+    [
+     "house",
+     1
+    ],
+    [
+     "pop",
+     1
+    ],
+    [
+     "rock",
+     1
+    ]
+   ],
+   "tags": [
+    [
+     "abstract hip hop",
+     1
+    ],
+    [
+     "cloud rap",
+     1
+    ],
+    [
+     "dance",
+     1
+    ],
+    [
+     "electronica",
+     1
+    ],
+    [
+     "experimental hip hop",
+     1
+    ],
+    [
+     "glitch hop",
+     1
+    ],
+    [
+     "hip hop",
+     1
+    ],
+    [
+     "house",
+     1
+    ],
+    [
+     "pop",
+     1
+    ],
+    [
+     "rock",
+     1
+    ]
+   ],
+   "wikidata": [
+    "cloud rap",
+    "experimental hip-hop",
+    "glitch hop",
+    "trap music",
+    "abstract hip-hop",
+    "uk rap"
+   ]
+  },
+  "checked": {
+   "musicbrainz": "2026-12-25",
+   "wikidata": "2026-12-25"
+  },
+  "festivals": [
+   "roskilde/2027"
+  ]
+ },
+ "36c8b01c-cd8b-4ecd-b3fd-9f4f73371d2b": {
+  "name": "Angel Du$t",
+  "disambiguation": "Hardcore punk band",
+  "type": "Group",
+  "country": "US",
+  "area": "United States",
+  "begin": "2013",
+  "aliases": [
+   "Angel Dust"
+  ],
+  "ids": {
+   "bandcamp": "angeldustmoney",
+   "discogs": "3451352",
+   "spotify": "2ynylCO9SRPTKjgNEH0Y2a",
+   "wikidata": "Q85741671"
+  },
+  "genres": {
+   "musicbrainz": [
+    [
+     "hardcore punk",
+     3
+    ],
+    [
+     "punk rock",
+     2
+    ],
+    [
+     "acid rock",
+     1
+    ],
+    [
+     "melodic hardcore",
+     1
+    ]
+   ],
+   "tags": [
+    [
+     "hardcore punk",
+     3
+    ],
+    [
+     "punk rock",
+     2
+    ],
+    [
+     "acid rock",
+     1
+    ],
+    [
+     "melodic hardcore",
+     1
+    ]
+   ]
+  },
+  "checked": {
+   "musicbrainz": "2026-12-25",
+   "wikidata": "2026-12-25"
+  },
+  "festivals": [
+   "copenhell/2027"
+  ]
+ },
+ "37bdcd7f-a45b-429f-82b9-7817acfd46c6": {
+  "name": "Annika",
+  "disambiguation": "Danish singer",
+  "type": "Person",
+  "country": "DK",
+  "area": "Denmark",
+  "begin": "2004",
+  "aliases": [],
+  "ids": {
+   "spotify": "1GKN1Js8fa19K23eIhOMhg",
+   "wikidata": "Q61887646",
+   "discogs": "5603291"
+  },
+  "genres": {
+   "musicbrainz": [
+    [
+     "pop",
+     1
+    ]
+   ],
+   "tags": [
+    [
+     "pop",
+     1
+    ]
+   ]
+  },
+  "checked": {
+   "musicbrainz": "2026-12-25",
+   "wikidata": "2026-12-25"
+  },
+  "festivals": [
+   "roskilde/2027"
+  ]
+ },
+ "3ea25c8f-4366-4ec0-9c03-ab15a70e133e": {
+  "name": "Crocell",
+  "disambiguation": "Danish Melodic Death Metal",
+  "type": "Group",
+  "country": "DK",
+  "area": "Denmark",
+  "begin": "2007",
+  "aliases": [],
+  "ids": {},
+  "genres": {
+   "musicbrainz": [
+    [
+     "death metal",
+     1
+    ],
+    [
+     "melodic death metal",
+     1
+    ]
+   ],
+   "tags": [
+    [
+     "death metal",
+     1
+    ],
+    [
+     "melodic death metal",
+     1
+    ]
+   ]
+  },
+  "checked": {
+   "musicbrainz": "2026-12-25",
+   "wikidata": "2026-12-25"
+  },
+  "festivals": [
+   "copenhell/2027"
+  ]
+ },
+ "44d6f863-3838-403b-800e-672707ca374f": {
+  "name": "Baest",
+  "disambiguation": "previously Bæst, Danish metal",
+  "type": "Group",
+  "country": "DK",
+  "area": "Denmark",
+  "begin": "2015-10",
+  "aliases": [
+   "Bæst"
+  ],
+  "ids": {
+   "bandcamp": "baestband",
+   "discogs": "5412812",
+   "spotify": "4UtjZRQc6qXhAd1kqyLvqp",
+   "lastfm": "Baest",
+   "wikidata": "Q28167499"
+  },
+  "genres": {
+   "musicbrainz": [
+    [
+     "death metal",
+     1
+    ]
+   ],
+   "tags": [
+    [
+     "death metal",
+     1
+    ]
+   ],
+   "wikidata": [
+    "death metal"
+   ]
+  },
+  "checked": {
+   "musicbrainz": "2026-12-25",
+   "wikidata": "2026-12-25"
+  },
+  "festivals": [
+   "copenhell/2027"
+  ]
+ },
+ "4680dbff-fc4e-4446-acf9-4c96e26c6ae5": {
+  "name": "Rigmor",
+  "disambiguation": "Danish indie band",
+  "type": "Group",
+  "country": "DK",
+  "area": "Aarhus",
+  "aliases": [],
+  "ids": {},
+  "genres": {
+   "musicbrainz": [],
+   "tags": []
+  },
+  "checked": {
+   "musicbrainz": "2026-12-25",
+   "wikidata": "2026-12-25"
+  },
+  "festivals": [
+   "roskilde/2027"
+  ]
+ },
+ "47f94b87-c184-4a9a-9f17-7c4e7e5abeff": {
+  "name": "D‐A‐D",
+  "disambiguation": "Danish rock band Disneyland After Dark",
+  "type": "Group",
+  "country": "DK",
+  "area": "Denmark",
+  "begin": "1982",
+  "aliases": [
+   "D.A.D",
+   "D.A.D.",
+   "D:A:D",
+   "DAD",
+   "Disneyland After Dark"
+  ],
+  "ids": {
+   "discogs": "272991",
+   "spotify": "2I6gQ8HicF6er2NgjfkwGd",
+   "wikidata": "Q1151246"
+  },
+  "genres": {
+   "musicbrainz": [
+    [
+     "hard rock",
+     4
+    ],
+    [
+     "blues",
+     1
+    ],
+    [
+     "blues rock",
+     1
+    ],
+    [
+     "rock",
+     1
+    ]
+   ],
+   "tags": [
+    [
+     "hard rock",
+     4
+    ],
+    [
+     "bastard-blues",
+     1
+    ],
+    [
+     "blues",
+     1
+    ],
+    [
+     "blues rock",
+     1
+    ],
+    [
+     "daisy's dead",
+     1
+    ],
+    [
+     "epic",
+     1
+    ],
+    [
+     "melodic",
+     1
+    ],
+    [
+     "rock",
+     1
+    ],
+    [
+     "store-bjørn",
+     1
+    ]
+   ],
+   "wikidata": [
+    "hard rock"
+   ]
+  },
+  "checked": {
+   "musicbrainz": "2026-12-25",
+   "wikidata": "2026-12-25"
+  },
+  "festivals": [
+   "copenhell/2027"
+  ]
+ },
+ "49e1088f-6263-4260-8f36-386934ed4f83": {
+  "name": "Cold Culture",
+  "type": "Group",
+  "country": "DK",
+  "area": "Denmark",
+  "begin": "2023",
+  "aliases": [],
+  "ids": {
+   "spotify": "0w1whdVkZF19ZwRaHQp07h"
+  },
+  "genres": {
+   "musicbrainz": [],
+   "tags": []
+  },
+  "checked": {
+   "musicbrainz": "2026-12-25",
+   "wikidata": "2026-12-25"
+  },
+  "festivals": [
+   "copenhell/2027"
+  ]
+ },
+ "4af64db6-0182-4538-800c-bece70ae3a2a": {
+  "name": "Showing Teeth",
+  "type": "Person",
+  "country": "US",
+  "area": "United States",
+  "aliases": [
+   "Addison Grace Combs"
+  ],
+  "ids": {
+   "spotify": "6NmmsGOQdDqyXlNVA6uGWv"
+  },
+  "genres": {
+   "musicbrainz": [
+    [
+     "metalcore",
+     2
+    ],
+    [
+     "deathcore",
+     1
+    ],
+    [
+     "metal",
+     1
+    ],
+    [
+     "screamo",
+     1
+    ]
+   ],
+   "tags": [
+    [
+     "metalcore",
+     2
+    ],
+    [
+     "deathcore",
+     1
+    ],
+    [
+     "metal",
+     1
+    ],
+    [
+     "screamo",
+     1
+    ]
+   ]
+  },
+  "checked": {
+   "musicbrainz": "2026-12-25",
+   "wikidata": "2026-12-25"
+  },
+  "festivals": [
+   "copenhell/2027"
+  ]
+ },
+ "4eeea7eb-7554-48cb-9e50-c26d434ed9ef": {
+  "name": "Lambrini Girls",
+  "type": "Group",
+  "country": "GB",
+  "area": "United Kingdom",
+  "begin": "2019",
+  "aliases": [],
+  "ids": {
+   "bandcamp": "lambrinigirlsband",
+   "discogs": "10476970",
+   "spotify": "6VR4TJ20WGiho2xZWMuuWb",
+   "lastfm": "Lambrini+Girls",
+   "wikidata": "Q112123144"
+  },
+  "genres": {
+   "musicbrainz": [
+    [
+     "punk",
+     4
+    ],
+    [
+     "punk rock",
+     3
+    ],
+    [
+     "riot grrrl",
+     2
+    ],
+    [
+     "garage punk",
+     1
+    ],
+    [
+     "post-punk",
+     1
+    ],
+    [
+     "rock",
+     1
+    ]
+   ],
+   "tags": [
+    [
+     "punk",
+     4
+    ],
+    [
+     "punk rock",
+     3
+    ],
+    [
+     "riot grrrl",
+     2
+    ],
+    [
+     "garage punk",
+     1
+    ],
+    [
+     "post-punk",
+     1
+    ],
+    [
+     "rock",
+     1
+    ]
+   ],
+   "wikidata": [
+    "riot grrrl"
+   ]
+  },
+  "checked": {
+   "musicbrainz": "2026-12-25",
+   "wikidata": "2026-12-25"
+  },
+  "festivals": [
+   "roskilde/2027"
+  ]
+ },
+ "4fe5b990-7bcf-4023-b77b-3e4535daa652": {
+  "name": "Jay Mitta",
+  "type": "Person",
+  "country": "TZ",
+  "area": "Tanzania",
+  "aliases": [],
+  "ids": {
+   "discogs": "6920275",
+   "spotify": "3IsLmcVQQz0mojIXUnxREm"
+  },
+  "genres": {
+   "musicbrainz": [],
+   "tags": []
+  },
+  "checked": {
+   "musicbrainz": "2026-12-25",
+   "wikidata": "2026-12-25"
+  },
+  "festivals": [
+   "roskilde/2027"
+  ]
+ },
+ "526c63a9-842c-4d6c-9aad-e9830fe521e0": {
+  "name": "Babe Haven",
+  "disambiguation": "riot punk",
+  "type": "Group",
+  "country": "US",
+  "area": "United States",
+  "aliases": [],
+  "ids": {
+   "spotify": "0b0NRq58okVkvcHSGOzM4x",
+   "wikidata": "Q134722633"
+  },
+  "genres": {
+   "musicbrainz": [],
+   "tags": []
+  },
+  "checked": {
+   "musicbrainz": "2026-12-25",
+   "wikidata": "2026-12-25"
+  },
+  "festivals": [
+   "copenhell/2027"
+  ]
+ },
+ "52b9e109-44a0-45eb-a197-226c4abab232": {
+  "name": "Sevendust",
+  "type": "Group",
+  "country": "US",
+  "area": "United States",
+  "begin": "1994",
+  "aliases": [],
+  "ids": {
+   "bandcamp": "sevendust",
+   "discogs": "230569",
+   "spotify": "35Uu85Pq33mK8x1jYqsHY2",
+   "wikidata": "Q741801"
+  },
+  "genres": {
+   "musicbrainz": [
+    [
+     "nu metal",
+     6
+    ],
+    [
+     "alternative metal",
+     3
+    ],
+    [
+     "hard rock",
+     3
+    ],
+    [
+     "heavy metal",
+     1
+    ]
+   ],
+   "tags": [
+    [
+     "nu metal",
+     6
+    ],
+    [
+     "alternative metal",
+     3
+    ],
+    [
+     "hard rock",
+     3
+    ],
+    [
+     "heavy metal",
+     1
+    ]
+   ],
+   "wikidata": [
+    "nu metal",
+    "alternative metal"
+   ]
+  },
+  "checked": {
+   "musicbrainz": "2026-12-25",
+   "wikidata": "2026-12-25"
+  },
+  "festivals": [
+   "copenhell/2027"
+  ]
+ },
+ "56252a59-5731-4a3b-96d2-fea7fe88a5d6": {
+  "name": "feeble little horse",
+  "disambiguation": "indie rock band from Pittsburgh, PA",
+  "type": "Group",
+  "country": "US",
+  "area": "Pittsburgh",
+  "begin": "2021",
+  "aliases": [],
+  "ids": {
+   "bandcamp": "feeblelittlehorse",
+   "discogs": "10572232",
+   "spotify": "2GJa7lPCjAB1rKXptXrfy8",
+   "wikidata": "Q116205271"
+  },
+  "genres": {
+   "musicbrainz": [
+    [
+     "indie rock",
+     2
+    ],
+    [
+     "noise pop",
+     1
+    ],
+    [
+     "post-punk",
+     1
+    ],
+    [
+     "shoegaze",
+     1
+    ]
+   ],
+   "tags": [
+    [
+     "indie rock",
+     2
+    ],
+    [
+     "noise pop",
+     1
+    ],
+    [
+     "post-punk",
+     1
+    ],
+    [
+     "shoegaze",
+     1
+    ]
+   ],
+   "wikidata": [
+    "indie rock"
+   ]
+  },
+  "checked": {
+   "musicbrainz": "2026-12-25",
+   "wikidata": "2026-12-25"
+  },
+  "festivals": [
+   "roskilde/2027"
+  ]
+ },
+ "583ca604-3a1d-4692-bce1-1659c9a00773": {
+  "name": "ICEKIID",
+  "disambiguation": "Danish Rapper",
+  "type": "Person",
+  "country": "DK",
+  "area": "Denmark",
+  "begin": "1996-11-07",
+  "aliases": [],
+  "ids": {
+   "discogs": "8046764",
+   "spotify": "3RYYha3CC7js2PHbcBHewt",
+   "wikidata": "Q61060842"
+  },
+  "genres": {
+   "musicbrainz": [],
+   "tags": []
+  },
+  "checked": {
+   "musicbrainz": "2026-12-25",
+   "wikidata": "2026-12-25"
+  },
+  "festivals": [
+   "roskilde/2027"
+  ]
+ },
+ "592b488d-dd42-4d9a-a343-d7ca4f69d0bb": {
+  "name": "Wind Rose",
+  "type": "Group",
+  "country": "IT",
+  "area": "Italy",
+  "begin": "2009",
+  "aliases": [],
+  "ids": {
+   "bandcamp": "wind-rose",
+   "discogs": "3091790",
+   "spotify": "67ps5pbKVO7V9Fcb4lTIXz",
+   "lastfm": "Wind+Rose",
+   "wikidata": "Q48780265"
+  },
+  "genres": {
+   "musicbrainz": [
+    [
+     "power metal",
+     4
+    ],
+    [
+     "folk metal",
+     2
+    ],
+    [
+     "heavy metal",
+     1
+    ]
+   ],
+   "tags": [
+    [
+     "power metal",
+     4
+    ],
+    [
+     "folk metal",
+     2
+    ],
+    [
+     "heavy metal",
+     1
+    ]
+   ],
+   "wikidata": [
+    "folk metal",
+    "power metal"
+   ]
+  },
+  "checked": {
+   "musicbrainz": "2026-12-25",
+   "wikidata": "2026-12-25"
+  },
+  "festivals": [
+   "copenhell/2027"
+  ]
+ },
+ "5b687684-ad34-4a9f-b425-0e7aa81fbd38": {
+  "name": "Amon Amarth",
+  "disambiguation": "Swedish melodic death metal",
+  "type": "Group",
+  "country": "SE",
+  "area": "Sweden",
+  "begin": "1992",
+  "aliases": [
+   "Amon_Amarth",
+   "Fate Of Norns"
+  ],
+  "ids": {
+   "bandcamp": "amonamarth",
+   "discogs": "256076",
+   "spotify": "3pulcT2wt7FEG10lQlqDJL",
+   "lastfm": "Amon+Amarth",
+   "wikidata": "Q192863"
+  },
+  "genres": {
+   "musicbrainz": [
+    [
+     "melodic death metal",
+     27
+    ],
+    [
+     "death metal",
+     9
+    ],
+    [
+     "metal",
+     6
+    ],
+    [
+     "viking metal",
+     4
+    ]
+   ],
+   "tags": [
+    [
+     "melodic death metal",
+     27
+    ],
+    [
+     "death metal",
+     9
+    ],
+    [
+     "metal",
+     6
+    ],
+    [
+     "viking metal",
+     4
+    ],
+    [
+     "viking",
+     3
+    ],
+    [
+     "sweden",
+     2
+    ],
+    [
+     "swedish",
+     1
+    ],
+    [
+     "viking lyrics",
+     1
+    ]
+   ],
+   "wikidata": [
+    "melodic death metal"
+   ]
+  },
+  "checked": {
+   "musicbrainz": "2026-12-25",
+   "wikidata": "2026-12-25"
+  },
+  "festivals": [
+   "copenhell/2027"
+  ]
+ },
+ "5c0ae43e-667b-4f13-90eb-f2a8e22209af": {
+  "name": "Kundo",
+  "disambiguation": "Danish Rapper",
+  "type": "Person",
+  "country": "DK",
+  "area": "Denmark",
+  "aliases": [],
+  "ids": {
+   "spotify": "2GGL93jyTZ4X7uidHSJhIr"
+  },
+  "genres": {
+   "musicbrainz": [],
+   "tags": []
+  },
+  "checked": {
+   "musicbrainz": "2026-12-25",
+   "wikidata": "2026-12-25"
+  },
+  "festivals": [
+   "roskilde/2027"
+  ]
+ },
+ "5f95440d-7737-4a36-9bcf-c05337f7129b": {
+  "name": "Denzel Curry",
+  "disambiguation": "US rapper",
+  "type": "Person",
+  "country": "US",
+  "area": "United States",
+  "begin": "1995-02-16",
+  "aliases": [
+   "DENZELCURRYPH",
+   "Denzel Aquarius Killa Curry",
+   "Denzel Aquarius’killa",
+   "Denzel Aquarius’killa Curry",
+   "Denzel Rae Don Curry",
+   "Klan Raven"
+  ],
+  "ids": {
+   "bandcamp": "denzelcurrymusic",
+   "discogs": "2894422",
+   "spotify": "6fxyWrfmjcbj5d12gXeiNV",
+   "lastfm": "Denzel+Curry",
+   "wikidata": "Q17517049"
+  },
+  "genres": {
+   "musicbrainz": [
+    [
+     "hip hop",
+     8
+    ],
+    [
+     "trap",
+     6
+    ],
+    [
+     "hardcore hip hop",
+     4
+    ],
+    [
+     "conscious hip hop",
+     3
+    ],
+    [
+     "southern hip hop",
+     3
+    ],
+    [
+     "cloud rap",
+     1
+    ],
+    [
+     "memphis rap",
+     1
+    ],
+    [
+     "trap metal",
+     1
+    ]
+   ],
+   "tags": [
+    [
+     "hip hop",
+     8
+    ],
+    [
+     "trap",
+     6
+    ],
+    [
+     "hardcore hip hop",
+     4
+    ],
+    [
+     "conscious hip hop",
+     3
+    ],
+    [
+     "southern hip hop",
+     3
+    ],
+    [
+     "rap",
+     2
+    ],
+    [
+     "cloud rap",
+     1
+    ],
+    [
+     "memphis rap",
+     1
+    ],
+    [
+     "trap metal",
+     1
+    ],
+    [
+     "underground",
+     1
+    ]
+   ],
+   "wikidata": [
+    "punk rap",
+    "trap metal",
+    "soundcloud rap",
+    "cloud rap",
+    "trap music",
+    "southern hip-hop",
+    "hardcore hip-hop",
+    "rap metal",
+    "conscious hip-hop",
+    "hip-hop"
+   ]
+  },
+  "checked": {
+   "musicbrainz": "2026-12-25",
+   "wikidata": "2026-12-25"
+  },
+  "festivals": [
+   "roskilde/2027"
+  ]
+ },
+ "60cf217e-0e7b-424c-9a79-7e290265b21a": {
+  "name": "The Mainliners",
+  "disambiguation": "Los Angeles punk rock band",
+  "type": "Group",
+  "country": "US",
+  "area": "Los Angeles",
+  "aliases": [],
+  "ids": {
+   "spotify": "5PQC38zK82E8b7UQ9oNmxx"
+  },
+  "genres": {
+   "musicbrainz": [
+    [
+     "punk",
+     1
+    ],
+    [
+     "punk rock",
+     1
+    ]
+   ],
+   "tags": [
+    [
+     "punk",
+     1
+    ],
+    [
+     "punk rock",
+     1
+    ]
+   ]
+  },
+  "checked": {
+   "musicbrainz": "2026-12-25",
+   "wikidata": "2026-12-25"
+  },
+  "festivals": [
+   "copenhell/2027"
+  ]
+ },
+ "61fe64d2-983d-487c-bcb8-1e2fe07a1c98": {
+  "name": "Home Front",
+  "disambiguation": "Canadian punk band",
+  "type": "Group",
+  "country": "CA",
+  "area": "Edmonton",
+  "begin": "2021",
+  "aliases": [],
+  "ids": {
+   "bandcamp": "arewenothomefront",
+   "discogs": "10450639",
+   "spotify": "0CyB1ZUexbBDoyHb15UJrU",
+   "wikidata": "Q120846702"
+  },
+  "genres": {
+   "musicbrainz": [
+    [
+     "post-punk",
+     1
+    ],
+    [
+     "punk",
+     1
+    ]
+   ],
+   "tags": [
+    [
+     "post-punk",
+     1
+    ],
+    [
+     "punk",
+     1
+    ]
+   ]
+  },
+  "checked": {
+   "musicbrainz": "2026-12-25",
+   "wikidata": "2026-12-25"
+  },
+  "festivals": [
+   "copenhell/2027"
+  ]
+ },
+ "639ed604-3e0b-4db4-8158-b6862275f486": {
+  "name": "bed",
+  "disambiguation": "Japanese rock band",
+  "type": "Group",
+  "country": "JP",
+  "area": "Japan",
+  "begin": "2022",
+  "aliases": [],
+  "ids": {
+   "bandcamp": "bedsleepwell"
+  },
+  "genres": {
+   "musicbrainz": [],
+   "tags": []
+  },
+  "checked": {
+   "musicbrainz": "2026-12-25",
+   "wikidata": "2026-12-25"
+  },
+  "festivals": [
+   "roskilde/2027"
+  ]
+ },
+ "63aa26c3-d59b-4da4-84ac-716b54f1ef4d": {
+  "name": "Tame Impala",
+  "type": "Person",
+  "country": "AU",
+  "area": "Australia",
+  "begin": "1986-01-20",
+  "aliases": [],
+  "ids": {
+   "discogs": "1245513",
+   "spotify": "5INjqkS1o8h1imAzPqGZBb",
+   "lastfm": "Tame+Impala",
+   "wikidata": "Q9619"
+  },
+  "genres": {
+   "musicbrainz": [
+    [
+     "psychedelic rock",
+     15
+    ],
+    [
+     "neo-psychedelia",
+     14
+    ],
+    [
+     "psychedelic pop",
+     10
+    ],
+    [
+     "alternative rock",
+     5
+    ],
+    [
+     "dream pop",
+     4
+    ],
+    [
+     "indie rock",
+     4
+    ],
+    [
+     "synth-pop",
+     3
+    ],
+    [
+     "indietronica",
+     2
+    ],
+    [
+     "psychedelic",
+     2
+    ],
+    [
+     "alternative dance",
+     1
+    ]
+   ],
+   "tags": [
+    [
+     "psychedelic rock",
+     15
+    ],
+    [
+     "neo-psychedelia",
+     14
+    ],
+    [
+     "psychedelic pop",
+     10
+    ],
+    [
+     "alternative rock",
+     5
+    ],
+    [
+     "dream pop",
+     4
+    ],
+    [
+     "indie rock",
+     4
+    ],
+    [
+     "australia",
+     3
+    ],
+    [
+     "synth-pop",
+     3
+    ],
+    [
+     "indietronica",
+     2
+    ],
+    [
+     "neo-psychedelic",
+     2
+    ]
+   ],
+   "wikidata": [
+    "indie rock",
+    "neo-psychedelia",
+    "dream pop",
+    "psychedelic rock",
+    "psychedelic pop",
+    "alternative rock"
+   ]
+  },
+  "checked": {
+   "musicbrainz": "2026-12-25",
+   "wikidata": "2026-12-25"
+  },
+  "festivals": [
+   "roskilde/2027"
+  ]
+ },
+ "64dba024-3c85-4741-bd90-56aaa8509861": {
+  "name": "Marstein",
+  "disambiguation": "Jo Almaas Marstein",
+  "type": "Person",
+  "country": "NO",
+  "area": "Norway",
+  "begin": "2002",
+  "aliases": [],
+  "ids": {
+   "spotify": "7KjsjftPKKarTvZlawniPi",
+   "wikidata": "Q114328921",
+   "discogs": "15520899"
+  },
+  "genres": {
+   "musicbrainz": [
+    [
+     "pop rap",
+     1
+    ]
+   ],
+   "tags": [
+    [
+     "norwegian pop rap",
+     1
+    ],
+    [
+     "pop rap",
+     1
+    ]
+   ]
+  },
+  "checked": {
+   "musicbrainz": "2026-12-25",
+   "wikidata": "2026-12-25"
+  },
+  "festivals": [
+   "roskilde/2027"
+  ]
+ },
+ "69689acf-d9cd-4d20-a972-47db4ed51b1a": {
+  "name": "Kansas",
+  "disambiguation": "US prog rock band",
+  "type": "Group",
+  "country": "US",
+  "area": "United States",
+  "begin": "1973",
+  "aliases": [],
+  "ids": {
+   "bandcamp": "kansasband",
+   "discogs": "254408",
+   "spotify": "2hl0xAkS2AIRAu23TVMBG1",
+   "lastfm": "Kansas",
+   "wikidata": "Q204328"
+  },
+  "genres": {
+   "musicbrainz": [
+    [
+     "progressive rock",
+     10
+    ],
+    [
+     "hard rock",
+     4
+    ],
+    [
+     "rock",
+     4
+    ],
+    [
+     "symphonic prog",
+     3
+    ],
+    [
+     "aor",
+     2
+    ],
+    [
+     "symphonic rock",
+     2
+    ],
+    [
+     "art rock",
+     1
+    ],
+    [
+     "classic rock",
+     1
+    ],
+    [
+     "classical crossover",
+     1
+    ],
+    [
+     "folk rock",
+     1
+    ]
+   ],
+   "tags": [
+    [
+     "progressive rock",
+     10
+    ],
+    [
+     "hard rock",
+     4
+    ],
+    [
+     "rock",
+     4
+    ],
+    [
+     "symphonic prog",
+     3
+    ],
+    [
+     "aor",
+     2
+    ],
+    [
+     "symphonic rock",
+     2
+    ],
+    [
+     "2008 universal fire victim",
+     1
+    ],
+    [
+     "art rock",
+     1
+    ],
+    [
+     "classic rock",
+     1
+    ],
+    [
+     "classical crossover",
+     1
+    ]
+   ],
+   "wikidata": [
+    "album-oriented rock",
+    "art rock",
+    "progressive rock",
+    "hard rock"
+   ]
+  },
+  "checked": {
+   "musicbrainz": "2026-12-25",
+   "wikidata": "2026-12-25"
+  },
+  "festivals": [
+   "copenhell/2027"
+  ]
+ },
+ "69ac44f7-c80d-47b4-9bc8-fcc758d209e6": {
+  "name": "Pond",
+  "disambiguation": "rock band from Perth, Australia",
+  "type": "Group",
+  "country": "AU",
+  "area": "Australia",
+  "begin": "2008",
+  "aliases": [],
+  "ids": {
+   "bandcamp": "pondband",
+   "discogs": "1943663",
+   "spotify": "4skJp5OKvcc9eKokiuhi2s",
+   "lastfm": "Pond",
+   "wikidata": "Q2103520"
+  },
+  "genres": {
+   "musicbrainz": [
+    [
+     "psychedelic rock",
+     5
+    ],
+    [
+     "psychedelic pop",
+     1
+    ],
+    [
+     "synth-pop",
+     1
+    ]
+   ],
+   "tags": [
+    [
+     "psychedelic rock",
+     5
+    ],
+    [
+     "psychedelic pop",
+     1
+    ],
+    [
+     "synth-pop",
+     1
+    ]
+   ],
+   "wikidata": [
+    "pop music"
+   ]
+  },
+  "checked": {
+   "musicbrainz": "2026-12-25",
+   "wikidata": "2026-12-25"
+  },
+  "festivals": [
+   "roskilde/2027"
+  ]
+ },
+ "6b335658-22c8-485d-93de-0bc29a1d0349": {
+  "name": "Judas Priest",
+  "type": "Group",
+  "country": "GB",
+  "area": "United Kingdom",
+  "begin": "1969",
+  "aliases": [
+   "Iudas Sacerdos",
+   "Judus Prist",
+   "Џудас прист",
+   "Джудас Прийст",
+   "ג'ודס פריסט",
+   "דזשודאס פריסט"
+  ],
+  "ids": {
+   "discogs": "252121",
+   "spotify": "2tRsMl4eGxwoNabM08Dm4I",
+   "lastfm": "Judas+Priest",
+   "wikidata": "Q83468"
+  },
+  "genres": {
+   "musicbrainz": [
+    [
+     "heavy metal",
+     30
+    ],
+    [
+     "nwobhm",
+     6
+    ],
+    [
+     "metal",
+     5
+    ],
+    [
+     "hard rock",
+     2
+    ],
+    [
+     "classic rock",
+     1
+    ],
+    [
+     "speed metal",
+     1
+    ]
+   ],
+   "tags": [
+    [
+     "heavy metal",
+     30
+    ],
+    [
+     "nwobhm",
+     6
+    ],
+    [
+     "metal",
+     5
+    ],
+    [
+     "british",
+     4
+    ],
+    [
+     "hard rock",
+     2
+    ],
+    [
+     "classic rock",
+     1
+    ],
+    [
+     "speed metal",
+     1
+    ]
+   ],
+   "wikidata": [
+    "traditional heavy metal",
+    "heavy metal music"
+   ]
+  },
+  "checked": {
+   "musicbrainz": "2026-12-25",
+   "wikidata": "2026-12-25"
+  },
+  "festivals": [
+   "copenhell/2027"
+  ]
+ },
+ "72c81780-1f0f-482c-88c5-6e80788a36f7": {
+  "name": "Raunchy",
+  "type": "Group",
+  "country": "DK",
+  "area": "Denmark",
+  "begin": "1994",
+  "aliases": [],
+  "ids": {
+   "bandcamp": "raunchylfr",
+   "discogs": "267045",
+   "spotify": "4IE8lT02HoEygu1flFQB7m",
+   "lastfm": "Raunchy",
+   "wikidata": "Q914106"
+  },
+  "genres": {
+   "musicbrainz": [
+    [
+     "alternative metal",
+     1
+    ],
+    [
+     "groove metal",
+     1
+    ],
+    [
+     "heavy metal",
+     1
+    ],
+    [
+     "industrial metal",
+     1
+    ],
+    [
+     "melodic death metal",
+     1
+    ],
+    [
+     "metal",
+     1
+    ],
+    [
+     "metalcore",
+     1
+    ]
+   ],
+   "tags": [
+    [
+     "alternative metal",
+     1
+    ],
+    [
+     "groove metal",
+     1
+    ],
+    [
+     "heavy metal",
+     1
+    ],
+    [
+     "industrial metal",
+     1
+    ],
+    [
+     "melodic death metal",
+     1
+    ],
+    [
+     "metal",
+     1
+    ],
+    [
+     "metalcore",
+     1
+    ]
+   ],
+   "wikidata": [
+    "melodic death metal",
+    "industrial metal",
+    "alternative metal"
+   ]
+  },
+  "checked": {
+   "musicbrainz": "2026-12-25",
+   "wikidata": "2026-12-25"
+  },
+  "festivals": [
+   "copenhell/2027"
+  ]
+ },
+ "756af95c-8793-4546-a93f-f3581b5b1c8d": {
+  "name": "Cryptopsy",
+  "type": "Group",
+  "country": "CA",
+  "area": "Canada",
+  "begin": "1992",
+  "aliases": [
+   "Crytopsy",
+   "Gomorra"
+  ],
+  "ids": {
+   "bandcamp": "cryptopsyofficial",
+   "discogs": "266601",
+   "spotify": "29PgYwTelpNl6370XLqFtN",
+   "wikidata": "Q745915"
+  },
+  "genres": {
+   "musicbrainz": [
+    [
+     "technical death metal",
+     8
+    ],
+    [
+     "brutal death metal",
+     6
+    ],
+    [
+     "death metal",
+     2
+    ],
+    [
+     "deathcore",
+     1
+    ],
+    [
+     "metal",
+     1
+    ]
+   ],
+   "tags": [
+    [
+     "technical death metal",
+     8
+    ],
+    [
+     "brutal death metal",
+     6
+    ],
+    [
+     "death metal",
+     2
+    ],
+    [
+     "technical brutal death metal",
+     2
+    ],
+    [
+     "deathcore",
+     1
+    ],
+    [
+     "metal",
+     1
+    ]
+   ],
+   "wikidata": [
+    "technical death metal",
+    "brutal death metal"
+   ]
+  },
+  "checked": {
+   "musicbrainz": "2026-12-25",
+   "wikidata": "2026-12-25"
+  },
+  "festivals": [
+   "copenhell/2027"
+  ]
+ },
+ "77c167d2-4965-4421-830a-9815e4956475": {
+  "name": "Dinosaur Jr.",
+  "disambiguation": "US rock band",
+  "type": "Group",
+  "country": "US",
+  "area": "United States",
+  "begin": "1984",
+  "aliases": [
+   "Dinosaur",
+   "Dinosaur Jnr",
+   "Dinosaur Junior",
+   "Dinosaur jr"
+  ],
+  "ids": {
+   "bandcamp": "dinosaurjr",
+   "discogs": "55965",
+   "spotify": "267VY6GX5LyU5c9M85ECZQ",
+   "wikidata": "Q622944"
+  },
+  "genres": {
+   "musicbrainz": [
+    [
+     "alternative rock",
+     5
+    ],
+    [
+     "indie rock",
+     5
+    ],
+    [
+     "noise rock",
+     2
+    ],
+    [
+     "new wave",
+     1
+    ],
+    [
+     "rock",
+     1
+    ]
+   ],
+   "tags": [
+    [
+     "alternative rock",
+     5
+    ],
+    [
+     "indie rock",
+     5
+    ],
+    [
+     "noise rock",
+     2
+    ],
+    [
+     "new wave",
+     1
+    ],
+    [
+     "rock",
+     1
+    ],
+    [
+     "the lost generation",
+     1
+    ]
+   ],
+   "wikidata": [
+    "alternative rock"
+   ]
+  },
+  "checked": {
+   "musicbrainz": "2026-12-25",
+   "wikidata": "2026-12-25"
+  },
+  "festivals": [
+   "roskilde/2027"
+  ]
+ },
+ "7935a7ed-9908-47aa-a61d-1e617a1986de": {
+  "name": "Mekdes",
+  "disambiguation": "Danish singer",
+  "type": "Person",
+  "country": "DK",
+  "area": "Denmark",
+  "begin": "1999",
+  "aliases": [],
+  "ids": {},
+  "genres": {
+   "musicbrainz": [],
+   "tags": []
+  },
+  "checked": {
+   "musicbrainz": "2026-12-25",
+   "wikidata": "2026-12-25"
+  },
+  "festivals": [
+   "roskilde/2027"
+  ]
+ },
+ "7c52dc5d-9c3e-4abc-a313-5ed9977d3476": {
+  "name": "Picture",
+  "disambiguation": "Danish minimal techno producer Natal Zaks",
+  "type": "Person",
+  "country": "DK",
+  "area": "Denmark",
+  "aliases": [],
+  "ids": {
+   "bandcamp": "pppicture",
+   "discogs": "7141433"
+  },
+  "genres": {
+   "musicbrainz": [
+    [
+     "minimal techno",
+     1
+    ]
+   ],
+   "tags": [
+    [
+     "minimal techno",
+     1
+    ]
+   ]
+  },
+  "checked": {
+   "musicbrainz": "2026-12-25",
+   "wikidata": "2026-12-25"
+  },
+  "festivals": [
+   "roskilde/2027"
+  ]
+ },
+ "7d809463-4fc4-4042-8b51-5e2e87a93dc5": {
+  "name": "Karpe",
+  "disambiguation": "Norwegian rap duo",
+  "type": "Group",
+  "country": "NO",
+  "area": "Norway",
+  "begin": "2000",
+  "aliases": [
+   "Karpe Diem"
+  ],
+  "ids": {
+   "discogs": "237183",
+   "spotify": "3X23gpg1vPacr0hBARyxtN",
+   "wikidata": "Q576983"
+  },
+  "genres": {
+   "musicbrainz": [],
+   "tags": [
+    [
+     "hip-hop",
+     1
+    ],
+    [
+     "rap",
+     1
+    ]
+   ],
+   "wikidata": [
+    "hip-hop"
+   ]
+  },
+  "checked": {
+   "musicbrainz": "2026-12-25",
+   "wikidata": "2026-12-25"
+  },
+  "festivals": [
+   "roskilde/2027"
+  ]
+ },
+ "7f2b6721-2d04-40e6-b442-47c0c092fcfb": {
+  "name": "Split Dogs",
+  "type": "Group",
+  "country": "GB",
+  "area": "Bristol",
+  "aliases": [],
+  "ids": {
+   "spotify": "2knguAkuatcKmqXZkBxaLs"
+  },
+  "genres": {
+   "musicbrainz": [
+    [
+     "punk",
+     1
+    ]
+   ],
+   "tags": [
+    [
+     "punk",
+     1
+    ]
+   ]
+  },
+  "checked": {
+   "musicbrainz": "2026-12-25",
+   "wikidata": "2026-12-25"
+  },
+  "festivals": [
+   "copenhell/2027"
+  ]
+ },
+ "82053240-b1d5-417a-aa0b-2df8999dbc4f": {
+  "name": "Tear Dungeon",
+  "type": "Group",
+  "aliases": [],
+  "ids": {
+   "discogs": "6695786"
+  },
+  "genres": {
+   "musicbrainz": [],
+   "tags": []
+  },
+  "checked": {
+   "musicbrainz": "2026-12-25",
+   "wikidata": "2026-12-25"
+  },
+  "festivals": [
+   "copenhell/2027"
+  ]
+ },
+ "8389ff77-a7a4-4ba4-bf1b-17ded47d41a1": {
+  "name": "Suki Waterhouse",
+  "type": "Person",
+  "country": "GB",
+  "area": "United Kingdom",
+  "begin": "1992-01-05",
+  "aliases": [
+   "Alice Suki Waterhouse"
+  ],
+  "ids": {
+   "bandcamp": "sukiwaterhouse",
+   "discogs": "6849776",
+   "spotify": "5GGJosGMs08YEmKTZJe1fL",
+   "lastfm": "Suki+Waterhouse",
+   "wikidata": "Q16235151"
+  },
+  "genres": {
+   "musicbrainz": [
+    [
+     "indie pop",
+     3
+    ],
+    [
+     "pop rock",
+     3
+    ],
+    [
+     "singer-songwriter",
+     2
+    ],
+    [
+     "alternative country",
+     1
+    ],
+    [
+     "alternative pop",
+     1
+    ],
+    [
+     "chamber pop",
+     1
+    ],
+    [
+     "chillwave",
+     1
+    ],
+    [
+     "dream pop",
+     1
+    ],
+    [
+     "neo-psychedelia",
+     1
+    ],
+    [
+     "pop",
+     1
+    ]
+   ],
+   "tags": [
+    [
+     "indie pop",
+     3
+    ],
+    [
+     "pop rock",
+     3
+    ],
+    [
+     "singer-songwriter",
+     2
+    ],
+    [
+     "alternative country",
+     1
+    ],
+    [
+     "alternative pop",
+     1
+    ],
+    [
+     "chamber pop",
+     1
+    ],
+    [
+     "chillwave",
+     1
+    ],
+    [
+     "dream pop",
+     1
+    ],
+    [
+     "female vocals",
+     1
+    ],
+    [
+     "neo-psychedelia",
+     1
+    ]
+   ]
+  },
+  "checked": {
+   "musicbrainz": "2026-12-25",
+   "wikidata": "2026-12-25"
+  },
+  "festivals": [
+   "roskilde/2027"
+  ]
+ },
+ "84dc4f23-c0b8-4fe1-bbca-a3993ddc8fc2": {
+  "name": "Primus",
+  "disambiguation": "US rock band",
+  "type": "Group",
+  "country": "US",
+  "area": "United States",
+  "begin": "1984",
+  "aliases": [
+   "プライマス",
+   "프라이머스"
+  ],
+  "ids": {
+   "bandcamp": "primusband",
+   "discogs": "251594",
+   "spotify": "64mPnRMMeudAet0E62ypkx",
+   "lastfm": "Primus",
+   "wikidata": "Q741836"
+  },
+  "genres": {
+   "musicbrainz": [
+    [
+     "funk metal",
+     8
+    ],
+    [
+     "alternative rock",
+     7
+    ],
+    [
+     "funk rock",
+     2
+    ],
+    [
+     "rock",
+     2
+    ]
+   ],
+   "tags": [
+    [
+     "funk metal",
+     8
+    ],
+    [
+     "alternative rock",
+     7
+    ],
+    [
+     "funk rock",
+     2
+    ],
+    [
+     "rock",
+     2
+    ],
+    [
+     "american",
+     1
+    ]
+   ],
+   "wikidata": [
+    "progressive metal",
+    "progressive rock",
+    "alternative rock",
+    "alternative metal"
+   ]
+  },
+  "checked": {
+   "musicbrainz": "2026-12-25",
+   "wikidata": "2026-12-25"
+  },
+  "festivals": [
+   "copenhell/2027"
+  ]
+ },
+ "858efc10-9a72-410c-af11-ebc712775e2f": {
+  "name": "Ladrones",
+  "disambiguation": "metal band from Mexico",
+  "type": "Group",
+  "country": "MX",
+  "area": "Mexico",
+  "aliases": [],
+  "ids": {
+   "spotify": "5KGNQQzk32VSQv9If4X7A6",
+   "wikidata": "Q139375216"
+  },
+  "genres": {
+   "musicbrainz": [],
+   "tags": []
+  },
+  "checked": {
+   "musicbrainz": "2026-12-25",
+   "wikidata": "2026-12-25"
+  },
+  "festivals": [
+   "copenhell/2027"
+  ]
+ },
+ "875ac2b8-22a4-468f-9b7d-7a10302d3d31": {
+  "name": "Netherwilds",
+  "disambiguation": "Peasant Metal",
+  "type": "Group",
+  "country": "CA",
+  "area": "Toronto",
+  "aliases": [],
+  "ids": {
+   "bandcamp": "netherwilds",
+   "discogs": "18356331",
+   "spotify": "2e6T7U7RcG9IXadiJxNH4j"
+  },
+  "genres": {
+   "musicbrainz": [
+    [
+     "avant-garde metal",
+     1
+    ],
+    [
+     "doom metal",
+     1
+    ],
+    [
+     "metal",
+     1
+    ]
+   ],
+   "tags": [
+    [
+     "avant-garde metal",
+     1
+    ],
+    [
+     "doom metal",
+     1
+    ],
+    [
+     "metal",
+     1
+    ],
+    [
+     "peasant metal",
+     1
+    ]
+   ]
+  },
+  "checked": {
+   "musicbrainz": "2026-12-25",
+   "wikidata": "2026-12-25"
+  },
+  "festivals": [
+   "copenhell/2027"
+  ]
+ },
+ "87b9b3b8-ab93-426c-a200-4012d667a626": {
+  "name": "The War on Drugs",
+  "type": "Group",
+  "country": "US",
+  "area": "United States",
+  "begin": "2005",
+  "aliases": [],
+  "ids": {
+   "bandcamp": "thewarondrugs",
+   "discogs": "1337908",
+   "spotify": "6g0mn3tzAds6aVeUYRsryU",
+   "lastfm": "The War on Drugs",
+   "wikidata": "Q14159626"
+  },
+  "genres": {
+   "musicbrainz": [
+    [
+     "indie rock",
+     4
+    ],
+    [
+     "dream pop",
+     1
+    ],
+    [
+     "heartland rock",
+     1
+    ],
+    [
+     "neo-psychedelia",
+     1
+    ]
+   ],
+   "tags": [
+    [
+     "indie rock",
+     4
+    ],
+    [
+     "dream pop",
+     1
+    ],
+    [
+     "heartland rock",
+     1
+    ],
+    [
+     "neo-psychedelia",
+     1
+    ]
+   ],
+   "wikidata": [
+    "alternative rock"
+   ]
+  },
+  "checked": {
+   "musicbrainz": "2026-12-25",
+   "wikidata": "2026-12-25"
+  },
+  "festivals": [
+   "roskilde/2027"
+  ]
+ },
+ "8ac9e35c-e92d-4030-99ef-ba4127b1555c": {
+  "name": "Static‐X",
+  "disambiguation": "industrial metal band",
+  "type": "Group",
+  "country": "US",
+  "area": "United States",
+  "begin": "1994",
+  "aliases": [
+   "Static - X",
+   "Static X",
+   "StaticX",
+   "Static‐X"
+  ],
+  "ids": {
+   "discogs": "213304",
+   "spotify": "7JDSHlDdVTo7aZKdQZ53Vf",
+   "lastfm": "Static‐X",
+   "wikidata": "Q491892"
+  },
+  "genres": {
+   "musicbrainz": [
+    [
+     "industrial metal",
+     7
+    ],
+    [
+     "nu metal",
+     4
+    ],
+    [
+     "alternative metal",
+     2
+    ],
+    [
+     "industrial",
+     2
+    ],
+    [
+     "metal",
+     2
+    ],
+    [
+     "alternative rock",
+     1
+    ],
+    [
+     "rock",
+     1
+    ]
+   ],
+   "tags": [
+    [
+     "industrial metal",
+     7
+    ],
+    [
+     "nu metal",
+     4
+    ],
+    [
+     "alternative metal",
+     2
+    ],
+    [
+     "industrial",
+     2
+    ],
+    [
+     "metal",
+     2
+    ],
+    [
+     "alternative rock",
+     1
+    ],
+    [
+     "rock",
+     1
+    ]
+   ],
+   "wikidata": [
+    "nu metal",
+    "industrial metal"
+   ]
+  },
+  "checked": {
+   "musicbrainz": "2026-12-25",
+   "wikidata": "2026-12-25"
+  },
+  "festivals": [
+   "copenhell/2027"
+  ]
+ },
+ "8c51b06d-b678-4bbf-aeac-7295dfb69d13": {
+  "name": "Watain",
+  "disambiguation": "Swedish black metal band",
+  "type": "Group",
+  "country": "SE",
+  "area": "Sweden",
+  "begin": "1998",
+  "aliases": [],
+  "ids": {
+   "bandcamp": "watainsom",
+   "discogs": "263175",
+   "spotify": "4OpHsZuhfJMU9PZ3zkyUQX",
+   "lastfm": "Watain",
+   "wikidata": "Q1509682"
+  },
+  "genres": {
+   "musicbrainz": [
+    [
+     "black metal",
+     7
+    ]
+   ],
+   "tags": [
+    [
+     "black metal",
+     7
+    ],
+    [
+     "swedish",
+     2
+    ]
+   ],
+   "wikidata": [
+    "black metal"
+   ]
+  },
+  "checked": {
+   "musicbrainz": "2026-12-25",
+   "wikidata": "2026-12-25"
+  },
+  "festivals": [
+   "copenhell/2027"
+  ]
+ },
+ "8ed919fb-eaee-45a1-ba99-b3ede9ca5f1d": {
+  "name": "Pierce the Veil",
+  "type": "Group",
+  "country": "US",
+  "area": "United States",
+  "begin": "2006",
+  "aliases": [
+   "PTV",
+   "بيرس ذا فيل",
+   "پيرس ذا ڤيل",
+   "เพียร์ซเดอะเวล",
+   "ピアス・ザ・ヴェイル",
+   "穿透防護"
+  ],
+  "ids": {
+   "bandcamp": "piercetheveil",
+   "discogs": "1055467",
+   "spotify": "4iJLPqClelZOBCBifm8Fzv",
+   "lastfm": "Pierce+the+Veil",
+   "wikidata": "Q1169219"
+  },
+  "genres": {
+   "musicbrainz": [
+    [
+     "post-hardcore",
+     6
+    ],
+    [
+     "easycore",
+     3
+    ],
+    [
+     "emo",
+     2
+    ],
+    [
+     "melodic hardcore",
+     2
+    ],
+    [
+     "rock",
+     2
+    ],
+    [
+     "screamo",
+     2
+    ],
+    [
+     "alternative rock",
+     1
+    ],
+    [
+     "experimental rock",
+     1
+    ],
+    [
+     "hardcore punk",
+     1
+    ],
+    [
+     "pop",
+     1
+    ]
+   ],
+   "tags": [
+    [
+     "post-hardcore",
+     6
+    ],
+    [
+     "easycore",
+     3
+    ],
+    [
+     "emo",
+     2
+    ],
+    [
+     "melodic hardcore",
+     2
+    ],
+    [
+     "millennial",
+     2
+    ],
+    [
+     "rock",
+     2
+    ],
+    [
+     "scene",
+     2
+    ],
+    [
+     "screamo",
+     2
+    ],
+    [
+     "alternative",
+     1
+    ],
+    [
+     "alternative rock",
+     1
+    ]
+   ],
+   "wikidata": [
+    "experimental rock",
+    "pop-punk",
+    "post-hardcore",
+    "pop rock",
+    "progressive rock",
+    "emo",
+    "alternative rock",
+    "hardcore punk"
+   ]
+  },
+  "checked": {
+   "musicbrainz": "2026-12-25",
+   "wikidata": "2026-12-25"
+  },
+  "festivals": [
+   "copenhell/2027"
+  ]
+ },
+ "90b8f9f7-dfda-409c-a9dc-391bd0de6d8a": {
+  "name": "Brutus",
+  "disambiguation": "Belgian post‐hardcore trio",
+  "type": "Group",
+  "country": "BE",
+  "area": "Belgium",
+  "begin": "2014",
+  "aliases": [],
+  "ids": {
+   "bandcamp": "wearebrutus",
+   "discogs": "4222279",
+   "spotify": "7m63GptZSke3jGqCxR4rom",
+   "lastfm": "Brutus",
+   "wikidata": "Q30335935"
+  },
+  "genres": {
+   "musicbrainz": [
+    [
+     "post-hardcore",
+     4
+    ],
+    [
+     "post-metal",
+     2
+    ],
+    [
+     "post-rock",
+     2
+    ]
+   ],
+   "tags": [
+    [
+     "post-hardcore",
+     4
+    ],
+    [
+     "post-metal",
+     2
+    ],
+    [
+     "post-rock",
+     2
+    ]
+   ]
+  },
+  "checked": {
+   "musicbrainz": "2026-12-25",
+   "wikidata": "2026-12-25"
+  },
+  "festivals": [
+   "copenhell/2027"
+  ]
+ },
+ "95f5b748-d370-47fe-85bd-0af2dc450bc0": {
+  "name": "Sublime",
+  "disambiguation": "ska punk",
+  "type": "Group",
+  "country": "US",
+  "area": "United States",
+  "begin": "1986",
+  "aliases": [],
+  "ids": {
+   "discogs": "98600",
+   "spotify": "0EdvGhlC1FkGItLOWQzG4J",
+   "lastfm": "Sublime",
+   "wikidata": "Q591691"
+  },
+  "genres": {
+   "musicbrainz": [
+    [
+     "ska punk",
+     6
+    ],
+    [
+     "ska",
+     4
+    ],
+    [
+     "reggae",
+     3
+    ],
+    [
+     "rock",
+     3
+    ],
+    [
+     "alternative rock",
+     2
+    ],
+    [
+     "dub",
+     2
+    ],
+    [
+     "punk rock",
+     2
+    ],
+    [
+     "alternative pop",
+     1
+    ],
+    [
+     "pop",
+     1
+    ],
+    [
+     "punk",
+     1
+    ]
+   ],
+   "tags": [
+    [
+     "ska punk",
+     6
+    ],
+    [
+     "ska",
+     4
+    ],
+    [
+     "reggae",
+     3
+    ],
+    [
+     "rock",
+     3
+    ],
+    [
+     "alternative rock",
+     2
+    ],
+    [
+     "dub",
+     2
+    ],
+    [
+     "punk rock",
+     2
+    ],
+    [
+     "2008 universal fire victim",
+     1
+    ],
+    [
+     "alternative",
+     1
+    ],
+    [
+     "alternative pop",
+     1
+    ]
+   ],
+   "wikidata": [
+    "ska punk",
+    "reggae rock"
+   ]
+  },
+  "checked": {
+   "musicbrainz": "2026-12-25",
+   "wikidata": "2026-12-25"
+  },
+  "festivals": [
+   "copenhell/2027"
+  ]
+ },
+ "9b0a6218-d0ad-4131-8c80-53b8f78913ee": {
+  "name": "DRAIN",
+  "disambiguation": "Santa Cruz hardcore band",
+  "type": "Group",
+  "country": "US",
+  "area": "Santa Cruz",
+  "begin": "2014",
+  "aliases": [],
+  "ids": {
+   "bandcamp": "drain831",
+   "discogs": "6108309",
+   "spotify": "7FAAkDlPg6pg0860CIDzmu",
+   "wikidata": "Q120639597"
+  },
+  "genres": {
+   "musicbrainz": [
+    [
+     "hardcore punk",
+     2
+    ],
+    [
+     "crossover thrash",
+     1
+    ],
+    [
+     "metalcore",
+     1
+    ],
+    [
+     "thrash metal",
+     1
+    ],
+    [
+     "thrashcore",
+     1
+    ]
+   ],
+   "tags": [
+    [
+     "hardcore punk",
+     2
+    ],
+    [
+     "agro",
+     1
+    ],
+    [
+     "crossover thrash",
+     1
+    ],
+    [
+     "metalcore",
+     1
+    ],
+    [
+     "thrash metal",
+     1
+    ],
+    [
+     "thrashcore",
+     1
+    ]
+   ],
+   "wikidata": [
+    "hardcore punk"
+   ]
+  },
+  "checked": {
+   "musicbrainz": "2026-12-25",
+   "wikidata": "2026-12-25"
+  },
+  "festivals": [
+   "roskilde/2027"
+  ]
+ },
+ "9b28f7ce-ba5b-4220-b1f3-ebaa9e2d1b70": {
+  "name": "Haywire",
+  "disambiguation": "hardcore band from Boston, MA",
+  "type": "Group",
+  "country": "US",
+  "area": "United States",
+  "begin": "2023",
+  "aliases": [
+   "Haywire 617"
+  ],
+  "ids": {
+   "discogs": "14282260",
+   "spotify": "5lU30M9td0FUDVSTCucwnu",
+   "lastfm": "Haywire+617",
+   "wikidata": "Q141273071"
+  },
+  "genres": {
+   "musicbrainz": [
+    [
+     "hardcore punk",
+     2
+    ],
+    [
+     "oi",
+     1
+    ],
+    [
+     "punk",
+     1
+    ],
+    [
+     "street punk",
+     1
+    ]
+   ],
+   "tags": [
+    [
+     "hardcore punk",
+     2
+    ],
+    [
+     "oi",
+     1
+    ],
+    [
+     "punk",
+     1
+    ],
+    [
+     "street punk",
+     1
+    ]
+   ],
+   "wikidata": [
+    "hardcore punk"
+   ]
+  },
+  "checked": {
+   "musicbrainz": "2026-12-25",
+   "wikidata": "2026-12-25"
+  },
+  "festivals": [
+   "copenhell/2027"
+  ]
+ },
+ "9c423cc9-451f-4b1b-9751-2e201c08787a": {
+  "name": "Vidnet",
+  "aliases": [],
+  "ids": {},
+  "genres": {
+   "musicbrainz": [],
+   "tags": []
+  },
+  "checked": {
+   "musicbrainz": "2026-12-25",
+   "wikidata": "2026-12-25"
+  },
+  "festivals": [
+   "copenhell/2027"
+  ]
+ },
+ "9ca74a20-5011-4031-a390-9fbbe4d9155d": {
+  "name": "Liim",
+  "disambiguation": "NY hiphop artist",
+  "type": "Person",
+  "country": "US",
+  "area": "Brooklyn",
+  "aliases": [],
+  "ids": {
+   "spotify": "4WBs3HlXxMAqo8Yi6m1PCM"
+  },
+  "genres": {
+   "musicbrainz": [
+    [
+     "hip hop",
+     1
+    ]
+   ],
+   "tags": [
+    [
+     "hip hop",
+     1
+    ]
+   ]
+  },
+  "checked": {
+   "musicbrainz": "2026-12-25",
+   "wikidata": "2026-12-25"
+  },
+  "festivals": [
+   "roskilde/2027"
+  ]
+ },
+ "a436dd02-0549-4c91-b608-df451217fdeb": {
+  "name": "Parkway Drive",
+  "type": "Group",
+  "country": "AU",
+  "area": "Australia",
+  "begin": "2003",
+  "aliases": [],
+  "ids": {
+   "bandcamp": "parkwaydriverock",
+   "discogs": "441052",
+   "spotify": "159qqlGwzE04xyqpfAwRLo",
+   "lastfm": "Parkway+Drive",
+   "wikidata": "Q282855"
+  },
+  "genres": {
+   "musicbrainz": [
+    [
+     "metalcore",
+     7
+    ]
+   ],
+   "tags": [
+    [
+     "metalcore",
+     7
+    ],
+    [
+     "hardcore",
+     1
+    ]
+   ],
+   "wikidata": [
+    "metalcore",
+    "heavy metal music"
+   ]
+  },
+  "checked": {
+   "musicbrainz": "2026-12-25",
+   "wikidata": "2026-12-25"
+  },
+  "festivals": [
+   "copenhell/2027"
+  ]
+ },
+ "a6623d39-2d8e-4f70-8242-0a9553b91e50": {
+  "name": "The Avalanches",
+  "disambiguation": "Australian electronic music group",
+  "type": "Group",
+  "country": "AU",
+  "area": "Australia",
+  "begin": "1997",
+  "aliases": [
+   "Avalanches"
+  ],
+  "ids": {
+   "discogs": "9130",
+   "spotify": "3C8RpaI3Go0yFF9whvKoED",
+   "lastfm": "The+Avalanches",
+   "wikidata": "Q2000851"
+  },
+  "genres": {
+   "musicbrainz": [
+    [
+     "plunderphonics",
+     8
+    ],
+    [
+     "hip hop",
+     7
+    ],
+    [
+     "electronic",
+     4
+    ],
+    [
+     "experimental",
+     4
+    ],
+    [
+     "experimental hip hop",
+     3
+    ],
+    [
+     "dance",
+     2
+    ],
+    [
+     "electronica",
+     2
+    ],
+    [
+     "funky breaks",
+     2
+    ],
+    [
+     "neo-psychedelia",
+     2
+    ],
+    [
+     "turntablism",
+     2
+    ]
+   ],
+   "tags": [
+    [
+     "plunderphonics",
+     8
+    ],
+    [
+     "hip hop",
+     7
+    ],
+    [
+     "electronic",
+     4
+    ],
+    [
+     "experimental",
+     4
+    ],
+    [
+     "experimental hip hop",
+     3
+    ],
+    [
+     "dance",
+     2
+    ],
+    [
+     "electronica",
+     2
+    ],
+    [
+     "funky breaks",
+     2
+    ],
+    [
+     "mashup",
+     2
+    ],
+    [
+     "neo-psychedelia",
+     2
+    ]
+   ],
+   "wikidata": [
+    "sampledelia",
+    "plunderphonics",
+    "dance music",
+    "disco",
+    "hip-hop",
+    "electronic music"
+   ]
+  },
+  "checked": {
+   "musicbrainz": "2026-12-25",
+   "wikidata": "2026-12-25"
+  },
+  "festivals": [
+   "roskilde/2027"
+  ]
+ },
+ "a9416fb3-4d28-4575-abae-f0d160be83ed": {
+  "name": "Neurosis",
+  "disambiguation": "US sludge metal band",
+  "type": "Group",
+  "country": "US",
+  "area": "United States",
+  "begin": "1985",
+  "aliases": [],
+  "ids": {
+   "bandcamp": "neurosis",
+   "discogs": "154935",
+   "spotify": "1KHydwFySZY3YcWyo2q2dF",
+   "lastfm": "Neurosis",
+   "wikidata": "Q334093"
+  },
+  "genres": {
+   "musicbrainz": [
+    [
+     "sludge metal",
+     11
+    ],
+    [
+     "atmospheric sludge metal",
+     7
+    ],
+    [
+     "post-metal",
+     7
+    ]
+   ],
+   "tags": [
+    [
+     "sludge metal",
+     11
+    ],
+    [
+     "atmospheric sludge metal",
+     7
+    ],
+    [
+     "post-metal",
+     7
+    ],
+    [
+     "california",
+     1
+    ],
+    [
+     "dark",
+     1
+    ],
+    [
+     "dissonant",
+     1
+    ],
+    [
+     "english",
+     1
+    ],
+    [
+     "heavy",
+     1
+    ],
+    [
+     "lethargic",
+     1
+    ],
+    [
+     "nihilistic",
+     1
+    ]
+   ],
+   "wikidata": [
+    "sludge metal",
+    "hardcore punk"
+   ]
+  },
+  "checked": {
+   "musicbrainz": "2026-12-25",
+   "wikidata": "2026-12-25"
+  },
+  "festivals": [
+   "roskilde/2027"
+  ]
+ },
+ "a9555c39-3e7e-4f18-9883-b8c9b2d1d5b8": {
+  "name": "Emma Sehested Høeg",
+  "type": "Person",
+  "country": "DK",
+  "area": "Denmark",
+  "begin": "1994-01-21",
+  "aliases": [
+   "Emma Sehested"
+  ],
+  "ids": {
+   "spotify": "0MyW1l0mSMSCicpUcxdr6C",
+   "wikidata": "Q22122701",
+   "discogs": "3619781"
+  },
+  "genres": {
+   "musicbrainz": [],
+   "tags": []
+  },
+  "checked": {
+   "musicbrainz": "2026-12-25",
+   "wikidata": "2026-12-25"
+  },
+  "festivals": [
+   "roskilde/2027"
+  ]
+ },
+ "ab1a3f85-e0ea-470a-af5c-175447ae774c": {
+  "name": "underscores",
+  "disambiguation": "glitch hop/pop artist",
+  "type": "Person",
+  "country": "US",
+  "area": "New York",
+  "begin": "2000-04-21",
+  "aliases": [
+   "Under scores",
+   "Underscores"
+  ],
+  "ids": {
+   "bandcamp": "underscores",
+   "discogs": "6908296",
+   "spotify": "7HfUJxeVTgrvhk0eWHFzV7",
+   "lastfm": "underscores",
+   "wikidata": "Q110852201"
+  },
+  "genres": {
+   "musicbrainz": [
+    [
+     "hyperpop",
+     10
+    ],
+    [
+     "electronic",
+     7
+    ],
+    [
+     "pop",
+     5
+    ],
+    [
+     "electronica",
+     2
+    ],
+    [
+     "experimental",
+     2
+    ],
+    [
+     "glitch hop",
+     2
+    ],
+    [
+     "indie pop",
+     2
+    ],
+    [
+     "alternative dance",
+     1
+    ],
+    [
+     "alternative rock",
+     1
+    ],
+    [
+     "breakbeat",
+     1
+    ]
+   ],
+   "tags": [
+    [
+     "hyperpop",
+     10
+    ],
+    [
+     "electronic",
+     7
+    ],
+    [
+     "queer",
+     6
+    ],
+    [
+     "pop",
+     5
+    ],
+    [
+     "electronica",
+     2
+    ],
+    [
+     "experimental",
+     2
+    ],
+    [
+     "glitch hop",
+     2
+    ],
+    [
+     "indie pop",
+     2
+    ],
+    [
+     "alternative dance",
+     1
+    ],
+    [
+     "alternative rock",
+     1
+    ]
+   ],
+   "wikidata": [
+    "bedroom pop",
+    "indie rock",
+    "hyperpop",
+    "ambient music",
+    "electronic music"
+   ]
+  },
+  "checked": {
+   "musicbrainz": "2026-12-25",
+   "wikidata": "2026-12-25"
+  },
+  "festivals": [
+   "roskilde/2027"
+  ]
+ },
+ "adb3fd2a-5094-45ac-9585-9b9522dd148c": {
+  "name": "Dread Witch",
+  "disambiguation": "doom metal band hailing from Aarhus, Denmark",
+  "type": "Group",
+  "country": "DK",
+  "area": "Denmark",
+  "begin": "2022",
+  "aliases": [],
+  "ids": {
+   "bandcamp": "dreadwitch",
+   "discogs": "13401111",
+   "spotify": "6OTKtychSFbN904rCw5LXF"
+  },
+  "genres": {
+   "musicbrainz": [
+    [
+     "doom metal",
+     1
+    ],
+    [
+     "metal",
+     1
+    ],
+    [
+     "sludge metal",
+     1
+    ]
+   ],
+   "tags": [
+    [
+     "doom metal",
+     1
+    ],
+    [
+     "metal",
+     1
+    ],
+    [
+     "sludge metal",
+     1
+    ]
+   ]
+  },
+  "checked": {
+   "musicbrainz": "2026-12-25",
+   "wikidata": "2026-12-25"
+  },
+  "festivals": [
+   "copenhell/2027"
+  ]
+ },
+ "adc68a50-38ee-456d-927e-715cbf74c0d5": {
+  "name": "Nile",
+  "disambiguation": "American technical death metal band",
+  "type": "Group",
+  "country": "US",
+  "area": "United States",
+  "begin": "1993",
+  "aliases": [],
+  "ids": {
+   "bandcamp": "nile",
+   "discogs": "37220",
+   "spotify": "3v3VSKylQE69ztn5TUVlFE",
+   "lastfm": "Nile",
+   "wikidata": "Q660835"
+  },
+  "genres": {
+   "musicbrainz": [
+    [
+     "technical death metal",
+     11
+    ],
+    [
+     "death metal",
+     7
+    ],
+    [
+     "brutal death metal",
+     6
+    ],
+    [
+     "metal",
+     2
+    ]
+   ],
+   "tags": [
+    [
+     "technical death metal",
+     11
+    ],
+    [
+     "death metal",
+     7
+    ],
+    [
+     "brutal death metal",
+     6
+    ],
+    [
+     "metal",
+     2
+    ]
+   ],
+   "wikidata": [
+    "death metal",
+    "technical death metal"
+   ]
+  },
+  "checked": {
+   "musicbrainz": "2026-12-25",
+   "wikidata": "2026-12-25"
+  },
+  "festivals": [
+   "copenhell/2027"
+  ]
+ },
+ "ae2e44a8-42b4-4e5f-8534-dda012d73cf7": {
+  "name": "Yeison Landero",
+  "type": "Person",
+  "aliases": [],
+  "ids": {
+   "discogs": "9174265"
+  },
+  "genres": {
+   "musicbrainz": [
+    [
+     "latin",
+     1
+    ]
+   ],
+   "tags": [
+    [
+     "latin",
+     1
+    ]
+   ]
+  },
+  "checked": {
+   "musicbrainz": "2026-12-25",
+   "wikidata": "2026-12-25"
+  },
+  "festivals": [
+   "roskilde/2027"
+  ]
+ },
+ "ae6242d8-40a6-4934-973d-ca9603c2c253": {
+  "name": "King Yosef",
+  "type": "Person",
+  "country": "US",
+  "area": "United States",
+  "aliases": [
+   "Tayves Yosef Pelletier"
+  ],
+  "ids": {
+   "bandcamp": "kingyosef",
+   "discogs": "5917666",
+   "spotify": "2pFb8zX41Fp6v3ImkPzy8S",
+   "wikidata": "Q140463282"
+  },
+  "genres": {
+   "musicbrainz": [
+    [
+     "electronic",
+     1
+    ]
+   ],
+   "tags": [
+    [
+     "electronic",
+     1
+    ]
+   ],
+   "wikidata": [
+    "industrial metal"
+   ]
+  },
+  "checked": {
+   "musicbrainz": "2026-12-25",
+   "wikidata": "2026-12-25"
+  },
+  "festivals": [
+   "copenhell/2027"
+  ]
+ },
+ "afff372b-53cc-4ffb-a792-a072da56b5ad": {
+  "name": "EPROM",
+  "disambiguation": "electronic artist Sander Dennis",
+  "type": "Person",
+  "country": "US",
+  "area": "United States",
+  "aliases": [
+   "Alexander Dennis",
+   "Sander Dennis"
+  ],
+  "ids": {
+   "bandcamp": "eprom",
+   "discogs": "6822",
+   "spotify": "2c2X6dr1PHctH24BxNOjHi",
+   "lastfm": "Eprom"
+  },
+  "genres": {
+   "musicbrainz": [
+    [
+     "dubstep",
+     3
+    ],
+    [
+     "idm",
+     3
+    ],
+    [
+     "breakbeat",
+     2
+    ],
+    [
+     "electronic",
+     2
+    ],
+    [
+     "glitch",
+     2
+    ],
+    [
+     "breaks",
+     1
+    ],
+    [
+     "club",
+     1
+    ],
+    [
+     "dance",
+     1
+    ],
+    [
+     "drum and bass",
+     1
+    ],
+    [
+     "drumstep",
+     1
+    ]
+   ],
+   "tags": [
+    [
+     "dubstep",
+     3
+    ],
+    [
+     "idm",
+     3
+    ],
+    [
+     "breakbeat",
+     2
+    ],
+    [
+     "electronic",
+     2
+    ],
+    [
+     "glitch",
+     2
+    ],
+    [
+     "acid",
+     1
+    ],
+    [
+     "bass",
+     1
+    ],
+    [
+     "bass music",
+     1
+    ],
+    [
+     "breaks",
+     1
+    ],
+    [
+     "club",
+     1
+    ]
+   ]
+  },
+  "checked": {
+   "musicbrainz": "2026-12-25",
+   "wikidata": "2026-12-25"
+  },
+  "festivals": [
+   "roskilde/2027"
+  ]
+ },
+ "b0016af8-3953-47ce-b865-475a770d7b17": {
+  "name": "Kanonenfieber",
+  "disambiguation": "German black/death metal band",
+  "type": "Group",
+  "country": "DE",
+  "area": "Bamberg",
+  "begin": "2020",
+  "aliases": [],
+  "ids": {
+   "discogs": "8833954",
+   "spotify": "5VI8SBEX7uSvoHsdI5xNVJ",
+   "lastfm": "Kanonenfieber",
+   "wikidata": "Q109279516"
+  },
+  "genres": {
+   "musicbrainz": [
+    [
+     "black metal",
+     8
+    ],
+    [
+     "death metal",
+     6
+    ],
+    [
+     "melodic black metal",
+     4
+    ],
+    [
+     "blackened death metal",
+     3
+    ]
+   ],
+   "tags": [
+    [
+     "black metal",
+     8
+    ],
+    [
+     "death metal",
+     6
+    ],
+    [
+     "melodic black metal",
+     4
+    ],
+    [
+     "blackened death metal",
+     3
+    ]
+   ],
+   "wikidata": [
+    "death metal",
+    "black metal"
+   ]
+  },
+  "checked": {
+   "musicbrainz": "2026-12-25",
+   "wikidata": "2026-12-25"
+  },
+  "festivals": [
+   "copenhell/2027"
+  ]
+ },
+ "b0caf649-6cbb-4279-a511-d5b5a0a31a93": {
+  "name": "BIG ASS TRUCK I.E.",
+  "disambiguation": "Beatdown band from California",
+  "type": "Group",
+  "country": "US",
+  "area": "California",
+  "aliases": [],
+  "ids": {
+   "spotify": "1IegtgbvrijV4Rzw07RYM2"
+  },
+  "genres": {
+   "musicbrainz": [
+    [
+     "beatdown hardcore",
+     1
+    ],
+    [
+     "metal",
+     1
+    ],
+    [
+     "metalcore",
+     1
+    ]
+   ],
+   "tags": [
+    [
+     "beatdown hardcore",
+     1
+    ],
+    [
+     "metal",
+     1
+    ],
+    [
+     "metalcore",
+     1
+    ]
+   ]
+  },
+  "checked": {
+   "musicbrainz": "2026-12-25",
+   "wikidata": "2026-12-25"
+  },
+  "festivals": [
+   "copenhell/2027"
+  ]
+ },
+ "b15ebd71-a252-417d-9e1c-3e6863da68f8": {
+  "name": "Faith No More",
+  "type": "Group",
+  "country": "US",
+  "area": "United States",
+  "begin": "1983-09",
+  "aliases": [
+   "FNM",
+   "フェイス・ノー・モア",
+   "페이스 노 모어"
+  ],
+  "ids": {
+   "bandcamp": "faithnomore",
+   "discogs": "12937",
+   "spotify": "6GbCJZrI318Ybm8mY36Of5",
+   "lastfm": "Faith+No+More",
+   "wikidata": "Q320499"
+  },
+  "genres": {
+   "musicbrainz": [
+    [
+     "alternative metal",
+     20
+    ],
+    [
+     "alternative rock",
+     14
+    ],
+    [
+     "funk metal",
+     10
+    ],
+    [
+     "experimental",
+     5
+    ],
+    [
+     "metal",
+     4
+    ],
+    [
+     "post-punk",
+     3
+    ]
+   ],
+   "tags": [
+    [
+     "alternative metal",
+     20
+    ],
+    [
+     "alternative rock",
+     14
+    ],
+    [
+     "funk metal",
+     10
+    ],
+    [
+     "experimental",
+     5
+    ],
+    [
+     "metal",
+     4
+    ],
+    [
+     "post-punk",
+     3
+    ]
+   ],
+   "wikidata": [
+    "alternative rock",
+    "alternative metal"
+   ]
+  },
+  "checked": {
+   "musicbrainz": "2026-12-25",
+   "wikidata": "2026-12-25"
+  },
+  "festivals": [
+   "copenhell/2027"
+  ]
+ },
+ "b530627f-0b03-4fae-a972-435d26c90e7c": {
+  "name": "XCOMM",
+  "type": "Group",
+  "country": "US",
+  "area": "United States",
+  "aliases": [],
+  "ids": {
+   "bandcamp": "xcomm",
+   "discogs": "17767158",
+   "spotify": "5cpYeQPUGJh6KsQhnd6P8T",
+   "wikidata": "Q139915509"
+  },
+  "genres": {
+   "musicbrainz": [
+    [
+     "hardcore punk",
+     2
+    ],
+    [
+     "punk",
+     1
+    ]
+   ],
+   "tags": [
+    [
+     "hardcore punk",
+     2
+    ],
+    [
+     "punk",
+     1
+    ]
+   ]
+  },
+  "checked": {
+   "musicbrainz": "2026-12-25",
+   "wikidata": "2026-12-25"
+  },
+  "festivals": [
+   "copenhell/2027"
+  ]
+ },
+ "b5970f40-4de3-43fc-9dad-e9b160b3db04": {
+  "name": "Kelsey Lu",
+  "type": "Person",
+  "country": "US",
+  "area": "United States",
+  "begin": "1991-05-12",
+  "aliases": [
+   "Kelsey Elizabeth McJunkins",
+   "Kelsey Lu McJunkins",
+   "Kelsey McJunkins",
+   "Kesley Lu",
+   "Lu Lu McJunkins"
+  ],
+  "ids": {
+   "discogs": "2816301",
+   "spotify": "0fEfMW5bypHZ0A8eLnhwj5",
+   "lastfm": "Kelsey+Lu",
+   "wikidata": "Q67085047"
+  },
+  "genres": {
+   "musicbrainz": [],
+   "tags": []
+  },
+  "checked": {
+   "musicbrainz": "2026-12-25",
+   "wikidata": "2026-12-25"
+  },
+  "festivals": [
+   "roskilde/2027"
+  ]
+ },
+ "c17f32b5-66fc-4d73-99c9-2085201ff9a6": {
+  "name": "Violet Grohl",
+  "type": "Person",
+  "country": "US",
+  "area": "United States",
+  "begin": "2006-04-15",
+  "aliases": [],
+  "ids": {
+   "bandcamp": "violetgrohl",
+   "discogs": "8722027",
+   "spotify": "3PbVZAe3y6cQKBDdG2YASB",
+   "lastfm": "Violet+Grohl",
+   "wikidata": "Q120238206"
+  },
+  "genres": {
+   "musicbrainz": [],
+   "tags": [
+    [
+     "female vocals",
+     1
+    ]
+   ]
+  },
+  "checked": {
+   "musicbrainz": "2026-12-25",
+   "wikidata": "2026-12-25"
+  },
+  "festivals": [
+   "roskilde/2027"
+  ]
+ },
+ "c4f8b170-36cf-4774-bbe9-8d93d204a681": {
+  "name": "Orbit Culture",
+  "disambiguation": "melodic death metal/groove metal",
+  "type": "Group",
+  "country": "SE",
+  "area": "Sweden",
+  "begin": "2013",
+  "aliases": [],
+  "ids": {
+   "bandcamp": "orbitculture",
+   "discogs": "4903266",
+   "spotify": "7k29FbDq69ju2fe6zTskxY",
+   "wikidata": "Q107599967"
+  },
+  "genres": {
+   "musicbrainz": [
+    [
+     "melodic death metal",
+     11
+    ],
+    [
+     "groove metal",
+     8
+    ],
+    [
+     "death metal",
+     7
+    ]
+   ],
+   "tags": [
+    [
+     "melodic death metal",
+     11
+    ],
+    [
+     "groove metal",
+     8
+    ],
+    [
+     "death metal",
+     7
+    ]
+   ],
+   "wikidata": [
+    "groove metal",
+    "melodic death metal"
+   ]
+  },
+  "checked": {
+   "musicbrainz": "2026-12-25",
+   "wikidata": "2026-12-25"
+  },
+  "festivals": [
+   "copenhell/2027"
+  ]
+ },
+ "c544ed4d-2390-4442-a83e-1ea2883b09c8": {
+  "name": "Lynyrd Skynyrd",
+  "type": "Group",
+  "country": "US",
+  "area": "United States",
+  "begin": "1964",
+  "aliases": [
+   "Lenhard Skinnerd",
+   "Leonard Skinner",
+   "Leonard Skinnerd",
+   "Lynard Skynard",
+   "Lynard Skynyrd",
+   "Lyndyrd Skynyrd"
+  ],
+  "ids": {
+   "discogs": "261760",
+   "spotify": "4MVyzYMgTwdP7Z49wAZHx0",
+   "lastfm": "Lynyrd+Skynyrd",
+   "wikidata": "Q158462"
+  },
+  "genres": {
+   "musicbrainz": [
+    [
+     "southern rock",
+     13
+    ],
+    [
+     "hard rock",
+     10
+    ],
+    [
+     "rock",
+     6
+    ],
+    [
+     "blues rock",
+     2
+    ],
+    [
+     "classic rock",
+     2
+    ],
+    [
+     "acoustic rock",
+     1
+    ],
+    [
+     "boogie rock",
+     1
+    ],
+    [
+     "country",
+     1
+    ],
+    [
+     "country rock",
+     1
+    ]
+   ],
+   "tags": [
+    [
+     "southern rock",
+     13
+    ],
+    [
+     "hard rock",
+     10
+    ],
+    [
+     "rock",
+     6
+    ],
+    [
+     "blues rock",
+     2
+    ],
+    [
+     "classic rock",
+     2
+    ],
+    [
+     "acoustic rock",
+     1
+    ],
+    [
+     "boogie rock",
+     1
+    ],
+    [
+     "country",
+     1
+    ],
+    [
+     "country rock",
+     1
+    ]
+   ],
+   "wikidata": [
+    "southern rock",
+    "blues rock",
+    "hard rock"
+   ]
+  },
+  "checked": {
+   "musicbrainz": "2026-12-25",
+   "wikidata": "2026-12-25"
+  },
+  "festivals": [
+   "copenhell/2027"
+  ]
+ },
+ "c97b7cfb-3637-4cc7-a7c5-470f79a20a9d": {
+  "name": "Twisted Teens",
+  "type": "Group",
+  "country": "US",
+  "area": "New Orleans",
+  "aliases": [],
+  "ids": {
+   "bandcamp": "twistedteens",
+   "discogs": "15035216",
+   "spotify": "40Hgbyjt4LQmrZYecbXebv"
+  },
+  "genres": {
+   "musicbrainz": [
+    [
+     "garage rock",
+     2
+    ],
+    [
+     "country",
+     1
+    ],
+    [
+     "punk",
+     1
+    ],
+    [
+     "punk rock",
+     1
+    ],
+    [
+     "rock and roll",
+     1
+    ]
+   ],
+   "tags": [
+    [
+     "garage rock",
+     2
+    ],
+    [
+     "country",
+     1
+    ],
+    [
+     "punk",
+     1
+    ],
+    [
+     "punk rock",
+     1
+    ],
+    [
+     "rock and roll",
+     1
+    ]
+   ]
+  },
+  "checked": {
+   "musicbrainz": "2026-12-25",
+   "wikidata": "2026-12-25"
+  },
+  "festivals": [
+   "roskilde/2027"
+  ]
+ },
+ "d135874d-9cae-4fef-97e3-36acbd9f5a26": {
+  "name": "Patti Smith",
+  "type": "Person",
+  "country": "US",
+  "area": "United States",
+  "begin": "1946-12-30",
+  "aliases": [
+   "Patricia Lee Smith",
+   "パティ・スミス"
+  ],
+  "ids": {
+   "discogs": "193816",
+   "spotify": "0vYkHhJ48Bs3jWcvZXvOrP",
+   "wikidata": "Q557"
+  },
+  "genres": {
+   "musicbrainz": [
+    [
+     "art rock",
+     5
+    ],
+    [
+     "proto-punk",
+     5
+    ],
+    [
+     "garage rock",
+     4
+    ],
+    [
+     "rock",
+     4
+    ],
+    [
+     "punk rock",
+     3
+    ],
+    [
+     "singer-songwriter",
+     3
+    ],
+    [
+     "glam rock",
+     2
+    ],
+    [
+     "pop rock",
+     2
+    ],
+    [
+     "art punk",
+     1
+    ],
+    [
+     "blues",
+     1
+    ]
+   ],
+   "tags": [
+    [
+     "art rock",
+     5
+    ],
+    [
+     "proto-punk",
+     5
+    ],
+    [
+     "garage rock",
+     4
+    ],
+    [
+     "rock",
+     4
+    ],
+    [
+     "punk rock",
+     3
+    ],
+    [
+     "singer-songwriter",
+     3
+    ],
+    [
+     "glam rock",
+     2
+    ],
+    [
+     "new york punk",
+     2
+    ],
+    [
+     "pop rock",
+     2
+    ],
+    [
+     "album rock",
+     1
+    ]
+   ],
+   "wikidata": [
+    "post-punk",
+    "art rock",
+    "proto-punk",
+    "rock music"
+   ]
+  },
+  "checked": {
+   "musicbrainz": "2026-12-25",
+   "wikidata": "2026-12-25"
+  },
+  "festivals": [
+   "roskilde/2027"
+  ]
+ },
+ "d326527b-35c4-4b66-8ba7-f329de1360a1": {
+  "name": "Nu Jazz",
+  "disambiguation": "experimental supergroup from New York City",
+  "type": "Group",
+  "country": "US",
+  "area": "United States",
+  "aliases": [],
+  "ids": {
+   "bandcamp": "ilovenujazz"
+  },
+  "genres": {
+   "musicbrainz": [],
+   "tags": []
+  },
+  "checked": {
+   "musicbrainz": "2026-12-25",
+   "wikidata": "2026-12-25"
+  },
+  "festivals": [
+   "roskilde/2027"
+  ]
+ },
+ "d50fd0c2-ea32-4fb2-b27a-a89e4d3501cd": {
+  "name": "Jump Source",
+  "disambiguation": "Canadian DJ/producer duo",
+  "type": "Group",
+  "country": "CA",
+  "area": "Canada",
+  "aliases": [],
+  "ids": {
+   "bandcamp": "jumpsource",
+   "discogs": "5353262",
+   "spotify": "6fUBDklw2cffzrVU4phRKc",
+   "wikidata": "Q142119498"
+  },
+  "genres": {
+   "musicbrainz": [
+    [
+     "electronic",
+     1
+    ]
+   ],
+   "tags": [
+    [
+     "electronic",
+     1
+    ]
+   ]
+  },
+  "checked": {
+   "musicbrainz": "2026-12-25",
+   "wikidata": "2026-12-25"
+  },
+  "festivals": [
+   "roskilde/2027"
+  ]
+ },
+ "d51acca9-a88b-4f5c-a2fe-f069de70ca1d": {
+  "name": "Ezra Collective",
+  "disambiguation": "jazz fusion group",
+  "type": "Group",
+  "country": "GB",
+  "area": "United Kingdom",
+  "begin": "2012",
+  "aliases": [],
+  "ids": {
+   "bandcamp": "ezracollective",
+   "discogs": "5431491",
+   "spotify": "5BRAUN0yN8557PLRZIr02W",
+   "lastfm": "Ezra+Collective",
+   "wikidata": "Q78045434"
+  },
+  "genres": {
+   "musicbrainz": [
+    [
+     "afrobeat",
+     5
+    ],
+    [
+     "jazz",
+     5
+    ],
+    [
+     "calypso",
+     1
+    ],
+    [
+     "grime",
+     1
+    ],
+    [
+     "hip hop",
+     1
+    ],
+    [
+     "reggae",
+     1
+    ],
+    [
+     "soul",
+     1
+    ],
+    [
+     "world fusion",
+     1
+    ]
+   ],
+   "tags": [
+    [
+     "afrobeat",
+     5
+    ],
+    [
+     "jazz",
+     5
+    ],
+    [
+     "calypso",
+     1
+    ],
+    [
+     "grime",
+     1
+    ],
+    [
+     "hip hop",
+     1
+    ],
+    [
+     "hip-hop",
+     1
+    ],
+    [
+     "reggae",
+     1
+    ],
+    [
+     "soul",
+     1
+    ],
+    [
+     "world fusion",
+     1
+    ]
+   ]
+  },
+  "checked": {
+   "musicbrainz": "2026-12-25",
+   "wikidata": "2026-12-25"
+  },
+  "festivals": [
+   "roskilde/2027"
+  ]
+ },
+ "d66e36e8-9b9b-46c1-aaf0-8217c1ce848a": {
+  "name": "Bad Breeding",
+  "disambiguation": "UK hardcore punk band",
+  "type": "Group",
+  "country": "GB",
+  "area": "United Kingdom",
+  "aliases": [],
+  "ids": {
+   "bandcamp": "badbreeding",
+   "discogs": "4155038",
+   "spotify": "781vvvQYKgDjg3i90b7vtV",
+   "lastfm": "Bad+Breeding"
+  },
+  "genres": {
+   "musicbrainz": [
+    [
+     "hardcore punk",
+     2
+    ],
+    [
+     "noise rock",
+     1
+    ]
+   ],
+   "tags": [
+    [
+     "hardcore punk",
+     2
+    ],
+    [
+     "noise rock",
+     1
+    ]
+   ]
+  },
+  "checked": {
+   "musicbrainz": "2026-12-25",
+   "wikidata": "2026-12-25"
+  },
+  "festivals": [
+   "copenhell/2027"
+  ]
+ },
+ "d8f43dc5-4613-48ac-8c23-a62b82f8c67a": {
+  "name": "Caroline Polachek",
+  "type": "Person",
+  "country": "US",
+  "area": "United States",
+  "begin": "1985-06-20",
+  "aliases": [
+   "Caroline Elizabeth Polachek",
+   "Ca󠀱roline Po󠀱lachek",
+   "キャロライン・ポラチェック"
+  ],
+  "ids": {
+   "bandcamp": "carolinepolachek",
+   "discogs": "1269616",
+   "spotify": "4Ge8xMJNwt6EEXOzVXju9a",
+   "lastfm": "Caroline+Polachek",
+   "wikidata": "Q17086369"
+  },
+  "genres": {
+   "musicbrainz": [
+    [
+     "alternative pop",
+     3
+    ],
+    [
+     "pop",
+     3
+    ],
+    [
+     "art pop",
+     2
+    ],
+    [
+     "avant-garde pop",
+     2
+    ],
+    [
+     "electronic",
+     2
+    ],
+    [
+     "synth-pop",
+     1
+    ]
+   ],
+   "tags": [
+    [
+     "alternative pop",
+     3
+    ],
+    [
+     "pop",
+     3
+    ],
+    [
+     "art pop",
+     2
+    ],
+    [
+     "avant-garde pop",
+     2
+    ],
+    [
+     "electronic",
+     2
+    ],
+    [
+     "2010s",
+     1
+    ],
+    [
+     "2020s",
+     1
+    ],
+    [
+     "female vocals",
+     1
+    ],
+    [
+     "synth-pop",
+     1
+    ]
+   ],
+   "wikidata": [
+    "synth-pop",
+    "indie pop"
+   ]
+  },
+  "checked": {
+   "musicbrainz": "2026-12-25",
+   "wikidata": "2026-12-25"
+  },
+  "festivals": [
+   "roskilde/2027"
+  ]
+ },
+ "da7aad69-6646-4770-bdde-91828349879c": {
+  "name": "Guttural Disgorge",
+  "disambiguation": "slamming brutal death metal from Aarhus, Denmark",
+  "type": "Group",
+  "country": "DK",
+  "area": "Aarhus",
+  "begin": "2023",
+  "aliases": [],
+  "ids": {
+   "bandcamp": "gutturaldisgorgedk",
+   "discogs": "16074708",
+   "spotify": "6vlW47l7HYnEr8kLoj8aMT",
+   "lastfm": "Guttural+Disgorge"
+  },
+  "genres": {
+   "musicbrainz": [
+    [
+     "brutal death metal",
+     1
+    ]
+   ],
+   "tags": [
+    [
+     "brutal death metal",
+     1
+    ],
+    [
+     "slamming brutal death metal",
+     1
+    ]
+   ]
+  },
+  "checked": {
+   "musicbrainz": "2026-12-25",
+   "wikidata": "2026-12-25"
+  },
+  "festivals": [
+   "copenhell/2027"
+  ]
+ },
+ "dbc02dcd-c533-4d25-9605-742657d3f1ec": {
+  "name": "Pintglass",
+  "type": "Group",
+  "country": "GB",
+  "area": "Guildford",
+  "begin": "2019-03-15",
+  "aliases": [],
+  "ids": {
+   "bandcamp": "pintglass",
+   "spotify": "6b6QVdUlocAllySCrU4gQs"
+  },
+  "genres": {
+   "musicbrainz": [],
+   "tags": []
+  },
+  "checked": {
+   "musicbrainz": "2026-12-25",
+   "wikidata": "2026-12-25"
+  },
+  "festivals": [
+   "copenhell/2027"
+  ]
+ },
+ "de866041-9155-4ffc-a89a-ae1bbc5fb533": {
+  "name": "Bloodstain",
+  "disambiguation": "thrash metal from Sweden",
+  "type": "Group",
+  "country": "SE",
+  "area": "Sweden",
+  "begin": "2023",
+  "aliases": [],
+  "ids": {
+   "spotify": "6uG9Od49dC2XZyHVJS9aEZ",
+   "wikidata": "Q136956476"
+  },
+  "genres": {
+   "musicbrainz": [],
+   "tags": [],
+   "wikidata": [
+    "thrash metal"
+   ]
+  },
+  "checked": {
+   "musicbrainz": "2026-12-25",
+   "wikidata": "2026-12-25"
+  },
+  "festivals": [
+   "copenhell/2027"
+  ]
+ },
+ "defc7b30-587a-4d8d-b405-f8ae5bc70789": {
+  "name": "untitled (halo)",
+  "type": "Group",
+  "country": "US",
+  "area": "United States",
+  "begin": "2023",
+  "aliases": [],
+  "ids": {
+   "bandcamp": "untitledhalo",
+   "spotify": "3r9Q5Yy2TA8QG4CtJlvhIn",
+   "wikidata": "Q141374917"
+  },
+  "genres": {
+   "musicbrainz": [
+    [
+     "dream pop",
+     1
+    ],
+    [
+     "shoegaze",
+     1
+    ]
+   ],
+   "tags": [
+    [
+     "dream pop",
+     1
+    ],
+    [
+     "shoegaze",
+     1
+    ]
+   ]
+  },
+  "checked": {
+   "musicbrainz": "2026-12-25",
+   "wikidata": "2026-12-25"
+  },
+  "festivals": [
+   "roskilde/2027"
+  ]
+ },
+ "e8c079c6-6bc2-44b8-97e0-2c28c36c4f9d": {
+  "name": "Sunken",
+  "disambiguation": "Danish black metal",
+  "type": "Group",
+  "country": "DK",
+  "area": "Denmark",
+  "begin": "2013-08",
+  "aliases": [],
+  "ids": {
+   "bandcamp": "sunkendenmark",
+   "spotify": "3HfXtfhLJqJALdgoWAnjKt"
+  },
+  "genres": {
+   "musicbrainz": [
+    [
+     "atmospheric black metal",
+     5
+    ],
+    [
+     "black metal",
+     2
+    ]
+   ],
+   "tags": [
+    [
+     "atmospheric black metal",
+     5
+    ],
+    [
+     "black metal",
+     2
+    ]
+   ]
+  },
+  "checked": {
+   "musicbrainz": "2026-12-25",
+   "wikidata": "2026-12-25"
+  },
+  "festivals": [
+   "copenhell/2027"
+  ]
+ },
+ "f2883c50-5a86-46f4-9f94-6567cc0a07f1": {
+  "name": "Humanity’s Last Breath",
+  "disambiguation": "deathcore",
+  "type": "Group",
+  "country": "SE",
+  "area": "Sweden",
+  "begin": "2009",
+  "aliases": [],
+  "ids": {
+   "bandcamp": "humanityslastbreathofficial",
+   "discogs": "3836067",
+   "spotify": "7nKz8GVqHk0bUGmBm6wm3E",
+   "lastfm": "Humanity's+Last+Breath",
+   "wikidata": "Q113950871"
+  },
+  "genres": {
+   "musicbrainz": [
+    [
+     "deathcore",
+     4
+    ],
+    [
+     "djent",
+     1
+    ],
+    [
+     "progressive metal",
+     1
+    ]
+   ],
+   "tags": [
+    [
+     "deathcore",
+     4
+    ],
+    [
+     "djent",
+     1
+    ],
+    [
+     "progressive metal",
+     1
+    ],
+    [
+     "technical deathcore",
+     1
+    ]
+   ]
+  },
+  "checked": {
+   "musicbrainz": "2026-12-25",
+   "wikidata": "2026-12-25"
+  },
+  "festivals": [
+   "copenhell/2027"
+  ]
+ },
+ "f40856e6-079f-4a0a-916e-9e6a5e04f646": {
+  "name": "ADÉLA",
+  "disambiguation": "Slovak singer-songwriter",
+  "type": "Person",
+  "country": "SK",
+  "area": "Slovakia",
+  "begin": "2003-11-27",
+  "aliases": [
+   "ADÉLA",
+   "ADÉLA",
+   "Adéla Jergová",
+   "Αντέλα",
+   "Αντέλα Γιέργκοβα",
+   "АДЕЛА"
+  ],
+  "ids": {
+   "discogs": "16581248",
+   "spotify": "2qanRMyA5bNuTvz1dK45OP",
+   "lastfm": "ADÉLA",
+   "wikidata": "Q131629817"
+  },
+  "genres": {
+   "musicbrainz": [
+    [
+     "pop",
+     4
+    ],
+    [
+     "dance-pop",
+     2
+    ],
+    [
+     "electronic",
+     2
+    ],
+    [
+     "singer-songwriter",
+     1
+    ]
+   ],
+   "tags": [
+    [
+     "pop",
+     4
+    ],
+    [
+     "dance-pop",
+     2
+    ],
+    [
+     "electronic",
+     2
+    ],
+    [
+     "singer-songwriter",
+     1
+    ]
+   ],
+   "wikidata": [
+    "pop music"
+   ]
+  },
+  "checked": {
+   "musicbrainz": "2026-12-25",
+   "wikidata": "2026-12-25"
+  },
+  "festivals": [
+   "roskilde/2027"
+  ]
+ },
+ "f4abc0b5-3f7a-4eff-8f78-ac078dbce533": {
+  "name": "Billie Eilish",
+  "type": "Person",
+  "country": "US",
+  "area": "United States",
+  "begin": "2001-12-18",
+  "aliases": [
+   "Bil Cutie",
+   "Bili Ailiš",
+   "Bili Ailiš Pirat Beird O’Konel",
+   "Billi Ayliş",
+   "Billie Eilish O’Connell",
+   "Billie Eilish Pirate Baird O’Connell"
+  ],
+  "ids": {
+   "discogs": "5590213",
+   "spotify": "6qqNVTkY8uBg9cP3Jd7DAH",
+   "lastfm": "Billie+Eilish",
+   "wikidata": "Q29564107"
+  },
+  "genres": {
+   "musicbrainz": [
+    [
+     "electropop",
+     12
+    ],
+    [
+     "alternative pop",
+     11
+    ],
+    [
+     "pop",
+     9
+    ],
+    [
+     "alternative r&b",
+     5
+    ],
+    [
+     "art pop",
+     4
+    ],
+    [
+     "bedroom pop",
+     3
+    ],
+    [
+     "contemporary r&b",
+     3
+    ],
+    [
+     "indie pop",
+     3
+    ],
+    [
+     "singer-songwriter",
+     2
+    ],
+    [
+     "electronic",
+     1
+    ]
+   ],
+   "tags": [
+    [
+     "electropop",
+     12
+    ],
+    [
+     "alternative pop",
+     11
+    ],
+    [
+     "dark pop",
+     9
+    ],
+    [
+     "pop",
+     9
+    ],
+    [
+     "alternative r&b",
+     5
+    ],
+    [
+     "art pop",
+     4
+    ],
+    [
+     "pity pop",
+     4
+    ],
+    [
+     "alt-pop",
+     3
+    ],
+    [
+     "bedroom pop",
+     3
+    ],
+    [
+     "contemporary r&b",
+     3
+    ]
+   ],
+   "wikidata": [
+    "indie pop",
+    "alternative pop",
+    "electropop"
+   ]
+  },
+  "checked": {
+   "musicbrainz": "2026-12-25",
+   "wikidata": "2026-12-25"
+  },
+  "festivals": [
+   "roskilde/2027"
+  ]
+ },
+ "f7ccd53a-234c-4800-8d1b-21b201bad1de": {
+  "name": "GWAR",
+  "type": "Group",
+  "country": "US",
+  "area": "United States",
+  "begin": "1985",
+  "aliases": [],
+  "ids": {
+   "discogs": "251932",
+   "spotify": "3dnH7fdVm2X07MK6Fkbhbt",
+   "wikidata": "Q507863"
+  },
+  "genres": {
+   "musicbrainz": [
+    [
+     "metal",
+     4
+    ],
+    [
+     "comedy rock",
+     3
+    ],
+    [
+     "hardcore punk",
+     3
+    ],
+    [
+     "thrash metal",
+     3
+    ],
+    [
+     "heavy metal",
+     2
+    ]
+   ],
+   "tags": [
+    [
+     "metal",
+     4
+    ],
+    [
+     "comedy rock",
+     3
+    ],
+    [
+     "hardcore punk",
+     3
+    ],
+    [
+     "shock rock",
+     3
+    ],
+    [
+     "thrash metal",
+     3
+    ],
+    [
+     "heavy metal",
+     2
+    ],
+    [
+     "comedy metal",
+     1
+    ]
+   ],
+   "wikidata": [
+    "shock rock",
+    "crossover thrash",
+    "thrash metal"
+   ]
+  },
+  "checked": {
+   "musicbrainz": "2026-12-25",
+   "wikidata": "2026-12-25"
+  },
+  "festivals": [
+   "copenhell/2027"
+  ]
+ },
+ "f96de591-5dae-41da-855b-eb387d88d7d4": {
+  "name": "Fu Manchu",
+  "disambiguation": "American stoner rock band",
+  "type": "Group",
+  "country": "US",
+  "area": "United States",
+  "begin": "1990",
+  "aliases": [
+   "フー・マンチュー"
+  ],
+  "ids": {
+   "bandcamp": "fumanchuband",
+   "discogs": "64758",
+   "spotify": "1TKaUU8ooBgSW9TlyKsw6k",
+   "lastfm": "Fu+Manchu",
+   "wikidata": "Q137769"
+  },
+  "genres": {
+   "musicbrainz": [
+    [
+     "stoner rock",
+     3
+    ],
+    [
+     "desert rock",
+     1
+    ],
+    [
+     "hard rock",
+     1
+    ],
+    [
+     "rock",
+     1
+    ]
+   ],
+   "tags": [
+    [
+     "stoner rock",
+     3
+    ],
+    [
+     "desert rock",
+     1
+    ],
+    [
+     "hard rock",
+     1
+    ],
+    [
+     "rock",
+     1
+    ],
+    [
+     "stoner",
+     1
+    ]
+   ],
+   "wikidata": [
+    "stoner rock"
+   ]
+  },
+  "checked": {
+   "musicbrainz": "2026-12-25",
+   "wikidata": "2026-12-25"
+  },
+  "festivals": [
+   "copenhell/2027"
+  ]
+ },
+ "faa76524-c57c-4303-843e-925f5aa02f87": {
+  "name": "Onslaught",
+  "disambiguation": "UK punk/thrash/speed metal band",
+  "type": "Group",
+  "country": "GB",
+  "area": "United Kingdom",
+  "begin": "1983",
+  "aliases": [],
+  "ids": {
+   "discogs": "266105",
+   "spotify": "71lhIVHJ24x9hEcwFSWuOf",
+   "lastfm": "Onslaught",
+   "wikidata": "Q1417965"
+  },
+  "genres": {
+   "musicbrainz": [
+    [
+     "thrash metal",
+     4
+    ],
+    [
+     "metal",
+     2
+    ],
+    [
+     "punk",
+     2
+    ],
+    [
+     "hardcore punk",
+     1
+    ],
+    [
+     "punk rock",
+     1
+    ]
+   ],
+   "tags": [
+    [
+     "thrash metal",
+     4
+    ],
+    [
+     "metal",
+     2
+    ],
+    [
+     "punk",
+     2
+    ],
+    [
+     "bristol",
+     1
+    ],
+    [
+     "england",
+     1
+    ],
+    [
+     "englisch",
+     1
+    ],
+    [
+     "english",
+     1
+    ],
+    [
+     "hardcore punk",
+     1
+    ],
+    [
+     "punk rock",
+     1
+    ],
+    [
+     "uk",
+     1
+    ]
+   ],
+   "wikidata": [
+    "thrash metal"
+   ]
+  },
+  "checked": {
+   "musicbrainz": "2026-12-25",
+   "wikidata": "2026-12-25"
+  },
+  "festivals": [
+   "copenhell/2027"
+  ]
+ },
+ "fb8365df-88ac-4715-bf2f-8757a6c847b3": {
+  "name": "Coilguns",
+  "disambiguation": "Swiss experimental noise rock/mathcore band",
+  "type": "Group",
+  "country": "CH",
+  "area": "Switzerland",
+  "begin": "2011-01-12",
+  "aliases": [
+   "Coliguns"
+  ],
+  "ids": {
+   "bandcamp": "coilguns",
+   "discogs": "2440115",
+   "spotify": "02NSYcRNKSTchMm72ZigOH",
+   "wikidata": "Q65038029"
+  },
+  "genres": {
+   "musicbrainz": [
+    [
+     "mathcore",
+     1
+    ],
+    [
+     "post-hardcore",
+     1
+    ],
+    [
+     "sludge metal",
+     1
+    ]
+   ],
+   "tags": [
+    [
+     "mathcore",
+     1
+    ],
+    [
+     "post-hardcore",
+     1
+    ],
+    [
+     "sludge metal",
+     1
+    ]
+   ]
+  },
+  "checked": {
+   "musicbrainz": "2026-12-25",
+   "wikidata": "2026-12-25"
+  },
+  "festivals": [
+   "copenhell/2027"
+  ]
+ },
+ "fbc87e6f-e9ee-47b6-ae59-abea98a40680": {
+  "name": "454",
+  "disambiguation": "Orlando rapper",
+  "type": "Person",
+  "country": "US",
+  "area": "United States",
+  "begin": "1996-07-25",
+  "aliases": [
+   "Willie Wilson"
+  ],
+  "ids": {
+   "bandcamp": "squills",
+   "discogs": "9790975",
+   "spotify": "29fUSOyH1ufr9HZbErHpc4",
+   "wikidata": "Q133458338"
+  },
+  "genres": {
+   "musicbrainz": [
+    [
+     "hip hop",
+     1
+    ]
+   ],
+   "tags": [
+    [
+     "hip hop",
+     1
+    ]
+   ]
+  },
+  "checked": {
+   "musicbrainz": "2026-12-25",
+   "wikidata": "2026-12-25"
+  },
+  "festivals": [
+   "roskilde/2027"
+  ]
+ },
+ "fd908341-de7d-4944-bb41-bfcbb712d9c3": {
+  "name": "Ondt Blod",
+  "disambiguation": "Norwegian hardcore punk band",
+  "type": "Group",
+  "country": "NO",
+  "area": "Norway",
+  "aliases": [],
+  "ids": {
+   "discogs": "4902363",
+   "spotify": "2pnF4q8xbqN1EwrRU0x8lX"
+  },
+  "genres": {
+   "musicbrainz": [],
+   "tags": []
+  },
+  "checked": {
+   "musicbrainz": "2026-12-25",
+   "wikidata": "2026-12-25"
+  },
+  "festivals": [
+   "copenhell/2027"
+  ]
+ },
+ "fd909c71-b54f-4e9d-bbf7-b2f53abf6142": {
+  "name": "Konvent",
+  "disambiguation": "Danish death/doom metal band",
+  "type": "Group",
+  "country": "DK",
+  "area": "Denmark",
+  "begin": "2015",
+  "aliases": [],
+  "ids": {
+   "bandcamp": "konvent666",
+   "discogs": "6498264",
+   "spotify": "0GLSraWh95uXS5s8nIuJ8Q",
+   "lastfm": "Konvent",
+   "wikidata": "Q141000487"
+  },
+  "genres": {
+   "musicbrainz": [
+    [
+     "doom metal",
+     3
+    ],
+    [
+     "death metal",
+     2
+    ],
+    [
+     "death-doom metal",
+     1
+    ],
+    [
+     "metal",
+     1
+    ]
+   ],
+   "tags": [
+    [
+     "doom metal",
+     3
+    ],
+    [
+     "death metal",
+     2
+    ],
+    [
+     "death-doom metal",
+     1
+    ],
+    [
+     "doom death",
+     1
+    ],
+    [
+     "doom death metal",
+     1
+    ],
+    [
+     "metal",
+     1
+    ]
+   ],
+   "wikidata": [
+    "death metal",
+    "doom metal"
+   ]
+  },
+  "checked": {
+   "musicbrainz": "2026-12-25",
+   "wikidata": "2026-12-25"
+  },
+  "festivals": [
+   "roskilde/2027"
+  ]
+ }
+}

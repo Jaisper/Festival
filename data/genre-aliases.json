@@ -1,0 +1,4 @@
+{
+  "$comment": "Genrenavne, som appens ordbog ikke kan rumme (de indeholder et festival-id – constitution I), og deres tilsvarende genre. Bruges af scripts/genre-sources.mjs.",
+  "heartland rock": "roots rock"
+}

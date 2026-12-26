@@ -25,3 +25,11 @@
 - [X] T20 Tests (forskellige layouts, valg påvirker ikke Genrekort, klynge-adskillelse, radial monotoni, 5–15 naboer)
 - [X] T21 Siden: tegning ud fra scener, kamera pr. visning, klyngenavne på mobil, forbindelser til/fra
 - [X] T22 Browser-tjek iPhone/iPad, Copenhell/Roskilde; SW, CHANGELOG
+
+## v4
+- [X] T23 Spec og plan (FR-027…FR-035), kildeundersøgelse
+- [X] T24 Identitet: verifikation, overrides-fil med evidens, sammensatte optrædener; tests
+- [X] T25 Kanonisk profil og Wikidata via MBID; tests
+- [X] T26 Genrer: normalisering, ordliste, kildevægte, specificitet; tests (Thundercat, I Prevail, Haywire, Krøyer, Angel Du$t)
+- [X] T27 Relationer: to tidsvinduer, musikalsk lighed, proveniens (Last.fm fravalgt: betaling); tests
+- [ ] T28 Kvalitetsmål, bias-målinger, fuld gennemgang af begge festivaler; før/efter i plan.md (målt og dokumenteret; åbent: Pond – Portrayal of Guilt i layoutet)
