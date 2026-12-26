@@ -24,7 +24,8 @@ export function dayPager(pages, { start = 0, all: startAll = false, mine: startM
   const keyOf = (i) => pages[i]?.dataset.key ?? String(i);
 
   // »Mine dage«: the days you have tickets for. The first tap (nothing chosen yet), or a tap on the tab while it is
-  // showing, opens a row of the days to tick; »Vis« shows the ticked days under each other.
+  // showing, opens a row of the days to tick. Every tick shows at once: the ticked days under each other (none ticked
+  // → »Alle«), the tab's text follows, and the choice is kept. »Færdig« folds the row away.
   const picked = new Set((pick?.keys ?? []).filter((k) => pages.some((_, i) => keyOf(i) === k)));
   const mineTab = pick ? el('button', { class: 'pager-tab pager-all pager-mine', type: 'button', 'aria-current': 'false', 'aria-expanded': 'false' }) : null;
   const chips = pick ? pages.map((p, i) => {
@@ -32,12 +33,11 @@ export function dayPager(pages, { start = 0, all: startAll = false, mine: startM
     b.addEventListener('click', () => {
       const k = keyOf(i);
       if (picked.has(k)) picked.delete(k); else picked.add(k);
-      b.setAttribute('aria-pressed', String(picked.has(k)));
-      done.disabled = !picked.size;
+      commit();
     });
     return b;
   }) : [];
-  const done = el('button', { class: 'btn pager-done', type: 'button' }, 'Vis');
+  const done = el('button', { class: 'btn pager-done', type: 'button' }, 'Færdig');
   const picker = pick ? el('div', { class: 'pager-pick', role: 'group', 'aria-label': 'Vælg dine dage', hidden: true },
     el('span', { class: 'small pager-pick-label' }, 'Dine dage:'), chips, done) : null;
   const mineLabel = () => {
@@ -48,8 +48,17 @@ export function dayPager(pages, { start = 0, all: startAll = false, mine: startM
     if (!picker) return;
     picker.hidden = !on;
     mineTab.setAttribute('aria-expanded', String(on));
-    done.disabled = !picked.size;
-    if (on) chips.find((c) => c.getAttribute('aria-pressed') === 'true')?.focus?.();
+    if (on) {
+      if (picked.size && !mine) showAll(true, true);
+      (chips.find((c) => c.getAttribute('aria-pressed') === 'true') ?? chips[0])?.focus?.();
+    }
+  }
+  // A tick changed: keep it (the other view follows through setPicked) and show it.
+  function commit() {
+    const keys = [...picked].sort();
+    pick.onPick?.(keys);
+    setPicked(keys);
+    showAll(true, picked.size > 0);
   }
   function closePick() { if (picker && !picker.hidden) openPick(false); }
   if (pick) {
@@ -59,12 +68,7 @@ export function dayPager(pages, { start = 0, all: startAll = false, mine: startM
       if (!picked.size || mine) { openPick(true); return; }
       showAll(true, true);
     });
-    done.addEventListener('click', () => {
-      openPick(false);
-      pick.onPick?.([...picked].sort());
-      mineTab.textContent = mineLabel();
-      showAll(true, true);
-    });
+    done.addEventListener('click', () => openPick(false));
   }
 
   const bar = el('nav', { class: 'pager-tabs', 'aria-label': label }, allTab, mineTab, tabs);
@@ -202,7 +206,7 @@ export function dayPager(pages, { start = 0, all: startAll = false, mine: startM
     picked.clear(); keys.forEach((k) => picked.add(k));
     chips.forEach((c, i) => c.setAttribute('aria-pressed', String(picked.has(keyOf(i)))));
     mineTab.textContent = mineLabel();
-    if (mine) showAll(true, true);
+    if (mine) showAll(true, picked.size > 0);
   }
   node.pager = { select, setPicked };
   requestAnimationFrame(apply);
