@@ -6,7 +6,8 @@ name: Ugentlige nyheder (nye navne)
 on:
   schedule:
     # Fredag kl. 17 dansk tid. Cron er UTC: 15:00 UTC = 17 sommertid, 16:00 UTC = 17 vintertid.
-    # Trinnet »Fredag kl. 17?« lader kun den rigtige kørsel udgive; news.mjs kører aldrig to gange samme dag.
+    # Trinnet »Fredag kl. 17?« lader kun den første kørsel fra kl. 17 udgive; news.mjs kører aldrig to gange samme dag.
+    # GitHub kan starte planlagte kørsler timer for sent (juledag 2026: 5 timer), så alt fra kl. 17 til midnat tæller.
     - cron: '0 15 * * 5'
     - cron: '0 16 * * 5'
   workflow_dispatch:
@@ -40,7 +41,7 @@ jobs:
           hour=$(TZ=Europe/Copenhagen date +%H)
           today=$(TZ=Europe/Copenhagen date +%F)
           ran=$(sed -n 's/.*"lastRun": *"\([0-9-]*\)".*/\1/p' app/data/news/index.json 2>/dev/null || true)
-          if [ "${{ github.event_name }}" = "schedule" ] && { [ "$hour" != "17" ] && [ "$hour" != "18" ] || [ "$ran" = "$today" ]; }; then
+          if [ "${{ github.event_name }}" = "schedule" ] && { [ "$hour" -lt 17 ] || [ "$ran" = "$today" ]; }; then
             echo "Kl. $hour i Danmark, sidst kørt ${ran:-aldrig} – denne kørsel udgiver ikke"
             echo "go=false" >> "$GITHUB_OUTPUT"
           else
