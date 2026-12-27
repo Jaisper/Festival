@@ -150,6 +150,21 @@
           "description": "Valgfri: farven på gløden i bunden, når der er sky (standard lilla).",
           "$ref": "#/$defs/hex"
         },
+        "bgImage": {
+          "description": "Baggrundsbillede (gerne animeret GIF) i app/icons/ – fylder hele siden bag indholdet i stedet for sky/plasma. Ejerens egen fil; kilde i bgImageSource.",
+          "type": "string",
+          "pattern": "^[a-z0-9-]+\\.(gif|webp|png|jpg)$"
+        },
+        "bgImageStill": {
+          "description": "Stillbillede af bgImage til prefers-reduced-motion (constitution VI).",
+          "type": "string",
+          "pattern": "^[a-z0-9-]+\\.(webp|png|jpg)$"
+        },
+        "bgImageSource": {
+          "description": "Hvor baggrundsbilledet kommer fra, og hvem der har valgt det.",
+          "type": "string",
+          "minLength": 10
+        },
         "contrastException": {
           "description": "Constitution VI: festivalens egne farver er valgt af ejeren, selv om de ikke når WCAG AA – begrundelse. Kontrasten skal stadig være mindst 2,5:1.",
           "type": "string",
