@@ -1,13 +1,13 @@
 {
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "feeds": {
     "Festileaks": {
       "etag": "W/\"9ef6d5c61984faadbea0568e91f6dcc7\"",
       "lastModified": "Thu, 24 Dec 2026 11:00:00 GMT"
     },
     "Soundvenue": {
-      "etag": "\"d73f5d2ed5570dc385d7fb0881efbdad\"",
-      "lastModified": "Sat, 26 Dec 2026 21:53:01 GMT"
+      "etag": "\"e1fc3e7674ef72c740284ee04fb408c8\"",
+      "lastModified": "Sun, 27 Dec 2026 11:59:53 GMT"
     },
     "GAFFA": {}
   },
