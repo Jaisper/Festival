@@ -55,6 +55,9 @@
     "accent": "#f2c94c",
     "onAccent": "#0f3d2e",
     "highlight": "#f2c94c",
+    "bgImage": "smukfest-bg.jpg",
+    "bgVeil": "#020a04",
+    "bgImageSource": "Ejerens eget billede (grønne blade og bølgelinjer, stående format), valgt som baggrund 27/12 2026",
     "source": "Pladsholder (skovgrøn) – afventer Smukfests egne farver",
     "verify": true
   },
