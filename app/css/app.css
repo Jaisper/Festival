@@ -863,7 +863,7 @@ body .band .band-menu .menu-row:focus-visible { box-shadow: inset 0 0 0 2px var(
 .net-stage { background: color-mix(in srgb, #000 62%, var(--surface, #111)); }
 /* Genre map with the festival's background picture (theme.bgImage): the stage turns see-through, so the page's own
    picture – fitted to the screen, still – shows through, under a dark veil so bubbles and labels stand out. */
-.net-stage.net-bg[data-mode="genre"] { background: rgba(35, 6, 0, .5); }
+.net-stage.net-bg[data-mode="genre"] { background: var(--net-veil, rgba(35, 6, 0, .5)); }
 .net-families { margin-top: -4px; }
 .net-families .dot { border: 0; }
 /* 022 v2: views, search, genre filters, controls, evidence */

@@ -58,6 +58,9 @@
         "accent": "#c23c2c",
         "onAccent": "#ffffff",
         "highlight": "#d4a843",
+        "bgImage": "copenhell-bg.jpg",
+        "bgVeil": "#000000",
+        "bgImageSource": "Ejerens eget billede (kranier og kirkegård, stående format), valgt som baggrund 27/12 2026",
         "source": "Jaisper/CopenHell index.html"
       },
       "genres": [
