@@ -1,7 +1,7 @@
 // Offline cache – knows no festival by name (constitution I).
 // Shell: pre-cached. Everything else same-origin (festival pages, icons): stale-while-revalidate.
 // Data (data/*.json): network-first with cache fallback. Bump VERSION when shell files change.
-const VERSION = 'v86';
+const VERSION = 'v87';
 const SHELL = `shell-${VERSION}`;
 const RUNTIME = 'runtime';
 const SHELL_URLS = [
@@ -37,6 +37,8 @@ self.addEventListener('fetch', (event) => {
   const req = event.request;
   const url = new URL(req.url);
   if (req.method !== 'GET' || url.origin !== location.origin) return;
+  // Video asks for byte ranges (Safari always): leave it to the browser – a cached whole file would not play.
+  if (req.headers.has('range') || url.pathname.endsWith('.mp4')) return;
   if (url.pathname.includes('/data/')) {
     event.respondWith(fetch(req).then((res) => put(req, res)).catch(() => caches.match(req)));
     return;
