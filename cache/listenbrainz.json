@@ -22964,6 +22964,415 @@
   "4680dbff-fc4e-4446-acf9-4c96e26c6ae5": {
    "checked": "2026-12-25",
    "list": []
+  },
+  "e02e390d-a9bb-457a-a22d-4c00f9131575": {
+   "checked": "2026-12-27",
+   "list": []
+  },
+  "d3201290-2791-4b2c-9d79-62eb6240e742": {
+   "checked": "2026-12-27",
+   "list": [
+    {
+     "mbid": "8ebd161e-f45e-41b9-8019-fcbd094c327f",
+     "score": 554
+    },
+    {
+     "mbid": "3ef77bdc-b1ce-4e44-aa4b-acfa763c5284",
+     "score": 531
+    },
+    {
+     "mbid": "5533fa1c-4102-4ae7-92ae-78dddb17fe7f",
+     "score": 516
+    },
+    {
+     "mbid": "ff7f80cd-05c2-4068-a00e-fbfbd453d049",
+     "score": 496
+    },
+    {
+     "mbid": "8000598a-5edb-401c-8e6d-36b167feaf38",
+     "score": 455
+    },
+    {
+     "mbid": "107fe9d9-903d-4bdc-ba88-d1df3c2fa32c",
+     "score": 426
+    },
+    {
+     "mbid": "e54da459-21ee-4f0c-82c3-a7379d6937e7",
+     "score": 415
+    },
+    {
+     "mbid": "36e348fe-0cbc-4343-8fa5-b91e727ce94f",
+     "score": 392
+    },
+    {
+     "mbid": "50eec634-7c42-41ee-9b1f-b41d9ca28b26",
+     "score": 381
+    },
+    {
+     "mbid": "a0a17e6e-d396-45b5-a141-b4a82ba0bb9a",
+     "score": 369
+    },
+    {
+     "mbid": "f779ed95-66c8-4493-9f46-3967eba785a8",
+     "score": 343
+    },
+    {
+     "mbid": "d82ba5f4-da09-479a-ab18-4b1a122c4345",
+     "score": 326
+    },
+    {
+     "mbid": "c0252a1b-0133-46bb-8c4f-cade46349ec3",
+     "score": 316
+    },
+    {
+     "mbid": "0f06b40e-8bb9-4c59-814b-540a801f22d1",
+     "score": 313
+    },
+    {
+     "mbid": "3f2e771c-6559-4603-8c4a-90c89bc94aa1",
+     "score": 307
+    },
+    {
+     "mbid": "8de149a4-bbdc-4d15-aeea-0d66773c9f80",
+     "score": 305
+    },
+    {
+     "mbid": "eb380962-99bb-46c0-af40-1c7790a7822a",
+     "score": 300
+    },
+    {
+     "mbid": "77cf7619-d032-4b59-bbde-512457bda41e",
+     "score": 291
+    },
+    {
+     "mbid": "d0cb5651-e1f2-4ffb-8ae1-b4b263af75fa",
+     "score": 287
+    },
+    {
+     "mbid": "f59c5520-5f46-4d2c-b2c4-822eabf53419",
+     "score": 275
+    },
+    {
+     "mbid": "03eb47c4-61a5-4334-bf03-1efc1e75dfb3",
+     "score": 263
+    },
+    {
+     "mbid": "eace2373-31c8-4aba-9a5c-7bce22dd140a",
+     "score": 262
+    },
+    {
+     "mbid": "b76e48bd-6cb2-4eda-bbd8-f87ba9c4b47e",
+     "score": 259
+    },
+    {
+     "mbid": "7dc56453-d0ee-4b34-8080-1a647d86dd2d",
+     "score": 258
+    },
+    {
+     "mbid": "36cb1e0a-0d39-4c36-b123-88271a7e730a",
+     "score": 256
+    },
+    {
+     "mbid": "6dfa03fb-8b02-4055-b7cc-e48f426b13f8",
+     "score": 252
+    },
+    {
+     "mbid": "9aa69733-db92-44b2-b1dc-76cc68b462cc",
+     "score": 248
+    },
+    {
+     "mbid": "8cf95123-5023-4257-933e-4d7ebbc5d8a2",
+     "score": 245
+    },
+    {
+     "mbid": "11780147-21c2-4060-abf5-b0804119ef50",
+     "score": 238
+    },
+    {
+     "mbid": "43dc147b-a289-4e64-b115-6b86f9e47de9",
+     "score": 231
+    },
+    {
+     "mbid": "e7ffb658-723a-4e38-b260-3f7f0a799ab0",
+     "score": 219
+    },
+    {
+     "mbid": "d044577e-aa22-43b7-ab29-cabee5f6643c",
+     "score": 214
+    },
+    {
+     "mbid": "337e30b6-3dbe-44f2-a3fd-84a80abdb5a1",
+     "score": 213
+    },
+    {
+     "mbid": "af689c12-a808-4f12-8ffb-f68dd021f5c0",
+     "score": 212
+    },
+    {
+     "mbid": "93047ccd-ec26-40eb-9538-9705b18a2a2e",
+     "score": 211
+    },
+    {
+     "mbid": "f2fb0ff0-5679-42ec-a55c-15109ce6e320",
+     "score": 204
+    },
+    {
+     "mbid": "50fc4742-1389-45a0-8c6f-6a5159ae20c2",
+     "score": 204
+    },
+    {
+     "mbid": "7bace718-5f56-4311-9568-e46a70830605",
+     "score": 198
+    },
+    {
+     "mbid": "f10ad2fb-d81e-4075-9070-453f481b5fc9",
+     "score": 191
+    },
+    {
+     "mbid": "e631bb92-3e2b-43e3-a2cb-b605e2fb53bd",
+     "score": 186
+    },
+    {
+     "mbid": "c1f9719f-34bf-4243-b060-dbfa76cf8634",
+     "score": 179
+    },
+    {
+     "mbid": "f4a31f0a-51dd-4fa7-986d-3095c40c5ed9",
+     "score": 174
+    },
+    {
+     "mbid": "c0d4ec16-f684-4751-b6cb-a9c55c0c66d0",
+     "score": 170
+    },
+    {
+     "mbid": "bd7fa4d5-d977-4030-ae14-587f96fdae94",
+     "score": 170
+    },
+    {
+     "mbid": "b5b4ba6e-6e34-4669-a33b-0d813b4c3d83",
+     "score": 166
+    },
+    {
+     "mbid": "9b707faa-500f-4ea8-a433-40e0b328a57d",
+     "score": 164
+    },
+    {
+     "mbid": "fd429857-5ace-4609-ae54-1502c3bdac11",
+     "score": 162
+    },
+    {
+     "mbid": "300aae2e-8277-4b51-8d2e-07c078f73b4d",
+     "score": 158
+    },
+    {
+     "mbid": "f9d70a0e-2c93-4ff6-81cf-2c1ac6884ea6",
+     "score": 155
+    },
+    {
+     "mbid": "9328a5f4-d710-488b-806b-68fb80d8c228",
+     "score": 154
+    },
+    {
+     "mbid": "b40287ca-3ea5-4c7f-8bb4-6b75a5c59fc1",
+     "score": 153
+    },
+    {
+     "mbid": "efaefde1-e09b-4d49-9d8e-b1304d2ece8d",
+     "score": 153
+    },
+    {
+     "mbid": "aeee5fe5-38f5-41bc-8ab8-9f9aa23e4f68",
+     "score": 151
+    },
+    {
+     "mbid": "9ae757bc-89bb-45b7-800c-00959ea371dd",
+     "score": 150
+    },
+    {
+     "mbid": "35a0344e-f843-44ba-a16a-0a52bc347c85",
+     "score": 150
+    },
+    {
+     "mbid": "c3d6fdd5-67c5-453e-87e3-d17a00a52879",
+     "score": 147
+    },
+    {
+     "mbid": "cc9060e4-ad8a-4b28-a19c-3ec6c93f8236",
+     "score": 147
+    },
+    {
+     "mbid": "b3769cde-a39d-444b-a938-95c5fade0de8",
+     "score": 145
+    },
+    {
+     "mbid": "e4549ab4-48e1-4e0d-8c36-cb077f680b67",
+     "score": 144
+    },
+    {
+     "mbid": "f57e14e4-b030-467c-b202-539453f504ec",
+     "score": 142
+    },
+    {
+     "mbid": "30c526fb-ccdc-4166-bcf3-a00e3ddb3753",
+     "score": 142
+    },
+    {
+     "mbid": "85997032-ff48-4383-b86a-a920d4230a0b",
+     "score": 138
+    },
+    {
+     "mbid": "28c84c5d-a980-4821-ab5b-d08d584f71fd",
+     "score": 138
+    },
+    {
+     "mbid": "3941dcef-a5f6-4573-add8-6201a33a8083",
+     "score": 136
+    },
+    {
+     "mbid": "0a5fb6c9-e0ee-4e4a-bd7d-0d3a8b80b2a0",
+     "score": 135
+    },
+    {
+     "mbid": "c3bc80a6-1f4a-4e17-8cf0-6b1efe8302f1",
+     "score": 135
+    },
+    {
+     "mbid": "bba23ba3-5f01-4b19-b57b-8ce3230573de",
+     "score": 133
+    },
+    {
+     "mbid": "d530dbf9-69b1-404f-98f2-0431104f5a1e",
+     "score": 132
+    },
+    {
+     "mbid": "4ea2fd64-834c-4d78-8f4c-2a900c439031",
+     "score": 132
+    },
+    {
+     "mbid": "f2df5e26-04b0-4d34-b64f-99406e0c1e2b",
+     "score": 131
+    },
+    {
+     "mbid": "8597d6bf-5860-4c0e-9610-9eb2cf1b5c2d",
+     "score": 128
+    },
+    {
+     "mbid": "ef58d4c9-0d40-42ba-bfab-9186c1483edd",
+     "score": 125
+    },
+    {
+     "mbid": "558b9efe-8fd8-4534-a343-6936c2759041",
+     "score": 124
+    },
+    {
+     "mbid": "aeb3d464-05a2-42eb-a3ba-3dd8b0b18376",
+     "score": 123
+    },
+    {
+     "mbid": "af7d515d-de4c-4275-a9b4-08b631361f54",
+     "score": 122
+    },
+    {
+     "mbid": "9276ffac-6d40-406c-a85d-bb3142b8b800",
+     "score": 119
+    },
+    {
+     "mbid": "eeb1195b-f213-4ce1-b28c-8565211f8e43",
+     "score": 117
+    },
+    {
+     "mbid": "afc07ea8-1c57-4c1e-841d-30163349bf28",
+     "score": 115
+    },
+    {
+     "mbid": "343b54e2-9b1b-4bb9-8d0f-06c3942c3c67",
+     "score": 114
+    },
+    {
+     "mbid": "0bd05469-5bdf-41b4-b674-532696b77108",
+     "score": 112
+    },
+    {
+     "mbid": "f3e5d65a-0510-4dd2-8bfb-0d06e86b6035",
+     "score": 111
+    },
+    {
+     "mbid": "ba1384a7-8b0e-4ea6-bf0c-f1ec17a06d14",
+     "score": 110
+    },
+    {
+     "mbid": "bacfad8f-163d-4799-863d-c17dc10032f8",
+     "score": 110
+    },
+    {
+     "mbid": "56d42150-9522-4a5a-b229-022c9c0c8d1a",
+     "score": 110
+    },
+    {
+     "mbid": "9db1e69b-935f-4c1d-a48c-8bcca179a25c",
+     "score": 109
+    },
+    {
+     "mbid": "ada5f7ba-30da-4527-a4b0-e9b9989b6642",
+     "score": 109
+    },
+    {
+     "mbid": "876f5365-f9a8-4e86-9986-192b75e05aca",
+     "score": 108
+    },
+    {
+     "mbid": "c29f4522-f710-4bb5-a06b-d436fcc3b2fd",
+     "score": 106
+    },
+    {
+     "mbid": "4266e965-7a2f-4556-acf6-2fb3257023aa",
+     "score": 106
+    },
+    {
+     "mbid": "ed114045-8462-4b49-89ae-527fa2544a2b",
+     "score": 105
+    },
+    {
+     "mbid": "cf075492-d880-4afc-b87b-d6b03e33dacc",
+     "score": 105
+    },
+    {
+     "mbid": "e471b63c-c3b5-4f62-a971-cd0b2273838f",
+     "score": 101
+    },
+    {
+     "mbid": "e8374874-4178-4869-b92e-fef6bf30dc04",
+     "score": 99
+    },
+    {
+     "mbid": "1e5949b7-641f-449b-a7e9-99db83695fec",
+     "score": 99
+    },
+    {
+     "mbid": "8f72ef7e-bc18-4c5d-a4ac-20a5a3a4ab33",
+     "score": 98
+    },
+    {
+     "mbid": "eaed2193-e026-493b-ac57-113360407b06",
+     "score": 97
+    },
+    {
+     "mbid": "6b95ffc9-c8e9-4aa7-819b-d206668c3e4d",
+     "score": 96
+    },
+    {
+     "mbid": "f114b6c4-78f7-45d2-ae73-001e2a77ab9f",
+     "score": 96
+    },
+    {
+     "mbid": "b4534df7-18e3-4035-93a5-473b72efc19f",
+     "score": 95
+    },
+    {
+     "mbid": "961e5f55-cfe5-4605-965d-028a40242e7e",
+     "score": 93
+    }
+   ]
   }
  },
  "identities": {
@@ -23963,7 +24372,7 @@
    "method": "composite",
    "checked": "2026-12-25",
    "v": 4,
-   "validated": "2026-12-25",
+   "validated": "2026-12-27",
    "check": "verified",
    "evidence": [
     "Fælles DJ-sæt (B2B) af G Jones (elektronisk, Santa Cruz) og EPROM (elektronisk, Sander Dennis), begge amerikanske som i Roskildes land US."
@@ -24272,7 +24681,7 @@
    "mbid": null,
    "status": "no-mbid",
    "method": "override",
-   "checked": "2026-12-25",
+   "checked": "2026-12-27",
    "v": 4
   },
   "roskilde/rigmor": {
@@ -24436,6 +24845,32 @@
    "check": "verified",
    "evidence": [
     "samme undergenre som festivalens beskrivelse"
+   ]
+  },
+  "copenhell/peelingflesh": {
+   "name": "PeelingFlesh",
+   "mbid": "e02e390d-a9bb-457a-a22d-4c00f9131575",
+   "status": "resolved",
+   "method": "unique",
+   "checked": "2026-12-27",
+   "v": 4,
+   "validated": "2026-12-27",
+   "check": "consistent",
+   "evidence": [
+    "eneste kandidat med navnet"
+   ]
+  },
+  "copenhell/saltatio-mortis": {
+   "name": "Saltatio Mortis",
+   "mbid": "d3201290-2791-4b2c-9d79-62eb6240e742",
+   "status": "resolved",
+   "method": "unique",
+   "checked": "2026-12-27",
+   "v": 4,
+   "validated": "2026-12-27",
+   "check": "consistent",
+   "evidence": [
+    "eneste kandidat med navnet"
    ]
   }
  },
@@ -30718,6 +31153,113 @@
    "genres": [],
    "tags": [],
    "ids": {}
+  },
+  "e02e390d-a9bb-457a-a22d-4c00f9131575": {
+   "checked": "2026-12-27",
+   "mbid": "e02e390d-a9bb-457a-a22d-4c00f9131575",
+   "name": "PeelingFlesh",
+   "sort-name": "PeelingFlesh",
+   "disambiguation": "brutal death metal group from Oklahoma, USA",
+   "type": "Group",
+   "country": "US",
+   "area": "Oklahoma",
+   "begin": "2021",
+   "aliases": [
+    {
+     "name": "Peeling Flesh"
+    }
+   ],
+   "genres": [
+    {
+     "name": "brutal death metal",
+     "count": 2
+    },
+    {
+     "name": "slam death metal",
+     "count": 2
+    },
+    {
+     "name": "beatdown hardcore",
+     "count": 1
+    }
+   ],
+   "tags": [
+    {
+     "name": "brutal death metal",
+     "count": 2
+    },
+    {
+     "name": "slam death metal",
+     "count": 2
+    },
+    {
+     "name": "beatdown hardcore",
+     "count": 1
+    }
+   ],
+   "ids": {
+    "bandcamp": "peelingfleshok",
+    "discogs": "10013458",
+    "spotify": "40DbKvYvADTiks7hZIUPHG",
+    "wikidata": "Q133567899"
+   }
+  },
+  "d3201290-2791-4b2c-9d79-62eb6240e742": {
+   "checked": "2026-12-27",
+   "mbid": "d3201290-2791-4b2c-9d79-62eb6240e742",
+   "name": "Saltatio Mortis",
+   "sort-name": "Saltatio Mortis",
+   "type": "Group",
+   "country": "DE",
+   "area": "Germany",
+   "begin": "2000",
+   "aliases": [
+    {
+     "name": "Totentanz"
+    }
+   ],
+   "genres": [
+    {
+     "name": "folk metal",
+     "count": 5
+    },
+    {
+     "name": "medieval",
+     "count": 3
+    },
+    {
+     "name": "medieval metal",
+     "count": 3
+    }
+   ],
+   "tags": [
+    {
+     "name": "folk metal",
+     "count": 5
+    },
+    {
+     "name": "medieval",
+     "count": 3
+    },
+    {
+     "name": "medieval metal",
+     "count": 3
+    },
+    {
+     "name": "german",
+     "count": 2
+    },
+    {
+     "name": "medieval/folk-rock",
+     "count": 1
+    }
+   ],
+   "ids": {
+    "bandcamp": "saltatiomortis",
+    "discogs": "294124",
+    "spotify": "09Z51O0q4AwHl7FjUUlFKw",
+    "wikidata": "Q183260"
+   }
   }
  },
  "similarRecent": {
@@ -52013,11 +52555,420 @@
   "ae2e44a8-42b4-4e5f-8534-dda012d73cf7": {
    "checked": "2026-12-25",
    "list": []
+  },
+  "e02e390d-a9bb-457a-a22d-4c00f9131575": {
+   "checked": "2026-12-27",
+   "list": []
+  },
+  "d3201290-2791-4b2c-9d79-62eb6240e742": {
+   "checked": "2026-12-27",
+   "list": [
+    {
+     "mbid": "3ef77bdc-b1ce-4e44-aa4b-acfa763c5284",
+     "score": 311
+    },
+    {
+     "mbid": "8000598a-5edb-401c-8e6d-36b167feaf38",
+     "score": 209
+    },
+    {
+     "mbid": "107fe9d9-903d-4bdc-ba88-d1df3c2fa32c",
+     "score": 202
+    },
+    {
+     "mbid": "8ebd161e-f45e-41b9-8019-fcbd094c327f",
+     "score": 197
+    },
+    {
+     "mbid": "d0cb5651-e1f2-4ffb-8ae1-b4b263af75fa",
+     "score": 195
+    },
+    {
+     "mbid": "eb380962-99bb-46c0-af40-1c7790a7822a",
+     "score": 183
+    },
+    {
+     "mbid": "39a31de6-763d-48b6-a45c-f7cfad58ffd8",
+     "score": 180
+    },
+    {
+     "mbid": "21985b14-1b0d-44fe-b357-310b29bba510",
+     "score": 175
+    },
+    {
+     "mbid": "5533fa1c-4102-4ae7-92ae-78dddb17fe7f",
+     "score": 170
+    },
+    {
+     "mbid": "36e348fe-0cbc-4343-8fa5-b91e727ce94f",
+     "score": 166
+    },
+    {
+     "mbid": "c0252a1b-0133-46bb-8c4f-cade46349ec3",
+     "score": 165
+    },
+    {
+     "mbid": "d044577e-aa22-43b7-ab29-cabee5f6643c",
+     "score": 147
+    },
+    {
+     "mbid": "93047ccd-ec26-40eb-9538-9705b18a2a2e",
+     "score": 146
+    },
+    {
+     "mbid": "7bace718-5f56-4311-9568-e46a70830605",
+     "score": 141
+    },
+    {
+     "mbid": "50eec634-7c42-41ee-9b1f-b41d9ca28b26",
+     "score": 139
+    },
+    {
+     "mbid": "77cf7619-d032-4b59-bbde-512457bda41e",
+     "score": 134
+    },
+    {
+     "mbid": "ff7f80cd-05c2-4068-a00e-fbfbd453d049",
+     "score": 132
+    },
+    {
+     "mbid": "d82ba5f4-da09-479a-ab18-4b1a122c4345",
+     "score": 122
+    },
+    {
+     "mbid": "8cf95123-5023-4257-933e-4d7ebbc5d8a2",
+     "score": 117
+    },
+    {
+     "mbid": "6e64cbfa-1a60-450e-81f4-c044c868ab24",
+     "score": 116
+    },
+    {
+     "mbid": "36cb1e0a-0d39-4c36-b123-88271a7e730a",
+     "score": 116
+    },
+    {
+     "mbid": "f59c5520-5f46-4d2c-b2c4-822eabf53419",
+     "score": 115
+    },
+    {
+     "mbid": "3f2e771c-6559-4603-8c4a-90c89bc94aa1",
+     "score": 114
+    },
+    {
+     "mbid": "e4549ab4-48e1-4e0d-8c36-cb077f680b67",
+     "score": 109
+    },
+    {
+     "mbid": "a0a17e6e-d396-45b5-a141-b4a82ba0bb9a",
+     "score": 109
+    },
+    {
+     "mbid": "af689c12-a808-4f12-8ffb-f68dd021f5c0",
+     "score": 108
+    },
+    {
+     "mbid": "0f06b40e-8bb9-4c59-814b-540a801f22d1",
+     "score": 107
+    },
+    {
+     "mbid": "f10ad2fb-d81e-4075-9070-453f481b5fc9",
+     "score": 107
+    },
+    {
+     "mbid": "e54da459-21ee-4f0c-82c3-a7379d6937e7",
+     "score": 106
+    },
+    {
+     "mbid": "8de149a4-bbdc-4d15-aeea-0d66773c9f80",
+     "score": 104
+    },
+    {
+     "mbid": "bba23ba3-5f01-4b19-b57b-8ce3230573de",
+     "score": 97
+    },
+    {
+     "mbid": "43dc147b-a289-4e64-b115-6b86f9e47de9",
+     "score": 96
+    },
+    {
+     "mbid": "85997032-ff48-4383-b86a-a920d4230a0b",
+     "score": 95
+    },
+    {
+     "mbid": "11780147-21c2-4060-abf5-b0804119ef50",
+     "score": 94
+    },
+    {
+     "mbid": "f779ed95-66c8-4493-9f46-3967eba785a8",
+     "score": 94
+    },
+    {
+     "mbid": "b76e48bd-6cb2-4eda-bbd8-f87ba9c4b47e",
+     "score": 92
+    },
+    {
+     "mbid": "eace2373-31c8-4aba-9a5c-7bce22dd140a",
+     "score": 91
+    },
+    {
+     "mbid": "6dfa03fb-8b02-4055-b7cc-e48f426b13f8",
+     "score": 89
+    },
+    {
+     "mbid": "03eb47c4-61a5-4334-bf03-1efc1e75dfb3",
+     "score": 89
+    },
+    {
+     "mbid": "abf5f674-dbad-4219-b3ad-dbd6fb163c8e",
+     "score": 85
+    },
+    {
+     "mbid": "cc9060e4-ad8a-4b28-a19c-3ec6c93f8236",
+     "score": 84
+    },
+    {
+     "mbid": "337e30b6-3dbe-44f2-a3fd-84a80abdb5a1",
+     "score": 82
+    },
+    {
+     "mbid": "50fc4742-1389-45a0-8c6f-6a5159ae20c2",
+     "score": 81
+    },
+    {
+     "mbid": "9aa69733-db92-44b2-b1dc-76cc68b462cc",
+     "score": 79
+    },
+    {
+     "mbid": "f2fb0ff0-5679-42ec-a55c-15109ce6e320",
+     "score": 78
+    },
+    {
+     "mbid": "f9d70a0e-2c93-4ff6-81cf-2c1ac6884ea6",
+     "score": 77
+    },
+    {
+     "mbid": "e631bb92-3e2b-43e3-a2cb-b605e2fb53bd",
+     "score": 77
+    },
+    {
+     "mbid": "aa262bd7-2217-4590-b2e3-38d148508916",
+     "score": 76
+    },
+    {
+     "mbid": "af7d515d-de4c-4275-a9b4-08b631361f54",
+     "score": 76
+    },
+    {
+     "mbid": "c3bc80a6-1f4a-4e17-8cf0-6b1efe8302f1",
+     "score": 73
+    },
+    {
+     "mbid": "876f5365-f9a8-4e86-9986-192b75e05aca",
+     "score": 72
+    },
+    {
+     "mbid": "14462bd2-b852-454f-a193-2ddb471dffe7",
+     "score": 71
+    },
+    {
+     "mbid": "cf075492-d880-4afc-b87b-d6b03e33dacc",
+     "score": 71
+    },
+    {
+     "mbid": "fd429857-5ace-4609-ae54-1502c3bdac11",
+     "score": 67
+    },
+    {
+     "mbid": "c0d4ec16-f684-4751-b6cb-a9c55c0c66d0",
+     "score": 65
+    },
+    {
+     "mbid": "3941dcef-a5f6-4573-add8-6201a33a8083",
+     "score": 63
+    },
+    {
+     "mbid": "b5b4ba6e-6e34-4669-a33b-0d813b4c3d83",
+     "score": 63
+    },
+    {
+     "mbid": "bd7fa4d5-d977-4030-ae14-587f96fdae94",
+     "score": 62
+    },
+    {
+     "mbid": "4266e965-7a2f-4556-acf6-2fb3257023aa",
+     "score": 61
+    },
+    {
+     "mbid": "9ae757bc-89bb-45b7-800c-00959ea371dd",
+     "score": 60
+    },
+    {
+     "mbid": "a7c18d09-2197-4bff-98f2-cd87923be240",
+     "score": 59
+    },
+    {
+     "mbid": "d530dbf9-69b1-404f-98f2-0431104f5a1e",
+     "score": 59
+    },
+    {
+     "mbid": "d2b7fc8c-033c-462e-aef2-7e116571d67c",
+     "score": 57
+    },
+    {
+     "mbid": "e7ffb658-723a-4e38-b260-3f7f0a799ab0",
+     "score": 57
+    },
+    {
+     "mbid": "8597d6bf-5860-4c0e-9610-9eb2cf1b5c2d",
+     "score": 57
+    },
+    {
+     "mbid": "0bd05469-5bdf-41b4-b674-532696b77108",
+     "score": 57
+    },
+    {
+     "mbid": "f2df5e26-04b0-4d34-b64f-99406e0c1e2b",
+     "score": 56
+    },
+    {
+     "mbid": "f114b6c4-78f7-45d2-ae73-001e2a77ab9f",
+     "score": 56
+    },
+    {
+     "mbid": "9276ffac-6d40-406c-a85d-bb3142b8b800",
+     "score": 55
+    },
+    {
+     "mbid": "ebf76ca6-a2c5-4d3a-8e84-7fa3be9e22ab",
+     "score": 54
+    },
+    {
+     "mbid": "9f18016f-f0af-4a56-9e58-035c1916a8f3",
+     "score": 53
+    },
+    {
+     "mbid": "3d6bbeb7-f90e-4d10-b440-e153c0d10b53",
+     "score": 53
+    },
+    {
+     "mbid": "7dc56453-d0ee-4b34-8080-1a647d86dd2d",
+     "score": 53
+    },
+    {
+     "mbid": "56d42150-9522-4a5a-b229-022c9c0c8d1a",
+     "score": 52
+    },
+    {
+     "mbid": "2bdff1c8-49ec-4f0c-b5e6-0dcb44e6f33e",
+     "score": 52
+    },
+    {
+     "mbid": "0a5fb6c9-e0ee-4e4a-bd7d-0d3a8b80b2a0",
+     "score": 52
+    },
+    {
+     "mbid": "84d5a9df-dd85-43e9-92f3-ed87bcd59b58",
+     "score": 51
+    },
+    {
+     "mbid": "592b488d-dd42-4d9a-a343-d7ca4f69d0bb",
+     "score": 51
+    },
+    {
+     "mbid": "656a0800-3a2b-47ed-a3ff-1e2908fdd2ff",
+     "score": 51
+    },
+    {
+     "mbid": "c3d6fdd5-67c5-453e-87e3-d17a00a52879",
+     "score": 50
+    },
+    {
+     "mbid": "e4b3876d-549a-4b53-bc5e-b3b87bf2d778",
+     "score": 49
+    },
+    {
+     "mbid": "f4a31f0a-51dd-4fa7-986d-3095c40c5ed9",
+     "score": 48
+    },
+    {
+     "mbid": "e8374874-4178-4869-b92e-fef6bf30dc04",
+     "score": 48
+    },
+    {
+     "mbid": "c6df4260-89d4-4527-a102-09a8729886de",
+     "score": 48
+    },
+    {
+     "mbid": "9328a5f4-d710-488b-806b-68fb80d8c228",
+     "score": 47
+    },
+    {
+     "mbid": "c1f9719f-34bf-4243-b060-dbfa76cf8634",
+     "score": 47
+    },
+    {
+     "mbid": "024c3b90-9d09-4c67-902f-fdf49649e4f8",
+     "score": 46
+    },
+    {
+     "mbid": "ada5f7ba-30da-4527-a4b0-e9b9989b6642",
+     "score": 46
+    },
+    {
+     "mbid": "ef58d4c9-0d40-42ba-bfab-9186c1483edd",
+     "score": 45
+    },
+    {
+     "mbid": "8601a656-4830-457c-a3f1-f25b105d1629",
+     "score": 45
+    },
+    {
+     "mbid": "efaefde1-e09b-4d49-9d8e-b1304d2ece8d",
+     "score": 45
+    },
+    {
+     "mbid": "ed114045-8462-4b49-89ae-527fa2544a2b",
+     "score": 45
+    },
+    {
+     "mbid": "343b54e2-9b1b-4bb9-8d0f-06c3942c3c67",
+     "score": 45
+    },
+    {
+     "mbid": "d282005b-bbef-434e-924d-932629f91caa",
+     "score": 43
+    },
+    {
+     "mbid": "d4310265-7415-4802-b4f3-4b762217efbb",
+     "score": 43
+    },
+    {
+     "mbid": "35a0344e-f843-44ba-a16a-0a52bc347c85",
+     "score": 43
+    },
+    {
+     "mbid": "300aae2e-8277-4b51-8d2e-07c078f73b4d",
+     "score": 43
+    },
+    {
+     "mbid": "7b9df0f0-12ca-4b07-9653-aeac67519f66",
+     "score": 43
+    },
+    {
+     "mbid": "3caf69c1-fdd8-44bc-b0a5-8af3ad8a47cd",
+     "score": 42
+    },
+    {
+     "mbid": "5744e5e0-b019-4c72-b9ed-58437e37937b",
+     "score": 42
+    }
+   ]
   }
  },
  "wikidata": {
   "5b687684-ad34-4a9f-b425-0e7aa81fbd38": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-27",
    "qid": "Q192863",
    "genres": [
     "melodic death metal"
@@ -52029,7 +52980,7 @@
    "spotify": "3pulcT2wt7FEG10lQlqDJL"
   },
   "36c8b01c-cd8b-4ecd-b3fd-9f4f73371d2b": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-27",
    "qid": "Q85741671",
    "genres": [],
    "countries": [
@@ -52037,11 +52988,11 @@
    ]
   },
   "1e1a643e-30f4-4b8b-8565-ba43a7212d82": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-27",
    "none": true
   },
   "526c63a9-842c-4d6c-9aad-e9830fe521e0": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-27",
    "qid": "Q134722633",
    "genres": [],
    "countries": [
@@ -52050,11 +53001,11 @@
    "spotify": "0b0NRq58okVkvcHSGOzM4x"
   },
   "d66e36e8-9b9b-46c1-aaf0-8217c1ce848a": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-27",
    "none": true
   },
   "44d6f863-3838-403b-800e-672707ca374f": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-27",
    "qid": "Q28167499",
    "genres": [
     "death metal"
@@ -52066,11 +53017,11 @@
    "spotify": "4UtjZRQc6qXhAd1kqyLvqp"
   },
   "b0caf649-6cbb-4279-a511-d5b5a0a31a93": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-27",
    "none": true
   },
   "de866041-9155-4ffc-a89a-ae1bbc5fb533": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-27",
    "qid": "Q136956476",
    "genres": [
     "thrash metal"
@@ -52080,7 +53031,7 @@
    ]
   },
   "90b8f9f7-dfda-409c-a9dc-391bd0de6d8a": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-27",
    "qid": "Q30335935",
    "genres": [],
    "countries": [
@@ -52090,7 +53041,7 @@
    "spotify": "7m63GptZSke3jGqCxR4rom"
   },
   "0cdb0359-5698-487d-9aae-a25fb4dcdc4d": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-27",
    "qid": "Q578376",
    "genres": [
     "stoner rock",
@@ -52104,7 +53055,7 @@
    "spotify": "161AC1AVRkIGIMxyj5djFQ"
   },
   "fb8365df-88ac-4715-bf2f-8757a6c847b3": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-27",
    "qid": "Q65038029",
    "genres": [],
    "countries": [
@@ -52114,19 +53065,19 @@
    "spotify": "02NSYcRNKSTchMm72ZigOH"
   },
   "49e1088f-6263-4260-8f36-386934ed4f83": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-27",
    "none": true
   },
   "3ea25c8f-4366-4ec0-9c03-ab15a70e133e": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-27",
    "none": true
   },
   "756af95c-8793-4546-a93f-f3581b5b1c8d": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-27",
    "qid": "Q745915",
    "genres": [
-    "technical death metal",
-    "brutal death metal"
+    "brutal death metal",
+    "technical death metal"
    ],
    "countries": [
     "CA"
@@ -52135,7 +53086,7 @@
    "spotify": "29PgYwTelpNl6370XLqFtN"
   },
   "47f94b87-c184-4a9a-9f17-7c4e7e5abeff": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-27",
    "qid": "Q1151246",
    "genres": [
     "hard rock"
@@ -52147,15 +53098,15 @@
    "spotify": "2I6gQ8HicF6er2NgjfkwGd"
   },
   "adb3fd2a-5094-45ac-9585-9b9522dd148c": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-27",
    "none": true
   },
   "b15ebd71-a252-417d-9e1c-3e6863da68f8": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-27",
    "qid": "Q320499",
    "genres": [
-    "alternative rock",
-    "alternative metal"
+    "alternative metal",
+    "alternative rock"
    ],
    "countries": [
     "US"
@@ -52164,11 +53115,11 @@
    "spotify": "6GbCJZrI318Ybm8mY36Of5"
   },
   "089ffac7-9fe1-4c44-ac9c-27dee0701099": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-27",
    "none": true
   },
   "107fe9d9-903d-4bdc-ba88-d1df3c2fa32c": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-27",
    "qid": "Q1409688",
    "genres": [
     "medieval metal",
@@ -52182,7 +53133,7 @@
    "spotify": "2Ct54gNxKnYLnXk9HhviMI"
   },
   "f96de591-5dae-41da-855b-eb387d88d7d4": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-27",
    "qid": "Q137769",
    "genres": [
     "stoner rock"
@@ -52194,11 +53145,11 @@
    "spotify": "1TKaUU8ooBgSW9TlyKsw6k"
   },
   "da7aad69-6646-4770-bdde-91828349879c": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-27",
    "none": true
   },
   "f7ccd53a-234c-4800-8d1b-21b201bad1de": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-27",
    "qid": "Q507863",
    "genres": [
     "shock rock",
@@ -52212,7 +53163,7 @@
    "spotify": "3dnH7fdVm2X07MK6Fkbhbt"
   },
   "9b28f7ce-ba5b-4220-b1f3-ebaa9e2d1b70": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-27",
    "qid": "Q141273071",
    "genres": [
     "hardcore punk"
@@ -52224,7 +53175,7 @@
    "spotify": "5lU30M9td0FUDVSTCucwnu"
   },
   "61fe64d2-983d-487c-bcb8-1e2fe07a1c98": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-27",
    "qid": "Q120846702",
    "genres": [],
    "countries": [
@@ -52233,7 +53184,7 @@
    "discogs": "10450639"
   },
   "f2883c50-5a86-46f4-9f94-6567cc0a07f1": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-27",
    "qid": "Q113950871",
    "genres": [],
    "countries": [
@@ -52242,7 +53193,7 @@
    "discogs": "3836067"
   },
   "1921c28c-ec61-4725-8e35-38dd656f7923": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-27",
    "qid": "Q19286002",
    "genres": [
     "pop-punk",
@@ -52259,7 +53210,7 @@
    "spotify": "3Uobr6LgQpBbk6k4QGAb3V"
   },
   "6b335658-22c8-485d-93de-0bc29a1d0349": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-27",
    "qid": "Q83468",
    "genres": [
     "traditional heavy metal",
@@ -52272,7 +53223,7 @@
    "spotify": "2tRsMl4eGxwoNabM08Dm4I"
   },
   "b0016af8-3953-47ce-b865-475a770d7b17": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-27",
    "qid": "Q109279516",
    "genres": [
     "death metal",
@@ -52285,13 +53236,13 @@
    "spotify": "5VI8SBEX7uSvoHsdI5xNVJ"
   },
   "69689acf-d9cd-4d20-a972-47db4ed51b1a": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-27",
    "qid": "Q204328",
    "genres": [
     "album-oriented rock",
     "art rock",
-    "progressive rock",
-    "hard rock"
+    "hard rock",
+    "progressive rock"
    ],
    "countries": [
     "US"
@@ -52300,7 +53251,7 @@
    "spotify": "2hl0xAkS2AIRAu23TVMBG1"
   },
   "ae6242d8-40a6-4934-973d-ca9603c2c253": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-27",
    "qid": "Q140463282",
    "genres": [
     "industrial metal"
@@ -52312,11 +53263,11 @@
    "spotify": "2pFb8zX41Fp6v3ImkPzy8S"
   },
   "155c8121-dba6-4846-a23b-b76413e1acc2": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-27",
    "none": true
   },
   "858efc10-9a72-410c-af11-ebc712775e2f": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-27",
    "qid": "Q139375216",
    "genres": [],
    "countries": [
@@ -52324,7 +53275,7 @@
    ]
   },
   "c544ed4d-2390-4442-a83e-1ea2883b09c8": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-27",
    "qid": "Q158462",
    "genres": [
     "southern rock",
@@ -52338,7 +53289,7 @@
    "spotify": "4MVyzYMgTwdP7Z49wAZHx0"
   },
   "1c5b9bd6-76e8-4fe7-a6df-3bc0b5a452cc": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-27",
    "qid": "Q1583306",
    "genres": [
     "metalcore"
@@ -52350,15 +53301,15 @@
    "spotify": "6MwPCCR936cYfM1dLsGVnl"
   },
   "875ac2b8-22a4-468f-9b7d-7a10302d3d31": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-27",
    "none": true
   },
   "adc68a50-38ee-456d-927e-715cbf74c0d5": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-27",
    "qid": "Q660835",
    "genres": [
-    "death metal",
-    "technical death metal"
+    "technical death metal",
+    "death metal"
    ],
    "countries": [
     "US"
@@ -52367,11 +53318,11 @@
    "spotify": "3v3VSKylQE69ztn5TUVlFE"
   },
   "fd908341-de7d-4944-bb41-bfcbb712d9c3": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-27",
    "none": true
   },
   "faa76524-c57c-4303-843e-925f5aa02f87": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-27",
    "qid": "Q1417965",
    "genres": [
     "thrash metal"
@@ -52383,7 +53334,7 @@
    "spotify": "71lhIVHJ24x9hEcwFSWuOf"
   },
   "c4f8b170-36cf-4774-bbe9-8d93d204a681": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-27",
    "qid": "Q107599967",
    "genres": [
     "groove metal",
@@ -52394,7 +53345,7 @@
    "spotify": "7k29FbDq69ju2fe6zTskxY"
   },
   "10bf95b6-30e3-44f1-817f-45762cdc0de0": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-27",
    "qid": "Q750593",
    "genres": [
     "death-doom",
@@ -52408,7 +53359,7 @@
    "spotify": "0gIo6kGl4KsCeIbqtZVHYp"
   },
   "a436dd02-0549-4c91-b608-df451217fdeb": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-27",
    "qid": "Q282855",
    "genres": [
     "metalcore",
@@ -52421,16 +53372,16 @@
    "spotify": "159qqlGwzE04xyqpfAwRLo"
   },
   "8ed919fb-eaee-45a1-ba99-b3ede9ca5f1d": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-27",
    "qid": "Q1169219",
    "genres": [
     "experimental rock",
+    "pop rock",
     "pop-punk",
     "post-hardcore",
-    "pop rock",
     "progressive rock",
-    "emo",
     "alternative rock",
+    "emo",
     "hardcore punk"
    ],
    "countries": [
@@ -52440,17 +53391,17 @@
    "spotify": "4iJLPqClelZOBCBifm8Fzv"
   },
   "dbc02dcd-c533-4d25-9605-742657d3f1ec": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-27",
    "none": true
   },
   "84dc4f23-c0b8-4fe1-bbca-a3993ddc8fc2": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-27",
    "qid": "Q741836",
    "genres": [
     "progressive metal",
     "progressive rock",
-    "alternative rock",
-    "alternative metal"
+    "alternative metal",
+    "alternative rock"
    ],
    "countries": [
     "US"
@@ -52459,7 +53410,7 @@
    "spotify": "64mPnRMMeudAet0E62ypkx"
   },
   "72c81780-1f0f-482c-88c5-6e80788a36f7": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-27",
    "qid": "Q914106",
    "genres": [
     "melodic death metal",
@@ -52472,7 +53423,7 @@
    "discogs": "267045"
   },
   "52b9e109-44a0-45eb-a197-226c4abab232": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-27",
    "qid": "Q741801",
    "genres": [
     "nu metal",
@@ -52485,15 +53436,15 @@
    "spotify": "35Uu85Pq33mK8x1jYqsHY2"
   },
   "4af64db6-0182-4538-800c-bece70ae3a2a": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-27",
    "none": true
   },
   "7f2b6721-2d04-40e6-b442-47c0c092fcfb": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-27",
    "none": true
   },
   "8ac9e35c-e92d-4030-99ef-ba4127b1555c": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-27",
    "qid": "Q491892",
    "genres": [
     "nu metal",
@@ -52506,11 +53457,11 @@
    "spotify": "7JDSHlDdVTo7aZKdQZ53Vf"
   },
   "95f5b748-d370-47fe-85bd-0af2dc450bc0": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-27",
    "qid": "Q591691",
    "genres": [
-    "ska punk",
-    "reggae rock"
+    "reggae rock",
+    "ska punk"
    ],
    "countries": [
     "US"
@@ -52519,31 +53470,31 @@
    "spotify": "0EdvGhlC1FkGItLOWQzG4J"
   },
   "e8c079c6-6bc2-44b8-97e0-2c28c36c4f9d": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-27",
    "none": true
   },
   "82053240-b1d5-417a-aa0b-2df8999dbc4f": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-27",
    "none": true
   },
   "2f6cf231-c233-406a-bf30-76d0fc4cfe66": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-27",
    "none": true
   },
   "1dddf6a2-2f46-4fce-8894-0462f6a08dad": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-27",
    "none": true
   },
   "60cf217e-0e7b-424c-9a79-7e290265b21a": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-27",
    "none": true
   },
   "9c423cc9-451f-4b1b-9751-2e201c08787a": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-27",
    "none": true
   },
   "8c51b06d-b678-4bbf-aeac-7295dfb69d13": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-27",
    "qid": "Q1509682",
    "genres": [
     "black metal"
@@ -52555,7 +53506,7 @@
    "spotify": "4OpHsZuhfJMU9PZ3zkyUQX"
   },
   "592b488d-dd42-4d9a-a343-d7ca4f69d0bb": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-27",
    "qid": "Q48780265",
    "genres": [
     "folk metal",
@@ -52568,24 +53519,24 @@
    "spotify": "67ps5pbKVO7V9Fcb4lTIXz"
   },
   "3432cfdf-9d9a-4e0f-b561-2e6882db84da": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-27",
    "none": true
   },
   "b530627f-0b03-4fae-a972-435d26c90e7c": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-27",
    "qid": "Q139915509",
    "genres": [],
    "countries": [],
    "discogs": "17767158"
   },
   "fbc87e6f-e9ee-47b6-ae59-abea98a40680": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-27",
    "qid": "Q133458338",
    "genres": [],
    "countries": []
   },
   "f40856e6-079f-4a0a-916e-9e6a5e04f646": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-27",
    "qid": "Q131629817",
    "genres": [
     "pop music"
@@ -52597,7 +53548,7 @@
    "spotify": "2qanRMyA5bNuTvz1dK45OP"
   },
   "37bdcd7f-a45b-429f-82b9-7817acfd46c6": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-27",
    "qid": "Q61887646",
    "genres": [],
    "countries": [],
@@ -52605,7 +53556,7 @@
    "spotify": "1GKN1Js8fa19K23eIhOMhg"
   },
   "12a43a61-e31a-4cac-92a6-c95ce9cdfe3c": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-27",
    "qid": "Q30937273",
    "genres": [
     "j-pop"
@@ -52617,15 +53568,15 @@
    "spotify": "4OfU76YhPU04wlmbVFFgTJ"
   },
   "639ed604-3e0b-4db4-8158-b6862275f486": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-27",
    "none": true
   },
   "f4abc0b5-3f7a-4eff-8f78-ac078dbce533": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-27",
    "qid": "Q29564107",
    "genres": [
-    "indie pop",
     "alternative pop",
+    "indie pop",
     "electropop"
    ],
    "countries": [
@@ -52635,7 +53586,7 @@
    "spotify": "6qqNVTkY8uBg9cP3Jd7DAH"
   },
   "d8f43dc5-4613-48ac-8c23-a62b82f8c67a": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-27",
    "qid": "Q17086369",
    "genres": [
     "synth-pop",
@@ -52648,7 +53599,7 @@
    "spotify": "2aooHIljVYIZhEFFNmIaEz"
   },
   "2367fff3-4d28-4a3a-bae5-769186b85a1d": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-27",
    "qid": "Q5058467",
    "genres": [
     "cumbia"
@@ -52659,15 +53610,15 @@
    "discogs": "182508"
   },
   "5f95440d-7737-4a36-9bcf-c05337f7129b": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-27",
    "qid": "Q17517049",
    "genres": [
     "punk rap",
     "trap metal",
     "soundcloud rap",
     "cloud rap",
-    "trap music",
     "southern hip-hop",
+    "trap music",
     "hardcore hip-hop",
     "rap metal",
     "conscious hip-hop",
@@ -52680,7 +53631,7 @@
    "spotify": "6fxyWrfmjcbj5d12gXeiNV"
   },
   "77c167d2-4965-4421-830a-9815e4956475": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-27",
    "qid": "Q622944",
    "genres": [
     "alternative rock"
@@ -52692,7 +53643,7 @@
    "spotify": "267VY6GX5LyU5c9M85ECZQ"
   },
   "9b0a6218-d0ad-4131-8c80-53b8f78913ee": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-27",
    "qid": "Q120639597",
    "genres": [
     "hardcore punk"
@@ -52704,21 +53655,21 @@
    "spotify": "7FAAkDlPg6pg0860CIDzmu"
   },
   "a9555c39-3e7e-4f18-9883-b8c9b2d1d5b8": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-27",
    "qid": "Q22122701",
    "genres": [],
    "countries": [],
    "discogs": "3619781"
   },
   "d51acca9-a88b-4f5c-a2fe-f069de70ca1d": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-27",
    "qid": "Q78045434",
    "genres": [],
    "countries": [],
    "discogs": "5431491"
   },
   "56252a59-5731-4a3b-96d2-fea7fe88a5d6": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-27",
    "qid": "Q116205271",
    "genres": [
     "indie rock"
@@ -52729,19 +53680,19 @@
    "discogs": "10572232"
   },
   "20bb2a85-e6ab-42e2-bfa8-ec048b60bbdb": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-27",
    "none": true
   },
   "afff372b-53cc-4ffb-a792-a072da56b5ad": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-27",
    "none": true
   },
   "177a4baa-9033-4bc2-8d00-15dbb80dbe6f": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-27",
    "none": true
   },
   "583ca604-3a1d-4692-bce1-1659c9a00773": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-27",
    "qid": "Q61060842",
    "genres": [],
    "countries": [],
@@ -52749,22 +53700,22 @@
    "spotify": "3RYYha3CC7js2PHbcBHewt"
   },
   "1b1ecf77-6435-4c3f-9570-9ae941112ade": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-27",
    "none": true
   },
   "4fe5b990-7bcf-4023-b77b-3e4535daa652": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-27",
    "none": true
   },
   "34ebe14b-113c-4004-9625-77cb6b13b27d": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-27",
    "qid": "Q125491151",
    "genres": [
+    "abstract hip-hop",
     "cloud rap",
     "experimental hip-hop",
     "glitch hop",
     "trap music",
-    "abstract hip-hop",
     "uk rap"
    ],
    "countries": [
@@ -52774,7 +53725,7 @@
    "spotify": "0FNfiTQCR5o3ounOlWzm1d"
   },
   "d50fd0c2-ea32-4fb2-b27a-a89e4d3501cd": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-27",
    "qid": "Q142119498",
    "genres": [],
    "countries": [
@@ -52784,7 +53735,7 @@
    "spotify": "6fUBDklw2cffzrVU4phRKc"
   },
   "7d809463-4fc4-4042-8b51-5e2e87a93dc5": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-27",
    "qid": "Q576983",
    "genres": [
     "hip-hop"
@@ -52795,7 +53746,7 @@
    "discogs": "237183"
   },
   "b5970f40-4de3-43fc-9dad-e9b160b3db04": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-27",
    "qid": "Q67085047",
    "genres": [],
    "countries": [
@@ -52805,7 +53756,7 @@
    "spotify": "0fEfMW5bypHZ0A8eLnhwj5"
   },
   "fd909c71-b54f-4e9d-bbf7-b2f53abf6142": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-27",
    "qid": "Q141000487",
    "genres": [
     "death metal",
@@ -52817,11 +53768,11 @@
    "discogs": "6498264"
   },
   "5c0ae43e-667b-4f13-90eb-f2a8e22209af": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-27",
    "none": true
   },
   "4eeea7eb-7554-48cb-9e50-c26d434ed9ef": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-27",
    "qid": "Q112123144",
    "genres": [
     "riot grrrl"
@@ -52833,11 +53784,11 @@
    "spotify": "6VR4TJ20WGiho2xZWMuuWb"
   },
   "9ca74a20-5011-4031-a390-9fbbe4d9155d": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-27",
    "none": true
   },
   "64dba024-3c85-4741-bd90-56aaa8509861": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-27",
    "qid": "Q114328921",
    "genres": [],
    "countries": [
@@ -52847,11 +53798,11 @@
    "spotify": "7KjsjftPKKarTvZlawniPi"
   },
   "7935a7ed-9908-47aa-a61d-1e617a1986de": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-27",
    "none": true
   },
   "19991eaf-c64b-4db7-bc06-12cade54bfe5": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-27",
    "qid": "Q28452770",
    "genres": [],
    "countries": [
@@ -52861,7 +53812,7 @@
    "spotify": "6xdRb2GypJ7DqnWAI2mHGn"
   },
   "a9416fb3-4d28-4575-abae-f0d160be83ed": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-27",
    "qid": "Q334093",
    "genres": [
     "sludge metal",
@@ -52874,11 +53825,11 @@
    "spotify": "1KHydwFySZY3YcWyo2q2dF"
   },
   "d326527b-35c4-4b66-8ba7-f329de1360a1": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-27",
    "none": true
   },
   "d135874d-9cae-4fef-97e3-36acbd9f5a26": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-27",
    "qid": "Q557",
    "genres": [
     "post-punk",
@@ -52893,11 +53844,11 @@
    "spotify": "0vYkHhJ48Bs3jWcvZXvOrP"
   },
   "7c52dc5d-9c3e-4abc-a313-5ed9977d3476": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-27",
    "none": true
   },
   "69ac44f7-c80d-47b4-9bc8-fcc758d209e6": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-27",
    "qid": "Q2103520",
    "genres": [
     "pop music"
@@ -52909,7 +53860,7 @@
    "spotify": "4skJp5OKvcc9eKokiuhi2s"
   },
   "0f3f7357-73d3-42a3-81a5-b359bc4e8a56": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-27",
    "qid": "Q65074488",
    "genres": [],
    "countries": [
@@ -52918,15 +53869,15 @@
    "discogs": "5776784"
   },
   "0dcd4b84-8c8d-4aab-92bb-2c59cba111ae": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-27",
    "none": true
   },
   "4680dbff-fc4e-4446-acf9-4c96e26c6ae5": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-27",
    "none": true
   },
   "8389ff77-a7a4-4ba4-bf1b-17ded47d41a1": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-27",
    "qid": "Q16235151",
    "genres": [],
    "countries": [
@@ -52936,14 +53887,14 @@
    "spotify": "5GGJosGMs08YEmKTZJe1fL"
   },
   "63aa26c3-d59b-4da4-84ac-716b54f1ef4d": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-27",
    "qid": "Q9619",
    "genres": [
-    "indie rock",
     "neo-psychedelia",
     "dream pop",
-    "psychedelic rock",
     "psychedelic pop",
+    "psychedelic rock",
+    "indie rock",
     "alternative rock"
    ],
    "countries": [
@@ -52953,7 +53904,7 @@
    "spotify": "5INjqkS1o8h1imAzPqGZBb"
   },
   "a6623d39-2d8e-4f70-8242-0a9553b91e50": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-27",
    "qid": "Q2000851",
    "genres": [
     "sampledelia",
@@ -52970,7 +53921,7 @@
    "spotify": "3C8RpaI3Go0yFF9whvKoED"
   },
   "87b9b3b8-ab93-426c-a200-4012d667a626": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-27",
    "qid": "Q14159626",
    "genres": [
     "alternative rock"
@@ -52982,7 +53933,7 @@
    "spotify": "6g0mn3tzAds6aVeUYRsryU"
   },
   "044fd265-79dd-43eb-afc4-8b20becf7e17": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-27",
    "qid": "Q15285290",
    "genres": [
     "neo soul",
@@ -52995,17 +53946,17 @@
    "spotify": "4frXpPxQQZwbCu3eTGnZEw"
   },
   "c97b7cfb-3637-4cc7-a7c5-470f79a20a9d": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-27",
    "none": true
   },
   "ab1a3f85-e0ea-470a-af5c-175447ae774c": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-27",
    "qid": "Q110852201",
    "genres": [
-    "bedroom pop",
-    "indie rock",
     "hyperpop",
+    "bedroom pop",
     "ambient music",
+    "indie rock",
     "electronic music"
    ],
    "countries": [
@@ -53015,11 +53966,11 @@
    "spotify": "7HfUJxeVTgrvhk0eWHFzV7"
   },
   "defc7b30-587a-4d8d-b405-f8ae5bc70789": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-27",
    "none": true
   },
   "c17f32b5-66fc-4d73-99c9-2085201ff9a6": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-27",
    "qid": "Q120238206",
    "genres": [],
    "countries": [
@@ -53028,7 +53979,7 @@
    "discogs": "8722027"
   },
   "243e9a4d-f824-4ec2-8967-09907f954c56": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-27",
    "qid": "Q137258770",
    "genres": [],
    "countries": [
@@ -53038,8 +53989,24 @@
    "spotify": "5LfO4rbJarBvHjB34mU9m2"
   },
   "ae2e44a8-42b4-4e5f-8534-dda012d73cf7": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-27",
    "none": true
+  },
+  "e02e390d-a9bb-457a-a22d-4c00f9131575": {
+   "checked": "2026-12-27",
+   "none": true
+  },
+  "d3201290-2791-4b2c-9d79-62eb6240e742": {
+   "checked": "2026-12-27",
+   "qid": "Q183260",
+   "genres": [
+    "medieval metal"
+   ],
+   "countries": [
+    "DE"
+   ],
+   "discogs": "294124",
+   "spotify": "09Z51O0q4AwHl7FjUUlFKw"
   }
  }
 }

@@ -1,7 +1,16 @@
 {
   "generated": "scripts/news.mjs",
-  "lastRun": "2026-12-19",
+  "lastRun": "2026-12-27",
   "issues": [
+    {
+      "date": "2026-12-27",
+      "counts": {
+        "copenhell": 2,
+        "roskilde": 1,
+        "heartland": 15,
+        "tinderbox": 5
+      }
+    },
     {
       "date": "2026-12-19",
       "counts": {

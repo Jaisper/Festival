@@ -102,7 +102,10 @@
         "hip-hop",
         "soundcloud rap",
         "trap music"
-      ]
+      ],
+      "description": "Denzel Curry er en amerikansk rapper fra Carol City i Miami Gardens, Florida. Han startede med at rappe i 6. klasse og var medlem af hiphop‑kollektivet Raider Klan, inden han udgav sit debutalbum i 2013. Curry er kendt for sin aggressive rapstil og har udgivet flere album og EP'er.",
+      "descriptionSource": "AI-sammenfattet fra Wikipedia (openai/gpt-oss-120b)",
+      "descriptionUrl": "https://en.wikipedia.org/wiki/Denzel_Curry"
     },
     {
       "country": "US",
@@ -395,7 +398,8 @@
     {
       "id": "putumayo",
       "name": "Putumayo",
-      "reachChecked": "2026-12-20"
+      "reachChecked": "2026-12-20",
+      "descriptionChecked": "2026-12-27"
     },
     {
       "country": "DK",
@@ -937,5 +941,5 @@
       "order": 1
     }
   ],
-  "checked": "2026-12-26"
+  "checked": "2026-12-27"
 }

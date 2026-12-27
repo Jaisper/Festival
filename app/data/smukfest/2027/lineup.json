@@ -92,47 +92,70 @@
     {
       "id": "dj-sash",
       "name": "DJ SASH!",
-      "reachChecked": "2026-12-20"
+      "reachChecked": "2026-12-20",
+      "descriptionChecked": "2026-12-27"
     },
     {
       "id": "ella-augusta",
       "name": "Ella Augusta",
       "wikipedias": 2,
-      "genresChecked": "2026-12-21"
+      "genresChecked": "2026-12-21",
+      "description": "Ella Augusta er en dansk sanger. Hun har udgivet et studiealbum og en EP og er blevet nomineret til flere priser i Danmark, herunder New Danish Name of the Year ved Danish Music Awards.",
+      "descriptionSource": "AI-sammenfattet fra Wikipedia (openai/gpt-oss-120b)",
+      "descriptionUrl": "https://en.wikipedia.org/wiki/Ella_Augusta"
     },
     {
       "id": "eloq",
-      "name": "ELOQ",
+      "name": "Eloq",
       "wikipedias": 1,
       "genres": [
         "electronic music",
         "hip-hop",
         "electronic dance music"
-      ]
+      ],
+      "description": "Eloq, egentlig August Fenger Janson, er en dansk musikproducer, DJ og filmkomponist fra København. Han har udgivet flere solo‑EP’er, co‑produceret for andre kunstnere og optrådt på Roskilde Festival samt Distortion i København. Han er også medstifter af den elektroniske trio AVAVAV, som har udgivet EP’er og album og lavet scores til film og serier.",
+      "descriptionSource": "AI-sammenfattet fra Wikipedia (openai/gpt-oss-120b)",
+      "descriptionUrl": "https://da.wikipedia.org/wiki/Eloq"
     },
     {
       "id": "emma-sehested-hoeg",
       "name": "Emma Sehested Høeg",
-      "reachChecked": "2026-12-20"
+      "reachChecked": "2026-12-20",
+      "description": "Emma Sehested Høeg er sanger, sangskriver og skuespiller fra Danmark. Hun kombinerer musik og teater i sine koncerter og har optrådt på flere koncertsale i landet.",
+      "descriptionSource": "AI-sammenfattet fra festivalens side (openai/gpt-oss-120b)",
+      "descriptionUrl": "https://www.smukfest.dk/performers/emma-sehested-hoeg"
     },
     {
       "id": "faustix",
       "name": "Faustix",
       "wikipedias": 2,
-      "genresChecked": "2026-12-21"
+      "genresChecked": "2026-12-21",
+      "genres": [
+        "edm",
+        "house"
+      ],
+      "description": "Faustix, født Morten Brangstrup Olsen i Karise, er en dansk DJ og musikproducer. Siden 2009 har han udgivet singler under sit eget navn og produceret musik sammen med blandt andre Diplo. Han har også modtaget guld i USA for singlen \"Revolution\" fra 2013.",
+      "descriptionSource": "AI-sammenfattet fra Wikipedia (openai/gpt-oss-120b)",
+      "descriptionUrl": "https://da.wikipedia.org/wiki/Faustix"
     },
     {
       "id": "gravagerz",
       "name": "Gravagerz",
-      "reachChecked": "2026-12-20"
+      "reachChecked": "2026-12-20",
+      "description": "Gravagerz er kunstnernavnet for Alessandro Bruno, som laver musik der kombinerer house, UK garage og dubstep. Han har opnået stor opmærksomhed med en remix af Billie Eilishs ‘Chihiro’ og har over 500 millioner streams på forskellige platforme. Gravagerz spiller for første gang i Danmark på EKKO.",
+      "descriptionSource": "AI-sammenfattet fra festivalens side (openai/gpt-oss-120b)",
+      "descriptionUrl": "https://www.smukfest.dk/performers/gravagerz"
     },
     {
       "id": "hugorm",
-      "name": "HUGORM",
+      "name": "Hugorm",
       "wikipedias": 1,
       "genres": [
         "electropop"
-      ]
+      ],
+      "description": "Hugorm er en dansk electro‑rockgruppe fra Klitmøller. Gruppen blev dannet af Simon Kvamm, Morten Gorm og Árni Bergmann.",
+      "descriptionSource": "AI-sammenfattet fra Wikipedia (openai/gpt-oss-120b)",
+      "descriptionUrl": "https://da.wikipedia.org/wiki/Hugorm_(band)"
     },
     {
       "id": "john-newman",
@@ -141,7 +164,10 @@
       "genres": [
         "soul",
         "pop rock"
-      ]
+      ],
+      "description": "John William Peter Newman er en engelsk sangskriver og musiker. Han har medvirket på Rudimental-singlerne \"Feel the Love\" og \"Not Giving In\" fra 2012. Han har solgt over 1,3 millioner album og singler i Storbritannien pr. februar 2014.",
+      "descriptionSource": "AI-sammenfattet fra Wikipedia (openai/gpt-oss-120b)",
+      "descriptionUrl": "https://da.wikipedia.org/wiki/John_Newman"
     },
     {
       "id": "jonah-blacksmith",
@@ -149,12 +175,18 @@
       "wikipedias": 1,
       "genres": [
         "folk rock"
-      ]
+      ],
+      "description": "Jonah Blacksmith er et dansk folk-rock band. Bandet består af brødrene Simon Alstrup og Thomas Alstrup, fætteren Lasse Alstrup samt Søren Bigum, Søren Poulsen, Thor Kortegaard og Jon Bisgaard Kjeldsen.",
+      "descriptionSource": "AI-sammenfattet fra Wikipedia (openai/gpt-oss-120b)",
+      "descriptionUrl": "https://da.wikipedia.org/wiki/Jonah_Blacksmith"
     },
     {
       "id": "juste",
       "name": "Justė",
-      "reachChecked": "2026-12-20"
+      "reachChecked": "2026-12-20",
+      "description": "Justé er DJ og producer fra Litauen, som nu spiller i Danmark. Hun laver elektronisk musik med elementer af speed garage, melodier og klubbeats.",
+      "descriptionSource": "AI-sammenfattet fra festivalens side (openai/gpt-oss-120b)",
+      "descriptionUrl": "https://www.smukfest.dk/performers/juste"
     },
     {
       "id": "kato",
@@ -537,5 +569,6 @@
       "firstSeen": "2026-12-18",
       "url": "https://www.smukfest.dk/performers/trine-dyrholm"
     }
-  ]
+  ],
+  "checked": "2026-12-27"
 }

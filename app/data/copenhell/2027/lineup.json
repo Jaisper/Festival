@@ -441,6 +441,12 @@
       "wikipedias": 30
     },
     {
+      "id": "peelingflesh",
+      "name": "PeelingFlesh",
+      "wikipedias": 1,
+      "descriptionChecked": "2026-12-27"
+    },
+    {
       "id": "pierce-the-veil-2",
       "name": "Pierce the Veil",
       "genres": [
@@ -486,6 +492,17 @@
       "descriptionSource": "AI-sammenfattet fra Wikipedia (openai/gpt-oss-120b)",
       "descriptionUrl": "https://da.wikipedia.org/wiki/Raunchy",
       "wikipedias": 13
+    },
+    {
+      "id": "saltatio-mortis",
+      "name": "Saltatio Mortis",
+      "wikipedias": 14,
+      "genres": [
+        "medieval metal"
+      ],
+      "description": "Saltatio Mortis er en tysk medieval metal-gruppe fra Karlsruhe. Bandet har et latinsk navn, der betyder \"dance of death\", og deres motto er \"He who dances does not die.\"",
+      "descriptionSource": "AI-sammenfattet fra Wikipedia (openai/gpt-oss-120b)",
+      "descriptionUrl": "https://en.wikipedia.org/wiki/Saltatio_Mortis"
     },
     {
       "id": "sevendust",
@@ -962,6 +979,13 @@
       "day": "lor"
     },
     {
+      "id": "copenhell-2027-peelingflesh",
+      "artistId": "peelingflesh",
+      "status": "announced",
+      "firstSeen": "2026-12-27",
+      "url": "https://copenhell.dk/program/"
+    },
+    {
       "id": "copenhell-2027-pierce-the-veil-2",
       "artistId": "pierce-the-veil-2",
       "status": "announced",
@@ -992,6 +1016,13 @@
       "firstSeen": "2026-12-18",
       "url": "https://copenhell.dk/artist/raunchy-2/",
       "day": "tor"
+    },
+    {
+      "id": "copenhell-2027-saltatio-mortis",
+      "artistId": "saltatio-mortis",
+      "status": "announced",
+      "firstSeen": "2026-12-27",
+      "url": "https://copenhell.dk/program/"
     },
     {
       "id": "copenhell-2027-sevendust",
@@ -1135,5 +1166,6 @@
       "label": "Lørdag",
       "date": "2027-06-26"
     }
-  ]
+  ],
+  "checked": "2026-12-27"
 }

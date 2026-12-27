@@ -10,44 +10,56 @@
       "wikipedias": 23,
       "genres": [
         "pop music"
-      ]
+      ],
+      "description": "Alex Warren, født Alexander Warren Hughes, er en amerikansk sanger, sangskriver og YouTuber. Han var med til at grundlægge TikTok-gruppen The Hype House og begyndte at udgive musik selvstændigt i 2021, hvorefter han tegnede kontrakt med Atlantic Records. Hans single \"Burning Down\" fra EP’en You’ll Be Alright, Kid (Chapter 1) nåede Billboard Hot 100.",
+      "descriptionSource": "AI-sammenfattet fra Wikipedia (openai/gpt-oss-120b)",
+      "descriptionUrl": "https://en.wikipedia.org/wiki/Alex_Warren"
     },
     {
       "id": "artigeardit",
       "name": "Artigeardit",
       "wikipedias": 4,
-      "genresChecked": "2026-12-21"
+      "genresChecked": "2026-12-21",
+      "description": "Artigeardit, egentlig Ardit Aliti, er en rapper født i Danmark. Han har albansk-makedonsk oprindelse.",
+      "descriptionSource": "AI-sammenfattet fra Wikipedia (openai/gpt-oss-120b)",
+      "descriptionUrl": "https://da.wikipedia.org/wiki/Artigeardit"
     },
     {
       "id": "buena-vista-all-stars",
       "name": "Buena Vista All Stars",
-      "reachChecked": "2026-12-21"
+      "reachChecked": "2026-12-21",
+      "descriptionChecked": "2026-12-27"
     },
     {
       "id": "cara-delevingne",
       "name": "Cara Delevingne",
       "wikipedias": 55,
-      "genresChecked": "2026-12-21"
+      "genresChecked": "2026-12-21",
+      "descriptionChecked": "2026-12-27"
     },
     {
       "id": "christopher",
       "name": "Christopher",
-      "reachChecked": "2026-12-21"
+      "reachChecked": "2026-12-21",
+      "descriptionChecked": "2026-12-27"
     },
     {
       "id": "emma-sehested-hoeg",
       "name": "Emma Sehested Høeg",
-      "reachChecked": "2026-12-21"
+      "reachChecked": "2026-12-21",
+      "descriptionChecked": "2026-12-27"
     },
     {
       "id": "jada",
       "name": "Jada",
-      "reachChecked": "2026-12-21"
+      "reachChecked": "2026-12-21",
+      "descriptionChecked": "2026-12-27"
     },
     {
       "id": "jamie-miller",
       "name": "Jamie Miller",
-      "reachChecked": "2026-12-21"
+      "reachChecked": "2026-12-21",
+      "descriptionChecked": "2026-12-27"
     },
     {
       "id": "jennifer-lopez",
@@ -57,7 +69,10 @@
         "electronic dance music",
         "rhythm and blues",
         "pop music"
-      ]
+      ],
+      "description": "Jennifer Lopez er en amerikansk sangerinde og skuespillerinde. Hun har udgivet flere album og solgt over 55 millioner plader på verdensplan.",
+      "descriptionSource": "AI-sammenfattet fra Wikipedia (openai/gpt-oss-120b)",
+      "descriptionUrl": "https://da.wikipedia.org/wiki/Jennifer_Lopez"
     },
     {
       "id": "massive-attack",
@@ -66,7 +81,10 @@
       "genres": [
         "trip hop",
         "electronica"
-      ]
+      ],
+      "description": "Massive Attack er et engelsk trip hop-band fra Bristol, dannet i 1988 af Robert \"3D\" Del Naja, Adrian \"Tricky\" Thaws, Andrew \"Mushroom\" Vowles og Grant \"Daddy G\" Marshall. Bandet har samarbejdet med kunstnere som Björk, David Bowie og Madonna og har udgivet albums som 'Blue Lines' og 'Mezzanine'.",
+      "descriptionSource": "AI-sammenfattet fra Wikipedia (openai/gpt-oss-120b)",
+      "descriptionUrl": "https://da.wikipedia.org/wiki/Massive_Attack"
     },
     {
       "id": "public-enemy",
@@ -76,19 +94,26 @@
         "east coast hip-hop",
         "political hip-hop",
         "hardcore hip-hop"
-      ]
+      ],
+      "description": "Public Enemy er en hiphopgruppe fra Long Island, New York, kendt for politiske tekster og kritik af massemedierne. Gruppen blev dannet i 1986 af Chuck D og inkluderer også Terminator X, Flavor Flav og Professor Griff.",
+      "descriptionSource": "AI-sammenfattet fra Wikipedia (openai/gpt-oss-120b)",
+      "descriptionUrl": "https://da.wikipedia.org/wiki/Public_Enemy"
     },
     {
       "id": "soren-huss",
       "name": "Søren Huss",
       "wikipedias": 2,
-      "genresChecked": "2026-12-21"
+      "genresChecked": "2026-12-21",
+      "description": "Søren Huss er dansk sanger, sangskriver og musiker fra Nyborg. Han er kendt som forsanger og tekstforfatter i rockbandet Saybia, som blev dannet i 1993. I 2010 udgav han sit første soloalbum på Universal.",
+      "descriptionSource": "AI-sammenfattet fra Wikipedia (openai/gpt-oss-120b)",
+      "descriptionUrl": "https://da.wikipedia.org/wiki/S%C3%B8ren_Huss"
     },
     {
       "id": "thee-sacred-souls",
       "name": "Thee Sacred Souls",
       "wikipedias": 3,
-      "genresChecked": "2026-12-21"
+      "genresChecked": "2026-12-21",
+      "descriptionChecked": "2026-12-27"
     },
     {
       "id": "thomas-helmig",
@@ -96,7 +121,10 @@
       "wikipedias": 6,
       "genres": [
         "pop rock"
-      ]
+      ],
+      "description": "Thomas Helmig er en dansk sanger, sangskriver, musiker og producer fra Egå, Aarhus. Han var frontfigur i soul- og funkgruppen Elevatordrengene fra 1983 til 1985 og har udgivet flere soloalbums med poprock og soul-påvirket musik. Helmig har også skrevet og produceret sange for andre danske kunstnere.",
+      "descriptionSource": "AI-sammenfattet fra Wikipedia (openai/gpt-oss-120b)",
+      "descriptionUrl": "https://da.wikipedia.org/wiki/Thomas_Helmig"
     },
     {
       "id": "zar-paulo",
@@ -106,7 +134,10 @@
         "pop music",
         "rock music",
         "alternative pop"
-      ]
+      ],
+      "description": "Zar Paulo er et aarhusiansk band, der laver dansksproget new-wave pop-rock. Bandet består af fem medlemmer: Martin Kleberg (keyboard), Tobias Schou (trommer), Emil Vammen (vokal), Anton Breinbjerg (bas) og Johan Horsmans (guitar).",
+      "descriptionSource": "AI-sammenfattet fra Wikipedia (openai/gpt-oss-120b)",
+      "descriptionUrl": "https://da.wikipedia.org/wiki/Zar_Paulo"
     }
   ],
   "performances": [
@@ -216,5 +247,5 @@
       "url": "https://heartlandfestival.dk/program/"
     }
   ],
-  "checked": "2026-12-26"
+  "checked": "2026-12-27"
 }

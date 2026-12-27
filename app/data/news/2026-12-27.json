@@ -1,0 +1,233 @@
+{
+  "date": "2026-12-27",
+  "since": "2026-12-19",
+  "festivals": [
+    {
+      "festival": "copenhell",
+      "year": 2027,
+      "items": [
+        {
+          "performanceId": "copenhell-2027-peelingflesh",
+          "name": "PeelingFlesh",
+          "url": "https://copenhell.dk/program/"
+        },
+        {
+          "performanceId": "copenhell-2027-saltatio-mortis",
+          "name": "Saltatio Mortis",
+          "url": "https://copenhell.dk/program/",
+          "genres": [
+            "medieval metal"
+          ],
+          "about": "Saltatio Mortis er en tysk medieval metal-gruppe fra Karlsruhe. Bandet har et latinsk navn, der betyder \"dance of death\", og deres motto er \"He who dances does not die.\"",
+          "aboutSource": "AI-sammenfattet fra Wikipedia (openai/gpt-oss-120b)",
+          "aboutUrl": "https://en.wikipedia.org/wiki/Saltatio_Mortis"
+        }
+      ]
+    },
+    {
+      "festival": "roskilde",
+      "year": 2027,
+      "items": [
+        {
+          "performanceId": "roskilde-2027-g-jones-b2b-eprom",
+          "name": "G Jones B2B Eprom",
+          "url": "https://www.roskilde-festival.dk/program/musik/g-jones-b2b-eprom",
+          "about": "Bastung lydrejse fra dunkel klubkultur til fjerne techno-galakser",
+          "aboutSource": "Roskilde Festival",
+          "aboutUrl": "https://www.roskilde-festival.dk/program/musik/g-jones-b2b-eprom",
+          "unconfirmed": true
+        }
+      ]
+    },
+    {
+      "festival": "heartland",
+      "year": 2027,
+      "first": true,
+      "items": [
+        {
+          "performanceId": "heartland-2027-alex-warren",
+          "name": "Alex Warren",
+          "url": "https://heartlandfestival.dk/program/",
+          "genres": [
+            "pop music"
+          ],
+          "about": "Alex Warren, født Alexander Warren Hughes, er en amerikansk sanger, sangskriver og YouTuber. Han var med til at grundlægge TikTok-gruppen The Hype House og begyndte at udgive musik selvstændigt i 2021, hvorefter han tegnede kontrakt med Atlantic Records. Hans single \"Burning Down\" fra EP’en You’ll Be Alright, Kid (Chapter 1) nåede Billboard Hot 100.",
+          "aboutSource": "AI-sammenfattet fra Wikipedia (openai/gpt-oss-120b)",
+          "aboutUrl": "https://en.wikipedia.org/wiki/Alex_Warren"
+        },
+        {
+          "performanceId": "heartland-2027-artigeardit",
+          "name": "Artigeardit",
+          "url": "https://heartlandfestival.dk/program/",
+          "about": "Artigeardit, egentlig Ardit Aliti, er en rapper født i Danmark. Han har albansk-makedonsk oprindelse.",
+          "aboutSource": "AI-sammenfattet fra Wikipedia (openai/gpt-oss-120b)",
+          "aboutUrl": "https://da.wikipedia.org/wiki/Artigeardit"
+        },
+        {
+          "performanceId": "heartland-2027-buena-vista-all-stars",
+          "name": "Buena Vista All Stars",
+          "url": "https://heartlandfestival.dk/program/"
+        },
+        {
+          "performanceId": "heartland-2027-cara-delevingne",
+          "name": "Cara Delevingne",
+          "url": "https://heartlandfestival.dk/program/"
+        },
+        {
+          "performanceId": "heartland-2027-christopher",
+          "name": "Christopher",
+          "url": "https://heartlandfestival.dk/program/"
+        },
+        {
+          "performanceId": "heartland-2027-emma-sehested-hoeg",
+          "name": "Emma Sehested Høeg",
+          "url": "https://heartlandfestival.dk/program/"
+        },
+        {
+          "performanceId": "heartland-2027-jada",
+          "name": "Jada",
+          "url": "https://heartlandfestival.dk/program/"
+        },
+        {
+          "performanceId": "heartland-2027-jamie-miller",
+          "name": "Jamie Miller",
+          "url": "https://heartlandfestival.dk/program/"
+        },
+        {
+          "performanceId": "heartland-2027-jennifer-lopez",
+          "name": "Jennifer Lopez",
+          "url": "https://heartlandfestival.dk/program/",
+          "genres": [
+            "electronic dance music",
+            "rhythm and blues",
+            "pop music"
+          ],
+          "about": "Jennifer Lopez er en amerikansk sangerinde og skuespillerinde. Hun har udgivet flere album og solgt over 55 millioner plader på verdensplan.",
+          "aboutSource": "AI-sammenfattet fra Wikipedia (openai/gpt-oss-120b)",
+          "aboutUrl": "https://da.wikipedia.org/wiki/Jennifer_Lopez"
+        },
+        {
+          "performanceId": "heartland-2027-massive-attack",
+          "name": "Massive Attack",
+          "url": "https://heartlandfestival.dk/program/",
+          "genres": [
+            "trip hop",
+            "electronica"
+          ],
+          "about": "Massive Attack er et engelsk trip hop-band fra Bristol, dannet i 1988 af Robert \"3D\" Del Naja, Adrian \"Tricky\" Thaws, Andrew \"Mushroom\" Vowles og Grant \"Daddy G\" Marshall. Bandet har samarbejdet med kunstnere som Björk, David Bowie og Madonna og har udgivet albums som 'Blue Lines' og 'Mezzanine'.",
+          "aboutSource": "AI-sammenfattet fra Wikipedia (openai/gpt-oss-120b)",
+          "aboutUrl": "https://da.wikipedia.org/wiki/Massive_Attack"
+        },
+        {
+          "performanceId": "heartland-2027-public-enemy",
+          "name": "Public Enemy",
+          "url": "https://heartlandfestival.dk/program/",
+          "genres": [
+            "east coast hip-hop",
+            "political hip-hop",
+            "hardcore hip-hop"
+          ],
+          "about": "Public Enemy er en hiphopgruppe fra Long Island, New York, kendt for politiske tekster og kritik af massemedierne. Gruppen blev dannet i 1986 af Chuck D og inkluderer også Terminator X, Flavor Flav og Professor Griff.",
+          "aboutSource": "AI-sammenfattet fra Wikipedia (openai/gpt-oss-120b)",
+          "aboutUrl": "https://da.wikipedia.org/wiki/Public_Enemy"
+        },
+        {
+          "performanceId": "heartland-2027-soren-huss",
+          "name": "Søren Huss",
+          "url": "https://heartlandfestival.dk/program/",
+          "about": "Søren Huss er dansk sanger, sangskriver og musiker fra Nyborg. Han er kendt som forsanger og tekstforfatter i rockbandet Saybia, som blev dannet i 1993. I 2010 udgav han sit første soloalbum på Universal.",
+          "aboutSource": "AI-sammenfattet fra Wikipedia (openai/gpt-oss-120b)",
+          "aboutUrl": "https://da.wikipedia.org/wiki/S%C3%B8ren_Huss"
+        },
+        {
+          "performanceId": "heartland-2027-thee-sacred-souls",
+          "name": "Thee Sacred Souls",
+          "url": "https://heartlandfestival.dk/program/"
+        },
+        {
+          "performanceId": "heartland-2027-thomas-helmig",
+          "name": "Thomas Helmig",
+          "url": "https://heartlandfestival.dk/program/",
+          "genres": [
+            "pop rock"
+          ],
+          "about": "Thomas Helmig er en dansk sanger, sangskriver, musiker og producer fra Egå, Aarhus. Han var frontfigur i soul- og funkgruppen Elevatordrengene fra 1983 til 1985 og har udgivet flere soloalbums med poprock og soul-påvirket musik. Helmig har også skrevet og produceret sange for andre danske kunstnere.",
+          "aboutSource": "AI-sammenfattet fra Wikipedia (openai/gpt-oss-120b)",
+          "aboutUrl": "https://da.wikipedia.org/wiki/Thomas_Helmig"
+        },
+        {
+          "performanceId": "heartland-2027-zar-paulo",
+          "name": "Zar Paulo",
+          "url": "https://heartlandfestival.dk/program/",
+          "genres": [
+            "pop music",
+            "rock music",
+            "alternative pop"
+          ],
+          "about": "Zar Paulo er et aarhusiansk band, der laver dansksproget new-wave pop-rock. Bandet består af fem medlemmer: Martin Kleberg (keyboard), Tobias Schou (trommer), Emil Vammen (vokal), Anton Breinbjerg (bas) og Johan Horsmans (guitar).",
+          "aboutSource": "AI-sammenfattet fra Wikipedia (openai/gpt-oss-120b)",
+          "aboutUrl": "https://da.wikipedia.org/wiki/Zar_Paulo"
+        }
+      ]
+    },
+    {
+      "festival": "tinderbox",
+      "year": 2027,
+      "items": [
+        {
+          "performanceId": "tinderbox-2027-argy",
+          "name": "ARGY",
+          "url": "https://www.tinderbox.dk/artister/argy-2/",
+          "about": "Argy vender tilbage til Magicbox",
+          "aboutSource": "Tinderbox",
+          "aboutUrl": "https://www.tinderbox.dk/artister/argy-2/",
+          "stage": "Magicbox",
+          "unconfirmed": true
+        },
+        {
+          "performanceId": "tinderbox-2027-benwal",
+          "name": "BENWAL",
+          "url": "https://www.tinderbox.dk/artister/benwal-2/",
+          "about": "Fra hjembyens fester til back-to-back med Armin van Buuren",
+          "aboutSource": "Tinderbox",
+          "aboutUrl": "https://www.tinderbox.dk/artister/benwal-2/",
+          "stage": "Magicbox",
+          "unconfirmed": true
+        },
+        {
+          "performanceId": "tinderbox-2027-lilly-palmer",
+          "name": "LILLY PALMER",
+          "url": "https://www.tinderbox.dk/artister/lilly-palmer-2/",
+          "about": "Lilly Palmer tager techno fra undergrunden til hovedscenen",
+          "aboutSource": "Tinderbox",
+          "aboutUrl": "https://www.tinderbox.dk/artister/lilly-palmer-2/",
+          "stage": "Magicbox",
+          "unconfirmed": true
+        },
+        {
+          "performanceId": "tinderbox-2027-rune-rask",
+          "name": "Rune Rask",
+          "url": "https://www.tinderbox.dk/artister/rune-rask-2/",
+          "about": "Manden bag Suspekt-lyden har fundet et nyt hjem på dansegulvet",
+          "aboutSource": "Tinderbox",
+          "aboutUrl": "https://www.tinderbox.dk/artister/rune-rask-2/",
+          "stage": "Magicbox",
+          "unconfirmed": true
+        },
+        {
+          "performanceId": "tinderbox-2027-sebastian-ingrosso",
+          "name": "Sebastian Ingrosso",
+          "url": "https://www.tinderbox.dk/artister/sebastian-ingrosso-2/",
+          "genres": [
+            "house music"
+          ],
+          "about": "Det svenske mafiamedlem går solo på Magicbox",
+          "aboutSource": "Tinderbox",
+          "aboutUrl": "https://www.tinderbox.dk/artister/sebastian-ingrosso-2/",
+          "stage": "Magicbox",
+          "unconfirmed": true
+        }
+      ]
+    }
+  ]
+}
