@@ -1,5 +1,5 @@
 // Shared core: data loading, theming, dates, service worker.
-import { inks, skyCss, barBg, CARD_GLOSS, hasSky, motionVars } from './colors.js';
+import { inks, skyCss, barBg, CARD_GLOSS, hasSky, motionVars, bgImageCss } from './colors.js';
 
 export const BASE = document.body.dataset.base ?? './';
 
@@ -39,6 +39,11 @@ export function applyTheme(theme) {
     if (motion[k]) document.documentElement.style.setProperty(`--${k}`, motion[k]);
     else document.documentElement.style.removeProperty(`--${k}`);
   }
+  // Background picture (theme.bgImage): its own style element, so the url resolves to app/icons/ from any page.
+  const css = bgImageCss(theme, new URL('../icons/', import.meta.url).href);
+  let style = document.getElementById('festival-bg');
+  if (css && !style) { style = document.createElement('style'); style.id = 'festival-bg'; document.head.append(style); }
+  if (style) style.textContent = css;
   document.querySelector('meta[name="theme-color"]')?.setAttribute('content', theme.brand);
 }
 

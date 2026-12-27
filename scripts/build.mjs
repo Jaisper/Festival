@@ -4,7 +4,7 @@
 import { writeFileSync, mkdirSync, readFileSync, existsSync, readdirSync } from 'node:fs';
 import { join } from 'node:path';
 import { ROOT, loadFestivals, readJson, validate } from './lib.mjs';
-import { skyCss, barBg, hasSky, CARD_GLOSS, motionVars } from '../app/js/colors.js';
+import { skyCss, barBg, hasSky, CARD_GLOSS, motionVars, bgImageCss } from '../app/js/colors.js';
 
 const APP = join(ROOT, 'app');
 const APP_NAME = 'Festivalsommer';
@@ -122,7 +122,7 @@ for (const f of festivals) {
 <link rel="apple-touch-icon" href="../../icons/${f.id}-180.png">
 <link rel="icon" href="../../icons/${f.favicon ?? `${f.id}-192.png`}"${f.favicon?.endsWith('.svg') ? ' type="image/svg+xml"' : ''}>
 <link rel="stylesheet" href="../../css/app.css">
-<style>:root{${vars}}</style>
+<style>:root{${vars}}${bgImageCss(t, '../../icons/')}</style>
 </head>
 <body data-festival="${f.id}" data-base="../../">
 <main id="app" aria-live="polite"></main>
