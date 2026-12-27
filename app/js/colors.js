@@ -46,12 +46,16 @@ export const skyCss = (theme) => (hasPlasma(theme) ? plasmaCss(theme)
 // white text keeps its contrast. theme.bgDrift: the picture zooms and glides very slowly (40 s each way, a transform –
 // smooth and sharp on phones); still with prefers-reduced-motion. Returned as a CSS rule (not a custom property), so
 // the url resolves against base – an absolute or page-relative folder.
-export const BG_VEIL = 'linear-gradient(rgba(60, 12, 0, .38), rgba(60, 12, 0, .38))';
+// theme.bgVeil: the veil's colour (hex; default warm dark brown) – .38 over the page, .5 behind the genre map.
+const veilRgb = (theme) => (theme.bgVeil ? [1, 3, 5].map((i) => parseInt(theme.bgVeil.slice(i, i + 2), 16)).join(', ') : '60, 12, 0');
+const veil = (theme) => `linear-gradient(rgba(${veilRgb(theme)}, .38), rgba(${veilRgb(theme)}, .38))`;
+export const BG_VEIL = veil({});
 const DRIFT = '@keyframes bg-drift{0%{transform:translateZ(0) scale(1.04) translate(0,0)}50%{transform:translateZ(0) scale(1.1) translate(-1.5%,1%)}100%{transform:translateZ(0) scale(1.05) translate(1.5%,-1%)}}';
 export const bgImageCss = (theme, base) => (!theme.bgImage ? ''
   : `body[data-festival]::after{top:0;left:0;width:100%;height:100vh;height:100lvh;transform:translateZ(0);`
     + `animation:${theme.bgDrift ? 'bg-drift 40s ease-in-out infinite alternate' : 'none'};`
-    + `background:${BG_VEIL}, url("${base}${theme.bgImage}") center / cover no-repeat, ${theme.bg}}`
+    + `background:${veil(theme)}, url("${base}${theme.bgImage}") center / cover no-repeat, ${theme.bg}}`
+    + (theme.bgVeil ? `:root{--net-veil:rgba(${veilRgb(theme)}, .5)}` : '')
     + (theme.bgDrift ? `${DRIFT}@media (prefers-reduced-motion: reduce){body[data-festival]::after{animation:none}}` : ''));
 // CSS variables that start the drift (none without plasma).
 export const motionVars = (theme) => (hasPlasma(theme) ? {

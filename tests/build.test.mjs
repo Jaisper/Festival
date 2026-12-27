@@ -179,6 +179,8 @@ test('bgImageCss: one covering picture, drift only with bgDrift and never with r
   const still = bgImageCss({ bg: '#d95500', bgImage: 'a-bg.jpg' }, '../../icons/');
   assert.match(still, /url\("\.\.\/\.\.\/icons\/a-bg\.jpg"\) center \/ cover no-repeat/);
   assert.match(still, /animation:none/);
+  assert.match(still, /rgba\(60, 12, 0, \.38\)/);
+  assert.match(bgImageCss({ bg: '#000000', bgImage: 'b.jpg', bgVeil: '#000000' }, ''), /rgba\(0, 0, 0, \.38\)[^]*--net-veil:rgba\(0, 0, 0, \.5\)/);
   const drift = bgImageCss({ bg: '#d95500', bgImage: 'a-bg.jpg', bgDrift: true }, '../../icons/');
   assert.match(drift, /animation:bg-drift 40s/);
   assert.match(drift, /prefers-reduced-motion: reduce\)\{body\[data-festival\]::after\{animation:none\}/);

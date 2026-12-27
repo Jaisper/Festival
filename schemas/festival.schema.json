@@ -155,6 +155,10 @@
           "type": "string",
           "pattern": "^[a-z0-9-]+\\.(gif|webp|png|jpg)$"
         },
+        "bgVeil": {
+          "description": "Farven på sløret over bgImage (standard varm mørkebrun).",
+          "$ref": "#/$defs/hex"
+        },
         "bgDrift": {
           "description": "bgImage zoomer og glider meget langsomt (40 s hver vej); står stille ved prefers-reduced-motion (constitution VI).",
           "type": "boolean"
