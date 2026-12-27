@@ -194,6 +194,8 @@
       "monogram": "SF",
       "city": "Skanderborg (Bøgeskoven)",
       "dayPager": true,
+      "dayPick": true,
+      "plainType": true,
       "weather": {
         "lat": 56.0333,
         "lon": 9.9333,
