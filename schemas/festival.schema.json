@@ -151,14 +151,14 @@
           "$ref": "#/$defs/hex"
         },
         "bgImage": {
-          "description": "Baggrundsbillede (gerne animeret GIF) i app/icons/ – fylder hele siden bag indholdet i stedet for sky/plasma. Ejerens egen fil; kilde i bgImageSource.",
+          "description": "Baggrundsbillede i app/icons/ – ét billede, der dækker hele siden bag indholdet i stedet for sky/plasma. Vises også ved reduceret bevægelse, offline og som plakat for bgVideo. Kilde i bgImageSource.",
           "type": "string",
           "pattern": "^[a-z0-9-]+\\.(gif|webp|png|jpg)$"
         },
-        "bgImageStill": {
-          "description": "Stillbillede af bgImage til prefers-reduced-motion (constitution VI).",
+        "bgVideo": {
+          "description": "Valgfri lydløs løkke (mp4) af bgImage i app/icons/ – afspilles ikke ved prefers-reduced-motion (constitution VI).",
           "type": "string",
-          "pattern": "^[a-z0-9-]+\\.(webp|png|jpg)$"
+          "pattern": "^[a-z0-9-]+\\.mp4$"
         },
         "bgImageSource": {
           "description": "Hvor baggrundsbilledet kommer fra, og hvem der har valgt det.",

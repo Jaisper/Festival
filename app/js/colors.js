@@ -42,14 +42,15 @@ export const plasmaSize = (theme) => [...theme.plasma.map((_, i) => PLASMA_SIZES
 export const hasSky = (theme) => theme.sky?.length >= 2 || hasPlasma(theme);
 export const skyCss = (theme) => (hasPlasma(theme) ? plasmaCss(theme)
   : theme.sky?.length >= 2 ? `${gloss(theme)}, linear-gradient(165deg, ${theme.sky.join(', ')})` : 'none');
-// theme.bgImage: a picture (animated GIF allowed) filling the page behind the content instead of sky/plasma, under a
-// warm dark veil so white text keeps its contrast; theme.bgImageStill replaces it for prefers-reduced-motion. Returned
-// as a CSS rule (not a custom property), so the url resolves against base – an absolute or page-relative folder.
+// theme.bgImage: one picture covering the page behind the content instead of sky/plasma, under a warm dark veil so
+// white text keeps its contrast. theme.bgVideo (a silent loop of it) is laid over it by core.js – then only the veil
+// stays on this layer (body.bg-video). Returned as a CSS rule (not a custom property), so the url resolves against
+// base – an absolute or page-relative folder.
 export const BG_VEIL = 'linear-gradient(rgba(60, 12, 0, .38), rgba(60, 12, 0, .38))';
 const bgLayer = (theme, base, file) => `background:${BG_VEIL}, url("${base}${file}") center / cover no-repeat, ${theme.bg}`;
 export const bgImageCss = (theme, base) => (!theme.bgImage ? ''
   : `body[data-festival]::after{top:0;left:0;width:100%;height:100vh;height:100lvh;animation:none;transform:translateZ(0);${bgLayer(theme, base, theme.bgImage)}}`
-  + (theme.bgImageStill ? `@media (prefers-reduced-motion: reduce){body[data-festival]::after{${bgLayer(theme, base, theme.bgImageStill)}}}` : ''));
+  + `body[data-festival].bg-video::after{background:${BG_VEIL}}`);
 // CSS variables that start the drift (none without plasma).
 export const motionVars = (theme) => (hasPlasma(theme) ? {
   'sky-motion': 'plasma', 'sky-swirl': 'plasma-swirl', 'sky-size': plasmaSize(theme),
