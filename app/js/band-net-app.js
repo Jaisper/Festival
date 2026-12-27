@@ -104,6 +104,8 @@ async function main() {
   picker.addEventListener('change', () => { if (picker.value) openArtist(picker.value); });
 
   const intro = el('p', { class: 'program-note net-intro' });
+  // The festival's background picture (theme.bgImage) shows through the genre map (see-through stage, app.css).
+  const stage = el('div', { class: `net-stage${festival.theme.bgImage ? ' net-bg' : ''}` }, canvas, controls);
   app.append(
     back,
     el('h1', { class: 'net-title' }, 'Band-netværk'),
@@ -111,7 +113,7 @@ async function main() {
     el('div', { class: 'net-modes', role: 'group', 'aria-label': 'Visning' }, modeBtns),
     el('div', { class: 'net-find' }, search, list),
     chipRow,
-    el('div', { class: 'net-stage' }, canvas, controls),
+    stage,
     el('div', { class: 'net-legend small' },
       el('span', {}, el('i', { class: 'dot dot-plan' }), ' i din plan'), el('span', {}, el('i', { class: 'dot dot-like' }), ' ♥ kan lide'),
       el('span', {}, el('i', { class: 'line' }), ' direkte: fans lytter til begge'), el('span', {}, el('i', { class: 'line line-dash' }), ' afledt: fælles lignende kunstnere'),
@@ -164,6 +166,7 @@ async function main() {
 
   function render() {
     const mode = state.mode;
+    stage.dataset.mode = mode;
     modeBtns.forEach((b, n) => b.setAttribute('aria-pressed', String(MODE_NAMES[n][0] === mode)));
     chipRow.hidden = mode !== 'genre';
     chips.forEach((c) => c.setAttribute('aria-pressed', String(state.genre.filter.has(c.dataset.group))));
