@@ -146,6 +146,9 @@
         "onAccent": "#c44a00",
         "highlight": "#ffffff",
         "mark": "#ffffff",
+        "bgImage": "roskilde-bg.gif",
+        "bgImageStill": "roskilde-bg-still.jpg",
+        "bgImageSource": "Ejerens egen GIF (blomster og bølger), valgt som baggrund 27/12 2026",
         "contrastException": "Ejerens valg 21/12 2026: Roskildes egne farver fra roskilde-festival.dk; 24/12 2026 mørkere base (#d95500) med endnu mørkere plasma – hvid på #d95500, 4,0:1",
         "source": "roskilde-festival.dk (skærmbillede 21/12 2026)"
       },
