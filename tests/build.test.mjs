@@ -172,20 +172,21 @@ test('app-filerne kan læses af JavaScript (ingen syntaksfejl i filer, som kun b
   }
 });
 
-// theme.bgImage: one picture filling the page (never tiled), veil only under a video, and the files exist.
-test('bgImageCss: one covering picture, veil only under the video; festival files exist', async () => {
+// theme.bgImage: one picture filling the page (never tiled), slow drift that stops for reduced motion; files exist.
+test('bgImageCss: one covering picture, drift only with bgDrift and never with reduced motion; files exist', async () => {
   const { bgImageCss } = await import('../app/js/colors.js');
   assert.equal(bgImageCss({ bg: '#000000' }, 'x/'), '');
-  const css = bgImageCss({ bg: '#d95500', bgImage: 'a-bg.jpg', bgVideo: 'a-bg.mp4' }, '../../icons/');
-  assert.match(css, /url\("\.\.\/\.\.\/icons\/a-bg\.jpg"\) center \/ cover no-repeat/);
-  assert.match(css, /\.bg-video::after\{background:linear-gradient/);
-  assert.match(css, /animation:none/);
+  const still = bgImageCss({ bg: '#d95500', bgImage: 'a-bg.jpg' }, '../../icons/');
+  assert.match(still, /url\("\.\.\/\.\.\/icons\/a-bg\.jpg"\) center \/ cover no-repeat/);
+  assert.match(still, /animation:none/);
+  const drift = bgImageCss({ bg: '#d95500', bgImage: 'a-bg.jpg', bgDrift: true }, '../../icons/');
+  assert.match(drift, /animation:bg-drift 40s/);
+  assert.match(drift, /prefers-reduced-motion: reduce\)\{body\[data-festival\]::after\{animation:none\}/);
   const { readdirSync, readFileSync, existsSync } = await import('node:fs');
   for (const id of readdirSync('festivals')) {
     if (!existsSync(`festivals/${id}/config.json`)) continue;
     const t = JSON.parse(readFileSync(`festivals/${id}/config.json`, 'utf8')).theme;
-    for (const f of [t.bgImage, t.bgVideo].filter(Boolean)) assert.ok(existsSync(`app/icons/${f}`), `${id}: app/icons/${f} mangler`);
-    if (t.bgImage) assert.ok(t.bgImageSource, `${id}: bgImage kræver en kilde`);
-    if (t.bgVideo) assert.ok(t.bgImage, `${id}: bgVideo kræver bgImage som plakat og stillbillede`);
+    if (t.bgImage) assert.ok(existsSync(`app/icons/${t.bgImage}`) && t.bgImageSource, `${id}: app/icons/${t.bgImage} og en kilde kræves`);
+    if (t.bgDrift) assert.ok(t.bgImage, `${id}: bgDrift kræver bgImage`);
   }
 });

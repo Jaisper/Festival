@@ -44,25 +44,6 @@ export function applyTheme(theme) {
   let style = document.getElementById('festival-bg');
   if (css && !style) { style = document.createElement('style'); style.id = 'festival-bg'; document.head.append(style); }
   if (style) style.textContent = css;
-  // theme.bgVideo: a silent loop over the picture – never with reduced motion; the picture is its poster, so it shows
-  // while loading, offline and when the phone refuses to autoplay (e.g. power saving).
-  let video = document.getElementById('festival-bg-video');
-  if (theme.bgVideo && theme.bgImage && document.body.dataset.festival && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
-    const src = new URL(`../icons/${theme.bgVideo}`, import.meta.url).href;
-    if (!video) {
-      video = document.createElement('video');
-      video.id = 'festival-bg-video'; video.className = 'festival-bg';
-      for (const a of ['muted', 'loop', 'playsinline', 'autoplay']) video.setAttribute(a, '');
-      video.setAttribute('aria-hidden', 'true'); video.muted = true;
-      document.body.prepend(video);
-    }
-    if (video.src !== src) { video.poster = new URL(`../icons/${theme.bgImage}`, import.meta.url).href; video.src = src; }
-    video.play?.().catch(() => {});
-    document.body.classList.add('bg-video');
-  } else {
-    video?.remove();
-    document.body.classList.remove('bg-video');
-  }
   document.querySelector('meta[name="theme-color"]')?.setAttribute('content', theme.brand);
 }
 
