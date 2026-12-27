@@ -350,8 +350,6 @@ body[data-festival]::after {
 }
 @media (prefers-reduced-motion: reduce) { body[data-festival]::after { animation: none; } }
 body[data-festival] > main { position: relative; z-index: 1; }
-/* theme.bgVideo (core.js): the loop fixed behind the page, covering it like the picture; the veil (::after) lies over it. */
-.festival-bg { position: fixed; inset: 0; width: 100%; height: 100vh; height: 100lvh; object-fit: cover; z-index: 0; pointer-events: none; }
 body[data-festival] .topbar { padding: 6px 0 0; }
 body[data-festival] .back { font: 700 .75rem var(--mono); text-transform: uppercase; letter-spacing: .12em; color: var(--muted); }
 .fest-head { text-align: center; padding: 22px 0 20px; margin-bottom: 18px; border-bottom: 1px solid color-mix(in srgb, var(--text) 15%, transparent); }
