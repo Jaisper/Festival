@@ -269,6 +269,8 @@
       "monogram": "HL",
       "city": "Egeskov, Fyn",
       "dayPager": true,
+      "dayPick": true,
+      "plainType": true,
       "weather": {
         "lat": 55.1769,
         "lon": 10.5256,
@@ -313,6 +315,9 @@
         "onAccent": "#000000",
         "highlight": "#2cea8b",
         "mark": "#2cea8b",
+        "bgImage": "heartland-bg.jpg",
+        "bgVeil": "#ffffff",
+        "bgImageSource": "Ejerens eget billede (valmue, labyrint og Egeskov, stående format), valgt som baggrund 28/12 2026",
         "source": "heartlandfestival.dk (temaets farver og forside, hentet 2026-12-21): sort/hvid, grå flydende former og grøn #2cea8b (»Køb billetter«)",
         "verify": false
       },
