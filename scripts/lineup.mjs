@@ -111,8 +111,9 @@ export function mergeLineup(prev, found, { festival, today }) {
 // times and official descriptions. The official playlist is the gold standard for *who* plays: a name only in the
 // program file is kept as unconfirmed (shown with »?«), and the playlist's names are never cancelled by it.
 // Matching is by our own id (slug of the name) – the other project's ids are not used; lineup.program.aliases maps
-// a program name's slug to ours where the spelling differs (fx »Bicep (Live)« → bicep).
-export function withProgram(found, programActs, aliases = {}) {
+// a program name's slug to ours where the spelling differs (fx »Bicep (Live)« → bicep). With confirms (the festival's
+// `lineup.program.confirms`, the owner's choice) the program file is also official: its extra names get no »?«.
+export function withProgram(found, programActs, aliases = {}, { confirms = false } = {}) {
   const official = new Map(found.map((a) => [a.slug, a]));
   const out = new Map(found.map((a) => [a.slug, { ...a }]));
   for (const p of programActs) {
@@ -120,7 +121,7 @@ export function withProgram(found, programActs, aliases = {}) {
     if (!slug) continue;
     const { slug: _, name, url, ...facts } = p;
     if (official.has(slug)) out.set(slug, { ...out.get(slug), ...facts, url });
-    else if (!out.has(slug)) out.set(slug, { ...facts, slug, name, url, unconfirmed: true });
+    else if (!out.has(slug)) out.set(slug, { ...facts, slug, name, url, ...(confirms ? {} : { unconfirmed: true }) });
   }
   return [...out.values()];
 }
@@ -191,7 +192,7 @@ async function main(args) {
         if (program.missing) {
           console.log(`${festival.id}: programfilen findes ikke endnu (HTTP 404) – kun den officielle liste`);
         } else {
-          found = withProgram(found, program.found, festival.lineup.program.aliases);
+          found = withProgram(found, program.found, festival.lineup.program.aliases, { confirms: festival.lineup.program.confirms === true });
           const extra = found.filter((a) => a.unconfirmed).map((a) => a.name);
           if (extra.length) console.log(`${festival.id}: ${extra.length} navne kun i programfilen (vises med ?): ${extra.join(', ')}`);
         }

@@ -111,4 +111,8 @@ test('programfil + officiel playliste: playlisten bestemmer hvem; programmet giv
   assert.equal(first.performances.find((p) => p.artistId === 'new-name').unconfirmed, true);
   const later = mergeLineup(first, withProgram([...official, { slug: 'new-name', name: 'New Name', url: 'https://example.org/program' }], program, { 'bicep-live': 'bicep' }), { festival, today: '2026-12-27' }).lineup;
   assert.equal(later.performances.find((p) => p.artistId === 'new-name').unconfirmed, undefined);
+  // lineup.program.confirms (the owner's choice for a festival): the program file is official too – no »?«.
+  const trusted = Object.fromEntries(withProgram(official, program, { 'bicep-live': 'bicep' }, { confirms: true }).map((a) => [a.slug, a]));
+  assert.equal(trusted['new-name'].unconfirmed, undefined);
+  assert.equal(trusted.alpha.day, '2027-06-30');
 });

@@ -26,7 +26,8 @@
       "url": "https://raw.githubusercontent.com/Jaisper/RoskildeProgram/main/data/2027/tinderbox/lineup.json",
       "aliases": {
         "slash-featuring-myles-kennedy-and-the-conspirators": "slash"
-      }
+      },
+      "confirms": true
     }
   },
   "edition": {

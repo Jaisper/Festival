@@ -289,8 +289,7 @@
       "status": "announced",
       "firstSeen": "2026-12-20",
       "url": "https://www.tinderbox.dk/artister/argy-2/",
-      "stageId": "magicbox",
-      "unconfirmed": true
+      "stageId": "magicbox"
     },
     {
       "id": "tinderbox-2027-becky-g",
@@ -312,8 +311,7 @@
       "status": "announced",
       "firstSeen": "2026-12-20",
       "url": "https://www.tinderbox.dk/artister/benwal-2/",
-      "stageId": "magicbox",
-      "unconfirmed": true
+      "stageId": "magicbox"
     },
     {
       "id": "tinderbox-2027-boaboa",
@@ -377,8 +375,7 @@
       "status": "announced",
       "firstSeen": "2026-12-20",
       "url": "https://www.tinderbox.dk/artister/lilly-palmer-2/",
-      "stageId": "magicbox",
-      "unconfirmed": true
+      "stageId": "magicbox"
     },
     {
       "id": "tinderbox-2027-lisa-ekdahl",
@@ -422,8 +419,7 @@
       "status": "announced",
       "firstSeen": "2026-12-20",
       "url": "https://www.tinderbox.dk/artister/rune-rask-2/",
-      "stageId": "magicbox",
-      "unconfirmed": true
+      "stageId": "magicbox"
     },
     {
       "id": "tinderbox-2027-sebastian-ingrosso",
@@ -431,8 +427,7 @@
       "status": "announced",
       "firstSeen": "2026-12-20",
       "url": "https://www.tinderbox.dk/artister/sebastian-ingrosso-2/",
-      "stageId": "magicbox",
-      "unconfirmed": true
+      "stageId": "magicbox"
     },
     {
       "id": "tinderbox-2027-sivas",

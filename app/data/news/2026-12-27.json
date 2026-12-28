@@ -181,8 +181,7 @@
           "about": "Argy vender tilbage til Magicbox",
           "aboutSource": "Tinderbox",
           "aboutUrl": "https://www.tinderbox.dk/artister/argy-2/",
-          "stage": "Magicbox",
-          "unconfirmed": true
+          "stage": "Magicbox"
         },
         {
           "performanceId": "tinderbox-2027-benwal",
@@ -191,8 +190,7 @@
           "about": "Fra hjembyens fester til back-to-back med Armin van Buuren",
           "aboutSource": "Tinderbox",
           "aboutUrl": "https://www.tinderbox.dk/artister/benwal-2/",
-          "stage": "Magicbox",
-          "unconfirmed": true
+          "stage": "Magicbox"
         },
         {
           "performanceId": "tinderbox-2027-lilly-palmer",
@@ -201,8 +199,7 @@
           "about": "Lilly Palmer tager techno fra undergrunden til hovedscenen",
           "aboutSource": "Tinderbox",
           "aboutUrl": "https://www.tinderbox.dk/artister/lilly-palmer-2/",
-          "stage": "Magicbox",
-          "unconfirmed": true
+          "stage": "Magicbox"
         },
         {
           "performanceId": "tinderbox-2027-rune-rask",
@@ -211,8 +208,7 @@
           "about": "Manden bag Suspekt-lyden har fundet et nyt hjem på dansegulvet",
           "aboutSource": "Tinderbox",
           "aboutUrl": "https://www.tinderbox.dk/artister/rune-rask-2/",
-          "stage": "Magicbox",
-          "unconfirmed": true
+          "stage": "Magicbox"
         },
         {
           "performanceId": "tinderbox-2027-sebastian-ingrosso",
@@ -224,8 +220,7 @@
           "about": "Det svenske mafiamedlem går solo på Magicbox",
           "aboutSource": "Tinderbox",
           "aboutUrl": "https://www.tinderbox.dk/artister/sebastian-ingrosso-2/",
-          "stage": "Magicbox",
-          "unconfirmed": true
+          "stage": "Magicbox"
         }
       ]
     }

@@ -46,7 +46,8 @@ vises med »?«.
 - **FR-009** Daglig kørsel (`program-daily.yml`) for festivaler med `lineup.program`; de ugentlige nyheder er
   uændrede. Historik over programændringer = git-historikken for `lineup.json`.
 - **FR-010** Guldstandard (rev. 1): den officielle playliste (`lineup.adapter: spotify`, kun festivalens egen konto)
-  bestemmer hvem. Navne kun i programfilen får `unconfirmed: true` og vises med »?« i programmet og nyhederne;
+  bestemmer hvem. Navne kun i programfilen får `unconfirmed: true` og vises med »?« i programmet og nyhederne – medmindre festivalen har `lineup.program.confirms: true` (Tinderbox,
+  ejeren 2026-12-28: programmet på festivalens egen hjemmeside er også officielt, fx Magicbox-DJ'er uden for playlisten);
   flaget forsvinder, når playlisten får navnet. Uden playliste (fx manglende nøgler) bruges programfilen ikke alene.
 
 ## Uden for scope
