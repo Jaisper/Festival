@@ -339,6 +339,8 @@
       "monogram": "TB",
       "city": "Odense (Tusindårsskoven)",
       "dayPager": true,
+      "dayPick": true,
+      "plainType": true,
       "weather": {
         "lat": 55.4,
         "lon": 10.3833,
@@ -368,15 +370,18 @@
         "verify": true
       },
       "theme": {
-        "brand": "#24123f",
+        "brand": "#1f062d",
         "onBrand": "#ffffff",
-        "bg": "#24123f",
-        "surface": "#331b57",
+        "bg": "#1f062d",
+        "surface": "#2e0d45",
         "text": "#f6f1ff",
         "muted": "#c9bce3",
         "accent": "#ff8a5c",
         "onAccent": "#24123f",
         "highlight": "#ffd166",
+        "bgImage": "tinderbox-bg.jpg",
+        "bgVeil": "#12031c",
+        "bgImageSource": "Ejerens eget billede (stjerneskud og skovsilhuet i lilla nat, stående format), valgt som baggrund 28/12 2026",
         "source": "Pladsholder – afventer festivalens egne farver",
         "verify": true
       },
