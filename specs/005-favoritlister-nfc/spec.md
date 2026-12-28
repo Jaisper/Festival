@@ -41,7 +41,9 @@ revision bygges først og er et øjebliksbillede, som modtageren selv åbner.
   med samme initialer erstatter den gamle. Kun id'er fra festivalens lineup accepteres; højst 400.
 - **FR-014** Hver kunstnerboks viser en farvet mærkat med initialerne for hver ven, der har kunstneren i sin plan.
   Hver ven får sin egen farve; teksten har mindst 4,5:1 kontrast (farve er ikke eneste kendetegn).
-- **FR-015** Venners planer kan fjernes enkeltvis.
+- **FR-015** Venners planer kan fjernes enkeltvis (×) eller alle på én gang (»Fjern alle«, med bekræftelse). De står i
+  plan-bjælken, ikke gemt i »Del plan«. Kun på denne telefon; vennens egen plan røres ikke (ejeren 2026-12-28:
+  »Man skal kunne resette andres planer«).
 
 ## Revision 2 – plan som fil (ejerens ønske, 2026-12-20)
 - **FR-016** »Del som fil« i del-panelet: planen som læsbar JSON (`plan-<initialer>-<festival>-<år>.json`) med samme
