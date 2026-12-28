@@ -52,7 +52,7 @@ const veil = (theme) => `linear-gradient(rgba(${veilRgb(theme)}, .38), rgba(${ve
 export const BG_VEIL = veil({});
 const DRIFT = '@keyframes bg-drift{0%{transform:translateZ(0) scale(1.04) translate(0,0)}50%{transform:translateZ(0) scale(1.1) translate(-1.5%,1%)}100%{transform:translateZ(0) scale(1.05) translate(1.5%,-1%)}}';
 export const bgImageCss = (theme, base) => (!theme.bgImage ? ''
-  : `body[data-festival]::after{top:0;left:0;width:100%;height:100vh;height:100lvh;transform:translateZ(0);`
+  : `body[data-festival]::after{top:0;right:0;bottom:0;left:0;width:auto;height:auto;min-height:100lvh;transform:translateZ(0);`
     + `animation:${theme.bgDrift ? 'bg-drift 40s ease-in-out infinite alternate' : 'none'};`
     + `background:${veil(theme)}, url("${base}${theme.bgImage}") center / cover no-repeat, ${theme.bg}}`
     + (theme.bgImageWide ? `@media (min-aspect-ratio: 1/1){body[data-festival]::after{background:${veil(theme)}, url("${base}${theme.bgImageWide}") center / cover no-repeat, ${theme.bg}}}` : '')
