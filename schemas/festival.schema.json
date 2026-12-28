@@ -155,6 +155,11 @@
           "type": "string",
           "pattern": "^[a-z0-9-]+\\.(gif|webp|png|jpg)$"
         },
+        "bgImageWide": {
+          "description": "Liggende udgave af bgImage til brede skærme (bredde ≥ højde), så motivet bliver i kanterne. Kræver bgImage; samme kilde.",
+          "type": "string",
+          "pattern": "^[a-z0-9-]+\\.(gif|webp|png|jpg)$"
+        },
         "bgVeil": {
           "description": "Farven på sløret over bgImage (standard varm mørkebrun).",
           "$ref": "#/$defs/hex"

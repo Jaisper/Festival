@@ -48,8 +48,9 @@
     "onAccent": "#0f054a",
     "highlight": "#ffff55",
     "bgImage": "tinderbox-bg.jpg",
+    "bgImageWide": "tinderbox-bg-wide.jpg",
     "bgVeil": "#0a0336",
-    "bgImageSource": "Ejerens eget billede (stjerneskud og skovsilhuet i lilla nat, stående format), valgt som baggrund 28/12 2026; farvet om til tinderbox.dk's marineblå samme dag (ejerens ønske)",
+    "bgImageSource": "Egen tegning lavet til appen 28/12 2026 efter ejerens ønske: blomsterranke langs kanterne i tinderbox.dk's farver, valmue inspireret af Heartland-baggrunden, papirstruktur og risograf-tryk. Ingen grafik kopieret fra festivalen",
     "source": "tinderbox.dk (artistside, skærmbillede fra ejeren 28/12 2026): marineblå #0f054a, gul #ffff55",
     "verify": false
   },

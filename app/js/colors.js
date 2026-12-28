@@ -55,6 +55,7 @@ export const bgImageCss = (theme, base) => (!theme.bgImage ? ''
   : `body[data-festival]::after{top:0;left:0;width:100%;height:100vh;height:100lvh;transform:translateZ(0);`
     + `animation:${theme.bgDrift ? 'bg-drift 40s ease-in-out infinite alternate' : 'none'};`
     + `background:${veil(theme)}, url("${base}${theme.bgImage}") center / cover no-repeat, ${theme.bg}}`
+    + (theme.bgImageWide ? `@media (min-aspect-ratio: 1/1){body[data-festival]::after{background:${veil(theme)}, url("${base}${theme.bgImageWide}") center / cover no-repeat, ${theme.bg}}}` : '')
     + (theme.bgVeil ? `:root{--net-veil:rgba(${veilRgb(theme)}, .5)}` : '')
     + (theme.bgDrift ? `${DRIFT}@media (prefers-reduced-motion: reduce){body[data-festival]::after{animation:none}}` : ''));
 // CSS variables that start the drift (none without plasma).
