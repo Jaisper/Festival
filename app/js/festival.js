@@ -7,7 +7,6 @@ import { weatherChip } from './weather-chip.js';
 import { renderProgram } from './program.js';
 import { createLikes, recommendSection } from './recommend-view.js';
 import { loadJson } from './news-view.js';
-import { rumoursFor, BIG_NAME } from './rumours.js';
 
 const app = document.getElementById('app');
 const id = document.body.dataset.festival;
@@ -30,78 +29,6 @@ async function withRecommender(festival, lineup) {
   return [program, recommendSection({ festival, lineup, likes, programRoot: program, endpoint })];
 }
 
-// Rygtebørsen (spec 011): folded, computed when opened from the other festivals' line-ups in the app.
-const dayFmt = new Intl.DateTimeFormat('da-DK', { weekday: 'long', day: 'numeric', month: 'long', timeZone: 'UTC' });
-function rumourSection(festival, festivals, lineup, site) {
-  const box = el('div', { class: 'rumour-list' });
-  const load = async (ev) => {
-    if (!ev.target.open || box.dataset.done) return;
-    box.dataset.done = '1';
-    box.replaceChildren(el('p', { class: 'small muted' }, 'Henter de andre festivalers programmer …'));
-    const lineups = new Map([[festival.id, lineup]]);
-    await Promise.all(festivals
-      .filter((f) => f.id !== festival.id && (f.lineupYears ?? []).includes(f.edition.year))
-      .map(async (f) => {
-        const l = await loadJson(`data/${f.id}/${f.edition.year}/lineup.json`);
-        if (l) lineups.set(f.id, l);
-      }));
-    const feeds = await loadJson('data/rumours/feeds.json');
-    const headlines = feeds?.festivals?.[festival.id] ?? [];
-    const europe = (await loadJson('data/rumours/europe.json'))?.artists ?? [];
-    const list = rumoursFor(festival, festivals, lineups, { headlines, europe });
-    box.replaceChildren(list.length
-      ? el('ul', { class: 'rumours-ul', role: 'list' }, list.map((r) => el('li', { class: 'rumour' },
-        el('div', { class: 'rumour-head' },
-          el('strong', { class: 'rumour-name' }, r.name),
-          el('span', { class: 'rumour-strength', title: `Styrke ${r.strength} af 3`, 'aria-label': `styrke ${r.strength} af 3` },
-            '●'.repeat(r.strength) + '○'.repeat(3 - r.strength))),
-        el('p', { class: 'rumour-why small' }, 'Spiller ',
-          r.appearances.map((a, i) => [i ? ', ' : '',
-            el('a', a.external
-              ? { href: a.festival.url, rel: 'noopener', target: '_blank', title: 'MusicBrainz' }
-              : { href: `${BASE}${a.festival.path}?year=${a.festival.edition.year}#${encodeURIComponent(a.performanceId)}` },
-              a.festival.shortName, a.external && a.festival.city ? ` (${a.festival.city})` : '',
-              a.date ? ` ${dayFmt.format(new Date(`${a.date}T12:00:00Z`))}` : '')]),
-          r.hole ? ' · hul i turnéen lige her' : '',
-          r.fit.length ? ` · stil: ${r.fit.join(', ')}` : '',
-          ` · Wikipedia på ${r.wikipedias} sprog`),
-        r.mentions.length ? el('p', { class: 'rumour-why small' }, 'Nævnt af ',
-          r.mentions.map((m, i) => [i ? ', ' : '', el('a', { href: m.url, rel: 'noopener', target: '_blank' }, m.source)])) : null)))
-      : el('p', { class: 'small muted' }, 'Ingen rygter lige nu – hverken de andre festivalers programmer eller medierne giver et bud.'),
-      headlineList(headlines));
-  };
-  return el('details', { class: 'card rumours', ontoggle: load },
-    el('summary', {}, 'Rygtebørsen – ikke bekræftet'),
-    el('p', { class: 'small muted' }, `Store navne (Wikipedia på mindst ${BIG_NAME} sprog), der spiller tæt på i tid – på de andre festivaler i appen eller andre europæiske festivaler (MusicBrainz) – og passer i festivalens stil ud fra genrerne i programmet (metal kun, hvor metal er en stærk stil). Et gæt, ikke annonceret af ${festival.shortName}.`),
-    box,
-    rumourLinks(festival, site));
-}
-
-// Quoted headlines about the festival from the media's own feeds (spec 011 v3, constitution II): the headline's own
-// words, source, date and link – nothing rewritten.
-function headlineList(headlines) {
-  if (!headlines.length) return null;
-  return el('div', { class: 'rumour-headlines' },
-    el('h3', { class: 'rumour-sub' }, 'I medierne – rygter, ikke bekræftet'),
-    el('ul', { class: 'rumours-ul', role: 'list' }, headlines.slice(0, 8).map((h) => el('li', { class: 'rumour' },
-      el('a', { href: h.url, rel: 'noopener', target: '_blank' }, `»${h.title}«`),
-      el('p', { class: 'rumour-why small' }, `${h.source}${h.date ? ` · ${dayFmt.format(new Date(`${h.date}T12:00:00Z`))}` : ''}`)))));
-}
-
-// Where people trade rumours (spec 011 v3): links only – nothing is fetched or quoted from them.
-function rumourLinks(festival, site) {
-  const q = encodeURIComponent(`${festival.shortName} ${festival.edition.year}`);
-  const links = [
-    ...(festival.rumourLinks ?? []),
-    ...(site?.rumours?.search ?? []).map((l) => ({ label: l.label, url: l.url.replace('{q}', q) })),
-    ...(site?.rumours?.links ?? []),
-  ].filter((l) => /^https:\/\//.test(l.url));
-  if (!links.length) return null;
-  return el('p', { class: 'rumour-links small' }, 'Følg rygterne: ',
-    links.map((l, i) => [i ? ' · ' : '', el('a', { href: l.url, rel: 'noopener', target: '_blank' }, l.label)]),
-    el('span', { class: 'muted' }, ' – andres gæt, ikke bekræftet.'));
-}
-
 const checkedFmt = new Intl.DateTimeFormat('da-DK', { day: 'numeric', month: 'long', timeZone: 'UTC' });
 const checkedDate = (iso) => checkedFmt.format(new Date(`${iso}T12:00:00Z`));
 
@@ -122,8 +49,7 @@ async function programSection(festival, festivals = []) {
       older ? el('p', { class: 'program-note program-intro' }, `Programmet for ${festival.edition.year} er ikke annonceret endnu. Her er programmet fra ${year}.`) : null,
       // Last successful check of the source (spec 010 FR-005) – only when the pipeline wrote one.
       !older && lineup.checked ? el('p', { class: 'program-note program-checked' }, `Program tjekket ${checkedDate(lineup.checked)}`) : null,
-      ...(await withRecommender(festival, lineup)),
-      !older && festivals.length > 1 ? rumourSection(festival, festivals, lineup, await loadJson('data/site.json')) : null);
+      ...(await withRecommender(festival, lineup)));
   } catch {
     return intro('Programmet kunne ikke hentes. Prøv igen, når du har net.');
   }

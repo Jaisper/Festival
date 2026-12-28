@@ -36,22 +36,11 @@ jobs:
           SPOTIFY_CLIENT_SECRET: ${{ secrets.SPOTIFY_CLIENT_SECRET }}
         run: node scripts/lineup.mjs --with-program --today "$(TZ=Europe/Copenhagen date +%F)"
 
-      - name: Hvor kendte er navnene og deres genrer (Wikidata/MusicBrainz – Rygtebørsen, spec 011)
+      - name: Hvor kendte er navnene og deres genrer (Wikidata/MusicBrainz, spec 011)
         id: reach
         continue-on-error: true
         timeout-minutes: 20
         run: node scripts/reach.mjs --today "$(TZ=Europe/Copenhagen date +%F)"
-
-      - name: Rygter i medierne (officielle RSS-feeds – kun titel, dato og link; spec 011 v3)
-        id: feeds
-        continue-on-error: true
-        run: node scripts/rumour-feeds.mjs --today "$(TZ=Europe/Copenhagen date +%F)"
-
-      - name: Store navne på andre europæiske festivaler (MusicBrainz + Wikidata, én gang om ugen; spec 011 v4)
-        id: europe
-        continue-on-error: true
-        timeout-minutes: 25
-        run: node scripts/eu-festivals.mjs --today "$(TZ=Europe/Copenhagen date +%F)"
 
       - name: Byg og test
         run: |
