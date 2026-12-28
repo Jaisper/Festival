@@ -181,6 +181,9 @@ test('bgImageCss: one covering picture, drift only with bgDrift and never with r
   assert.match(still, /animation:none/);
   assert.match(still, /rgba\(60, 12, 0, \.38\)/);
   assert.match(bgImageCss({ bg: '#000000', bgImage: 'b.jpg', bgVeil: '#000000' }, ''), /rgba\(0, 0, 0, \.38\)[^]*--net-veil:rgba\(0, 0, 0, \.5\)/);
+  const wide = bgImageCss({ bg: '#000000', bgImage: 'n.jpg', bgImageWide: 'n-wide.jpg' }, 'i/');
+  assert.match(wide, /@media \(min-aspect-ratio: 1\/1\)\{body\[data-festival\]::after\{background:[^}]*url\("i\/n-wide\.jpg"\)/, 'liggende billede på brede skærme');
+  assert.doesNotMatch(still, /min-aspect-ratio/);
   const drift = bgImageCss({ bg: '#d95500', bgImage: 'a-bg.jpg', bgDrift: true }, '../../icons/');
   assert.match(drift, /animation:bg-drift 40s/);
   assert.match(drift, /prefers-reduced-motion: reduce\)\{body\[data-festival\]::after\{animation:none\}/);
@@ -190,5 +193,6 @@ test('bgImageCss: one covering picture, drift only with bgDrift and never with r
     const t = JSON.parse(readFileSync(`festivals/${id}/config.json`, 'utf8')).theme;
     if (t.bgImage) assert.ok(existsSync(`app/icons/${t.bgImage}`) && t.bgImageSource, `${id}: app/icons/${t.bgImage} og en kilde kræves`);
     if (t.bgDrift) assert.ok(t.bgImage, `${id}: bgDrift kræver bgImage`);
+    if (t.bgImageWide) assert.ok(t.bgImage && existsSync(`app/icons/${t.bgImageWide}`), `${id}: bgImageWide kræver bgImage og filen`);
   }
 });
