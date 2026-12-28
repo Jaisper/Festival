@@ -109,8 +109,7 @@ export function renderProgram({ festival, lineup, likes = null, timeZone = 'Euro
     el('p', { class: 'small muted' }, nfcBtn
       ? 'Del via link, QR-kode, fil eller NFC-tag – modtageren ser din plan med dine initialer, og venners planer vises her.'
       : 'Del via link, QR-kode eller fil – modtageren ser din plan med dine initialer, og venners planer vises her.'),
-    shareStatus,
-    friendList);
+    shareStatus);
   const shareBtn = el('button', { class: 'btn btn-small', type: 'button', 'aria-expanded': 'false', onclick: () => {
     panel.hidden = !panel.hidden;
     shareBtn.setAttribute('aria-expanded', String(!panel.hidden));
@@ -131,7 +130,8 @@ export function renderProgram({ festival, lineup, likes = null, timeZone = 'Euro
   const mineBtn = el('button', { class: 'btn btn-small btn-ghost mine-toggle', type: 'button', 'aria-pressed': 'false', onclick: () => showMine(planView.hidden) });
   // With `plainType` (the minimalist look) the plan bar folds: one line with the count, the options when you open it.
   const fold = festival.plainType === true;
-  const options = el('div', { class: 'plan-options' }, mineBtn, shareBtn, importBtn, fileInput);
+  // Friends' plans sit in the plan bar (not inside »Del plan«), so they are easy to find and remove (FR-015).
+  const options = el('div', { class: 'plan-options' }, mineBtn, shareBtn, importBtn, fileInput, friendList);
   const planHead = fold
     ? el('button', { class: 'plan-head', type: 'button', 'aria-expanded': 'false', onclick: () => openOptions(options.hidden) },
       planCount, el('span', { class: 'plan-chev', 'aria-hidden': 'true' }, '▾'))
@@ -323,16 +323,20 @@ export function renderProgram({ festival, lineup, likes = null, timeZone = 'Euro
       box.hidden = !list.length;
     }
     const names = Object.entries(friends);
+    const save = (next) => { friends = next; write(fKey, friends); paintFriends(); };
+    friendList.hidden = !names.length;
     friendList.replaceChildren(...(names.length
       ? [el('span', { class: 'small' }, 'Venners planer: '), ...names.map(([initials, f]) => el('span', { class: 'friend-chip' },
         el('span', { class: 'friend-tag', style: `background:${f.color};color:${inkOn(f.color)}` }, initials),
         ` ${count(f.artistIds.length)} `,
-        el('button', { class: 'friend-remove', type: 'button', 'aria-label': `Fjern ${initials}s plan`, onclick: () => {
+        el('button', { class: 'friend-remove', type: 'button', 'aria-label': `Fjern ${initials}s plan`, title: `Fjern ${initials}s plan`, onclick: () => {
           const { [initials]: _, ...rest } = friends;
-          friends = rest;
-          write(fKey, friends);
-          paintFriends();
-        } }, '×')))]
+          save(rest);
+        } }, '×'))),
+      names.length > 1 ? el('button', { class: 'btn btn-small btn-ghost friend-clear', type: 'button', onclick: () => {
+        if (globalThis.confirm?.(`Fjern alle ${names.length} venners planer fra denne festival?`) === false) return;
+        save({});
+      } }, 'Fjern alle') : null]
       : []));
   }
 
