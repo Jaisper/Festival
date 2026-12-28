@@ -7,8 +7,8 @@
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
-  "background_color": "#1f062d",
-  "theme_color": "#1f062d",
+  "background_color": "#0f054a",
+  "theme_color": "#0f054a",
   "icons": [
     {
       "src": "../../icons/tinderbox-192.png",
