@@ -48,7 +48,7 @@ body.home::before { /* paper fibre */
   background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.75' numOctaves='4' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 1.4 -.25'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
 }
 body.home::after { /* the owner's picture (27/12 2026), fixed and fitted to the screen behind the page */
-  content: ''; position: fixed; top: 0; left: 0; width: 100%; height: 100vh; height: 100lvh; pointer-events: none; z-index: 0;
+  content: ''; position: fixed; inset: 0; min-height: 100lvh; pointer-events: none; z-index: 0;
   transform: translateZ(0); background: url("../icons/home-bg.jpg") center / cover no-repeat, var(--bg);
 }
 body.home main { position: relative; z-index: 1; max-width: 1080px; }
@@ -325,10 +325,12 @@ body[data-festival]::before {
 /* Sky (theme.sky): the festival's colours flowing into each other across the page, fixed behind it – like the colour
    play in the app icon. Without it only --bg shows. Safari on iPad/iPhone painted a fixed layer with a negative
    z-index into the scrolling page, so the colours stopped halfway down while scrolling: the layer gets its own
-   compositing layer (translateZ), the large viewport's height and z-index 0, with the page above it. */
+   compositing layer (translateZ), the large viewport's height and z-index 0, with the page above it. iPadOS kept
+   the vh/lvh from before a rotation (the layer stopped at ¾ of a portrait screen), so the layer is pinned to the top
+   and the bottom of the screen and lvh is only a minimum. */
 body[data-festival]::after {
   content: ''; position: fixed; top: var(--sky-top, 0); left: var(--sky-left, 0); width: var(--sky-box, 100%);
-  height: 100vh; height: var(--sky-box, 100lvh); pointer-events: none;
+  bottom: 0; height: var(--sky-box, auto); min-height: 100lvh; pointer-events: none;
   z-index: 0; background: var(--sky); transform: translateZ(0); will-change: transform;
   background-size: var(--sky-size, auto); background-repeat: no-repeat;
   animation: var(--sky-motion, none) 90s ease-in-out infinite alternate, var(--sky-swirl, none) 70s ease-in-out infinite alternate;
