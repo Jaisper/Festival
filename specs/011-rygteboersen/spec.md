@@ -1,5 +1,9 @@
 # Feature 011 – Rygtebørsen (version 1)
 
+> **Fjernet 28/12 2026** efter ejerens ønske (»det meste synes usandsynligt«): sektionen, de daglige jobs
+> (mediernes RSS-feeds og andre europæiske festivaler), data og tests er taget ud. Opslaget af navnenes kendthed og
+> genrer (`scripts/reach.mjs`) bliver, fordi resten af appen bruger genrerne.
+
 ## Baggrund
 Ejerens idé: kunstnere på turné spiller ofte flere festivaler tæt på hinanden. Kan appen pege på navne, der kunne
 dukke op på en festival, fordi de alligevel er i nærheden – og passer i stilen?

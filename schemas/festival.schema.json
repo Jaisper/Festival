@@ -391,30 +391,6 @@
         "maxLength": 40
       },
       "description": "Eksempler i feltet »Egne favoritkunstnere« (AI-anbefaler, specs/006) – kunstnere, festivalens publikum typisk kan lide; ikke en påstand om lineup"
-    },
-    "rumourLinks": {
-      "description": "Rygtebørsen (spec 011 v3): festivalens egne rygtekilder, fx et forum. Kun links – intet hentes.",
-      "type": "array",
-      "maxItems": 6,
-      "items": {
-        "type": "object",
-        "additionalProperties": false,
-        "required": [
-          "label",
-          "url"
-        ],
-        "properties": {
-          "label": {
-            "type": "string",
-            "minLength": 1,
-            "maxLength": 40
-          },
-          "url": {
-            "type": "string",
-            "pattern": "^https://"
-          }
-        }
-      }
     }
   },
   "$defs": {

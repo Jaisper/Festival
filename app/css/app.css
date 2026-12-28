@@ -379,15 +379,6 @@ body[data-festival] .link { color: var(--text); }
 .program-note { margin: 0 0 4px; font-size: .9rem; color: var(--muted); }
 .program-intro { margin-bottom: 16px; }
 .unconfirmed { opacity: .75; cursor: help; }
-.rumours { max-width: 860px; margin: 28px auto 0; padding: 12px 16px; }
-.rumours > summary { cursor: pointer; font: 400 1.05rem var(--display, sans-serif); text-transform: uppercase; letter-spacing: .1em; }
-.rumours > p { margin: 8px 0; }
-.rumours-ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
-.rumour { padding: 8px 0; border-top: 1px solid color-mix(in srgb, var(--text) 12%, transparent); }
-.rumour-head { display: flex; align-items: baseline; gap: 10px; }
-.rumour-strength { color: var(--time); letter-spacing: .1em; }
-.rumour-why { margin: 2px 0 0; color: var(--muted); }
-.rumour-why a { color: inherit; }
 .program-checked { text-align: center; font-size: .8rem; margin-bottom: 10px; }
 
 /* Dense program */
@@ -502,11 +493,6 @@ body.home .ai-home h2 { color: var(--ink-cream); }
   display: inline-grid; place-items: center; min-width: 1.9em; height: 1.45em; padding: 0 .35em; border-radius: 999px;
   font: 800 .7rem/1 var(--mono, monospace); letter-spacing: .04em; font-family: system-ui, sans-serif;
 }
-.rumour-links { margin: 12px 0 0; padding-top: 10px; border-top: 1px solid color-mix(in srgb, var(--text) 12%, transparent); }
-.rumour-links a { color: inherit; }
-.rumour-headlines { margin-top: 14px; }
-.rumour-sub { font-size: .95rem; margin: 0 0 4px; }
-.rumour-headlines a { color: inherit; }
 
 /* Cards, stage labels and fields sit on --surface: their text uses the festival's on-surface colours (fx white on
    cobalt cards against an orange page). Without theme.onSurface they are the same as --text/--muted. */
@@ -767,13 +753,13 @@ body.mejer .topbar { display: flex; justify-content: space-between; align-items:
    screen. Only the festival name keeps the display face. */
 body[data-type="plain"] { --display: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; --mono: var(--display); }
 body[data-type="plain"] .fest-logo { --display: 'Anton', Impact, 'Arial Narrow Bold', sans-serif; }
-body[data-type="plain"] :is(.back, .fest-sub, .btn, .section-label, .rumours > summary, .plan-count, .day-name, .day-date,
+body[data-type="plain"] :is(.back, .fest-sub, .btn, .section-label, .plan-count, .day-name, .day-date,
   .pager-tab, .stage-name, .sort-note, .band-name, .view-toggle, .tl-stage, .rec-sub, .rec-name, .rec-settings summary, .kicker) {
   text-transform: none; letter-spacing: normal;
 }
 body[data-type="plain"] .band-name { font-weight: 700; font-size: 1rem; line-height: 1.25; }
 body[data-type="plain"] .day-name { font-weight: 800; font-size: clamp(1.4rem, 4vw, 1.8rem); }
-body[data-type="plain"] :is(.btn, .pager-tab, .view-toggle, .section-label, .rec-sub, .rumours > summary, .tl-stage, .stage-name) { font-weight: 700; }
+body[data-type="plain"] :is(.btn, .pager-tab, .view-toggle, .section-label, .rec-sub, .tl-stage, .stage-name) { font-weight: 700; }
 body[data-type="plain"] .rec-name { font-weight: 700; font-size: 1.15rem; }
 body[data-type="plain"] .fest-sub { letter-spacing: .02em; }
 body[data-type="plain"] .back, body[data-type="plain"] .plan-count { font-weight: 600; }
