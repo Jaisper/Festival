@@ -190,23 +190,32 @@
     },
     {
       "id": "kato",
-      "name": "KATO",
+      "name": "Kato",
       "wikipedias": 3,
       "genres": [
         "pop rap",
         "rap rock",
         "rap metal"
-      ]
+      ],
+      "description": "KATO er en dansk kunstner inden for pop‑rap, rap‑rock og rap‑metal. Han står ofte bag DJ‑pulten og leverer tunge beats og store hits, og han vender tilbage til Bøgeskoven på EKKO for at spille klubmusik.",
+      "descriptionSource": "AI-sammenfattet fra festivalens side (openai/gpt-oss-120b)",
+      "descriptionUrl": "https://www.smukfest.dk/performers/kato"
     },
     {
       "id": "kliken",
       "name": "KLIKEN",
-      "reachChecked": "2026-12-20"
+      "reachChecked": "2026-12-20",
+      "description": "KLIKEN er en dansk trio, der startede som et venskabeligt musikprojekt og har optrådt på over 100 koncerter. De har haft succes med sangene ‘PONY’ og ‘Wild’, som har fået stor opmærksomhed på streaming og live‑festivaler. Senest samlede de 10.000 personer på Live Camp.",
+      "descriptionSource": "AI-sammenfattet fra festivalens side (openai/gpt-oss-120b)",
+      "descriptionUrl": "https://www.smukfest.dk/performers/kliken"
     },
     {
       "id": "mat-eclair",
       "name": "Mat Eclair",
-      "reachChecked": "2026-12-20"
+      "reachChecked": "2026-12-20",
+      "description": "Mat Eclair er en duo bestående af Holger Crüger og Daniel Bolander. De laver musik med pulserende trommer, drømmende synthmelodier og egne vokaler, som kombinerer dans og følelser.",
+      "descriptionSource": "AI-sammenfattet fra festivalens side (openai/gpt-oss-120b)",
+      "descriptionUrl": "https://www.smukfest.dk/performers/mat-eclair"
     },
     {
       "id": "medina",
@@ -216,28 +225,43 @@
         "pop music",
         "electropop",
         "electronic dance music"
-      ]
+      ],
+      "description": "Medina er en dansk popartist. Hun har udgivet flere kendte pophits og fortsætter med at udgive nye sange.",
+      "descriptionSource": "AI-sammenfattet fra festivalens side (openai/gpt-oss-120b)",
+      "descriptionUrl": "https://www.smukfest.dk/performers/medina"
     },
     {
       "id": "nile-rodgers-and-chic",
       "name": "Nile Rodgers & CHIC",
-      "reachChecked": "2026-12-20"
+      "reachChecked": "2026-12-20",
+      "description": "Nile Rodgers er guitarist, producer og hitmager, som sammen med bassisten Bernard Edwards grundlagde bandet CHIC i 1970'erne. CHIC er kendt for funk og disco, og deres musik får publikum til at danse.",
+      "descriptionSource": "AI-sammenfattet fra festivalens side (openai/gpt-oss-120b)",
+      "descriptionUrl": "https://www.smukfest.dk/performers/nile-rodgers-and-chic"
     },
     {
       "id": "nova-blue",
       "name": "Nova Blue",
       "wikipedias": 0,
-      "genresChecked": "2026-12-21"
+      "genresChecked": "2026-12-21",
+      "description": "Nova Blue er en DJ og producer fra Amsterdam, der har arbejdet bag kulisserne med internationale kunstnere som Tate McRae, Fred again.. og Tiësto. Hun har lanceret sit eget projekt, hvor hun blander UK‑garage, house og disco, og hendes musik er blevet støttet af Martin Garrix, Tiësto og Malugi. Nova Blue har også delt scene med Martin Garrix på turnéer fra Ibiza til Nordamerika og Kina.",
+      "descriptionSource": "AI-sammenfattet fra festivalens side (openai/gpt-oss-120b)",
+      "descriptionUrl": "https://www.smukfest.dk/performers/nova-blue"
     },
     {
       "id": "paydar",
       "name": "Paydar",
-      "reachChecked": "2026-12-20"
+      "reachChecked": "2026-12-20",
+      "description": "Paydar er en DJ og producer baseret i København med rødder i Danmark og Iran. Hun kombinerer klublyde med inspiration fra Sydvestasien og Nordafrika i sine DJ‑sets og har optrådt i London, Berlin, Bangkok, Seoul samt på danske festivaler som Roskilde, SPOT og Musik i Lejet.",
+      "descriptionSource": "AI-sammenfattet fra festivalens side (openai/gpt-oss-120b)",
+      "descriptionUrl": "https://www.smukfest.dk/performers/paydar"
     },
     {
       "id": "pitbull",
       "name": "Pitbull",
-      "reachChecked": "2026-12-20"
+      "reachChecked": "2026-12-20",
+      "description": "Pitbull, hvis borgerlige navn er Armando Christian Pérez, optræder i Bøgeskoven. Han er kendt for hits som “Give Me Everything”, “Timber”, “Fireball” og “International Love”.",
+      "descriptionSource": "AI-sammenfattet fra festivalens side (openai/gpt-oss-120b)",
+      "descriptionUrl": "https://www.smukfest.dk/performers/pitbull"
     },
     {
       "id": "rasmus-seebach",
@@ -245,18 +269,31 @@
       "wikipedias": 15,
       "genres": [
         "pop music"
-      ]
+      ],
+      "description": "Rasmus Christian Seebach er en dansk sanger, sangskriver og producer fra Frederiksberg. Han debuterede som soloartist med singlen \"Engel\" i 2009 efter mange år som sangskriver for andre. Hans musik er udgivet i Danmark samt Sverige, Norge og Tyskland.",
+      "descriptionSource": "AI-sammenfattet fra Wikipedia (openai/gpt-oss-120b)",
+      "descriptionUrl": "https://da.wikipedia.org/wiki/Rasmus_Seebach"
     },
     {
       "id": "roya",
       "name": "ROYA",
-      "reachChecked": "2026-12-20"
+      "reachChecked": "2026-12-20",
+      "description": "Den danske duo ROYA kommer fra Aarhus og spiller elektronisk musik med Line på vokal og Sebastian på produktion. Deres live‑show kombinerer elektronisk eufori med nærvær på scenen.",
+      "descriptionSource": "AI-sammenfattet fra festivalens side (openai/gpt-oss-120b)",
+      "descriptionUrl": "https://www.smukfest.dk/performers/roya"
     },
     {
       "id": "skye-newman",
       "name": "Skye Newman",
       "wikipedias": 6,
       "genresChecked": "2026-12-21"
+    },
+    {
+      "id": "standup-for-skanderborg",
+      "name": "Standup for Skanderborg",
+      "description": "Standup for Skanderborg er en standup‑aften på Bøgescenerne med danske komikere som Clara Schøn, Heino Hansen, Jan Gintberg, Jonas Mogensen, Mikkel Klint Thorius og Thomas Warberg. Mick Øgendahl fungerer som vært for arrangementet.",
+      "descriptionSource": "AI-sammenfattet fra festivalens side (openai/gpt-oss-120b)",
+      "descriptionUrl": "https://www.smukfest.dk/performers/standup-for-skanderborg"
     },
     {
       "id": "steve-angello",
@@ -526,6 +563,14 @@
       "url": "https://www.smukfest.dk/performers/skye-newman"
     },
     {
+      "id": "smukfest-2027-standup-for-skanderborg",
+      "artistId": "standup-for-skanderborg",
+      "status": "announced",
+      "firstSeen": "2027-01-01",
+      "url": "https://www.smukfest.dk/performers/standup-for-skanderborg",
+      "stageId": "bogescenerne"
+    },
+    {
       "id": "smukfest-2027-steve-angello",
       "artistId": "steve-angello",
       "status": "announced",
@@ -570,5 +615,5 @@
       "url": "https://www.smukfest.dk/performers/trine-dyrholm"
     }
   ],
-  "checked": "2026-12-27"
+  "checked": "2027-01-01"
 }

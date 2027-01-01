@@ -1,0 +1,21 @@
+{
+  "date": "2027-01-01",
+  "since": "2026-12-27",
+  "festivals": [
+    {
+      "festival": "smukfest",
+      "year": 2027,
+      "items": [
+        {
+          "performanceId": "smukfest-2027-standup-for-skanderborg",
+          "name": "Standup for Skanderborg",
+          "url": "https://www.smukfest.dk/performers/standup-for-skanderborg",
+          "about": "Standup for Skanderborg er en standup‑aften på Bøgescenerne med danske komikere som Clara Schøn, Heino Hansen, Jan Gintberg, Jonas Mogensen, Mikkel Klint Thorius og Thomas Warberg. Mick Øgendahl fungerer som vært for arrangementet.",
+          "aboutSource": "AI-sammenfattet fra festivalens side (openai/gpt-oss-120b)",
+          "aboutUrl": "https://www.smukfest.dk/performers/standup-for-skanderborg",
+          "stage": "Bøgescenerne"
+        }
+      ]
+    }
+  ]
+}

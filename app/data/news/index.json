@@ -1,7 +1,13 @@
 {
   "generated": "scripts/news.mjs",
-  "lastRun": "2026-12-27",
+  "lastRun": "2027-01-01",
   "issues": [
+    {
+      "date": "2027-01-01",
+      "counts": {
+        "smukfest": 1
+      }
+    },
     {
       "date": "2026-12-27",
       "counts": {
