@@ -70,6 +70,19 @@ body.home h2 { font-size: clamp(1.8rem, 5vw, 2.6rem); line-height: 1; }
 .hero-title span { display: block; color: var(--ink-cream); }
 .hero-title .ht-2 { padding-left: .35em; color: transparent; -webkit-text-stroke: max(1.5px, .022em) var(--ink-cream); }
 @supports not (-webkit-text-stroke: 1px black) { .hero-title .ht-2 { color: var(--ink-cream); } }
+/* »Føj til hjemmeskærm« – a round sticker in the masthead's corner, only outside the installed app (install.js) */
+.install-corner { position: absolute; top: 14px; right: var(--gap); z-index: 2; display: grid; justify-items: end; gap: 8px; }
+.install-icon {
+  width: 46px; height: 46px; border-radius: 50%; display: grid; place-items: center; cursor: pointer; padding: 0;
+  background: var(--ink-cream); color: #1a0b2e; border: 0; transform: rotate(6deg);
+  box-shadow: 3px 4px 0 1px color-mix(in srgb, #000 55%, transparent);
+}
+.install-icon:focus-visible { outline: 3px solid var(--ink-cream); outline-offset: 3px; }
+.install-glyph { width: 24px; height: 24px; fill: none; stroke: currentColor; stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; }
+.install-how {
+  margin: 0; max-width: 250px; padding: 10px 12px; border-radius: 10px; font-size: .85rem; line-height: 1.35;
+  background: var(--ink-cream); color: #1a0b2e; box-shadow: 3px 4px 0 1px color-mix(in srgb, #000 55%, transparent);
+}
 .hero-lead { grid-area: lead; margin: 14px 0 0; font: 700 .72rem/1.4 var(--mono); color: var(--ink-cream); text-transform: uppercase; letter-spacing: .12em; }
 
 /* Search: a line to write on */
