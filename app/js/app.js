@@ -4,6 +4,7 @@ import { buildIndex, search, searchYear, appearanceLabel, appearanceHref } from 
 import { readFollowed, toggleFollow, countFor, unread, issueTitle, newsCount, SEEN_KEY } from './news.js';
 import { loadJson, issueSections } from './news-view.js';
 import { keySettings } from './ai-key.js';
+import { installIcon } from './install.js';
 
 const app = document.getElementById('app');
 
@@ -190,7 +191,8 @@ async function main() {
         el('h1', { class: 'hero-title', 'aria-label': 'Festivalsommer 2027' },
           el('span', { class: 'ht-1', 'aria-hidden': 'true' }, 'Festival'),
           el('span', { class: 'ht-2', 'aria-hidden': 'true' }, 'sommer')),
-        el('p', { class: 'hero-lead' }, `2027 · ${festivals.length} festivaler · program · din plan · nye navne hver fredag`)),
+        el('p', { class: 'hero-lead' }, `2027 · ${festivals.length} festivaler · program · din plan · nye navne hver fredag`),
+        installIcon()),
       searchBox(festivals, grid),
       grid,
       el('nav', { class: 'games', 'aria-label': 'Spil' },
