@@ -293,7 +293,8 @@
       "name": "Standup for Skanderborg",
       "description": "Standup for Skanderborg er en standup‑aften på Bøgescenerne med danske komikere som Clara Schøn, Heino Hansen, Jan Gintberg, Jonas Mogensen, Mikkel Klint Thorius og Thomas Warberg. Mick Øgendahl fungerer som vært for arrangementet.",
       "descriptionSource": "AI-sammenfattet fra festivalens side (openai/gpt-oss-120b)",
-      "descriptionUrl": "https://www.smukfest.dk/performers/standup-for-skanderborg"
+      "descriptionUrl": "https://www.smukfest.dk/performers/standup-for-skanderborg",
+      "reachChecked": "2027-01-02"
     },
     {
       "id": "steve-angello",
