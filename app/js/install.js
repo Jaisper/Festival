@@ -14,37 +14,9 @@ export const isStandalone = () =>
 const isIOS = () => /iphone|ipad|ipod/i.test(navigator.userAgent) ||
   (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
 
-export function installCard(festival) {
-  if (isStandalone()) return null;
-  const note = el('p', { class: 'muted small' });
-  const button = el('button', { class: 'btn', type: 'button' }, 'Læg på hjemmeskærm');
-  const card = el('section', { class: 'card', 'aria-labelledby': 'install-h' },
-    el('h2', { id: 'install-h' }, 'Genvej'),
-    el('p', {}, `Få ${festival.shortName} som eget ikon på hjemmeskærmen – åbner direkte i festivalen.`),
-    button, note);
 
-  const showIOS = () => {
-    note.textContent = 'På iPhone/iPad: tryk Del (firkant med pil) → »Føj til hjemmeskærm« → Tilføj.';
-  };
-  const refresh = () => {
-    if (deferred) { button.hidden = false; note.textContent = ''; }
-    else if (isIOS()) { button.hidden = true; showIOS(); }
-    else { button.hidden = true; note.textContent = 'Brug browserens menu → »Installer app« eller »Føj til startskærm«.'; }
-  };
-  button.addEventListener('click', async () => {
-    if (!deferred) return refresh();
-    deferred.prompt();
-    await deferred.userChoice.catch(() => null);
-    deferred = null;
-    refresh();
-  });
-  document.addEventListener('installable', refresh);
-  refresh();
-  return card;
-}
-
-// Front page (owner's wish, 2/1 2027): a round »add to home screen« icon in the masthead – only when the app is not
-// opened from the home screen. Native prompt where the browser offers one; otherwise a short how-to under the icon.
+// Front page and festival pages (owner's wish, 2/1 2027): a round »add to home screen« icon in the corner – only when
+// the app is not opened from the home screen; on a festival page the shortcut gets the festival's name. Native prompt where the browser offers one; otherwise a short how-to under the icon.
 const SVG = 'http://www.w3.org/2000/svg';
 function glyph() {
   const svg = document.createElementNS(SVG, 'svg');
@@ -54,15 +26,15 @@ function glyph() {
   }
   return svg;
 }
-export function installIcon() {
+export function installIcon(name = 'Festivalsommer') {
   if (isStandalone()) return null;
   const how = el('p', { class: 'install-how', id: 'install-how', role: 'status', hidden: true });
-  const button = el('button', { class: 'install-icon', type: 'button', 'aria-label': 'Føj til hjemmeskærm', title: 'Føj til hjemmeskærm', 'aria-controls': 'install-how', 'aria-expanded': 'false' }, glyph());
+  const button = el('button', { class: 'install-icon', type: 'button', 'aria-label': `Føj ${name} til hjemmeskærm`, title: `Føj ${name} til hjemmeskærm`, 'aria-controls': 'install-how', 'aria-expanded': 'false' }, glyph());
   const box = el('div', { class: 'install-corner' }, button, how);
   const toggleHow = () => {
     how.textContent = isIOS()
-      ? 'Tryk på Del (firkanten med pilen) → »Føj til hjemmeskærm« → Tilføj.'
-      : 'Åbn browserens menu → »Installer app« eller »Føj til startskærm«.';
+      ? `Få ${name} på hjemmeskærmen: tryk på Del (firkanten med pilen) → »Føj til hjemmeskærm« → Tilføj.`
+      : `Få ${name} på hjemmeskærmen: åbn browserens menu → »Installer app« eller »Føj til startskærm«.`;
     how.hidden = !how.hidden;
     button.setAttribute('aria-expanded', String(!how.hidden));
   };

@@ -89,7 +89,7 @@ for (const f of festivals) {
     display: 'standalone',
     background_color: t.bg,
     theme_color: t.brand,
-    icons: icons('../../', f.id),
+    icons: icons('../../', 'app'), // owner's wish (2/1 2027): the Festivalsommer icon, the festival's name
   }));
 
   const vars = Object.entries({ brand: t.brand, 'on-brand': t.onBrand, bg: t.bg, surface: t.surface, text: t.text, muted: t.muted, accent: t.accent, 'on-accent': t.onAccent, highlight: t.highlight, mark: t.mark, 'on-surface': t.onSurface ?? t.text, 'on-surface-muted': t.mutedOnSurface ?? t.muted, sky: hasSky(t) ? skyCss(t) : null, 'card-gloss': hasSky(t) ? CARD_GLOSS : null, 'bar-bg': hasSky(t) ? barBg(t) : null, ...motionVars(t) })
@@ -108,7 +108,7 @@ for (const f of festivals) {
 <meta name="apple-mobile-web-app-title" content="${esc(f.shortName)}">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <link rel="manifest" href="manifest.webmanifest">
-<link rel="apple-touch-icon" href="../../icons/${f.id}-180.png">
+<link rel="apple-touch-icon" href="../../icons/app-180.png">
 <link rel="icon" href="../../icons/${f.favicon ?? `${f.id}-192.png`}"${f.favicon?.endsWith('.svg') ? ' type="image/svg+xml"' : ''}>
 <link rel="stylesheet" href="../../css/app.css">
 <style>:root{${vars}}${bgImageCss(t, '../../icons/')}</style>
