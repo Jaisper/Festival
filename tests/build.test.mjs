@@ -71,7 +71,11 @@ for (const f of festivals) {
     const html = readFileSync(join(ROOT, 'app', 'f', f.id, 'index.html'), 'utf8');
     const manifest = readJson(join(ROOT, 'app', 'f', f.id, 'manifest.webmanifest'));
     assert.match(html, /<link rel="manifest" href="manifest.webmanifest">/);
-    assert.match(html, new RegExp(`apple-touch-icon" href="../../icons/${f.id}-180.png"`));
+    // Owner's wish (2/1 2027): the shortcut carries the festival's name and the Festivalsommer icon.
+    assert.match(html, /apple-touch-icon" href="..\/..\/icons\/app-180.png"/);
+    assert.match(html, new RegExp(`apple-mobile-web-app-title" content="${f.shortName}"`));
+    assert.equal(manifest.short_name, f.shortName);
+    assert.ok(manifest.icons.every((i) => i.src.startsWith('../../icons/app-')), 'Festivalsommer-ikonet');
     assert.equal(manifest.id, `festival-${f.id}`);
     assert.equal(manifest.theme_color, f.theme.brand);
     assert.equal(manifest.start_url, './');

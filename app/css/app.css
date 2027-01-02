@@ -369,7 +369,10 @@ body[data-festival]::after {
 }
 @media (prefers-reduced-motion: reduce) { body[data-festival]::after { animation: none; } }
 body[data-festival] > main { position: relative; z-index: 1; }
-body[data-festival] .topbar { padding: 6px 0 0; }
+body[data-festival] .topbar { padding: 6px 0 0; position: relative; z-index: 40; }
+body[data-festival] .install-corner { top: 4px; right: 0; }
+body[data-festival] .install-icon, body[data-festival] .install-how { background: var(--accent); color: var(--on-accent); }
+body[data-festival] .install-icon:focus-visible { outline-color: var(--accent); }
 body[data-festival] .back { font: 700 .75rem var(--mono); text-transform: uppercase; letter-spacing: .12em; color: var(--muted); }
 .fest-head { text-align: center; padding: 22px 0 20px; margin-bottom: 18px; border-bottom: 1px solid color-mix(in srgb, var(--text) 15%, transparent); }
 .fest-logo {

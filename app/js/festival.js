@@ -2,7 +2,7 @@
 // and is re-applied from data so a config change is reflected without a rebuild of cached pages.
 import { plainName } from './search.js';
 import { BASE, loadFestivals, applyTheme, dateRange, el, registerServiceWorker } from './core.js';
-import { installCard } from './install.js';
+import { installIcon } from './install.js';
 import { weatherChip } from './weather-chip.js';
 import { renderProgram } from './program.js';
 import { createLikes, recommendSection } from './recommend-view.js';
@@ -76,7 +76,8 @@ async function main() {
 
     app.replaceChildren(
       el('nav', { class: 'topbar' },
-        el('a', { href: BASE, class: 'back' }, '← Alle festivaler')),
+        el('a', { href: BASE, class: 'back' }, '← Alle festivaler'),
+        installIcon(festival.shortName)),
       el('header', { class: 'fest-head' },
         // The name is the link to the festival's official program (owner's wish: no extra lines under the head).
         el('h1', { class: `fest-logo${festival.emblem ? ' has-emblem' : ''}` },
@@ -88,9 +89,7 @@ async function main() {
           festival.emblem ? el('img', { class: 'fest-emblem flip', src: `${BASE}icons/${festival.emblem}`, alt: '', 'aria-hidden': 'true' }) : null),
         el('p', { class: 'fest-sub' }, `${dateRange(edition)} · ${festival.city}`),
         weatherChip(festival)),
-      await programSection(festival, festivals),
-      // null when the page already runs as an installed app – replaceChildren would print it as »null«.
-      installCard(festival) ?? '');
+      await programSection(festival, festivals));
     document.title = `${festival.name} ${edition.year}`;
     focusFromHash();
   } catch (err) {
